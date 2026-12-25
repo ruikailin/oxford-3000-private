@@ -1,0 +1,1 @@
+This folder contains downloadable snapshots of the Oxford 3000 version 6 website and word samples.
