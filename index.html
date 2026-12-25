@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Oxford 3000 Words</title><meta name="description" content="American English · Oxford 3000 vocabulary study"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/study.css"></head>
+<body>
+<header class="masthead"><div class="wrap top"><div class="brand"><span class="brand-mark" aria-hidden="true">O</span><div><span class="brand-name">Oxford 3000</span><span class="brand-sub">AMERICAN ENGLISH</span></div></div><div class="top-right"><details class="download" id="download"><summary>下载词库</summary><div class="download-menu"><a href="downloads/oxford-3000-folders.zip" download>全部单词文件夹 <small>2,980 个词条，含现有录音和漫画</small></a><a href="downloads/change.zip" download>change <small>3 个词义 · 15 句例句</small></a><a href="downloads/remember.zip" download>remember <small>2 个词义 · 10 句例句</small></a></div></details><span class="divider"></span><span class="progress-top"><span id="readyCount">2</span> / <span id="totalCount">2980</span> 完整词条</span></div></div></header>
+<main class="wrap">
+<section class="intro"><div><h1>The Oxford 3000 Words</h1><p class="subtitle">选择一种分类方式，开始学习英语核心词汇。</p></div><div class="number-box"><strong id="wordTotal">2,980</strong><span>独立词条 · A1–B2</span></div></section>
+
+<section class="library" aria-label="词汇目录">
+<div class="view-controls">
+<div class="tabs" role="tablist" aria-label="分类方式"><button role="tab" id="tabLength" aria-selected="true" aria-controls="catalog" data-mode="length"><span class="tab-icon" aria-hidden="true">A<span class="little">Z</span></span><span>按字母数量<small>由短到长 · 字母顺序</small></span></button><button role="tab" id="tabMorph" aria-selected="false" aria-controls="catalog" data-mode="morph"><span class="tab-icon tree-icon" aria-hidden="true">＋</span><span>按词根词缀<small>前缀 · 词根 · 后缀</small></span></button><button role="tab" id="tabDifficulty" aria-selected="false" aria-controls="catalog" data-mode="difficulty"><span class="tab-icon level-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>按难度<small>A1 · A2 · B1 · B2</small></span></button></div>
+<div class="search-line"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索单词" autocomplete="off" aria-label="搜索单词"></label><label class="select-wrap"><span class="sr-only">CEFR 级别</span><select id="level"><option value="">全部级别</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select></label><button id="audioOnly" class="filter-button" aria-pressed="false">有发音</button><button id="completeOnly" class="filter-button" aria-pressed="false">完整词条</button></div></div>
+<section id="dashboard" aria-labelledby="dashTitle">
+  <div class="dash-head">
+    <h2 id="dashTitle"><span lang="en">Learning Dashboard</span>学习进度</h2>
+    <div class="dash-options"><button id="editGoals">设置与备份</button><button id="foldDash" aria-controls="dashBody" aria-expanded="true">收起</button></div>
+  </div>
+  <div id="dashBody">
+    <div class="dash-main">
+      <section class="dash-overview">
+        <div class="all-progress">
+          <div id="masterRing"><div><strong id="masterPercent">0%</strong><span>掌握率</span></div></div>
+          <div class="totals">
+            <div><i class="key-done"></i>已掌握<strong id="masterCount">0</strong></div>
+            <div><i class="key-active"></i>学习中<strong id="activeCount">0</strong></div>
+            <div><i class="key-new"></i>未学习<strong id="newCount"></strong></div>
+          </div>
+        </div>
+        <div class="dash-links">
+          <button id="favList">我的收藏 <b id="favNum">0</b></button>
+          <button id="errorList">易错词 <b id="errorNum">0</b></button>
+          <button id="dueList">待复习 <b id="dueCount">0</b></button>
+        </div>
+      </section>
+      <section class="dash-today">
+        <div class="today-title"><h3>今日学习</h3><span id="streak"></span></div>
+        <div id="todayStats"></div>
+        <a id="reviewNotice" hidden></a>
+        <div class="dash-actions"><button id="resume">继续学习</button><button id="learnNew">学习新词</button><button id="review">开始复习</button></div>
+      </section>
+    </div>
+    <section id="levelProgress" aria-label="各级别掌握进度"></section>
+    <details id="calendar"><summary>学习日历<span>最近 12 周</span></summary>
+      <div class="calendar-content"><div id="days"></div>
+      <div class="heat-legend"><span>每天学习的单词数</span><i></i>0<i class="heat1"></i>1–10<i class="heat2"></i>11–20<i class="heat3"></i>21+</div></div>
+    </details>
+  </div>
+  <p class="study-warning" hidden role="alert"></p>
+  <dialog id="progressDialog" aria-labelledby="dialogTitle"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" aria-label="关闭">关闭</button></div>
+    <div id="dialogBody"></div>
+  </dialog>
+  <template id="settingsTemplate">
+    <form id="goalForm">
+      <h3>每日目标</h3>
+      <label>学习新词（个）<input name="newGoal" type="number" min="1" max="2980" required></label>
+      <label>复习单词（个）<input name="reviewGoal" type="number" min="1" max="2980" required></label>
+      <label>学习时间（分钟）<input name="minutes" type="number" min="1" max="1440" required></label>
+      <button class="primary">保存目标</button>
+    </form>
+    <h3>学习记录</h3>
+    <p>首次选「简单」后，满 24 小时再选「简单」即可快速掌握，7 天后复查。普通复习需通过 4 次且首次学习满 14 天。学习时间只统计单词页的活跃阅读时间。跨级单词在总数中只算一次。</p>
+    <p>记录保存在当前浏览器。更换设备或清除浏览数据前，请导出备份。</p>
+    <div class="backup"><button id="exportStudy">导出记录</button><button id="importStudy">导入记录</button>
+    <input hidden id="importFile" type="file" accept=".json,application/json"></div>
+    <p id="backupResult" role="status"></p>
+  </template>
+</section>
+<div class="catalog" id="catalog" role="tabpanel" aria-labelledby="tabLength">
+<aside class="sidebar"><div class="sidebar-head"><h2 id="navTitle">字母数量</h2><button id="sidebarToggle" class="subtle-button" aria-expanded="true" aria-controls="groupNav">收起</button></div><nav id="groupNav" aria-label="分类目录"></nav></aside>
+<div class="main-list"><div class="list-header"><div><h2 id="listTitle">全部单词</h2><p id="listNote">先按字母数量，再按字母顺序排列。</p></div><span id="resultCount" role="status"></span></div><div id="results"></div></div>
+</div>
+</section>
+<footer class="footer"><span>词表来源：用户提供的 American Oxford 3000 by CEFR level。</span><span>同一拼写的不同词性及级别合并为一个独立页面；空格、连字符和撇号不计入字母数。</span></footer>
+</main><script src="assets/data.js"></script><script src="assets/app.js"></script><script src="assets/study.js"></script><script src="assets/dashboard.js"></script></body></html>

@@ -1,0 +1,246 @@
+(() => {
+  'use strict';
+  const key='oxford3000.learning.v1', doc=document;
+  const byId=id=>doc.getElementById(id);
+  const labels=['不认识','困难','正确','简单'];
+  const intervals=[600000,86400000,259200000,604800000,1209600000,2592000000,5184000000,7776000000];
+  const isoDay=(date=new Date())=>[date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+  const empty=()=>({version:2,goals:[20,45,30],history:{},favorite:[],seconds:{},last:null,fold:false});
+  const known=new Set(window.STUDY_ORDER||window.WORDS.map(w=>w.id));
+  const isDay=d=>typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)&&isoDay(new Date(d+'T12:00:00'))===d;
+  function valid(data){
+    const obj=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
+    if(!obj(data)||![1,2].includes(data.version)||!Array.isArray(data.goals)||data.goals.length!==3||
+       !data.goals.every((x,i)=>Number.isInteger(x)&&x>0&&x<=(i===2?1440:2980))||
+       !Array.isArray(data.favorite)||!data.favorite.every(id=>known.has(id))||new Set(data.favorite).size!==data.favorite.length||
+       !obj(data.history)||!obj(data.seconds)||!(data.last===null||known.has(data.last))||typeof data.fold!=='boolean')return false;
+    if(!Object.entries(data.seconds).every(([day,n])=>isDay(day)&&Number.isFinite(n)&&n>=0))return false;
+    return Object.entries(data.history).every(([id,rows])=>known.has(id)&&Array.isArray(rows)&&rows.length&&
+      rows.every((row,i)=>Array.isArray(row)&&((row.length===3&&(!i||rows[i-1].length===3))||(data.version===2&&row.length===4&&row[3]==="B"))&&Number.isSafeInteger(row[0])&&row[0]>0&&row[0]<8640000000000000&&
+       (i===0||row[0]>=rows[i-1][0])&&Number.isInteger(row[1])&&row[1]>=0&&row[1]<=3&&isDay(row[2])));
+  }
+  let memory=empty(),available=true;
+  function warn(message){
+    const box=doc.querySelector('.study-warning');
+    if(box){box.hidden=false;box.textContent=message;}
+  }
+  function read(){
+    if(!available)return memory;
+    try{
+      const str=localStorage.getItem(key);
+      memory=str?JSON.parse(str):empty();
+      return memory;
+    }catch{
+      available=false;warn('当前浏览器无法读取记录，本页操作仅临时保留。');return memory;
+    }
+  }
+  function save(data){
+    memory=data;
+    if(!available)return false;
+    try{localStorage.setItem(key,JSON.stringify(data));return true}
+    catch{available=false;warn('记录未能保存，请检查浏览器的存储权限和可用空间。');return false}
+  }
+  const DAY=86400000, RETRY=600000, UNDO=300000;
+  const gaps=[[1,2,4,7,14,30,60],[2,3,5,10,21,45,90]];
+  const statusNames=['未学习','学习中','已掌握'];
+  // Replay stored answers so corrections, imports and the dashboard always agree.
+  // A v1 answer has three fields. Its original due time and status are retained.
+  function legacy(rows,n){
+    const [at,rating]=rows[n-1];
+    let step=rating;
+    if(step>=2)for(let i=n-2;i>=0&&step<7&&rows[i][1]>=2;i--)step++;
+    return {status:rating===3?2:1,passes:rating===3?4:0,fast:false,
+      next:at+intervals[step],last:rating,first:rows[0][0],restoring:false};
+  }
+  function transition(prev,rating,now){
+    const first=prev.first??now;
+    const base={first,status:1,passes:prev.passes,fast:false,restoring:false,last:rating};
+    if(rating===0)return {...base,passes:0,next:now+RETRY};
+    if(rating===1)return {...base,passes:prev.status===2?3:Math.max(0,prev.passes-1),
+      restoring:prev.status===2,next:now+DAY};
+    if(!prev.status)return {...base,fast:rating===3,next:now+DAY};
+    // Only the first scheduled review after an initial Easy can verify this shortcut.
+    if(now<prev.next)return prev;
+    if(prev.fast&&rating===3&&now-first>=DAY){
+      return {...base,status:2,passes:4,next:now+7*DAY};
+    }
+    // A ten-minute recovery check never counts as a full spaced review.
+    const passes=Math.min(6,prev.passes+(prev.last===0?0:1));
+    const mastered=prev.status===2||prev.restoring||(passes>=4&&now-first>=14*DAY);
+    return {...base,status:mastered?2:1,passes,next:now+gaps[rating-2][passes]*DAY};
+  }
+  function progress(rows=[]){
+    let i=0;
+    while(i<rows.length&&rows[i].length===3)i++;
+    let state=i?legacy(rows,i):{status:0,passes:0,fast:false,next:null};
+    for(;i<rows.length;i++)state=transition(state,rows[i][1],rows[i][0]);
+    return state;
+  }
+  function due(rows){return progress(rows).next}
+  function dueIds(data,now=Date.now()){
+    return Object.entries(data.history).map(([id,rows])=>[id,due(rows)])
+      .filter(([,t])=>t<=now).sort((a,b)=>a[1]-b[1]).map(([id])=>id);
+  }
+  // The same gate and transition calculate the button previews and actual results.
+  function previewRating(prev,rating,now=Date.now()){
+    if(!Number.isInteger(rating)||rating<0||rating>3)return null;
+    if(prev.status&&now<prev.next&&(rating>=2||rating>=prev.last))return null;
+    return transition(prev,rating,now);
+  }
+  function intervalLabel(state,now){
+    if(!state)return '保持原计划';
+    const gap=state.next-now;
+    return gap===RETRY?'10 分钟后':gap/DAY+' 天后';
+  }
+  function record(data,id,rating,now=Date.now()){
+    if(!known.has(id)||!Number.isInteger(rating)||rating<0||rating>3)return false;
+    const rows=data.history[id]||[], prev=progress(rows);
+    if(rows.length&&now<rows.at(-1)[0])return false;
+    if(!previewRating(prev,rating,now))return false;
+    rows.push([now,rating,isoDay(new Date(now)),'B']);
+    data.version=2;data.history[id]=rows;data.last=id;
+    return true;
+  }
+  function canUndo(rows,now=Date.now()){
+    const last=rows?.at(-1);
+    return last?.[3]==='B'&&now>=last[0]&&now-last[0]<UNDO;
+  }
+  function undo(data,id,now=Date.now()){
+    const rows=data.history[id];
+    if(!canUndo(rows,now))return false;
+    rows.pop();
+    if(!rows.length)delete data.history[id];
+    return true;
+  }
+  function dateLabel(t){
+    return new Date(t).toLocaleString('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
+  }
+  window.Study={key,read,save,valid,isoDay,record,undo,progress,due,dueIds,dateLabel,labels,statusNames,previewRating,intervalLabel};
+  const box=byId('wordStudy');
+  if(!box){
+    if(location.protocol==='file:')warn('本地文件的学习记录可能按页面分开保存。请使用在线版汇总进度。');
+    return;
+  }
+  const id=box.dataset.word;
+  if(!known.has(id))return;
+  box.className='card study-card';
+  const descriptions=['想不起来或答错','需要提示','独立答对','立即答对'];
+  const english=['Again','Hard','Good','Easy'];
+  box.innerHTML=`<div class="rating-head"><h2>学习评价</h2><button type="button" id="favoriteWord" aria-pressed="false"></button></div>
+    <div class="review-summary" aria-live="polite">
+      <div class="review-title"><strong id="progressState"></strong><span id="studyResult"></span></div>
+      <div id="reviewHint"></div><div id="reviewMessage"></div>
+    </div>
+    <div class="ratings" role="group" aria-label="本次回忆难度">${labels.map((label,i)=>'<button type="button" data-rating="'+i+'"><span>'+label+' <b class="rating-en">'+english[i]+'</b></span><small>'+descriptions[i]+'</small><small class="rating-interval"></small></button>').join('')}</div>
+    <div class="rule-row"><details class="rating-rules"><summary>复习规则</summary>
+      <p>首次选「简单」后，至少间隔 24 小时再选「简单」，即为已掌握，7 天后复查。第二次选其他评价则转入普通复习。</p>
+      <p>普通复习需要累计通过 4 次到期复习，且距首次学习至少 14 天。「正确」和「简单」均算通过，提前练习和 10 分钟后的巩固不增加通过次数。</p>
+      <p>「不认识」会清零通过次数，10 分钟后再练。「困难」会减少 1 次，24 小时后再练。掌握后选「困难」退回 3 次，下次到期答对即可恢复。</p>
+      <p>每个单词按整体评价。提前答对不改变计划。误点后可在 5 分钟内撤销。</p>
+    </details><button id="undoRating" hidden>撤销本次评价</button></div>
+    <p class="study-warning" role="alert" hidden></p>`;
+  if(location.protocol==='file:')warn('本地文件可能无法跨单词汇总进度。建议使用在线版记录学习。');
+  const favorite=byId('favoriteWord'),status=byId('studyResult');
+  const navigation=byId('wordNavigation');
+  const mode=new URLSearchParams(location.search).get('study');
+  const reviewing=mode==='review', learning=mode==='new';
+  const order=window.STUDY_ORDER;
+  const at=order.indexOf(id);
+  // Retain the route actually followed within a review or new-word session.
+  let trail=[];
+  const trailKey='oxford3000.navigation.'+mode;
+  if(reviewing||learning){
+    try{trail=JSON.parse(sessionStorage.getItem(trailKey)||'[]').filter(x=>known.has(x))}catch{}
+    if(!trail.includes(id))trail.push(id);
+    try{sessionStorage.setItem(trailKey,JSON.stringify(trail))}catch{}
+  }
+  if(navigation){
+    navigation.innerHTML='<a id="previousWord"></a><a href="../../../index.html#dashboard">返回首页</a><a id="nextWord"></a>';
+    navigation.className='word-navigation';
+  }
+  function wordLink(target){
+    return '../../../words/'+target[0]+'/'+target+'/index.html'+
+      (reviewing?'?study=review':learning?'?study=new':'');
+  }
+  function setNavLink(link,target,label){
+    if(!link)return;
+    link.textContent=label;
+    if(target){link.href=wordLink(target);link.removeAttribute('aria-disabled');link.removeAttribute('tabindex')}
+    else{link.removeAttribute('href');link.setAttribute('aria-disabled','true');link.tabIndex=-1}
+  }
+  const buttons=[...box.querySelectorAll('[data-rating]')];
+  const stateBadge=byId('progressState'),hint=byId('reviewHint'),message=byId('reviewMessage'),undoButton=byId('undoRating');
+  let updateTimer;
+  function renderWord(feedback=''){
+    const data=read(),rows=data.history[id],saved=data.favorite.includes(id);
+    const state=progress(rows), now=Date.now(),ready=state.status>0&&now>=state.next;
+    favorite.setAttribute('aria-pressed',String(saved));
+    favorite.textContent=saved?'★ 已收藏':'☆ 收藏';
+    stateBadge.textContent=statusNames[state.status];
+    stateBadge.dataset.state=String(state.status);
+    undoButton.hidden=!canUndo(rows,now);
+    buttons.forEach((button,i)=>{
+      button.classList.toggle('rated',!ready&&state.last===i);
+      const interval=intervalLabel(previewRating(state,i,now),now);
+      button.querySelector('.rating-interval').textContent=interval;
+      button.setAttribute('aria-label',labels[i]+' '+english[i]+'，'+descriptions[i]+'，'+interval);
+    });
+    message.textContent=feedback;
+    status.textContent=state.status?(ready?'已到复习时间':'下次复习 '+dateLabel(state.next)):'';
+    if(!state.status)hint.textContent='首次评价后进入学习中。选「简单」可在 24 小时后快速验证。';
+    else if(state.fast)hint.textContent=ready?'快速验证 · 现在再选「简单」即可掌握。':'快速验证 1 / 2 · 满 24 小时后再选「简单」即可掌握。';
+    else if(state.status===2)hint.textContent=ready?'到期复查 · 请选择本次回忆的难度。':
+      (rows.length===2&&rows[0][3]==='B'&&rows[0][1]===3&&state.last===3?'快速验证通过 · 7 天后复查。':'已掌握，按计划定期复查。');
+    else if(state.restoring)hint.textContent='学习中 · 下次到期选「正确」或「简单」即可恢复掌握。';
+    else hint.textContent='普通复习 · 已通过 '+Math.min(state.passes,4)+' / 4 次。'+
+      (state.last===0?'10 分钟后的巩固不计入通过次数。':'首次学习满 14 天且达到 4 次即可掌握。');
+    const trailAt=trail.indexOf(id);
+    const previous=reviewing||learning?trail[trailAt-1]:order[at-1];
+    const target=reviewing?dueIds(data).find(other=>other!==id):
+      learning?order.find(other=>other!==id&&!data.history[other]):order[at+1];
+    setNavLink(byId('previousWord'),previous,'← 上一个单词');
+    setNavLink(byId('nextWord'),target,(reviewing?'复习下一个':learning?'学习下一个':'下一个单词')+' →');
+    clearTimeout(updateTimer);
+    const wakeAt=Math.min(ready||!state.status?Infinity:state.next,undoButton.hidden?Infinity:rows.at(-1)[0]+UNDO);
+    if(Number.isFinite(wakeAt))updateTimer=setTimeout(()=>renderWord(),Math.min(wakeAt-now+40,2147483000));
+  }
+  buttons.forEach((button,i)=>button.addEventListener('click',()=>{
+    const data=read();
+    if(!record(data,id,i)){
+      renderWord('尚未到期，复习进度和时间保持不变。');return;
+    }
+    save(data);renderWord();
+  }));
+  undoButton.onclick=()=>{
+    const data=read();
+    if(undo(data,id)){save(data);renderWord('已撤销，恢复到上次评价前的状态。')}
+    else renderWord('已超过 5 分钟，无法撤销。');
+  };
+  favorite.onclick=()=>{
+    const data=read();
+    data.favorite=data.favorite.includes(id)?data.favorite.filter(x=>x!==id):[...data.favorite,id];
+    save(data);renderWord();
+  };
+  function visit(){
+    const data=read();data.last=id;save(data);renderWord();
+  }
+  visit();
+  window.addEventListener('pageshow',ev=>{if(ev.persisted)visit()});
+  window.addEventListener('storage',ev=>{if(ev.key===key)renderWord()});
+  // Count active reading only, and cap inactivity at one minute.
+  let lastAction=Date.now(),previous=lastAction;
+  function tick(){
+    const now=Date.now(),elapsed=Math.min(now,lastAction+60000)-previous;
+    const day=isoDay(new Date(previous));previous=now;
+    if(elapsed<=0||elapsed>16000)return;
+    const data=read();data.seconds[day]=(data.seconds[day]||0)+elapsed/1000;save(data);
+
+  }
+  function active(){lastAction=Date.now()}
+  for(const type of ['pointerdown','keydown','scroll','playing'])doc.addEventListener(type,active,{capture:true,passive:true});
+  doc.addEventListener('visibilitychange',()=>{
+    if(doc.hidden)tick();else{previous=lastAction=Date.now();renderWord()}
+  });
+  window.addEventListener('pagehide',()=>{if(!doc.hidden)tick()});
+  setInterval(()=>{if(!doc.hidden)tick()},10000);
+})();
