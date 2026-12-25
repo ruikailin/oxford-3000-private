@@ -1,6 +1,8 @@
 (() => {
   'use strict';
   const key='oxford3000.learning.v1', doc=document;
+  const assetRoot=new URL('.',doc.currentScript.src);
+  let activeProfile=null, activeKey=key;
   const byId=id=>doc.getElementById(id);
   const labels=['不认识','困难','正确','简单'];
   const intervals=[600000,86400000,259200000,604800000,1209600000,2592000000,5184000000,7776000000];
@@ -27,18 +29,34 @@
   function read(){
     if(!available)return memory;
     try{
-      const str=localStorage.getItem(key);
+      const str=localStorage.getItem(activeKey);
       memory=str?JSON.parse(str):empty();
       return memory;
     }catch{
       available=false;warn('当前浏览器无法读取记录，本页操作仅临时保留。');return memory;
     }
   }
-  function save(data){
+  function save(data,{remote=false}={}){
     memory=data;
     if(!available)return false;
-    try{localStorage.setItem(key,JSON.stringify(data));return true}
+    try{localStorage.setItem(activeKey,JSON.stringify(data));if(!remote)window.dispatchEvent(new CustomEvent('oxford-study-saved',{detail:{profile:activeProfile}}));return true}
     catch{available=false;warn('记录未能保存，请检查浏览器的存储权限和可用空间。');return false}
+  }
+  function readGuest(){
+    try{const raw=localStorage.getItem(key);const value=raw?JSON.parse(raw):empty();return valid(value)?value:empty()}catch{return empty()}
+  }
+  function switchProfile(uid){
+    const next=uid||null;
+    if(next===activeProfile)return;
+    activeProfile=next;activeKey=next?key+'.user.'+next:key;
+    memory=empty();available=true;read();
+    window.dispatchEvent(new Event('oxford-study-refresh'));
+  }
+  function applyRemote(data){
+    if(!valid(data))return false;
+    const ok=save(data,{remote:true});
+    window.dispatchEvent(new Event('oxford-study-refresh'));
+    return ok;
   }
   const DAY=86400000, RETRY=600000, UNDO=300000;
   const gaps=[[1,2,4,7,14,30,60],[2,3,5,10,21,45,90]];
@@ -115,7 +133,12 @@
   function dateLabel(t){
     return new Date(t).toLocaleString('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
   }
-  window.Study={key,read,save,valid,isoDay,record,undo,progress,due,dueIds,dateLabel,labels,statusNames,previewRating,intervalLabel};
+  window.Study={key,read,save,valid,empty,readGuest,switchProfile,applyRemote,profile:()=>activeProfile,storageKey:()=>activeKey,isoDay,record,undo,progress,due,dueIds,dateLabel,labels,statusNames,previewRating,intervalLabel};
+  if(location.protocol==='https:'||location.protocol==='http:'){
+    const cloud=doc.createElement('script');cloud.src=new URL('cloud.js',assetRoot).href;
+    cloud.async=true;cloud.onerror=()=>warn('云端组件暂不可用；本机访客学习仍可使用。');
+    doc.head.append(cloud);
+  }
   const box=byId('wordStudy');
   if(!box){
     if(location.protocol==='file:')warn('本地文件的学习记录可能按页面分开保存。请使用在线版汇总进度。');
@@ -226,7 +249,8 @@
   }
   visit();
   window.addEventListener('pageshow',ev=>{if(ev.persisted)visit()});
-  window.addEventListener('storage',ev=>{if(ev.key===key)renderWord()});
+  window.addEventListener('storage',ev=>{if(ev.key===activeKey||ev.key===null)renderWord()});
+  window.addEventListener('oxford-study-refresh',()=>{previous=lastAction=Date.now();renderWord()});
   // Count active reading only, and cap inactivity at one minute.
   let lastAction=Date.now(),previous=lastAction;
   function tick(){

@@ -128,3 +128,29 @@
 .word-navigation a:focus-visible{outline:3px solid #76b49f;outline-offset:2px}
 @media(max-width:710px){.study-card .ratings{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:400px){.word-navigation{gap:5px}.word-navigation a{font-size:12px;padding:8px 3px}}
+
+/* Supabase account status and sign-in; shared by the homepage and every word page. */
+.cloud-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:9px 12px;margin:8px 0 12px;border:1px solid #d6e6e2;border-radius:10px;background:#f4faf8;color:#365a57;font-size:13px}
+.cloud-bar strong{overflow-wrap:anywhere;min-width:0}
+.cloud-bar .cloud-state{flex:1;min-width:120px}
+.cloud-bar button,.cloud-dialog button{font:inherit;cursor:pointer;color:#175f58;border:1px solid #abcfc7;background:#fff;border-radius:7px;padding:8px 12px;white-space:normal}
+.cloud-bar button:hover,.cloud-dialog button:hover{background:#e4f3ef}
+.cloud-bar button:focus-visible,.cloud-dialog button:focus-visible,.cloud-dialog input:focus-visible{outline:2px solid #12695e;outline-offset:2px}
+.cloud-state[data-kind=ok]{color:#147750}.cloud-state[data-kind=warn]{color:#964d0a}.cloud-state[data-kind=pending]{color:#436878}
+.cloud-dialog{max-width:min(94vw,500px);width:500px;max-height:90vh;overflow:auto;color:#18323a;border:1px solid #cbded9;border-radius:15px;padding:0;background:white;box-shadow:0 20px 70px #14362f33}
+.cloud-dialog::backdrop{background:#122a306e}
+.cloud-dialog-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px;border-bottom:1px solid #d8e5e1}
+.cloud-dialog-head h2{margin:0;color:#0d6059;font-size:19px;line-height:1.4}
+.cloud-dialog-body{padding:18px 20px;display:grid;gap:13px;font-size:14px}
+.cloud-dialog-body p{margin:0;line-height:1.6;overflow-wrap:anywhere}
+.cloud-dialog .cloud-note{color:#506970}
+.cloud-form{display:grid;gap:12px}
+.cloud-form label{display:grid;gap:5px}
+.cloud-form input{font:inherit;padding:10px 12px;border:1px solid #b8d0cb;border-radius:7px;width:100%;box-sizing:border-box;color:#18323a;background:#fff}
+.cloud-dialog .cloud-primary{background:#0d6059;color:white;border-color:#0d6059;font-weight:600}
+.cloud-dialog .cloud-primary:hover{background:#0b504a}
+.cloud-dialog button:disabled{opacity:.6;cursor:not-allowed}
+.cloud-actions{display:flex;flex-wrap:wrap;gap:8px}
+.cloud-conflict{display:grid;gap:9px;border:1px solid #f0cb94;background:#fff8ee;padding:12px;border-radius:9px}
+.cloud-conflict[hidden]{display:none}
+@media(max-width:600px){.cloud-bar{gap:6px;padding:8px}.cloud-bar strong{width:100%}.cloud-dialog-body,.cloud-dialog-head{padding:14px}.cloud-dialog{width:calc(100% - 24px)}}

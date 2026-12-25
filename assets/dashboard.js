@@ -162,8 +162,9 @@
     };
   };
   renderDashboard();
+  window.addEventListener('oxford-study-refresh',renderDashboard);
   window.addEventListener('pageshow',ev=>{if(ev.persisted)renderDashboard()});
-  window.addEventListener('storage',ev=>{if(ev.key===S.key||ev.key===null)renderDashboard()});
+  window.addEventListener('storage',ev=>{if(ev.key===S.storageKey()||ev.key===null)renderDashboard()});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)renderDashboard()});
   setInterval(()=>{if(!document.hidden)renderDashboard()},30000);
 })();
