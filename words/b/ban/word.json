@@ -2,26 +2,180 @@
   "word_id": "ox3000-ban",
   "word": "ban",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/bæn/",
+  "syllables": [
+    "ban"
+  ],
+  "display_word": "ban",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "ban-01",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To make a rule that says people must not do or use something.",
+      "definition_zh": "禁止；正式规定不许做或使用某事物。",
+      "grammar_zh": "ban + 名词/动名词；ban someone from doing。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "骑车人在公园入口被蓝色禁止自行车标志拦下。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "The school banned phones in class.",
+          "zh": "学校禁止课堂上使用手机。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The city plans to ban smoking in public parks.",
+          "zh": "市政府计划禁止在公共公园吸烟。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ban smoking",
+              "phrase": "ban smoking",
+              "zh": "禁止吸烟"
+            }
+          ]
+        },
+        {
+          "en": "They banned cars from this street.",
+          "zh": "他们禁止汽车驶入这条街。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The new rule bans people from bringing food inside.",
+          "zh": "新规定禁止人们带食物进去。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bans people from",
+              "phrase": "bans people from",
+              "zh": "禁止人们……"
+            }
+          ]
+        },
+        {
+          "en": "The store banned plastic bags last year.",
+          "zh": "这家商店去年禁止使用塑料袋。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "ban-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "An official rule that says something is not allowed.",
+      "definition_zh": "禁令；正式禁止某事物的规定。",
+      "grammar_zh": "a ban on + 名词/动名词；lift a ban。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "游泳池入口处的蓝色禁止携带狗的标志，突出正式规则。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "There is a ban on smoking here.",
+          "zh": "这里有禁烟规定。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ban on smoking",
+              "phrase": "ban on smoking",
+              "zh": "禁烟规定"
+            }
+          ]
+        },
+        {
+          "en": "They put a ban on cars in the park.",
+          "zh": "他们颁布了禁止汽车进入公园的规定。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "put a ban on",
+              "phrase": "put a ban on",
+              "zh": "对……实施禁令"
+            }
+          ]
+        },
+        {
+          "en": "The ban will begin next month.",
+          "zh": "这项禁令将于下个月开始。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Many people support the ban on plastic bags.",
+          "zh": "很多人支持禁止使用塑料袋的规定。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The city decided to lift the ban.",
+          "zh": "市政府决定解除该禁令。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lift the ban",
+              "phrase": "lift the ban",
+              "zh": "解除禁令"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "ban",
+      "bans",
+      "banned",
+      "banning"
+    ],
+    "note_zh": "动词双写 n 后加 -ed/-ing；名词复数 bans。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "rule",
+      "meaning_zh": "规则"
+    },
+    {
+      "word": "allow",
+      "meaning_zh": "允许"
+    },
+    {
+      "word": "prevent",
+      "meaning_zh": "阻止"
+    },
+    {
+      "word": "law",
+      "meaning_zh": "法律"
+    }
+  ],
   "source_entries": [
     {
       "entry": "ban",
@@ -29,7 +183,320 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B AE1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial IPA uses conventional vowel-length notation where appropriate.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 59,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "make": [
+        "make"
+      ],
+      "a": [
+        "a"
+      ],
+      "rule": [
+        "rule"
+      ],
+      "that": [
+        "that"
+      ],
+      "says": [
+        "say"
+      ],
+      "people": [
+        "people"
+      ],
+      "must": [
+        "must"
+      ],
+      "not": [
+        "not"
+      ],
+      "do": [
+        "do"
+      ],
+      "or": [
+        "or"
+      ],
+      "use": [
+        "use"
+      ],
+      "something": [
+        "something"
+      ],
+      "The": [
+        "the"
+      ],
+      "school": [
+        "school"
+      ],
+      "banned": [
+        "ban"
+      ],
+      "phones": [
+        "phone"
+      ],
+      "in": [
+        "in"
+      ],
+      "class": [
+        "class"
+      ],
+      "city": [
+        "city"
+      ],
+      "plans": [
+        "plan"
+      ],
+      "to": [
+        "to"
+      ],
+      "ban": [
+        "ban"
+      ],
+      "smoking": [
+        "smoking"
+      ],
+      "public": [
+        "public"
+      ],
+      "parks": [
+        "park"
+      ],
+      "They": [
+        "they"
+      ],
+      "cars": [
+        "car"
+      ],
+      "from": [
+        "from"
+      ],
+      "this": [
+        "this"
+      ],
+      "street": [
+        "street"
+      ],
+      "new": [
+        "new"
+      ],
+      "bans": [
+        "ban"
+      ],
+      "bringing": [
+        "bring"
+      ],
+      "food": [
+        "food"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "store": [
+        "store"
+      ],
+      "plastic": [
+        "plastic"
+      ],
+      "bags": [
+        "bag"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "An": [
+        "an"
+      ],
+      "official": [
+        "official"
+      ],
+      "is": [
+        "be"
+      ],
+      "allowed": [
+        "allow"
+      ],
+      "There": [
+        "there"
+      ],
+      "on": [
+        "on"
+      ],
+      "here": [
+        "here"
+      ],
+      "put": [
+        "put"
+      ],
+      "the": [
+        "the"
+      ],
+      "park": [
+        "park"
+      ],
+      "will": [
+        "will"
+      ],
+      "begin": [
+        "begin"
+      ],
+      "next": [
+        "next"
+      ],
+      "month": [
+        "month"
+      ],
+      "Many": [
+        "many"
+      ],
+      "support": [
+        "support"
+      ],
+      "decided": [
+        "decide"
+      ],
+      "lift": [
+        "lift"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness; bee and chocolate revised for natural color focus.",
+    "audio_technical": "All MP3s decoded; sampled duration, peak, RMS checked; original ask word recording retained.",
+    "audio_listening": "Pending: exact spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at 1120px and 390px: {\"word\": \"ban\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "ban",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -20.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The school banned phones in class.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The city plans to ban smoking in public parks.",
+        "duration_sec": 3.039,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "They banned cars from this street.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -17.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The new rule bans people from bringing food inside.",
+        "duration_sec": 3.188,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The store banned plastic bags last year.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "There is a ban on smoking here.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "They put a ban on cars in the park.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The ban will begin next month.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Many people support the ban on plastic bags.",
+        "duration_sec": 2.954,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The city decided to lift the ban.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

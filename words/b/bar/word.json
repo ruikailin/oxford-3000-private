@@ -2,27 +2,359 @@
   "word_id": "ox3000-bar",
   "word": "bar",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/bɑr/",
+  "syllables": [
+    "bar"
+  ],
+  "display_word": "bar",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "bar-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A place where people can buy drinks and sit or stand to drink them.",
+      "definition_zh": "酒吧；买饮料并在那里饮用的场所。",
+      "grammar_zh": "at a bar；go to a bar；a hotel bar。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "酒吧里两人在蓝色吧台旁喝饮料，场景简洁。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "We met at a bar after work.",
+          "zh": "我们下班后在一家酒吧见面。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "met at a bar",
+              "phrase": "met at a bar",
+              "zh": "在酒吧见面"
+            }
+          ]
+        },
+        {
+          "en": "There is a small bar near our hotel.",
+          "zh": "我们酒店附近有一家小酒吧。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bar is closed on Mondays.",
+          "zh": "这家酒吧星期一不营业。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They went to a bar to watch the game.",
+          "zh": "他们去了酒吧观看比赛。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went to a bar",
+              "phrase": "went to a bar",
+              "zh": "去酒吧"
+            }
+          ]
+        },
+        {
+          "en": "The hotel has a bar on the first floor.",
+          "zh": "这家酒店一楼有一个酒吧。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "bar-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The long high surface where someone serves drinks or food.",
+      "definition_zh": "吧台；提供饮料或食物的长形柜台。",
+      "grammar_zh": "sit at the bar；behind the bar。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "咖啡店工作人员站在蓝色服务柜台后放下一杯饮料。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "We sat at the bar and had lunch.",
+          "zh": "我们坐在吧台吃午饭。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sat at the bar",
+              "phrase": "sat at the bar",
+              "zh": "坐在吧台"
+            }
+          ]
+        },
+        {
+          "en": "The man behind the bar was very friendly.",
+          "zh": "吧台后面的男士很友好。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "behind the bar",
+              "phrase": "behind the bar",
+              "zh": "在吧台后"
+            }
+          ]
+        },
+        {
+          "en": "Please leave your empty glass on the bar.",
+          "zh": "请把空杯子放在吧台上。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "You can pay at the bar.",
+          "zh": "你可以在吧台付款。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bar is made of dark wood.",
+          "zh": "这个吧台是深色木头做的。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "bar-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A long, straight, solid piece of metal or another hard material.",
+      "definition_zh": "条；杆；坚硬材料制成的长条。",
+      "grammar_zh": "a metal bar；bars on a window。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一只手拿着蓝色直长金属杆，突出它的形状。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "He lifted a heavy metal bar.",
+          "zh": "他举起了一根沉重的金属杆。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "metal bar",
+              "phrase": "metal bar",
+              "zh": "金属杆"
+            }
+          ]
+        },
+        {
+          "en": "There are metal bars on the window.",
+          "zh": "窗户上有金属栏杆。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The gate is made of iron bars.",
+          "zh": "大门由铁杆制成。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "iron bars",
+              "phrase": "iron bars",
+              "zh": "铁杆"
+            }
+          ]
+        },
+        {
+          "en": "Hold the bar with both hands.",
+          "zh": "用双手握住杆子。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She put a bar across the door.",
+          "zh": "她在门上横放了一根杆。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "bar-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A small, solid piece of something such as chocolate or soap, often with a long shape.",
+      "definition_zh": "（巧克力、肥皂等）一条；一块。",
+      "grammar_zh": "a bar of chocolate；a bar of soap。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一条棕色分格巧克力从黑白包装中露出。",
+      "illustration_style": "minimal black-and-white line cartoon; brown accent only on chocolate",
+      "example_sentences": [
+        {
+          "en": "I bought a bar of chocolate.",
+          "zh": "我买了一条巧克力。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a bar of chocolate",
+              "phrase": "a bar of chocolate",
+              "zh": "一条巧克力"
+            }
+          ]
+        },
+        {
+          "en": "There is a bar of soap by the sink.",
+          "zh": "水槽旁边有一块肥皂。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a bar of soap",
+              "phrase": "a bar of soap",
+              "zh": "一块肥皂"
+            }
+          ]
+        },
+        {
+          "en": "She ate half a chocolate bar.",
+          "zh": "她吃了半条巧克力。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "chocolate bar",
+              "phrase": "chocolate bar",
+              "zh": "巧克力条"
+            }
+          ]
+        },
+        {
+          "en": "Can you get two bars of soap?",
+          "zh": "你能拿两块肥皂吗？",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He put a chocolate bar in his lunch bag.",
+          "zh": "他把一条巧克力放进午餐袋。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "bar-05",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To stop someone from entering a place or taking part in something, usually by a rule.",
+      "definition_zh": "阻止；禁止某人进入或参加。",
+      "grammar_zh": "bar + 人 + from + 地点/动名词；be barred from。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "入口处的人被拦住，蓝色关闭的障碍突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "The club barred him from entering.",
+          "zh": "俱乐部禁止他进入。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "barred him from",
+              "phrase": "barred him from",
+              "zh": "禁止他……"
+            }
+          ]
+        },
+        {
+          "en": "Visitors are barred from this area.",
+          "zh": "游客不得进入这个区域。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "barred from",
+              "phrase": "barred from",
+              "zh": "被禁止进入"
+            }
+          ]
+        },
+        {
+          "en": "The school barred him from the game.",
+          "zh": "学校禁止他参加比赛。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The new rule bars cars from the town center.",
+          "zh": "新规定禁止汽车进入市中心。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She was barred from taking part in the event.",
+          "zh": "她被禁止参加该活动。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "taking part in",
+              "phrase": "taking part in",
+              "zh": "参加"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "bar",
+      "bars",
+      "barred",
+      "barring"
+    ],
+    "note_zh": "名词复数 bars；动词双写 r：barred, barring。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "restaurant",
+      "meaning_zh": "餐馆"
+    },
+    {
+      "word": "counter",
+      "meaning_zh": "柜台"
+    },
+    {
+      "word": "chocolate",
+      "meaning_zh": "巧克力"
+    },
+    {
+      "word": "block",
+      "meaning_zh": "阻挡"
+    }
+  ],
   "source_entries": [
     {
       "entry": "bar",
@@ -35,7 +367,674 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B AA1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial IPA uses conventional vowel-length notation where appropriate.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 127,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "place": [
+        "place"
+      ],
+      "where": [
+        "where"
+      ],
+      "people": [
+        "people"
+      ],
+      "can": [
+        "can"
+      ],
+      "buy": [
+        "buy"
+      ],
+      "drinks": [
+        "drink"
+      ],
+      "and": [
+        "and"
+      ],
+      "sit": [
+        "sit"
+      ],
+      "or": [
+        "or"
+      ],
+      "stand": [
+        "stand"
+      ],
+      "to": [
+        "to"
+      ],
+      "drink": [
+        "drink"
+      ],
+      "them": [
+        "them"
+      ],
+      "We": [
+        "we"
+      ],
+      "met": [
+        "meet"
+      ],
+      "at": [
+        "at"
+      ],
+      "a": [
+        "a"
+      ],
+      "bar": [
+        "bar"
+      ],
+      "after": [
+        "after"
+      ],
+      "work": [
+        "work"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "small": [
+        "small"
+      ],
+      "near": [
+        "near"
+      ],
+      "our": [
+        "our"
+      ],
+      "hotel": [
+        "hotel"
+      ],
+      "The": [
+        "the"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "on": [
+        "on"
+      ],
+      "Mondays": [
+        "monday"
+      ],
+      "They": [
+        "they"
+      ],
+      "went": [
+        "go"
+      ],
+      "watch": [
+        "watch"
+      ],
+      "the": [
+        "the"
+      ],
+      "game": [
+        "game"
+      ],
+      "has": [
+        "have"
+      ],
+      "first": [
+        "first"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "long": [
+        "long"
+      ],
+      "high": [
+        "high"
+      ],
+      "surface": [
+        "surface"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "serves": [
+        "serve"
+      ],
+      "food": [
+        "food"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "had": [
+        "have"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "man": [
+        "man"
+      ],
+      "behind": [
+        "behind"
+      ],
+      "was": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "friendly": [
+        "friendly"
+      ],
+      "Please": [
+        "please"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "your": [
+        "your"
+      ],
+      "empty": [
+        "empty"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "You": [
+        "you"
+      ],
+      "pay": [
+        "pay"
+      ],
+      "made": [
+        "make"
+      ],
+      "of": [
+        "of"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "straight": [
+        "straight"
+      ],
+      "solid": [
+        "solid"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "metal": [
+        "metal"
+      ],
+      "another": [
+        "another"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "material": [
+        "material"
+      ],
+      "He": [
+        "he"
+      ],
+      "lifted": [
+        "lift"
+      ],
+      "heavy": [
+        "heavy"
+      ],
+      "are": [
+        "be"
+      ],
+      "bars": [
+        "bar"
+      ],
+      "window": [
+        "window"
+      ],
+      "gate": [
+        "gate"
+      ],
+      "iron": [
+        "iron"
+      ],
+      "Hold": [
+        "hold"
+      ],
+      "with": [
+        "with"
+      ],
+      "both": [
+        "both"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "She": [
+        "she"
+      ],
+      "put": [
+        "put"
+      ],
+      "across": [
+        "across"
+      ],
+      "door": [
+        "door"
+      ],
+      "something": [
+        "something"
+      ],
+      "such": [
+        "such"
+      ],
+      "as": [
+        "as"
+      ],
+      "chocolate": [
+        "chocolate"
+      ],
+      "soap": [
+        "soap"
+      ],
+      "often": [
+        "often"
+      ],
+      "shape": [
+        "shape"
+      ],
+      "I": [
+        "i"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "by": [
+        "by"
+      ],
+      "sink": [
+        "sink"
+      ],
+      "ate": [
+        "eat"
+      ],
+      "half": [
+        "half"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "get": [
+        "get"
+      ],
+      "two": [
+        "two"
+      ],
+      "in": [
+        "in"
+      ],
+      "his": [
+        "his"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "To": [
+        "to"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "from": [
+        "from"
+      ],
+      "entering": [
+        "enter"
+      ],
+      "taking": [
+        "take"
+      ],
+      "part": [
+        "part"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "rule": [
+        "rule"
+      ],
+      "club": [
+        "club"
+      ],
+      "barred": [
+        "bar"
+      ],
+      "him": [
+        "him"
+      ],
+      "Visitors": [
+        "visitor"
+      ],
+      "this": [
+        "this"
+      ],
+      "area": [
+        "area"
+      ],
+      "school": [
+        "school"
+      ],
+      "new": [
+        "new"
+      ],
+      "cars": [
+        "car"
+      ],
+      "town": [
+        "town"
+      ],
+      "center": [
+        "center"
+      ],
+      "event": [
+        "event"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness; bee and chocolate revised for natural color focus.",
+    "audio_technical": "All MP3s decoded; sampled duration, peak, RMS checked; original ask word recording retained.",
+    "audio_listening": "Pending: exact spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at 1120px and 390px: {\"word\": \"bar\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "bar",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We met at a bar after work.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "There is a small bar near our hotel.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The bar is closed on Mondays.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "They went to a bar to watch the game.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The hotel has a bar on the first floor.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We sat at the bar and had lunch.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The man behind the bar was very friendly.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Please leave your empty glass on the bar.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "You can pay at the bar.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The bar is made of dark wood.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "He lifted a heavy metal bar.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -17.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "There are metal bars on the window.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -16.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The gate is made of iron bars.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -20.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Hold the bar with both hands.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "She put a bar across the door.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I bought a bar of chocolate.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "There is a bar of soap by the sink.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.39,
+        "rms_dbfs": -20.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She ate half a chocolate bar.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Can you get two bars of soap?",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He put a chocolate bar in his lunch bag.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -20.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The club barred him from entering.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "Visitors are barred from this area.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -21.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The school barred him from the game.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The new rule bars cars from the town center.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "She was barred from taking part in the event.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

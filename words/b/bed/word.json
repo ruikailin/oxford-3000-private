@@ -2,26 +2,241 @@
   "word_id": "ox3000-bed",
   "word": "bed",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/bed/",
+  "syllables": [
+    "bed"
+  ],
+  "display_word": "bed",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "bed-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A piece of furniture that you lie on to sleep or rest.",
+      "definition_zh": "床；用来睡觉或休息的家具。",
+      "grammar_zh": "go to bed；in bed；make the bed。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人躺在有蓝色床垫和枕头的床上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I usually go to bed at ten.",
+          "zh": "我通常十点上床睡觉。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "go to bed",
+              "phrase": "go to bed",
+              "zh": "上床睡觉"
+            }
+          ]
+        },
+        {
+          "en": "She is still in bed.",
+          "zh": "她还在床上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in bed",
+              "phrase": "in bed",
+              "zh": "在床上"
+            }
+          ]
+        },
+        {
+          "en": "Please make your bed before school.",
+          "zh": "上学前请整理好你的床。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "make your bed",
+              "phrase": "make your bed",
+              "zh": "整理床铺"
+            }
+          ]
+        },
+        {
+          "en": "We bought a bigger bed for our room.",
+          "zh": "我们给房间买了一张更大的床。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The child sat on the bed and read a book.",
+          "zh": "孩子坐在床上读书。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "bed-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A small area of ground where flowers or other plants grow.",
+      "definition_zh": "花坛；种植花草或其他植物的一小块土地。",
+      "grammar_zh": "flower bed；garden bed。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "用边框围起的花坛，蓝色花朵突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "There is a flower bed in front of our house.",
+          "zh": "我们房子前面有一个花坛。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "flower bed",
+              "phrase": "flower bed",
+              "zh": "花坛"
+            }
+          ]
+        },
+        {
+          "en": "She planted flowers in the garden bed.",
+          "zh": "她把花种在花坛里。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "garden bed",
+              "phrase": "garden bed",
+              "zh": "种植地"
+            }
+          ]
+        },
+        {
+          "en": "The children helped water the flower beds.",
+          "zh": "孩子们帮忙给花坛浇水。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please do not walk on the flower bed.",
+          "zh": "请不要踩进花坛。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We made a new bed for the vegetables.",
+          "zh": "我们为蔬菜开辟了一块新菜地。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "bed-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The ground at the bottom of a river, lake, or sea.",
+      "definition_zh": "河床；湖床；海底。",
+      "grammar_zh": "river bed；sea bed。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "河流剖面图，蓝色河床突出水底。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "The river bed is covered with small stones.",
+          "zh": "河床上布满小石头。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "river bed",
+              "phrase": "river bed",
+              "zh": "河床"
+            }
+          ]
+        },
+        {
+          "en": "The fish swim close to the river bed.",
+          "zh": "鱼儿贴近河床游动。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We walked across the dry river bed.",
+          "zh": "我们走过干涸的河床。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dry river bed",
+              "phrase": "dry river bed",
+              "zh": "干涸的河床"
+            }
+          ]
+        },
+        {
+          "en": "The boat sank to the sea bed.",
+          "zh": "船沉到了海底。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sea bed",
+              "phrase": "sea bed",
+              "zh": "海底"
+            }
+          ]
+        },
+        {
+          "en": "There is a lot of sand on the river bed.",
+          "zh": "河床上有很多沙子。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "bed",
+      "beds"
+    ],
+    "note_zh": "可数名词；go to bed、in bed 通常不加冠词。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "sleep",
+      "meaning_zh": "睡觉"
+    },
+    {
+      "word": "bedroom",
+      "meaning_zh": "卧室"
+    },
+    {
+      "word": "garden",
+      "meaning_zh": "花园"
+    },
+    {
+      "word": "river",
+      "meaning_zh": "河流"
+    }
+  ],
   "source_entries": [
     {
       "entry": "bed",
@@ -29,7 +244,439 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B EH1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial IPA uses conventional vowel-length notation where appropriate.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 82,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "furniture": [
+        "furniture"
+      ],
+      "that": [
+        "that"
+      ],
+      "you": [
+        "you"
+      ],
+      "lie": [
+        "lie"
+      ],
+      "on": [
+        "on"
+      ],
+      "to": [
+        "to"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "or": [
+        "or"
+      ],
+      "rest": [
+        "rest"
+      ],
+      "I": [
+        "i"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "go": [
+        "go"
+      ],
+      "bed": [
+        "bed"
+      ],
+      "at": [
+        "at"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "She": [
+        "she"
+      ],
+      "is": [
+        "be"
+      ],
+      "still": [
+        "still"
+      ],
+      "in": [
+        "in"
+      ],
+      "Please": [
+        "please"
+      ],
+      "make": [
+        "make"
+      ],
+      "your": [
+        "your"
+      ],
+      "before": [
+        "before"
+      ],
+      "school": [
+        "school"
+      ],
+      "We": [
+        "we"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "a": [
+        "a"
+      ],
+      "bigger": [
+        "big"
+      ],
+      "for": [
+        "for"
+      ],
+      "our": [
+        "our"
+      ],
+      "room": [
+        "room"
+      ],
+      "The": [
+        "the"
+      ],
+      "child": [
+        "child"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "the": [
+        "the"
+      ],
+      "and": [
+        "and"
+      ],
+      "read": [
+        "read"
+      ],
+      "book": [
+        "book"
+      ],
+      "small": [
+        "small"
+      ],
+      "area": [
+        "area"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "where": [
+        "where"
+      ],
+      "flowers": [
+        "flower"
+      ],
+      "other": [
+        "other"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "grow": [
+        "grow"
+      ],
+      "There": [
+        "there"
+      ],
+      "flower": [
+        "flower"
+      ],
+      "front": [
+        "front"
+      ],
+      "house": [
+        "house"
+      ],
+      "planted": [
+        "plant"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "children": [
+        "child"
+      ],
+      "helped": [
+        "help"
+      ],
+      "water": [
+        "water"
+      ],
+      "beds": [
+        "bed"
+      ],
+      "do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "made": [
+        "make"
+      ],
+      "new": [
+        "new"
+      ],
+      "vegetables": [
+        "vegetable"
+      ],
+      "bottom": [
+        "bottom"
+      ],
+      "river": [
+        "river"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "covered": [
+        "covered"
+      ],
+      "with": [
+        "with"
+      ],
+      "stones": [
+        "stone"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "swim": [
+        "swim"
+      ],
+      "close": [
+        "close"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "across": [
+        "across"
+      ],
+      "dry": [
+        "dry"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "sank": [
+        "sink"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "sand": [
+        "sand"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness; bee and chocolate revised for natural color focus.",
+    "audio_technical": "All MP3s decoded; sampled duration, peak, RMS checked; original ask word recording retained.",
+    "audio_listening": "Pending: exact spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at 1120px and 390px: {\"word\": \"bed\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "bed",
+        "duration_sec": 0.692,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I usually go to bed at ten.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -21.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She is still in bed.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Please make your bed before school.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We bought a bigger bed for our room.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The child sat on the bed and read a book.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.4,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "There is a flower bed in front of our house.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She planted flowers in the garden bed.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The children helped water the flower beds.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Please do not walk on the flower bed.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -16.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We made a new bed for the vegetables.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -16.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The river bed is covered with small stones.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -20.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The fish swim close to the river bed.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "We walked across the dry river bed.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The boat sank to the sea bed.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "There is a lot of sand on the river bed.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
