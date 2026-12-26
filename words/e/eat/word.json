@@ -2,26 +2,181 @@
   "word_id": "ox3000-eat",
   "word": "eat",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/iːt/",
+  "syllables": [
+    "eat"
+  ],
+  "display_word": "eat",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "eat-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To put food into your mouth and take it into your body.",
+      "definition_zh": "吃；进食。",
+      "grammar_zh": "eat an apple；eat more；eat up。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物正在咬一口蓝色苹果，突出吃东西的动作。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I eat an apple every morning.",
+          "zh": "我每天早上吃一个苹果。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "eat an apple",
+              "phrase": "eat an apple",
+              "zh": "吃苹果"
+            }
+          ]
+        },
+        {
+          "en": "She ate the last piece of cake.",
+          "zh": "她吃掉了最后一块蛋糕。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The baby is eating some bread.",
+          "zh": "宝宝正在吃一些面包。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Have you eaten all the fruit?",
+          "zh": "你把所有水果都吃了吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Eat up your food before you go out.",
+          "zh": "出门前把饭菜吃完。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Eat up",
+              "phrase": "Eat up",
+              "zh": "吃完"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "eat-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To have a meal, especially at a particular place or time.",
+      "definition_zh": "用餐；吃饭。",
+      "grammar_zh": "eat at home；eat out（在外用餐）；eat together。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "全家坐在餐厅桌旁吃饭，蓝色盘子表示用餐。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We usually eat at home.",
+          "zh": "我们通常在家吃饭。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "eat at home",
+              "phrase": "eat at home",
+              "zh": "在家吃饭"
+            }
+          ]
+        },
+        {
+          "en": "Do you want to eat out tonight?",
+          "zh": "你今晚想出去吃饭吗？",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "eat out",
+              "phrase": "eat out",
+              "zh": "在外吃饭"
+            }
+          ]
+        },
+        {
+          "en": "The family eats together on Sundays.",
+          "zh": "这家人每周日一起吃饭。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "eats together",
+              "phrase": "eats together",
+              "zh": "一起吃饭"
+            }
+          ]
+        },
+        {
+          "en": "Let us eat at seven.",
+          "zh": "我们七点吃饭吧。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I have not eaten yet.",
+          "zh": "我还没有吃饭。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "eat",
+      "eats",
+      "ate",
+      "eaten",
+      "eating"
+    ],
+    "note_zh": "不规则动词：ate 为过去式，eaten 为过去分词。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "food",
+      "meaning_zh": "食物"
+    },
+    {
+      "word": "drink",
+      "meaning_zh": "喝"
+    },
+    {
+      "word": "meal",
+      "meaning_zh": "一餐"
+    },
+    {
+      "word": "hungry",
+      "meaning_zh": "饥饿的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "eat",
@@ -29,7 +184,338 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): IY1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 65,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "put": [
+        "put"
+      ],
+      "food": [
+        "food"
+      ],
+      "into": [
+        "into"
+      ],
+      "your": [
+        "your"
+      ],
+      "mouth": [
+        "mouth"
+      ],
+      "and": [
+        "and"
+      ],
+      "take": [
+        "take"
+      ],
+      "it": [
+        "it"
+      ],
+      "body": [
+        "body"
+      ],
+      "I": [
+        "i"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "an": [
+        "an"
+      ],
+      "apple": [
+        "apple"
+      ],
+      "every": [
+        "every"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "She": [
+        "she"
+      ],
+      "ate": [
+        "eat"
+      ],
+      "the": [
+        "the"
+      ],
+      "last": [
+        "last"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "The": [
+        "the"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "is": [
+        "be"
+      ],
+      "eating": [
+        "eat"
+      ],
+      "some": [
+        "some"
+      ],
+      "bread": [
+        "bread"
+      ],
+      "Have": [
+        "have"
+      ],
+      "you": [
+        "you"
+      ],
+      "eaten": [
+        "eat"
+      ],
+      "all": [
+        "all"
+      ],
+      "fruit": [
+        "fruit"
+      ],
+      "Eat": [
+        "eat"
+      ],
+      "up": [
+        "up"
+      ],
+      "before": [
+        "before"
+      ],
+      "go": [
+        "go"
+      ],
+      "out": [
+        "out"
+      ],
+      "have": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "meal": [
+        "meal"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "at": [
+        "at"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "place": [
+        "place"
+      ],
+      "or": [
+        "or"
+      ],
+      "time": [
+        "time"
+      ],
+      "We": [
+        "we"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "home": [
+        "home"
+      ],
+      "Do": [
+        "do"
+      ],
+      "want": [
+        "want"
+      ],
+      "to": [
+        "to"
+      ],
+      "tonight": [
+        "tonight"
+      ],
+      "family": [
+        "family"
+      ],
+      "eats": [
+        "eat"
+      ],
+      "together": [
+        "together"
+      ],
+      "on": [
+        "on"
+      ],
+      "Sundays": [
+        "sunday"
+      ],
+      "Let": [
+        "let"
+      ],
+      "us": [
+        "us"
+      ],
+      "seven": [
+        "seven"
+      ],
+      "not": [
+        "not"
+      ],
+      "yet": [
+        "yet"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"eat\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "eat",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I eat an apple every morning.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She ate the last piece of cake.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The baby is eating some bread.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -20.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Have you eaten all the fruit?",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -20.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Eat up your food before you go out.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We usually eat at home.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -16.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Do you want to eat out tonight?",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The family eats together on Sundays.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Let us eat at seven.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "I have not eaten yet.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

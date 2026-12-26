@@ -2,26 +2,231 @@
   "word_id": "ox3000-die",
   "word": "die",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/daɪ/",
+  "syllables": [
+    "die"
+  ],
+  "display_word": "die",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "die-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To stop living.",
+      "definition_zh": "死亡；停止生命活动。",
+      "grammar_zh": "die of；die from；die at the age of…；die 是动词。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两盆植物对比，一盆健康，另一盆枯萎死亡。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The plant will die without water.",
+          "zh": "植物没有水就会死。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her old cat died last year.",
+          "zh": "她的老猫去年死了。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My grandfather died at the age of ninety.",
+          "zh": "我祖父九十岁时去世了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "died at the age of",
+              "phrase": "died at the age of",
+              "zh": "在……岁时去世"
+            }
+          ]
+        },
+        {
+          "en": "Some fish died when the water became too warm.",
+          "zh": "水温变得太高时，一些鱼死了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The flowers are dying because it is so dry.",
+          "zh": "因为太干燥，花快要枯死了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "die-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To stop working, especially when a machine or battery has no power left.",
+      "definition_zh": "停止工作；（机器或电池）没电或失效。",
+      "grammar_zh": "my phone died；the battery died。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "手机显示空电池，设备无法正常运行。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My phone died on the way home.",
+          "zh": "我回家路上手机没电了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "My phone died",
+              "phrase": "My phone died",
+              "zh": "我的手机没电了"
+            }
+          ]
+        },
+        {
+          "en": "The battery died during the trip.",
+          "zh": "旅行途中电池没电了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "battery died",
+              "phrase": "battery died",
+              "zh": "电池没电了"
+            }
+          ]
+        },
+        {
+          "en": "My laptop is about to die.",
+          "zh": "我的笔记本电脑快没电了。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "about to die",
+              "phrase": "about to die",
+              "zh": "快没电了"
+            }
+          ]
+        },
+        {
+          "en": "The car died at the traffic light.",
+          "zh": "汽车在红绿灯处熄火了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The old radio finally died.",
+          "zh": "那台老收音机终于坏了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "die-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To disappear slowly or stop existing.",
+      "definition_zh": "逐渐消失；绝迹；不再存在。",
+      "grammar_zh": "die out（物种或传统消失）；die down（声音、风等逐渐减弱）。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一组鱼的轮廓逐渐消失，表示绝迹而非受伤。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Some kinds of animals may die out.",
+          "zh": "某些动物种类可能会灭绝。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "die out",
+              "phrase": "die out",
+              "zh": "灭绝；消失"
+            }
+          ]
+        },
+        {
+          "en": "That old way of life is dying out.",
+          "zh": "那种古老的生活方式正在消失。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The noise slowly died down.",
+          "zh": "噪声逐渐平息了。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "died down",
+              "phrase": "died down",
+              "zh": "逐渐减弱"
+            }
+          ]
+        },
+        {
+          "en": "The wind died down after dark.",
+          "zh": "天黑以后风势渐渐减弱。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We must not let these old traditions die out.",
+          "zh": "我们不能让这些古老传统消失。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "die",
+      "dies",
+      "died",
+      "dying"
+    ],
+    "note_zh": "动词；第三人称 dies，过去式和过去分词 died，现在分词 dying。注意 die 与名词 death、形容词 dead 的区别。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "death",
+      "meaning_zh": "死亡"
+    },
+    {
+      "word": "dead",
+      "meaning_zh": "死的"
+    },
+    {
+      "word": "live",
+      "meaning_zh": "活着"
+    },
+    {
+      "word": "finish",
+      "meaning_zh": "结束"
+    }
+  ],
   "source_entries": [
     {
       "entry": "die",
@@ -29,7 +234,433 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D AY1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 80,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "living": [
+        "living"
+      ],
+      "The": [
+        "the"
+      ],
+      "plant": [
+        "plant"
+      ],
+      "will": [
+        "will"
+      ],
+      "die": [
+        "die"
+      ],
+      "without": [
+        "without"
+      ],
+      "water": [
+        "water"
+      ],
+      "Her": [
+        "her"
+      ],
+      "old": [
+        "old"
+      ],
+      "cat": [
+        "cat"
+      ],
+      "died": [
+        "die"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "My": [
+        "my"
+      ],
+      "grandfather": [
+        "grandfather"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "age": [
+        "age"
+      ],
+      "of": [
+        "of"
+      ],
+      "ninety": [
+        "ninety"
+      ],
+      "Some": [
+        "some"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "when": [
+        "when"
+      ],
+      "became": [
+        "become"
+      ],
+      "too": [
+        "too"
+      ],
+      "warm": [
+        "warm"
+      ],
+      "flowers": [
+        "flower"
+      ],
+      "are": [
+        "be"
+      ],
+      "dying": [
+        "die"
+      ],
+      "because": [
+        "because"
+      ],
+      "it": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "so": [
+        "so"
+      ],
+      "dry": [
+        "dry"
+      ],
+      "working": [
+        "working"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "a": [
+        "a"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "or": [
+        "or"
+      ],
+      "battery": [
+        "battery"
+      ],
+      "has": [
+        "have"
+      ],
+      "no": [
+        "no"
+      ],
+      "power": [
+        "power"
+      ],
+      "left": [
+        "left"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "on": [
+        "on"
+      ],
+      "way": [
+        "way"
+      ],
+      "home": [
+        "home"
+      ],
+      "during": [
+        "during"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "laptop": [
+        "laptop"
+      ],
+      "about": [
+        "about"
+      ],
+      "to": [
+        "to"
+      ],
+      "car": [
+        "car"
+      ],
+      "traffic": [
+        "traffic"
+      ],
+      "light": [
+        "light"
+      ],
+      "radio": [
+        "radio"
+      ],
+      "finally": [
+        "finally"
+      ],
+      "disappear": [
+        "disappear"
+      ],
+      "slowly": [
+        "slowly"
+      ],
+      "existing": [
+        "exist"
+      ],
+      "kinds": [
+        "kind"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "may": [
+        "may"
+      ],
+      "out": [
+        "out"
+      ],
+      "That": [
+        "that"
+      ],
+      "life": [
+        "life"
+      ],
+      "noise": [
+        "noise"
+      ],
+      "down": [
+        "down"
+      ],
+      "wind": [
+        "wind"
+      ],
+      "after": [
+        "after"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "We": [
+        "we"
+      ],
+      "must": [
+        "must"
+      ],
+      "not": [
+        "not"
+      ],
+      "let": [
+        "let"
+      ],
+      "these": [
+        "this"
+      ],
+      "traditions": [
+        "tradition"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"die\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "die",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The plant will die without water.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Her old cat died last year.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "My grandfather died at the age of ninety.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Some fish died when the water became too warm.",
+        "duration_sec": 3.017,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The flowers are dying because it is so dry.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "My phone died on the way home.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.26,
+        "rms_dbfs": -16.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The battery died during the trip.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -20.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "My laptop is about to die.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The car died at the traffic light.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The old radio finally died.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Some kinds of animals may die out.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "That old way of life is dying out.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The noise slowly died down.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The wind died down after dark.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We must not let these old traditions die out.",
+        "duration_sec": 2.847,
+        "peak_dbfs": -2.41,
+        "rms_dbfs": -17.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

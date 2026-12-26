@@ -2,26 +2,309 @@
   "word_id": "ox3000-due",
   "word": "due",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/duː/",
+  "syllables": [
+    "due"
+  ],
+  "display_word": "due",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "due-01",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "Expected to arrive, start, or happen at a particular time.",
+      "definition_zh": "预计到达的；预定发生的。",
+      "grammar_zh": "be due to + 动词原形；be due at + 时间。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "火车即将到站，蓝色车站时钟表示预计时间。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The train is due at six.",
+          "zh": "火车预计六点到站。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "due at six",
+              "phrase": "due at six",
+              "zh": "预计六点到达"
+            }
+          ]
+        },
+        {
+          "en": "Our baby is due in June.",
+          "zh": "我们的宝宝预产期在六月。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The plane is due to arrive soon.",
+          "zh": "飞机预计很快到达。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "due to arrive",
+              "phrase": "due to arrive",
+              "zh": "预计到达"
+            }
+          ]
+        },
+        {
+          "en": "The meeting is due to start at nine.",
+          "zh": "会议预定九点开始。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "due to start",
+              "phrase": "due to start",
+              "zh": "预定开始"
+            }
+          ]
+        },
+        {
+          "en": "She is due back from work at five.",
+          "zh": "她预计五点下班回来。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "due-02",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "Required to be paid, given, or completed by a particular time.",
+      "definition_zh": "到期应付的；必须在某个时间前交付或完成的。",
+      "grammar_zh": "be due on + 日期；due today；payment due。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "账单旁边的日历有一个蓝色截止日期方格。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The rent is due tomorrow.",
+          "zh": "房租明天到期。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "due tomorrow",
+              "phrase": "due tomorrow",
+              "zh": "明天到期"
+            }
+          ]
+        },
+        {
+          "en": "My homework is due on Friday.",
+          "zh": "我的作业星期五截止。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "due on Friday",
+              "phrase": "due on Friday",
+              "zh": "星期五到期"
+            }
+          ]
+        },
+        {
+          "en": "The bill is due at the end of the month.",
+          "zh": "账单在月底到期。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Your payment is due today.",
+          "zh": "你的付款今天到期。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "due today",
+              "phrase": "due today",
+              "zh": "今天到期"
+            }
+          ]
+        },
+        {
+          "en": "The report is due next week.",
+          "zh": "报告下周必须交。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "due-03",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "Used with to to give the reason why something happens.",
+      "definition_zh": "由于；因为；用来说明原因。",
+      "grammar_zh": "due to + 名词或动名词。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "蓝色雨云导致户外球类活动取消。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The game was canceled due to rain.",
+          "zh": "比赛因下雨而取消。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "due to rain",
+              "phrase": "due to rain",
+              "zh": "由于下雨"
+            }
+          ]
+        },
+        {
+          "en": "The bus was late due to heavy traffic.",
+          "zh": "公交车因交通拥堵而迟到。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The store is closed due to repairs.",
+          "zh": "商店因维修而关闭。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We stayed home due to the bad weather.",
+          "zh": "由于天气不好，我们待在家里。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "due to the bad weather",
+              "phrase": "due to the bad weather",
+              "zh": "由于天气不好"
+            }
+          ]
+        },
+        {
+          "en": "The delay was due to a problem with the train.",
+          "zh": "延误是由于火车出了问题。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "due-04",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "Owed to someone or deserved, or suitable for a situation.",
+      "definition_zh": "应得的；应有的；适当的。",
+      "grammar_zh": "give someone due credit；with due respect；with due care。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "帮助他人的人获得应得的蓝色奖章和感谢。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Give her the credit that is due.",
+          "zh": "给她应得的认可。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "credit that is due",
+              "phrase": "credit that is due",
+              "zh": "应得的认可"
+            }
+          ]
+        },
+        {
+          "en": "He deserves the respect that is due to him.",
+          "zh": "他理应受到应有的尊重。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We gave the issue due attention.",
+          "zh": "我们对这个问题给予了应有的重视。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "due attention",
+              "phrase": "due attention",
+              "zh": "应有的关注"
+            }
+          ]
+        },
+        {
+          "en": "With all due respect, I disagree.",
+          "zh": "恕我直言，我不同意。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "With all due respect",
+              "phrase": "with all due respect",
+              "zh": "恕我直言"
+            }
+          ]
+        },
+        {
+          "en": "Please handle the old picture with due care.",
+          "zh": "请妥善小心地处理这张旧照片。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "due care",
+              "phrase": "due care",
+              "zh": "应有的谨慎"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "due"
+    ],
+    "note_zh": "形容词，一般无比较级、最高级；be due to do、due on、due to + 原因。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "expect",
+      "meaning_zh": "期待"
+    },
+    {
+      "word": "time",
+      "meaning_zh": "时间"
+    },
+    {
+      "word": "deadline",
+      "meaning_zh": "截止日期"
+    },
+    {
+      "word": "reason",
+      "meaning_zh": "原因"
+    }
+  ],
   "source_entries": [
     {
       "entry": "due",
@@ -29,7 +312,549 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D UW1 / D Y UW1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 102,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Expected": [
+        "expected"
+      ],
+      "to": [
+        "to"
+      ],
+      "arrive": [
+        "arrive"
+      ],
+      "start": [
+        "start"
+      ],
+      "or": [
+        "or"
+      ],
+      "happen": [
+        "happen"
+      ],
+      "at": [
+        "at"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "time": [
+        "time"
+      ],
+      "The": [
+        "the"
+      ],
+      "train": [
+        "train"
+      ],
+      "is": [
+        "be"
+      ],
+      "due": [
+        "due"
+      ],
+      "six": [
+        "six"
+      ],
+      "Our": [
+        "our"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "in": [
+        "in"
+      ],
+      "June": [
+        "june"
+      ],
+      "plane": [
+        "plane"
+      ],
+      "soon": [
+        "soon"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "nine": [
+        "nine"
+      ],
+      "She": [
+        "she"
+      ],
+      "back": [
+        "back"
+      ],
+      "from": [
+        "from"
+      ],
+      "work": [
+        "work"
+      ],
+      "five": [
+        "five"
+      ],
+      "Required": [
+        "require"
+      ],
+      "be": [
+        "be"
+      ],
+      "paid": [
+        "pay"
+      ],
+      "given": [
+        "give"
+      ],
+      "completed": [
+        "complete"
+      ],
+      "by": [
+        "by"
+      ],
+      "rent": [
+        "rent"
+      ],
+      "tomorrow": [
+        "tomorrow"
+      ],
+      "My": [
+        "my"
+      ],
+      "homework": [
+        "homework"
+      ],
+      "on": [
+        "on"
+      ],
+      "Friday": [
+        "friday"
+      ],
+      "bill": [
+        "bill"
+      ],
+      "the": [
+        "the"
+      ],
+      "end": [
+        "end"
+      ],
+      "of": [
+        "of"
+      ],
+      "month": [
+        "month"
+      ],
+      "Your": [
+        "your"
+      ],
+      "payment": [
+        "payment"
+      ],
+      "today": [
+        "today"
+      ],
+      "report": [
+        "report"
+      ],
+      "next": [
+        "next"
+      ],
+      "week": [
+        "week"
+      ],
+      "Used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "give": [
+        "give"
+      ],
+      "reason": [
+        "reason"
+      ],
+      "why": [
+        "why"
+      ],
+      "something": [
+        "something"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "game": [
+        "game"
+      ],
+      "was": [
+        "be"
+      ],
+      "canceled": [
+        "cancel"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "late": [
+        "late"
+      ],
+      "heavy": [
+        "heavy"
+      ],
+      "traffic": [
+        "traffic"
+      ],
+      "store": [
+        "store"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "repairs": [
+        "repair"
+      ],
+      "We": [
+        "we"
+      ],
+      "stayed": [
+        "stay"
+      ],
+      "home": [
+        "home"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "weather": [
+        "weather"
+      ],
+      "delay": [
+        "delay"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "Owed": [
+        "owe"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "deserved": [
+        "deserve"
+      ],
+      "suitable": [
+        "suitable"
+      ],
+      "for": [
+        "for"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "Give": [
+        "give"
+      ],
+      "her": [
+        "her"
+      ],
+      "credit": [
+        "credit"
+      ],
+      "that": [
+        "that"
+      ],
+      "He": [
+        "he"
+      ],
+      "deserves": [
+        "deserve"
+      ],
+      "respect": [
+        "respect"
+      ],
+      "him": [
+        "him"
+      ],
+      "gave": [
+        "give"
+      ],
+      "issue": [
+        "issue"
+      ],
+      "attention": [
+        "attention"
+      ],
+      "With": [
+        "with"
+      ],
+      "all": [
+        "all"
+      ],
+      "I": [
+        "i"
+      ],
+      "disagree": [
+        "disagree"
+      ],
+      "Please": [
+        "please"
+      ],
+      "handle": [
+        "handle"
+      ],
+      "old": [
+        "old"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "care": [
+        "care"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"due\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "due",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The train is due at six.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Our baby is due in June.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -21.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The plane is due to arrive soon.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The meeting is due to start at nine.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -18.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She is due back from work at five.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The rent is due tomorrow.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -18.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "My homework is due on Friday.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The bill is due at the end of the month.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Your payment is due today.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The report is due next week.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The game was canceled due to rain.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The bus was late due to heavy traffic.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The store is closed due to repairs.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "We stayed home due to the bad weather.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The delay was due to a problem with the train.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -20.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Give her the credit that is due.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "He deserves the respect that is due to him.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "We gave the issue due attention.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "With all due respect, I disagree.",
+        "duration_sec": 2.322,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -21.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Please handle the old picture with due care.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
