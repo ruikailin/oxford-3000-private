@@ -2,26 +2,109 @@
   "word_id": "ox3000-kid",
   "word": "kid",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kɪd/",
+  "syllables": [
+    "kid"
+  ],
+  "display_word": "kid",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "kid-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A child, used in informal speech.",
+      "definition_zh": "（口语）孩子；儿童。",
+      "grammar_zh": "little kid；young kids；school kids。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个开心的小朋友，蓝色书包。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The kids are playing outside.",
+          "zh": "孩子们在外面玩。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He was a quiet kid at school.",
+          "zh": "他在学校时是个安静的孩子。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My kids love to read.",
+          "zh": "我的孩子们喜欢阅读。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I saw a little kid with a blue bag.",
+          "zh": "我看见一个背蓝包的小孩。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "little kid",
+              "phrase": "little kid",
+              "zh": "小孩子"
+            }
+          ]
+        },
+        {
+          "en": "The park is a fun place for kids.",
+          "zh": "公园是孩子们玩乐的好地方。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "kid",
+      "kids"
+    ],
+    "note_zh": "可数名词，非正式口语中表示孩子；正式场合通常用 child。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "child",
+      "meaning_zh": "儿童"
+    },
+    {
+      "word": "boy",
+      "meaning_zh": "男孩"
+    },
+    {
+      "word": "girl",
+      "meaning_zh": "女孩"
+    },
+    {
+      "word": "parent",
+      "meaning_zh": "家长"
+    }
+  ],
   "source_entries": [
     {
       "entry": "kid",
@@ -29,7 +112,192 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K IH1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 33,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "child": [
+        "child"
+      ],
+      "used": [
+        "used"
+      ],
+      "in": [
+        "in"
+      ],
+      "informal": [
+        "informal"
+      ],
+      "speech": [
+        "speech"
+      ],
+      "The": [
+        "the"
+      ],
+      "kids": [
+        "kid"
+      ],
+      "are": [
+        "be"
+      ],
+      "playing": [
+        "play"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "He": [
+        "he"
+      ],
+      "was": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "quiet": [
+        "quiet"
+      ],
+      "kid": [
+        "kid"
+      ],
+      "at": [
+        "at"
+      ],
+      "school": [
+        "school"
+      ],
+      "My": [
+        "my"
+      ],
+      "love": [
+        "love"
+      ],
+      "to": [
+        "to"
+      ],
+      "read": [
+        "read"
+      ],
+      "I": [
+        "i"
+      ],
+      "saw": [
+        "see"
+      ],
+      "little": [
+        "little"
+      ],
+      "with": [
+        "with"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "park": [
+        "park"
+      ],
+      "is": [
+        "be"
+      ],
+      "fun": [
+        "fun"
+      ],
+      "place": [
+        "place"
+      ],
+      "for": [
+        "for"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"kid\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "kid",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -16.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The kids are playing outside.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "He was a quiet kid at school.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "My kids love to read.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I saw a little kid with a blue bag.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The park is a fun place for kids.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

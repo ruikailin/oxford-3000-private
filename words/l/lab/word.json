@@ -2,26 +2,121 @@
   "word_id": "ox3000-lab",
   "word": "lab",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/læb/",
+  "syllables": [
+    "lab"
+  ],
+  "display_word": "lab",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "lab-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A room or building where people do scientific work or tests.",
+      "definition_zh": "实验室；进行科学实验、研究或检测的场所。",
+      "grammar_zh": "science lab；work in a lab；lab test。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "实验室工作人员和蓝色试管及仪器。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We had science class in the lab.",
+          "zh": "我们在实验室上了科学课。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the lab",
+              "phrase": "in the lab",
+              "zh": "在实验室"
+            }
+          ]
+        },
+        {
+          "en": "She works in a lab at the hospital.",
+          "zh": "她在医院的实验室工作。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The school has a new science lab.",
+          "zh": "学校有一个新的科学实验室。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "science lab",
+              "phrase": "science lab",
+              "zh": "科学实验室"
+            }
+          ]
+        },
+        {
+          "en": "The doctor sent the blood to the lab.",
+          "zh": "医生把血液送到实验室。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The lab test took two days.",
+          "zh": "实验室检测花了两天。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lab test",
+              "phrase": "lab test",
+              "zh": "实验室检测"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "lab",
+      "labs"
+    ],
+    "note_zh": "可数名词，是 laboratory 的常用简称（实验室）。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "science",
+      "meaning_zh": "科学"
+    },
+    {
+      "word": "test",
+      "meaning_zh": "测试"
+    },
+    {
+      "word": "experiment",
+      "meaning_zh": "实验"
+    },
+    {
+      "word": "research",
+      "meaning_zh": "研究"
+    }
+  ],
   "source_entries": [
     {
       "entry": "lab",
@@ -29,7 +124,195 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L AE1 B. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 34,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "room": [
+        "room"
+      ],
+      "or": [
+        "or"
+      ],
+      "building": [
+        "building"
+      ],
+      "where": [
+        "where"
+      ],
+      "people": [
+        "people"
+      ],
+      "do": [
+        "do"
+      ],
+      "scientific": [
+        "scientific"
+      ],
+      "work": [
+        "work"
+      ],
+      "tests": [
+        "test"
+      ],
+      "We": [
+        "we"
+      ],
+      "had": [
+        "have"
+      ],
+      "science": [
+        "science"
+      ],
+      "class": [
+        "class"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "lab": [
+        "lab"
+      ],
+      "She": [
+        "she"
+      ],
+      "works": [
+        "work"
+      ],
+      "a": [
+        "a"
+      ],
+      "at": [
+        "at"
+      ],
+      "hospital": [
+        "hospital"
+      ],
+      "The": [
+        "the"
+      ],
+      "school": [
+        "school"
+      ],
+      "has": [
+        "have"
+      ],
+      "new": [
+        "new"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "sent": [
+        "send"
+      ],
+      "blood": [
+        "blood"
+      ],
+      "to": [
+        "to"
+      ],
+      "test": [
+        "test"
+      ],
+      "took": [
+        "take"
+      ],
+      "two": [
+        "two"
+      ],
+      "days": [
+        "day"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"lab\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "lab",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We had science class in the lab.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She works in a lab at the hospital.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The school has a new science lab.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The doctor sent the blood to the lab.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -20.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The lab test took two days.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
