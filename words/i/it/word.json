@@ -2,27 +2,374 @@
   "word_id": "ox3000-it",
   "word": "it",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B1"
+  ],
   "part_of_speech": [
     "pron.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/ɪt/",
+  "syllables": [
+    "it"
+  ],
+  "display_word": "it",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
   "audio_type": "AI-generated American English",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "it-01",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "Used to talk about a thing, an animal, or an idea already known.",
+      "definition_zh": "它；这件事（指已提过或已知的事物、动物或想法）。",
+      "grammar_zh": "it 可作主语或宾语；避免重复名词。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个人指着蓝色书谈话",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I bought a new phone. It works well.",
+          "zh": "我买了一部新手机。它很好用。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Where's my bag? I can't find it.",
+          "zh": "我的包在哪儿？我找不到它。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "find it",
+              "phrase": "find it",
+              "zh": "找到它"
+            }
+          ]
+        },
+        {
+          "en": "This cake is good. Do you like it?",
+          "zh": "这个蛋糕很好吃。你喜欢吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Take your coat. Put it on the chair.",
+          "zh": "拿上你的外套。把它放在椅子上。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I heard your idea. I like it.",
+          "zh": "我听了你的想法。我喜欢它。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "it-02",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "Used as the first word of a sentence when talking about the time, weather, or how far a place is.",
+      "definition_zh": "（虚主语）用于天气、时间、距离等表达。",
+      "grammar_zh": "It is + 天气、时间或距离；中文通常不译为“它”。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "天气炎热的温度计和人",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "It's cold outside today.",
+          "zh": "今天外面很冷。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It's almost eight.",
+          "zh": "快八点了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It rained all night.",
+          "zh": "雨下了一整夜。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "all night",
+              "phrase": "all night",
+              "zh": "整晚"
+            }
+          ]
+        },
+        {
+          "en": "It's a long way to the store.",
+          "zh": "到商店还有很长一段路。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a long way",
+              "phrase": "a long way",
+              "zh": "很远"
+            }
+          ]
+        },
+        {
+          "en": "It's getting dark now.",
+          "zh": "现在天渐渐黑了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "getting dark",
+              "phrase": "getting dark",
+              "zh": "天渐渐黑下来"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "it-03",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "形式主语",
+      "definition_en": "Used at the start of a sentence to talk about something that is explained later in the sentence.",
+      "definition_zh": "（形式主语）把真正要说的事情放在后面。",
+      "grammar_zh": "It is + 形容词 + to do / that 从句；不要把 it 译成具体事物。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "简单的任务和蓝色对勾",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "It's easy to make this soup.",
+          "zh": "做这个汤很容易。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "easy to make",
+              "phrase": "easy to make",
+              "zh": "容易做"
+            }
+          ]
+        },
+        {
+          "en": "It's important to drink enough water.",
+          "zh": "喝足够的水很重要。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "important to",
+              "phrase": "important to",
+              "zh": "……很重要"
+            }
+          ]
+        },
+        {
+          "en": "It's nice to see you again.",
+          "zh": "很高兴再次见到你。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "nice to see you",
+              "phrase": "nice to see you",
+              "zh": "很高兴见到你"
+            }
+          ]
+        },
+        {
+          "en": "It's difficult to find a place to park.",
+          "zh": "找停车位很难。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It takes ten minutes to walk there.",
+          "zh": "走到那里需要十分钟。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "It takes",
+              "phrase": "It takes",
+              "zh": "需要花费……"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "it-04",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "Used to say who a person is, often when someone calls or comes to the door.",
+      "definition_zh": "是……（用于辨认来电者、来访者或说话人）。",
+      "grammar_zh": "Who's it? / Who is it? / It's me. / It's + 人名。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "打开门发现朋友在门外",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "Who is it? It's your neighbor.",
+          "zh": "是谁呀？是你的邻居。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Hi, it's me. Are you home?",
+          "zh": "嗨，是我。你在家吗？",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Someone is at the door. It's my dad.",
+          "zh": "有人在门口。是我爸爸。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "at the door",
+              "phrase": "at the door",
+              "zh": "在门口"
+            }
+          ]
+        },
+        {
+          "en": "Is it your brother on the phone?",
+          "zh": "电话里是你哥哥吗？",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the phone",
+              "phrase": "on the phone",
+              "zh": "在打电话"
+            }
+          ]
+        },
+        {
+          "en": "It's my friend calling from work.",
+          "zh": "是我朋友从单位打来的电话。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "it-05",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词（IT）",
+      "definition_en": "The use of computers and other equipment to work with information.",
+      "definition_zh": "信息技术（大写 IT）。",
+      "grammar_zh": "IT 是 information technology 的缩写，读 /ˌaɪˈtiː/；不可当作小写代词 it 使用。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "电脑和蓝色网络连接图标",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "My sister works in IT.",
+          "zh": "我姐姐从事信息技术工作。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works in IT",
+              "phrase": "works in IT",
+              "zh": "从事信息技术工作"
+            }
+          ]
+        },
+        {
+          "en": "The school needs more IT support.",
+          "zh": "学校需要更多信息技术支持。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "IT support",
+              "phrase": "IT support",
+              "zh": "信息技术支持"
+            }
+          ]
+        },
+        {
+          "en": "I asked the IT team for help.",
+          "zh": "我向信息技术团队求助。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "asked the IT team for help",
+              "phrase": "asked ... for help",
+              "zh": "向……求助"
+            }
+          ]
+        },
+        {
+          "en": "He wants to study IT next year.",
+          "zh": "他想明年学习信息技术。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Our IT system is working again.",
+          "zh": "我们的信息技术系统又能正常运行了。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "IT system",
+              "phrase": "IT system",
+              "zh": "信息技术系统"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": [],
+      "headword": "IT",
+      "ipa_us": "/ˌaɪˈtiː/",
+      "headword_audio": "audio/it-acronym.mp3"
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "it（主格、宾格）",
+      "its（物主限定词）",
+      "itself（反身代词）",
+      "IT（information technology 的缩写）"
+    ],
+    "note_zh": "小写 it 是 A1 代词；大写 IT 是 B1 名词“信息技术”，按两个字母读 /ˌaɪˈtiː/，与 it 发音不同。its 表示“它的”，it's 是 it is 或 it has 的缩写。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "this",
+      "meaning_zh": "这"
+    },
+    {
+      "word": "that",
+      "meaning_zh": "那"
+    },
+    {
+      "word": "its",
+      "meaning_zh": "它的"
+    },
+    {
+      "word": "computer",
+      "meaning_zh": "计算机"
+    }
+  ],
   "source_entries": [
     {
       "entry": "it",
@@ -35,11 +382,883 @@
       "pos": "n."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American IPA, editorial transcription; listening verification pending",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided PDF), project index",
+    "distinct_surface_forms": 142,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "talk": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "a": [
+        "a"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "an": [
+        "an"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "or": [
+        "or"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "already": [
+        "already"
+      ],
+      "known": [
+        "know"
+      ],
+      "I": [
+        "i"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "new": [
+        "new"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "It": [
+        "it"
+      ],
+      "works": [
+        "work"
+      ],
+      "well": [
+        "well"
+      ],
+      "Where's": [
+        "where",
+        "be"
+      ],
+      "my": [
+        "my"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "can't": [
+        "can",
+        "not"
+      ],
+      "find": [
+        "find"
+      ],
+      "it": [
+        "it"
+      ],
+      "This": [
+        "this"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "is": [
+        "be"
+      ],
+      "good": [
+        "good"
+      ],
+      "Do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "like": [
+        "like"
+      ],
+      "Take": [
+        "take"
+      ],
+      "your": [
+        "your"
+      ],
+      "coat": [
+        "coat"
+      ],
+      "Put": [
+        "put"
+      ],
+      "on": [
+        "on"
+      ],
+      "the": [
+        "the"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "as": [
+        "as"
+      ],
+      "first": [
+        "first"
+      ],
+      "word": [
+        "word"
+      ],
+      "of": [
+        "of"
+      ],
+      "sentence": [
+        "sentence"
+      ],
+      "when": [
+        "when"
+      ],
+      "talking": [
+        "talk"
+      ],
+      "time": [
+        "time"
+      ],
+      "weather": [
+        "weather"
+      ],
+      "how": [
+        "how"
+      ],
+      "far": [
+        "far"
+      ],
+      "place": [
+        "place"
+      ],
+      "It's": [
+        "it",
+        "be"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "today": [
+        "today"
+      ],
+      "almost": [
+        "almost"
+      ],
+      "eight": [
+        "eight"
+      ],
+      "rained": [
+        "rain"
+      ],
+      "all": [
+        "all"
+      ],
+      "night": [
+        "night"
+      ],
+      "long": [
+        "long"
+      ],
+      "way": [
+        "way"
+      ],
+      "store": [
+        "store"
+      ],
+      "getting": [
+        "get"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "now": [
+        "now"
+      ],
+      "at": [
+        "at"
+      ],
+      "start": [
+        "start"
+      ],
+      "something": [
+        "something"
+      ],
+      "that": [
+        "that"
+      ],
+      "explained": [
+        "explain"
+      ],
+      "later": [
+        "later"
+      ],
+      "in": [
+        "in"
+      ],
+      "easy": [
+        "easy"
+      ],
+      "make": [
+        "make"
+      ],
+      "this": [
+        "this"
+      ],
+      "soup": [
+        "soup"
+      ],
+      "important": [
+        "important"
+      ],
+      "drink": [
+        "drink"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "water": [
+        "water"
+      ],
+      "nice": [
+        "nice"
+      ],
+      "see": [
+        "see"
+      ],
+      "again": [
+        "again"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "park": [
+        "park"
+      ],
+      "takes": [
+        "take"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "minutes": [
+        "minute"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "there": [
+        "there"
+      ],
+      "say": [
+        "say"
+      ],
+      "who": [
+        "who"
+      ],
+      "person": [
+        "person"
+      ],
+      "often": [
+        "often"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "calls": [
+        "call"
+      ],
+      "comes": [
+        "come"
+      ],
+      "door": [
+        "door"
+      ],
+      "Who": [
+        "who"
+      ],
+      "neighbor": [
+        "neighbor"
+      ],
+      "Hi": [
+        "hi"
+      ],
+      "it's": [
+        "it",
+        "be"
+      ],
+      "me": [
+        "me"
+      ],
+      "Are": [
+        "be"
+      ],
+      "home": [
+        "home"
+      ],
+      "Someone": [
+        "someone"
+      ],
+      "dad": [
+        "dad"
+      ],
+      "Is": [
+        "be"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "calling": [
+        "call"
+      ],
+      "from": [
+        "from"
+      ],
+      "work": [
+        "work"
+      ],
+      "The": [
+        "the"
+      ],
+      "use": [
+        "use"
+      ],
+      "computers": [
+        "computer"
+      ],
+      "and": [
+        "and"
+      ],
+      "other": [
+        "other"
+      ],
+      "equipment": [
+        "equipment"
+      ],
+      "with": [
+        "with"
+      ],
+      "information": [
+        "information"
+      ],
+      "My": [
+        "my"
+      ],
+      "sister": [
+        "sister"
+      ],
+      "IT": [
+        "it"
+      ],
+      "school": [
+        "school"
+      ],
+      "needs": [
+        "need"
+      ],
+      "more": [
+        "more"
+      ],
+      "support": [
+        "support"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "team": [
+        "team"
+      ],
+      "for": [
+        "for"
+      ],
+      "help": [
+        "help"
+      ],
+      "He": [
+        "he"
+      ],
+      "wants": [
+        "want"
+      ],
+      "study": [
+        "study"
+      ],
+      "next": [
+        "next"
+      ],
+      "year": [
+        "year"
+      ],
+      "Our": [
+        "our"
+      ],
+      "system": [
+        "system"
+      ],
+      "working": [
+        "working"
+      ]
+    },
+    "validated_fields": [
+      "senses[].definition_en",
+      "senses[].example_sentences[].en",
+      "highlighted_phrases[].phrase"
+    ]
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 27,
+    "audio_present": 27,
+    "illustration_review": "visual checked: isolated drawing, plain background and semantic blue focus; grammar meaning requires accompanying definition",
+    "audio_technical": "pass for present files: MP3 decode, duration and level checks; missing slots are disabled",
+    "audio_listening": "pending: exact script match and naturalness not confirmed by ear",
+    "interaction": "HTML, unique radio groups, language CSS selectors, audio mapping, JS syntax and V6 mount checked; live clicks/mobile and cloud sync not tested",
+    "audio_file_checks": [
+      {
+        "word": "it",
+        "file": "audio/examples/sense_01_example_01.mp3",
+        "text": "I bought a new phone. It works well.",
+        "batch": 6,
+        "slot": 3,
+        "start": 12.66,
+        "end": 15.71,
+        "active_duration": 2.64,
+        "duration": 3.05,
+        "peak_dbfs": -16.84,
+        "rms_dbfs": -35.41,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_01_example_02.mp3",
+        "text": "Where's my bag? I can't find it.",
+        "batch": 6,
+        "slot": 4,
+        "start": 18.7,
+        "end": 21.33,
+        "active_duration": 2.22,
+        "duration": 2.63,
+        "peak_dbfs": -15.38,
+        "rms_dbfs": -34.81,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_01_example_03.mp3",
+        "text": "This cake is good. Do you like it?",
+        "batch": 6,
+        "slot": 5,
+        "start": 24.66,
+        "end": 27.63,
+        "active_duration": 2.56,
+        "duration": 2.97,
+        "peak_dbfs": -19.43,
+        "rms_dbfs": -38.32,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_01_example_04.mp3",
+        "text": "Take your coat. Put it on the chair.",
+        "batch": 6,
+        "slot": 6,
+        "start": 30.92,
+        "end": 33.67,
+        "active_duration": 2.34,
+        "duration": 2.75,
+        "peak_dbfs": -20.5,
+        "rms_dbfs": -37.58,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_01_example_05.mp3",
+        "text": "I heard your idea. I like it.",
+        "batch": 6,
+        "slot": 7,
+        "start": 36.6,
+        "end": 39.27,
+        "active_duration": 2.26,
+        "duration": 2.67,
+        "peak_dbfs": -14.63,
+        "rms_dbfs": -34.6,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_02_example_01.mp3",
+        "text": "It's cold outside today.",
+        "batch": 6,
+        "slot": 8,
+        "start": 42.62,
+        "end": 44.33,
+        "active_duration": 1.3,
+        "duration": 1.71,
+        "peak_dbfs": -18.15,
+        "rms_dbfs": -35.51,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_02_example_02.mp3",
+        "text": "It's almost eight.",
+        "batch": 6,
+        "slot": 9,
+        "start": 48.64,
+        "end": 49.95,
+        "active_duration": 0.9,
+        "duration": 1.31,
+        "peak_dbfs": -18.93,
+        "rms_dbfs": -34.85,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_02_example_03.mp3",
+        "text": "It rained all night.",
+        "batch": 6,
+        "slot": 10,
+        "start": 54.8,
+        "end": 56.33,
+        "active_duration": 1.12,
+        "duration": 1.53,
+        "peak_dbfs": -17.7,
+        "rms_dbfs": -32.47,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_02_example_04.mp3",
+        "text": "It's a long way to the store.",
+        "batch": 6,
+        "slot": 11,
+        "start": 61.12,
+        "end": 63.33,
+        "active_duration": 1.8,
+        "duration": 2.21,
+        "peak_dbfs": -16.18,
+        "rms_dbfs": -32.11,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_02_example_05.mp3",
+        "text": "It's getting dark now.",
+        "batch": 6,
+        "slot": 12,
+        "start": 66.7,
+        "end": 68.29,
+        "active_duration": 1.18,
+        "duration": 1.59,
+        "peak_dbfs": -14.42,
+        "rms_dbfs": -32.41,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_03_example_01.mp3",
+        "text": "It's easy to make this soup.",
+        "batch": 7,
+        "slot": 1,
+        "start": 0.68,
+        "end": 2.97,
+        "active_duration": 1.88,
+        "duration": 2.29,
+        "peak_dbfs": -26.46,
+        "rms_dbfs": -43.45,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_03_example_02.mp3",
+        "text": "It's important to drink enough water.",
+        "batch": 7,
+        "slot": 2,
+        "start": 6.64,
+        "end": 9.01,
+        "active_duration": 1.96,
+        "duration": 2.37,
+        "peak_dbfs": -21.9,
+        "rms_dbfs": -39.25,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_03_example_03.mp3",
+        "text": "It's nice to see you again.",
+        "batch": 7,
+        "slot": 3,
+        "start": 12.66,
+        "end": 14.97,
+        "active_duration": 1.9,
+        "duration": 2.31,
+        "peak_dbfs": -24.8,
+        "rms_dbfs": -42.01,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_03_example_04.mp3",
+        "text": "It's difficult to find a place to park.",
+        "batch": 7,
+        "slot": 4,
+        "start": 18.64,
+        "end": 21.53,
+        "active_duration": 2.48,
+        "duration": 2.89,
+        "peak_dbfs": -19.67,
+        "rms_dbfs": -38.71,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_03_example_05.mp3",
+        "text": "It takes ten minutes to walk there.",
+        "batch": 7,
+        "slot": 5,
+        "start": 24.64,
+        "end": 27.29,
+        "active_duration": 2.24,
+        "duration": 2.65,
+        "peak_dbfs": -19.09,
+        "rms_dbfs": -38.95,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_04_example_01.mp3",
+        "text": "Who is it? It's your neighbor.",
+        "batch": 7,
+        "slot": 6,
+        "start": 30.78,
+        "end": 32.97,
+        "active_duration": 1.78,
+        "duration": 2.19,
+        "peak_dbfs": -22.46,
+        "rms_dbfs": -40.02,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_04_example_02.mp3",
+        "text": "Hi, it's me. Are you home?",
+        "batch": 7,
+        "slot": 7,
+        "start": 36.66,
+        "end": 39.01,
+        "active_duration": 1.94,
+        "duration": 2.35,
+        "peak_dbfs": -17.12,
+        "rms_dbfs": -36.86,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_04_example_03.mp3",
+        "text": "Someone is at the door. It's my dad.",
+        "batch": 7,
+        "slot": 8,
+        "start": 42.7,
+        "end": 45.67,
+        "active_duration": 2.56,
+        "duration": 2.97,
+        "peak_dbfs": -13.87,
+        "rms_dbfs": -34.55,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_04_example_04.mp3",
+        "text": "Is it your brother on the phone?",
+        "batch": 7,
+        "slot": 9,
+        "start": 49.48,
+        "end": 51.37,
+        "active_duration": 1.48,
+        "duration": 1.89,
+        "peak_dbfs": -17.26,
+        "rms_dbfs": -35.04,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_04_example_05.mp3",
+        "text": "It's my friend calling from work.",
+        "batch": 7,
+        "slot": 10,
+        "start": 54.64,
+        "end": 56.81,
+        "active_duration": 1.76,
+        "duration": 2.17,
+        "peak_dbfs": -15.92,
+        "rms_dbfs": -35.31,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_05_example_01.mp3",
+        "text": "My sister works in IT.",
+        "batch": 7,
+        "slot": 11,
+        "start": 60.72,
+        "end": 62.63,
+        "active_duration": 1.5,
+        "duration": 1.91,
+        "peak_dbfs": -15.56,
+        "rms_dbfs": -34.55,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_05_example_03.mp3",
+        "text": "I asked the IT team for help.",
+        "batch": 8,
+        "slot": 1,
+        "start": 0.66,
+        "end": 3.27,
+        "active_duration": 2.2,
+        "duration": 2.61,
+        "peak_dbfs": -16.68,
+        "rms_dbfs": -37.68,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_05_example_04.mp3",
+        "text": "He wants to study IT next year.",
+        "batch": 8,
+        "slot": 2,
+        "start": 6.68,
+        "end": 9.35,
+        "active_duration": 2.26,
+        "duration": 2.67,
+        "peak_dbfs": -17.1,
+        "rms_dbfs": -40.31,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_05_example_05.mp3",
+        "text": "Our IT system is working again.",
+        "batch": 8,
+        "slot": 3,
+        "start": 12.66,
+        "end": 14.97,
+        "active_duration": 1.9,
+        "duration": 2.31,
+        "peak_dbfs": -19.47,
+        "rms_dbfs": -39.02,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/it-acronym.mp3",
+        "text": "I T",
+        "batch": 6,
+        "slot": 2,
+        "start": 6.7,
+        "end": 7.67,
+        "active_duration": 0.56,
+        "duration": 0.97,
+        "peak_dbfs": -14.12,
+        "rms_dbfs": -36.04,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/word.mp3",
+        "source": "existing project headword recording",
+        "duration": 1.41,
+        "peak_dbfs": -6.35,
+        "rms_dbfs": -21.14,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "it",
+        "file": "audio/examples/sense_05_example_02.mp3",
+        "text": "The school needs more IT support.",
+        "batch": 7,
+        "slot": 12,
+        "start": 66.72,
+        "end": 68.99,
+        "active_duration": 1.86,
+        "duration": 2.27,
+        "peak_dbfs": -13.01,
+        "rms_dbfs": -33.62,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable",
+        "repair": "isolated low-level signal at 5.98s separated by more than 3s silence; recut only intended speech group with padding"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "variant_pronunciations": [
+    {
+      "word": "IT",
+      "level": "B1",
+      "ipa_us": "/ˌaɪˈtiː/",
+      "audio": "audio/it-acronym.mp3",
+      "sense_id": "it-05",
+      "expansion": "information technology"
+    }
+  ]
 }

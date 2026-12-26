@@ -2,26 +2,579 @@
   "word_id": "ox3000-in",
   "word": "in",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "prep., adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/ɪn/",
+  "syllables": [
+    "in"
+  ],
+  "display_word": "in",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
   "audio_type": "AI-generated American English",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "in-01",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used to say that someone or something is inside a place or within an area.",
+      "definition_zh": "在……里面；在……地区内。",
+      "grammar_zh": "in + 容器、房间、城市、国家等。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色球在打开的盒子里面",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "My keys are in my bag.",
+          "zh": "我的钥匙在包里。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in my bag",
+              "phrase": "in my bag",
+              "zh": "在我的包里"
+            }
+          ]
+        },
+        {
+          "en": "The milk is in the refrigerator.",
+          "zh": "牛奶在冰箱里。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My mom is in the kitchen.",
+          "zh": "我妈妈在厨房里。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the kitchen",
+              "phrase": "in the kitchen",
+              "zh": "在厨房里"
+            }
+          ]
+        },
+        {
+          "en": "We live in a small town.",
+          "zh": "我们住在一个小镇上。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live in",
+              "phrase": "live in",
+              "zh": "住在……"
+            }
+          ]
+        },
+        {
+          "en": "There are three chairs in the room.",
+          "zh": "房间里有三把椅子。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "in-02",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used to show that something happens during a particular time.",
+      "definition_zh": "在……期间（月份、季节、年份或一天的部分）。",
+      "grammar_zh": "in + month / season / year / the morning 等。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "日历上突出一个时间段",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I like to walk in the morning.",
+          "zh": "我喜欢早晨散步。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the morning",
+              "phrase": "in the morning",
+              "zh": "早晨"
+            }
+          ]
+        },
+        {
+          "en": "School starts in September.",
+          "zh": "学校九月份开学。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We visit my parents in the summer.",
+          "zh": "我们夏天去看望我父母。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the summer",
+              "phrase": "in the summer",
+              "zh": "在夏天"
+            }
+          ]
+        },
+        {
+          "en": "It gets dark early in winter.",
+          "zh": "冬天天黑得早。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in winter",
+              "phrase": "in winter",
+              "zh": "在冬季"
+            }
+          ]
+        },
+        {
+          "en": "I usually cook in the evening.",
+          "zh": "我通常晚上做饭。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the evening",
+              "phrase": "in the evening",
+              "zh": "在晚上"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "in-03",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used to show how much time passes before something happens or how long something takes.",
+      "definition_zh": "……之后；用……时间完成。",
+      "grammar_zh": "in + 时间长度；结合句意表示未来的时间点或完成所需时长。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "时钟向前走一小时",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I'll call you in ten minutes.",
+          "zh": "我十分钟后给你打电话。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in ten minutes",
+              "phrase": "in ten minutes",
+              "zh": "十分钟后"
+            }
+          ]
+        },
+        {
+          "en": "The bus will be here in five minutes.",
+          "zh": "公交车五分钟后到。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We can get there in an hour.",
+          "zh": "我们一个小时就能到那里。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in an hour",
+              "phrase": "in an hour",
+              "zh": "一小时内或一小时后"
+            }
+          ]
+        },
+        {
+          "en": "She finished her work in two hours.",
+          "zh": "她用两小时完成了工作。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Dinner will be ready in half an hour.",
+          "zh": "晚饭半小时后就好。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in half an hour",
+              "phrase": "in half an hour",
+              "zh": "半小时后"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "in-04",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used to show the clothes or color that someone is wearing.",
+      "definition_zh": "穿着……；身穿某种颜色的衣服。",
+      "grammar_zh": "in + 衣服或颜色；常用于辨认人。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "穿蓝色上衣的人",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "The man in the blue shirt is my dad.",
+          "zh": "穿蓝衬衫的男人是我爸爸。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the blue shirt",
+              "phrase": "in the blue shirt",
+              "zh": "穿着蓝衬衫"
+            }
+          ]
+        },
+        {
+          "en": "She looks nice in red.",
+          "zh": "她穿红色很好看。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in red",
+              "phrase": "in red",
+              "zh": "穿着红色衣服"
+            }
+          ]
+        },
+        {
+          "en": "Who is the girl in the white dress?",
+          "zh": "穿白裙子的女孩是谁？",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He came to the party in a new suit.",
+          "zh": "他穿着新西装来参加聚会。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I saw a woman in a long coat.",
+          "zh": "我看到一位穿长外套的女士。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "in-05",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used to show the language, color, or way in which something is said, written, or made.",
+      "definition_zh": "用某种语言、颜色或方式。",
+      "grammar_zh": "in + 语言 / 颜色 / 表达方式。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "用蓝色墨水在纸上写字",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "Can you say that in another way?",
+          "zh": "你能换一种方式说吗？",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in another way",
+              "phrase": "in another way",
+              "zh": "用另一种方式"
+            }
+          ]
+        },
+        {
+          "en": "Please write your name in blue.",
+          "zh": "请用蓝色写下你的名字。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in blue",
+              "phrase": "in blue",
+              "zh": "用蓝色"
+            }
+          ]
+        },
+        {
+          "en": "She answered in a quiet voice.",
+          "zh": "她轻声回答。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in a quiet voice",
+              "phrase": "in a quiet voice",
+              "zh": "用轻声"
+            }
+          ]
+        },
+        {
+          "en": "Can you put that in writing?",
+          "zh": "你能把那件事写下来吗？",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in writing",
+              "phrase": "in writing",
+              "zh": "以书面形式"
+            }
+          ]
+        },
+        {
+          "en": "I paid for the bag in cash.",
+          "zh": "我用现金买了这个包。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in cash",
+              "phrase": "in cash",
+              "zh": "用现金"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "in-06",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used to show the state or situation someone or something is in.",
+      "definition_zh": "处于某种状态或情况中。",
+      "grammar_zh": "in + 表示状态或情况的名词。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "赶时间的人和时钟",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I'm in a hurry today.",
+          "zh": "我今天很赶时间。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in a hurry",
+              "phrase": "in a hurry",
+              "zh": "匆忙"
+            }
+          ]
+        },
+        {
+          "en": "The children are in trouble.",
+          "zh": "孩子们遇到麻烦了。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in trouble",
+              "phrase": "in trouble",
+              "zh": "陷入麻烦"
+            }
+          ]
+        },
+        {
+          "en": "Her car is in good condition.",
+          "zh": "她的车状况很好。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in good condition",
+              "phrase": "in good condition",
+              "zh": "状况良好"
+            }
+          ]
+        },
+        {
+          "en": "He's in a good mood this morning.",
+          "zh": "他今天早上心情很好。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in a good mood",
+              "phrase": "in a good mood",
+              "zh": "心情好"
+            }
+          ]
+        },
+        {
+          "en": "My brother is in love.",
+          "zh": "我哥哥恋爱了。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in love",
+              "phrase": "in love",
+              "zh": "恋爱中"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "in-07",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "Used to show that someone or something moves inside a place.",
+      "definition_zh": "进入；向里面（不接宾语）。",
+      "grammar_zh": "come / go / get + in；若后接地点，常用 into 或 in + 地点。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "人沿蓝箭头走进门",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "Come in and sit down.",
+          "zh": "进来坐吧。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Come in",
+              "phrase": "Come in",
+              "zh": "进来"
+            }
+          ]
+        },
+        {
+          "en": "It was cold, so we went in.",
+          "zh": "外面很冷，所以我们进去了。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went in",
+              "phrase": "went in",
+              "zh": "进入"
+            }
+          ]
+        },
+        {
+          "en": "The door is open. Please come in.",
+          "zh": "门开着，请进。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Get in before it starts raining.",
+          "zh": "下雨前快进来。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Get in",
+              "phrase": "Get in",
+              "zh": "进来"
+            }
+          ]
+        },
+        {
+          "en": "The children ran in to see their mom.",
+          "zh": "孩子们跑进去见妈妈。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ran in",
+              "phrase": "ran in",
+              "zh": "跑进去"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "in-08",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "Used to say that someone is at home, at work, or in another place where we expect them to be.",
+      "definition_zh": "在家；在办公室；在应在的地方。",
+      "grammar_zh": "be in 表示某人在家或在指定场所；be out 表示不在。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "透过窗户看见人在家",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "Is your dad in today?",
+          "zh": "你爸爸今天在家吗？",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Nobody is in right now.",
+          "zh": "现在没人在。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "right now",
+              "phrase": "right now",
+              "zh": "现在"
+            }
+          ]
+        },
+        {
+          "en": "The manager isn't in this morning.",
+          "zh": "经理今天上午不在办公室。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I'll call again when she's in.",
+          "zh": "她在的时候我再打电话。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Are you in this evening?",
+          "zh": "你今晚在家吗？",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "in（无词形变化）"
+    ],
+    "note_zh": "in 常表示较大的空间或时间范围；at 多用于具体地点或时刻，on 多用于表面、某日等。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "inside",
+      "meaning_zh": "在里面；向里面"
+    },
+    {
+      "word": "into",
+      "meaning_zh": "进入"
+    },
+    {
+      "word": "at",
+      "meaning_zh": "在某处或某时刻"
+    },
+    {
+      "word": "on",
+      "meaning_zh": "在……上"
+    }
+  ],
   "source_entries": [
     {
       "entry": "in",
@@ -29,7 +582,1187 @@
       "pos": "prep., adv."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American IPA, editorial transcription; listening verification pending",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided PDF), project index",
+    "distinct_surface_forms": 178,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "say": [
+        "say"
+      ],
+      "that": [
+        "that"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "or": [
+        "or"
+      ],
+      "something": [
+        "something"
+      ],
+      "is": [
+        "be"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "a": [
+        "a"
+      ],
+      "place": [
+        "place"
+      ],
+      "within": [
+        "within"
+      ],
+      "an": [
+        "an"
+      ],
+      "area": [
+        "area"
+      ],
+      "My": [
+        "my"
+      ],
+      "keys": [
+        "key"
+      ],
+      "are": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "my": [
+        "my"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "The": [
+        "the"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "the": [
+        "the"
+      ],
+      "refrigerator": [
+        "refrigerator"
+      ],
+      "mom": [
+        "mom"
+      ],
+      "kitchen": [
+        "kitchen"
+      ],
+      "We": [
+        "we"
+      ],
+      "live": [
+        "live"
+      ],
+      "small": [
+        "small"
+      ],
+      "town": [
+        "town"
+      ],
+      "There": [
+        "there"
+      ],
+      "three": [
+        "three"
+      ],
+      "chairs": [
+        "chair"
+      ],
+      "room": [
+        "room"
+      ],
+      "show": [
+        "show"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "during": [
+        "during"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "time": [
+        "time"
+      ],
+      "I": [
+        "i"
+      ],
+      "like": [
+        "like"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "School": [
+        "school"
+      ],
+      "starts": [
+        "start"
+      ],
+      "September": [
+        "september"
+      ],
+      "visit": [
+        "visit"
+      ],
+      "parents": [
+        "parent"
+      ],
+      "summer": [
+        "summer"
+      ],
+      "It": [
+        "it"
+      ],
+      "gets": [
+        "get"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "early": [
+        "early"
+      ],
+      "winter": [
+        "winter"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "cook": [
+        "cook"
+      ],
+      "evening": [
+        "evening"
+      ],
+      "how": [
+        "how"
+      ],
+      "much": [
+        "much"
+      ],
+      "passes": [
+        "pass"
+      ],
+      "before": [
+        "before"
+      ],
+      "long": [
+        "long"
+      ],
+      "takes": [
+        "take"
+      ],
+      "I'll": [
+        "i",
+        "will"
+      ],
+      "call": [
+        "call"
+      ],
+      "you": [
+        "you"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "minutes": [
+        "minute"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "will": [
+        "will"
+      ],
+      "be": [
+        "be"
+      ],
+      "here": [
+        "here"
+      ],
+      "five": [
+        "five"
+      ],
+      "can": [
+        "can"
+      ],
+      "get": [
+        "get"
+      ],
+      "there": [
+        "there"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "She": [
+        "she"
+      ],
+      "finished": [
+        "finish"
+      ],
+      "her": [
+        "her"
+      ],
+      "work": [
+        "work"
+      ],
+      "two": [
+        "two"
+      ],
+      "hours": [
+        "hour"
+      ],
+      "Dinner": [
+        "dinner"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "half": [
+        "half"
+      ],
+      "clothes": [
+        "clothes"
+      ],
+      "color": [
+        "color"
+      ],
+      "wearing": [
+        "wear"
+      ],
+      "man": [
+        "man"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "shirt": [
+        "shirt"
+      ],
+      "dad": [
+        "dad"
+      ],
+      "looks": [
+        "look"
+      ],
+      "nice": [
+        "nice"
+      ],
+      "red": [
+        "red"
+      ],
+      "Who": [
+        "who"
+      ],
+      "girl": [
+        "girl"
+      ],
+      "white": [
+        "white"
+      ],
+      "dress": [
+        "dress"
+      ],
+      "He": [
+        "he"
+      ],
+      "came": [
+        "come"
+      ],
+      "party": [
+        "party"
+      ],
+      "new": [
+        "new"
+      ],
+      "suit": [
+        "suit"
+      ],
+      "saw": [
+        "see"
+      ],
+      "woman": [
+        "woman"
+      ],
+      "coat": [
+        "coat"
+      ],
+      "language": [
+        "language"
+      ],
+      "way": [
+        "way"
+      ],
+      "which": [
+        "which"
+      ],
+      "said": [
+        "say"
+      ],
+      "written": [
+        "written"
+      ],
+      "made": [
+        "make"
+      ],
+      "Can": [
+        "can"
+      ],
+      "another": [
+        "another"
+      ],
+      "Please": [
+        "please"
+      ],
+      "write": [
+        "write"
+      ],
+      "your": [
+        "your"
+      ],
+      "name": [
+        "name"
+      ],
+      "answered": [
+        "answer"
+      ],
+      "quiet": [
+        "quiet"
+      ],
+      "voice": [
+        "voice"
+      ],
+      "put": [
+        "put"
+      ],
+      "writing": [
+        "writing"
+      ],
+      "paid": [
+        "pay"
+      ],
+      "for": [
+        "for"
+      ],
+      "cash": [
+        "cash"
+      ],
+      "state": [
+        "state"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "I'm": [
+        "i",
+        "be"
+      ],
+      "hurry": [
+        "hurry"
+      ],
+      "today": [
+        "today"
+      ],
+      "children": [
+        "child"
+      ],
+      "trouble": [
+        "trouble"
+      ],
+      "Her": [
+        "her"
+      ],
+      "car": [
+        "car"
+      ],
+      "good": [
+        "good"
+      ],
+      "condition": [
+        "condition"
+      ],
+      "He's": [
+        "he",
+        "be"
+      ],
+      "mood": [
+        "mood"
+      ],
+      "this": [
+        "this"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "love": [
+        "love"
+      ],
+      "moves": [
+        "move"
+      ],
+      "Come": [
+        "come"
+      ],
+      "and": [
+        "and"
+      ],
+      "sit": [
+        "sit"
+      ],
+      "down": [
+        "down"
+      ],
+      "was": [
+        "be"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "so": [
+        "so"
+      ],
+      "we": [
+        "we"
+      ],
+      "went": [
+        "go"
+      ],
+      "door": [
+        "door"
+      ],
+      "open": [
+        "open"
+      ],
+      "come": [
+        "come"
+      ],
+      "Get": [
+        "get"
+      ],
+      "it": [
+        "it"
+      ],
+      "raining": [
+        "rain"
+      ],
+      "ran": [
+        "run"
+      ],
+      "see": [
+        "see"
+      ],
+      "their": [
+        "their"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "where": [
+        "where"
+      ],
+      "expect": [
+        "expect"
+      ],
+      "them": [
+        "them"
+      ],
+      "Is": [
+        "be"
+      ],
+      "Nobody": [
+        "nobody"
+      ],
+      "right": [
+        "right"
+      ],
+      "now": [
+        "now"
+      ],
+      "manager": [
+        "manager"
+      ],
+      "isn't": [
+        "be",
+        "not"
+      ],
+      "again": [
+        "again"
+      ],
+      "when": [
+        "when"
+      ],
+      "she's": [
+        "she",
+        "be"
+      ],
+      "Are": [
+        "be"
+      ]
+    },
+    "validated_fields": [
+      "senses[].definition_en",
+      "senses[].example_sentences[].en",
+      "highlighted_phrases[].phrase"
+    ]
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 41,
+    "audio_present": 41,
+    "illustration_review": "visual checked: isolated drawing, plain background and semantic blue focus; grammar meaning requires accompanying definition",
+    "audio_technical": "pass for present files: MP3 decode, duration and level checks; missing slots are disabled",
+    "audio_listening": "pending: exact script match and naturalness not confirmed by ear",
+    "interaction": "HTML, unique radio groups, language CSS selectors, audio mapping, JS syntax and V6 mount checked; live clicks/mobile and cloud sync not tested",
+    "audio_file_checks": [
+      {
+        "word": "in",
+        "file": "audio/examples/sense_01_example_01.mp3",
+        "text": "My keys are in my bag.",
+        "batch": 2,
+        "slot": 10,
+        "start": 54.68,
+        "end": 56.93,
+        "active_duration": 1.84,
+        "duration": 2.25,
+        "peak_dbfs": -20.39,
+        "rms_dbfs": -38.57,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_01_example_02.mp3",
+        "text": "The milk is in the refrigerator.",
+        "batch": 2,
+        "slot": 11,
+        "start": 60.7,
+        "end": 62.93,
+        "active_duration": 1.82,
+        "duration": 2.23,
+        "peak_dbfs": -22.35,
+        "rms_dbfs": -39.08,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_01_example_03.mp3",
+        "text": "My mom is in the kitchen.",
+        "batch": 2,
+        "slot": 12,
+        "start": 66.8,
+        "end": 68.93,
+        "active_duration": 1.72,
+        "duration": 2.13,
+        "peak_dbfs": -21.66,
+        "rms_dbfs": -39.19,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_01_example_04.mp3",
+        "text": "We live in a small town.",
+        "batch": 3,
+        "slot": 1,
+        "start": 0.68,
+        "end": 3.07,
+        "active_duration": 1.98,
+        "duration": 2.39,
+        "peak_dbfs": -10.63,
+        "rms_dbfs": -29.01,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_01_example_05.mp3",
+        "text": "There are three chairs in the room.",
+        "batch": 3,
+        "slot": 2,
+        "start": 6.66,
+        "end": 9.31,
+        "active_duration": 2.24,
+        "duration": 2.65,
+        "peak_dbfs": -10.99,
+        "rms_dbfs": -29.77,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_02_example_01.mp3",
+        "text": "I like to walk in the morning.",
+        "batch": 3,
+        "slot": 3,
+        "start": 12.64,
+        "end": 15.33,
+        "active_duration": 2.28,
+        "duration": 2.69,
+        "peak_dbfs": -10.47,
+        "rms_dbfs": -29.07,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_02_example_02.mp3",
+        "text": "School starts in September.",
+        "batch": 3,
+        "slot": 4,
+        "start": 18.56,
+        "end": 20.71,
+        "active_duration": 1.74,
+        "duration": 2.15,
+        "peak_dbfs": -11.74,
+        "rms_dbfs": -31.08,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_02_example_03.mp3",
+        "text": "We visit my parents in the summer.",
+        "batch": 3,
+        "slot": 5,
+        "start": 24.64,
+        "end": 27.33,
+        "active_duration": 2.28,
+        "duration": 2.69,
+        "peak_dbfs": -19.47,
+        "rms_dbfs": -38.01,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_02_example_04.mp3",
+        "text": "It gets dark early in winter.",
+        "batch": 3,
+        "slot": 6,
+        "start": 30.68,
+        "end": 32.97,
+        "active_duration": 1.88,
+        "duration": 2.29,
+        "peak_dbfs": -24.24,
+        "rms_dbfs": -41.06,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_02_example_05.mp3",
+        "text": "I usually cook in the evening.",
+        "batch": 3,
+        "slot": 7,
+        "start": 36.64,
+        "end": 38.89,
+        "active_duration": 1.84,
+        "duration": 2.25,
+        "peak_dbfs": -24.36,
+        "rms_dbfs": -40.7,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_03_example_01.mp3",
+        "text": "I'll call you in ten minutes.",
+        "batch": 3,
+        "slot": 8,
+        "start": 42.66,
+        "end": 44.73,
+        "active_duration": 1.66,
+        "duration": 2.07,
+        "peak_dbfs": -24.39,
+        "rms_dbfs": -40.46,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_03_example_02.mp3",
+        "text": "The bus will be here in five minutes.",
+        "batch": 3,
+        "slot": 9,
+        "start": 48.66,
+        "end": 51.43,
+        "active_duration": 2.36,
+        "duration": 2.77,
+        "peak_dbfs": -23.39,
+        "rms_dbfs": -39.73,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_03_example_03.mp3",
+        "text": "We can get there in an hour.",
+        "batch": 3,
+        "slot": 10,
+        "start": 54.7,
+        "end": 57.27,
+        "active_duration": 2.16,
+        "duration": 2.57,
+        "peak_dbfs": -24.96,
+        "rms_dbfs": -41.81,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_03_example_04.mp3",
+        "text": "She finished her work in two hours.",
+        "batch": 3,
+        "slot": 11,
+        "start": 60.74,
+        "end": 63.11,
+        "active_duration": 1.96,
+        "duration": 2.37,
+        "peak_dbfs": -25.36,
+        "rms_dbfs": -40.25,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_03_example_05.mp3",
+        "text": "Dinner will be ready in half an hour.",
+        "batch": 3,
+        "slot": 12,
+        "start": 66.76,
+        "end": 69.63,
+        "active_duration": 2.46,
+        "duration": 2.87,
+        "peak_dbfs": -21.13,
+        "rms_dbfs": -38.32,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_04_example_01.mp3",
+        "text": "The man in the blue shirt is my dad.",
+        "batch": 4,
+        "slot": 1,
+        "start": 0.68,
+        "end": 4.01,
+        "active_duration": 2.92,
+        "duration": 3.33,
+        "peak_dbfs": -17.81,
+        "rms_dbfs": -35.33,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_04_example_02.mp3",
+        "text": "She looks nice in red.",
+        "batch": 4,
+        "slot": 2,
+        "start": 6.7,
+        "end": 8.67,
+        "active_duration": 1.56,
+        "duration": 1.97,
+        "peak_dbfs": -13.06,
+        "rms_dbfs": -34.82,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_04_example_03.mp3",
+        "text": "Who is the girl in the white dress?",
+        "batch": 4,
+        "slot": 3,
+        "start": 12.66,
+        "end": 15.71,
+        "active_duration": 2.64,
+        "duration": 3.05,
+        "peak_dbfs": -14.51,
+        "rms_dbfs": -33.22,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_04_example_04.mp3",
+        "text": "He came to the party in a new suit.",
+        "batch": 4,
+        "slot": 4,
+        "start": 18.66,
+        "end": 21.89,
+        "active_duration": 2.82,
+        "duration": 3.23,
+        "peak_dbfs": -17.77,
+        "rms_dbfs": -36.42,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_04_example_05.mp3",
+        "text": "I saw a woman in a long coat.",
+        "batch": 4,
+        "slot": 5,
+        "start": 24.66,
+        "end": 27.51,
+        "active_duration": 2.44,
+        "duration": 2.85,
+        "peak_dbfs": -15.69,
+        "rms_dbfs": -33.39,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_05_example_01.mp3",
+        "text": "Can you say that in another way?",
+        "batch": 4,
+        "slot": 6,
+        "start": 30.68,
+        "end": 33.33,
+        "active_duration": 2.24,
+        "duration": 2.65,
+        "peak_dbfs": -14.31,
+        "rms_dbfs": -32.55,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_05_example_02.mp3",
+        "text": "Please write your name in blue.",
+        "batch": 4,
+        "slot": 7,
+        "start": 36.62,
+        "end": 39.03,
+        "active_duration": 2.0,
+        "duration": 2.41,
+        "peak_dbfs": -13.19,
+        "rms_dbfs": -33.81,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_05_example_03.mp3",
+        "text": "She answered in a quiet voice.",
+        "batch": 4,
+        "slot": 8,
+        "start": 42.56,
+        "end": 44.91,
+        "active_duration": 1.94,
+        "duration": 2.35,
+        "peak_dbfs": -15.16,
+        "rms_dbfs": -33.54,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_05_example_04.mp3",
+        "text": "Can you put that in writing?",
+        "batch": 4,
+        "slot": 9,
+        "start": 48.68,
+        "end": 51.03,
+        "active_duration": 1.94,
+        "duration": 2.35,
+        "peak_dbfs": -14.16,
+        "rms_dbfs": -32.99,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_05_example_05.mp3",
+        "text": "I paid for the bag in cash.",
+        "batch": 4,
+        "slot": 10,
+        "start": 54.66,
+        "end": 57.31,
+        "active_duration": 2.24,
+        "duration": 2.65,
+        "peak_dbfs": -13.84,
+        "rms_dbfs": -32.6,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_06_example_01.mp3",
+        "text": "I'm in a hurry today.",
+        "batch": 4,
+        "slot": 11,
+        "start": 60.72,
+        "end": 62.43,
+        "active_duration": 1.3,
+        "duration": 1.71,
+        "peak_dbfs": -15.3,
+        "rms_dbfs": -31.47,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_06_example_02.mp3",
+        "text": "The children are in trouble.",
+        "batch": 4,
+        "slot": 12,
+        "start": 66.66,
+        "end": 68.69,
+        "active_duration": 1.62,
+        "duration": 2.03,
+        "peak_dbfs": -16.89,
+        "rms_dbfs": -32.68,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_06_example_03.mp3",
+        "text": "Her car is in good condition.",
+        "batch": 5,
+        "slot": 1,
+        "start": 0.68,
+        "end": 3.01,
+        "active_duration": 1.92,
+        "duration": 2.33,
+        "peak_dbfs": -18.81,
+        "rms_dbfs": -37.63,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_06_example_04.mp3",
+        "text": "He's in a good mood this morning.",
+        "batch": 5,
+        "slot": 2,
+        "start": 6.7,
+        "end": 9.23,
+        "active_duration": 2.12,
+        "duration": 2.53,
+        "peak_dbfs": -21.64,
+        "rms_dbfs": -39.6,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_06_example_05.mp3",
+        "text": "My brother is in love.",
+        "batch": 5,
+        "slot": 3,
+        "start": 12.54,
+        "end": 14.59,
+        "active_duration": 1.64,
+        "duration": 2.05,
+        "peak_dbfs": -19.09,
+        "rms_dbfs": -36.65,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_07_example_01.mp3",
+        "text": "Come in and sit down.",
+        "batch": 5,
+        "slot": 4,
+        "start": 18.74,
+        "end": 20.61,
+        "active_duration": 1.46,
+        "duration": 1.87,
+        "peak_dbfs": -17.71,
+        "rms_dbfs": -36.43,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_07_example_02.mp3",
+        "text": "It was cold, so we went in.",
+        "batch": 5,
+        "slot": 5,
+        "start": 24.64,
+        "end": 27.23,
+        "active_duration": 2.18,
+        "duration": 2.59,
+        "peak_dbfs": -20.08,
+        "rms_dbfs": -37.35,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_07_example_03.mp3",
+        "text": "The door is open. Please come in.",
+        "batch": 5,
+        "slot": 6,
+        "start": 30.66,
+        "end": 33.33,
+        "active_duration": 2.26,
+        "duration": 2.67,
+        "peak_dbfs": -20.57,
+        "rms_dbfs": -36.55,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_07_example_04.mp3",
+        "text": "Get in before it starts raining.",
+        "batch": 5,
+        "slot": 7,
+        "start": 36.64,
+        "end": 38.91,
+        "active_duration": 1.86,
+        "duration": 2.27,
+        "peak_dbfs": -17.94,
+        "rms_dbfs": -36.87,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_07_example_05.mp3",
+        "text": "The children ran in to see their mom.",
+        "batch": 5,
+        "slot": 8,
+        "start": 42.66,
+        "end": 45.69,
+        "active_duration": 2.62,
+        "duration": 3.03,
+        "peak_dbfs": -20.04,
+        "rms_dbfs": -38.09,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_08_example_01.mp3",
+        "text": "Is your dad in today?",
+        "batch": 5,
+        "slot": 9,
+        "start": 48.64,
+        "end": 50.51,
+        "active_duration": 1.46,
+        "duration": 1.87,
+        "peak_dbfs": -20.29,
+        "rms_dbfs": -37.21,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_08_example_02.mp3",
+        "text": "Nobody is in right now.",
+        "batch": 5,
+        "slot": 10,
+        "start": 54.62,
+        "end": 56.53,
+        "active_duration": 1.5,
+        "duration": 1.91,
+        "peak_dbfs": -19.92,
+        "rms_dbfs": -36.37,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_08_example_03.mp3",
+        "text": "The manager isn't in this morning.",
+        "batch": 5,
+        "slot": 11,
+        "start": 60.72,
+        "end": 63.01,
+        "active_duration": 1.88,
+        "duration": 2.29,
+        "peak_dbfs": -20.53,
+        "rms_dbfs": -37.92,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_08_example_04.mp3",
+        "text": "I'll call again when she's in.",
+        "batch": 5,
+        "slot": 12,
+        "start": 66.76,
+        "end": 68.95,
+        "active_duration": 1.78,
+        "duration": 2.19,
+        "peak_dbfs": -20.95,
+        "rms_dbfs": -37.85,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/examples/sense_08_example_05.mp3",
+        "text": "Are you in this evening?",
+        "batch": 6,
+        "slot": 1,
+        "start": 0.66,
+        "end": 2.69,
+        "active_duration": 1.62,
+        "duration": 2.03,
+        "peak_dbfs": -18.61,
+        "rms_dbfs": -37.65,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "in",
+        "file": "audio/word.mp3",
+        "source": "existing project headword recording",
+        "duration": 1.63,
+        "peak_dbfs": -7.51,
+        "rms_dbfs": -21.0,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

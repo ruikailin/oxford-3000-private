@@ -2,26 +2,570 @@
   "word_id": "ox3000-of",
   "word": "of",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "prep."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/əv/ · /ʌv/",
+  "syllables": [
+    "of"
+  ],
+  "display_word": "of",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
   "audio_type": "AI-generated American English",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "of-01",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used to show that one person or thing belongs to or is connected with another.",
+      "definition_zh": "……的；表示所属、关联。",
+      "grammar_zh": "名词 + of + 人或事物；不等于所有情况下都可用 's 替换。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人和自家房子通过蓝色标记关联",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "This is the home of my good friend.",
+          "zh": "这是我好朋友的家。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The name of the store is on the door.",
+          "zh": "商店的名字写在门上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "name of the store",
+              "phrase": "name of the store",
+              "zh": "商店的名字"
+            }
+          ]
+        },
+        {
+          "en": "I like the color of your shirt.",
+          "zh": "我喜欢你衬衫的颜色。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "color of",
+              "phrase": "color of",
+              "zh": "……的颜色"
+            }
+          ]
+        },
+        {
+          "en": "The door of the house is blue.",
+          "zh": "房子的门是蓝色的。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "What's the price of this bag?",
+          "zh": "这个包的价格是多少？",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "price of",
+              "phrase": "price of",
+              "zh": "……的价格"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "of-02",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used to show a part, number, or group taken from a larger thing or group.",
+      "definition_zh": "……中的一部分；……之中的。",
+      "grammar_zh": "part / one / some / most / half + of + 整体。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个蓝色蛋糕切片和完整蛋糕",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I'd like a piece of cake, please.",
+          "zh": "我想要一块蛋糕，谢谢。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a piece of cake",
+              "phrase": "a piece of cake",
+              "zh": "一块蛋糕"
+            }
+          ]
+        },
+        {
+          "en": "One of my friends lives near here.",
+          "zh": "我的一个朋友住在附近。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "One of my friends",
+              "phrase": "One of my friends",
+              "zh": "我朋友中的一个"
+            }
+          ]
+        },
+        {
+          "en": "Some of the apples are bad.",
+          "zh": "有些苹果坏了。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Some of",
+              "phrase": "Some of",
+              "zh": "……中的一些"
+            }
+          ]
+        },
+        {
+          "en": "I ate half of the sandwich.",
+          "zh": "我吃了一半三明治。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "half of",
+              "phrase": "half of",
+              "zh": "……的一半"
+            }
+          ]
+        },
+        {
+          "en": "Most of my family lives here.",
+          "zh": "我大部分家人都住在这里。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Most of",
+              "phrase": "Most of",
+              "zh": "……中的大部分"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "of-03",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used after a word that shows how much of something there is or what is in a place or thing.",
+      "definition_zh": "表示数量、容器中的东西或一份……。",
+      "grammar_zh": "a cup / glass / bottle / bag / lot + of + 名词。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "装满蓝色水的杯子",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "Can I have a glass of water?",
+          "zh": "我能喝杯水吗？",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a glass of water",
+              "phrase": "a glass of water",
+              "zh": "一杯水"
+            }
+          ]
+        },
+        {
+          "en": "She bought a bag of apples.",
+          "zh": "她买了一袋苹果。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a bag of apples",
+              "phrase": "a bag of apples",
+              "zh": "一袋苹果"
+            }
+          ]
+        },
+        {
+          "en": "I'll have a cup of coffee.",
+          "zh": "我要一杯咖啡。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a cup of coffee",
+              "phrase": "a cup of coffee",
+              "zh": "一杯咖啡"
+            }
+          ]
+        },
+        {
+          "en": "He drinks a bottle of water at work.",
+          "zh": "他上班时喝一瓶水。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a bottle of water",
+              "phrase": "a bottle of water",
+              "zh": "一瓶水"
+            }
+          ]
+        },
+        {
+          "en": "We need a lot of time to finish this.",
+          "zh": "我们需要很多时间来完成这件事。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a lot of",
+              "phrase": "a lot of",
+              "zh": "许多"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "of-04",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used to show what something is made from.",
+      "definition_zh": "由……制成（材料通常仍可辨识）。",
+      "grammar_zh": "be made of + 材料。通常用于仍能辨认原材料的情况。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "桌子和作为原材料的木头",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "This table is made of wood.",
+          "zh": "这张桌子是木头做的。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made of wood",
+              "phrase": "made of wood",
+              "zh": "木制的"
+            }
+          ]
+        },
+        {
+          "en": "The cup is made of glass.",
+          "zh": "这个杯子是玻璃做的。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made of glass",
+              "phrase": "made of glass",
+              "zh": "玻璃制的"
+            }
+          ]
+        },
+        {
+          "en": "My bag is made of paper.",
+          "zh": "我的袋子是纸做的。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made of paper",
+              "phrase": "made of paper",
+              "zh": "纸制的"
+            }
+          ]
+        },
+        {
+          "en": "This ring is made of gold.",
+          "zh": "这枚戒指是金子做的。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made of gold",
+              "phrase": "made of gold",
+              "zh": "金制的"
+            }
+          ]
+        },
+        {
+          "en": "The little box is made of metal.",
+          "zh": "这个小盒子是金属制的。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made of metal",
+              "phrase": "made of metal",
+              "zh": "金属制的"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "of-05",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used to show what a picture, story, or other thing is about or shows.",
+      "definition_zh": "有关……的；展示或描述……。",
+      "grammar_zh": "a picture / photo / story + of + 对象。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "手中拿着家人照片",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "She showed me a photo of her family.",
+          "zh": "她给我看了一张家人照片。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a photo of",
+              "phrase": "a photo of",
+              "zh": "……的照片"
+            }
+          ]
+        },
+        {
+          "en": "I drew a picture of our house.",
+          "zh": "我画了一幅我们家的图。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a picture of",
+              "phrase": "a picture of",
+              "zh": "……的图画"
+            }
+          ]
+        },
+        {
+          "en": "This is a map of the town.",
+          "zh": "这是小镇的地图。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a map of",
+              "phrase": "a map of",
+              "zh": "……的地图"
+            }
+          ]
+        },
+        {
+          "en": "He told me the story of his first job.",
+          "zh": "他给我讲了他第一份工作的故事。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the story of",
+              "phrase": "the story of",
+              "zh": "……的故事"
+            }
+          ]
+        },
+        {
+          "en": "I have a video of the party.",
+          "zh": "我有一段聚会的视频。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a video of",
+              "phrase": "a video of",
+              "zh": "……的视频"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "of-06",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used after words that show how someone feels about a person or thing.",
+      "definition_zh": "表示感受、态度的对象。",
+      "grammar_zh": "afraid / proud / tired / sure + of + 名词或动名词。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "看到蓝色小蜘蛛感到害怕",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "My daughter is afraid of dogs.",
+          "zh": "我女儿怕狗。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "afraid of",
+              "phrase": "afraid of",
+              "zh": "害怕"
+            }
+          ]
+        },
+        {
+          "en": "I'm proud of you.",
+          "zh": "我为你感到骄傲。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "proud of",
+              "phrase": "proud of",
+              "zh": "为……自豪"
+            }
+          ]
+        },
+        {
+          "en": "He is tired of eating the same food every day.",
+          "zh": "他厌倦了每天吃同样的东西。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tired of",
+              "phrase": "tired of",
+              "zh": "厌倦"
+            }
+          ]
+        },
+        {
+          "en": "She's sure of her answer.",
+          "zh": "她对自己的答案很有把握。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sure of",
+              "phrase": "sure of",
+              "zh": "对……有把握"
+            }
+          ]
+        },
+        {
+          "en": "I'm sick of waiting for the bus.",
+          "zh": "我受够了等公交车。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sick of",
+              "phrase": "sick of",
+              "zh": "厌烦"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "of-07",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Used after certain action words to show what a person has in their mind or remembers.",
+      "definition_zh": "表示想法、记忆或知晓的对象。",
+      "grammar_zh": "think of / hear of / know of 等；具体含义取决于动词搭配。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "想到朋友的蓝色思考气泡",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I often think of my old school.",
+          "zh": "我经常想起以前的学校。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "think of",
+              "phrase": "think of",
+              "zh": "想起"
+            }
+          ]
+        },
+        {
+          "en": "Have you heard of this store?",
+          "zh": "你听说过这家店吗？",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heard of",
+              "phrase": "heard of",
+              "zh": "听说过"
+            }
+          ]
+        },
+        {
+          "en": "Do you know of a good place to eat?",
+          "zh": "你知道有什么好吃的地方吗？",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "know of",
+              "phrase": "know of",
+              "zh": "知道有"
+            }
+          ]
+        },
+        {
+          "en": "I can't think of his name right now.",
+          "zh": "我现在想不起他的名字。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "think of",
+              "phrase": "think of",
+              "zh": "想起"
+            }
+          ]
+        },
+        {
+          "en": "This song reminds me of my mom.",
+          "zh": "这首歌让我想起妈妈。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "reminds me of",
+              "phrase": "reminds me of",
+              "zh": "让我想起"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "of（无词形变化）"
+    ],
+    "note_zh": "of 在连续语流中常弱读 /əv/；强调时可读 /ʌv/。具体中文译法取决于搭配，不总是“的”。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "from",
+      "meaning_zh": "从"
+    },
+    {
+      "word": "with",
+      "meaning_zh": "和"
+    },
+    {
+      "word": "about",
+      "meaning_zh": "关于"
+    },
+    {
+      "word": "part",
+      "meaning_zh": "部分"
+    }
+  ],
   "source_entries": [
     {
       "entry": "of",
@@ -29,7 +573,1062 @@
       "pos": "prep."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American IPA, editorial transcription; listening verification pending",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided PDF), project index",
+    "distinct_surface_forms": 161,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "show": [
+        "show"
+      ],
+      "that": [
+        "that"
+      ],
+      "one": [
+        "one"
+      ],
+      "person": [
+        "person"
+      ],
+      "or": [
+        "or"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "belongs": [
+        "belong"
+      ],
+      "is": [
+        "be"
+      ],
+      "connected": [
+        "connected"
+      ],
+      "with": [
+        "with"
+      ],
+      "another": [
+        "another"
+      ],
+      "This": [
+        "this"
+      ],
+      "the": [
+        "the"
+      ],
+      "home": [
+        "home"
+      ],
+      "of": [
+        "of"
+      ],
+      "my": [
+        "my"
+      ],
+      "good": [
+        "good"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "The": [
+        "the"
+      ],
+      "name": [
+        "name"
+      ],
+      "store": [
+        "store"
+      ],
+      "on": [
+        "on"
+      ],
+      "door": [
+        "door"
+      ],
+      "I": [
+        "i"
+      ],
+      "like": [
+        "like"
+      ],
+      "color": [
+        "color"
+      ],
+      "your": [
+        "your"
+      ],
+      "shirt": [
+        "shirt"
+      ],
+      "house": [
+        "house"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "What's": [
+        "what",
+        "be"
+      ],
+      "price": [
+        "price"
+      ],
+      "this": [
+        "this"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "a": [
+        "a"
+      ],
+      "part": [
+        "part"
+      ],
+      "number": [
+        "number"
+      ],
+      "group": [
+        "group"
+      ],
+      "taken": [
+        "take"
+      ],
+      "from": [
+        "from"
+      ],
+      "larger": [
+        "large"
+      ],
+      "I'd": [
+        "i",
+        "would"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "please": [
+        "please"
+      ],
+      "One": [
+        "one"
+      ],
+      "friends": [
+        "friend"
+      ],
+      "lives": [
+        "live"
+      ],
+      "near": [
+        "near"
+      ],
+      "here": [
+        "here"
+      ],
+      "Some": [
+        "some"
+      ],
+      "apples": [
+        "apple"
+      ],
+      "are": [
+        "be"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "ate": [
+        "eat"
+      ],
+      "half": [
+        "half"
+      ],
+      "sandwich": [
+        "sandwich"
+      ],
+      "Most": [
+        "most"
+      ],
+      "family": [
+        "family"
+      ],
+      "after": [
+        "after"
+      ],
+      "word": [
+        "word"
+      ],
+      "shows": [
+        "show"
+      ],
+      "how": [
+        "how"
+      ],
+      "much": [
+        "much"
+      ],
+      "something": [
+        "something"
+      ],
+      "there": [
+        "there"
+      ],
+      "what": [
+        "what"
+      ],
+      "in": [
+        "in"
+      ],
+      "place": [
+        "place"
+      ],
+      "Can": [
+        "can"
+      ],
+      "have": [
+        "have"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "water": [
+        "water"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "I'll": [
+        "i",
+        "will"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "coffee": [
+        "coffee"
+      ],
+      "He": [
+        "he"
+      ],
+      "drinks": [
+        "drink"
+      ],
+      "bottle": [
+        "bottle"
+      ],
+      "at": [
+        "at"
+      ],
+      "work": [
+        "work"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "time": [
+        "time"
+      ],
+      "finish": [
+        "finish"
+      ],
+      "made": [
+        "make"
+      ],
+      "table": [
+        "table"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "My": [
+        "my"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "ring": [
+        "ring"
+      ],
+      "gold": [
+        "gold"
+      ],
+      "little": [
+        "little"
+      ],
+      "box": [
+        "box"
+      ],
+      "metal": [
+        "metal"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "story": [
+        "story"
+      ],
+      "other": [
+        "other"
+      ],
+      "about": [
+        "about"
+      ],
+      "showed": [
+        "show"
+      ],
+      "me": [
+        "me"
+      ],
+      "photo": [
+        "photo"
+      ],
+      "her": [
+        "her"
+      ],
+      "drew": [
+        "draw"
+      ],
+      "our": [
+        "our"
+      ],
+      "map": [
+        "map"
+      ],
+      "town": [
+        "town"
+      ],
+      "told": [
+        "tell"
+      ],
+      "his": [
+        "his"
+      ],
+      "first": [
+        "first"
+      ],
+      "job": [
+        "job"
+      ],
+      "video": [
+        "video"
+      ],
+      "party": [
+        "party"
+      ],
+      "words": [
+        "word"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "feels": [
+        "feel"
+      ],
+      "daughter": [
+        "daughter"
+      ],
+      "afraid": [
+        "afraid"
+      ],
+      "dogs": [
+        "dog"
+      ],
+      "I'm": [
+        "i",
+        "be"
+      ],
+      "proud": [
+        "proud"
+      ],
+      "you": [
+        "you"
+      ],
+      "tired": [
+        "tired"
+      ],
+      "eating": [
+        "eat"
+      ],
+      "same": [
+        "same"
+      ],
+      "food": [
+        "food"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "She's": [
+        "she",
+        "be"
+      ],
+      "sure": [
+        "sure"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "sick": [
+        "sick"
+      ],
+      "waiting": [
+        "wait"
+      ],
+      "for": [
+        "for"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "certain": [
+        "certain"
+      ],
+      "action": [
+        "action"
+      ],
+      "has": [
+        "have"
+      ],
+      "their": [
+        "their"
+      ],
+      "mind": [
+        "mind"
+      ],
+      "remembers": [
+        "remember"
+      ],
+      "often": [
+        "often"
+      ],
+      "think": [
+        "think"
+      ],
+      "old": [
+        "old"
+      ],
+      "school": [
+        "school"
+      ],
+      "Have": [
+        "have"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "Do": [
+        "do"
+      ],
+      "know": [
+        "know"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "can't": [
+        "can",
+        "not"
+      ],
+      "right": [
+        "right"
+      ],
+      "now": [
+        "now"
+      ],
+      "song": [
+        "song"
+      ],
+      "reminds": [
+        "remind"
+      ],
+      "mom": [
+        "mom"
+      ]
+    },
+    "validated_fields": [
+      "senses[].definition_en",
+      "senses[].example_sentences[].en",
+      "highlighted_phrases[].phrase"
+    ]
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "visual checked: isolated drawing, plain background and semantic blue focus; grammar meaning requires accompanying definition",
+    "audio_technical": "pass for present files: MP3 decode, duration and level checks; missing slots are disabled",
+    "audio_listening": "pending: exact script match and naturalness not confirmed by ear",
+    "interaction": "HTML, unique radio groups, language CSS selectors, audio mapping, JS syntax and V6 mount checked; live clicks/mobile and cloud sync not tested",
+    "audio_file_checks": [
+      {
+        "word": "of",
+        "file": "audio/examples/sense_01_example_01.mp3",
+        "text": "This is the home of my good friend.",
+        "batch": 10,
+        "slot": 1,
+        "start": 0.74,
+        "end": 3.69,
+        "active_duration": 2.54,
+        "duration": 2.95,
+        "peak_dbfs": -14.47,
+        "rms_dbfs": -30.94,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_01_example_02.mp3",
+        "text": "The name of the store is on the door.",
+        "batch": 10,
+        "slot": 2,
+        "start": 6.62,
+        "end": 10.07,
+        "active_duration": 3.04,
+        "duration": 3.45,
+        "peak_dbfs": -14.22,
+        "rms_dbfs": -28.19,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_01_example_03.mp3",
+        "text": "I like the color of your shirt.",
+        "batch": 10,
+        "slot": 3,
+        "start": 12.66,
+        "end": 15.39,
+        "active_duration": 2.32,
+        "duration": 2.73,
+        "peak_dbfs": -8.66,
+        "rms_dbfs": -27.46,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_01_example_04.mp3",
+        "text": "The door of the house is blue.",
+        "batch": 10,
+        "slot": 4,
+        "start": 18.68,
+        "end": 21.41,
+        "active_duration": 2.32,
+        "duration": 2.73,
+        "peak_dbfs": -14.42,
+        "rms_dbfs": -28.32,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_01_example_05.mp3",
+        "text": "What's the price of this bag?",
+        "batch": 10,
+        "slot": 5,
+        "start": 24.62,
+        "end": 27.05,
+        "active_duration": 2.02,
+        "duration": 2.43,
+        "peak_dbfs": -12.66,
+        "rms_dbfs": -29.85,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_02_example_01.mp3",
+        "text": "I'd like a piece of cake, please.",
+        "batch": 10,
+        "slot": 6,
+        "start": 30.68,
+        "end": 33.35,
+        "active_duration": 2.26,
+        "duration": 2.67,
+        "peak_dbfs": -10.62,
+        "rms_dbfs": -28.56,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_02_example_02.mp3",
+        "text": "One of my friends lives near here.",
+        "batch": 10,
+        "slot": 7,
+        "start": 36.68,
+        "end": 39.37,
+        "active_duration": 2.28,
+        "duration": 2.69,
+        "peak_dbfs": -11.76,
+        "rms_dbfs": -26.24,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_02_example_03.mp3",
+        "text": "Some of the apples are bad.",
+        "batch": 10,
+        "slot": 8,
+        "start": 42.52,
+        "end": 45.03,
+        "active_duration": 2.1,
+        "duration": 2.51,
+        "peak_dbfs": -8.21,
+        "rms_dbfs": -26.7,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_02_example_04.mp3",
+        "text": "I ate half of the sandwich.",
+        "batch": 10,
+        "slot": 9,
+        "start": 48.68,
+        "end": 51.07,
+        "active_duration": 1.98,
+        "duration": 2.39,
+        "peak_dbfs": -10.45,
+        "rms_dbfs": -27.82,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_02_example_05.mp3",
+        "text": "Most of my family lives here.",
+        "batch": 10,
+        "slot": 10,
+        "start": 54.66,
+        "end": 57.11,
+        "active_duration": 2.04,
+        "duration": 2.45,
+        "peak_dbfs": -11.11,
+        "rms_dbfs": -27.22,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_03_example_01.mp3",
+        "text": "Can I have a glass of water?",
+        "batch": 10,
+        "slot": 11,
+        "start": 60.74,
+        "end": 63.35,
+        "active_duration": 2.2,
+        "duration": 2.61,
+        "peak_dbfs": -13.82,
+        "rms_dbfs": -28.1,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_03_example_02.mp3",
+        "text": "She bought a bag of apples.",
+        "batch": 10,
+        "slot": 12,
+        "start": 66.56,
+        "end": 69.03,
+        "active_duration": 2.06,
+        "duration": 2.47,
+        "peak_dbfs": -10.86,
+        "rms_dbfs": -27.57,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_03_example_03.mp3",
+        "text": "I'll have a cup of coffee.",
+        "batch": 11,
+        "slot": 1,
+        "start": 0.68,
+        "end": 3.01,
+        "active_duration": 1.92,
+        "duration": 2.33,
+        "peak_dbfs": -14.98,
+        "rms_dbfs": -31.08,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_03_example_04.mp3",
+        "text": "He drinks a bottle of water at work.",
+        "batch": 11,
+        "slot": 2,
+        "start": 6.68,
+        "end": 9.77,
+        "active_duration": 2.68,
+        "duration": 3.09,
+        "peak_dbfs": -15.91,
+        "rms_dbfs": -30.18,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_03_example_05.mp3",
+        "text": "We need a lot of time to finish this.",
+        "batch": 11,
+        "slot": 3,
+        "start": 12.64,
+        "end": 16.03,
+        "active_duration": 2.98,
+        "duration": 3.39,
+        "peak_dbfs": -15.22,
+        "rms_dbfs": -28.84,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_04_example_01.mp3",
+        "text": "This table is made of wood.",
+        "batch": 11,
+        "slot": 4,
+        "start": 18.6,
+        "end": 21.05,
+        "active_duration": 2.04,
+        "duration": 2.45,
+        "peak_dbfs": -15.6,
+        "rms_dbfs": -29.56,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_04_example_02.mp3",
+        "text": "The cup is made of glass.",
+        "batch": 11,
+        "slot": 5,
+        "start": 24.66,
+        "end": 26.67,
+        "active_duration": 1.6,
+        "duration": 2.01,
+        "peak_dbfs": -19.68,
+        "rms_dbfs": -38.32,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_04_example_03.mp3",
+        "text": "My bag is made of paper.",
+        "batch": 11,
+        "slot": 6,
+        "start": 30.62,
+        "end": 32.99,
+        "active_duration": 1.96,
+        "duration": 2.37,
+        "peak_dbfs": -14.87,
+        "rms_dbfs": -36.97,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_04_example_04.mp3",
+        "text": "This ring is made of gold.",
+        "batch": 11,
+        "slot": 7,
+        "start": 36.62,
+        "end": 39.07,
+        "active_duration": 2.04,
+        "duration": 2.45,
+        "peak_dbfs": -16.52,
+        "rms_dbfs": -30.44,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_04_example_05.mp3",
+        "text": "The little box is made of metal.",
+        "batch": 11,
+        "slot": 8,
+        "start": 42.66,
+        "end": 45.31,
+        "active_duration": 2.24,
+        "duration": 2.65,
+        "peak_dbfs": -16.88,
+        "rms_dbfs": -31.25,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_05_example_01.mp3",
+        "text": "She showed me a photo of her family.",
+        "batch": 11,
+        "slot": 9,
+        "start": 48.64,
+        "end": 51.67,
+        "active_duration": 2.62,
+        "duration": 3.03,
+        "peak_dbfs": -14.11,
+        "rms_dbfs": -29.8,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_05_example_02.mp3",
+        "text": "I drew a picture of our house.",
+        "batch": 11,
+        "slot": 10,
+        "start": 54.78,
+        "end": 57.39,
+        "active_duration": 2.2,
+        "duration": 2.61,
+        "peak_dbfs": -13.78,
+        "rms_dbfs": -30.36,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_05_example_03.mp3",
+        "text": "This is a map of the town.",
+        "batch": 11,
+        "slot": 11,
+        "start": 60.64,
+        "end": 63.37,
+        "active_duration": 2.32,
+        "duration": 2.73,
+        "peak_dbfs": -13.99,
+        "rms_dbfs": -28.43,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_05_example_04.mp3",
+        "text": "He told me the story of his first job.",
+        "batch": 11,
+        "slot": 12,
+        "start": 66.68,
+        "end": 70.05,
+        "active_duration": 2.96,
+        "duration": 3.371,
+        "peak_dbfs": -16.35,
+        "rms_dbfs": -29.4,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_05_example_05.mp3",
+        "text": "I have a video of the party.",
+        "batch": 12,
+        "slot": 1,
+        "start": 0.76,
+        "end": 3.33,
+        "active_duration": 2.16,
+        "duration": 2.57,
+        "peak_dbfs": -9.85,
+        "rms_dbfs": -27.79,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_06_example_01.mp3",
+        "text": "My daughter is afraid of dogs.",
+        "batch": 12,
+        "slot": 2,
+        "start": 6.64,
+        "end": 9.03,
+        "active_duration": 1.98,
+        "duration": 2.39,
+        "peak_dbfs": -10.95,
+        "rms_dbfs": -27.6,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_06_example_02.mp3",
+        "text": "I'm proud of you.",
+        "batch": 12,
+        "slot": 3,
+        "start": 12.68,
+        "end": 14.39,
+        "active_duration": 1.3,
+        "duration": 1.71,
+        "peak_dbfs": -10.59,
+        "rms_dbfs": -29.38,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_06_example_03.mp3",
+        "text": "He is tired of eating the same food every day.",
+        "batch": 12,
+        "slot": 4,
+        "start": 18.7,
+        "end": 22.41,
+        "active_duration": 3.3,
+        "duration": 3.71,
+        "peak_dbfs": -9.93,
+        "rms_dbfs": -29.62,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_06_example_04.mp3",
+        "text": "She's sure of her answer.",
+        "batch": 12,
+        "slot": 5,
+        "start": 24.68,
+        "end": 26.61,
+        "active_duration": 1.52,
+        "duration": 1.93,
+        "peak_dbfs": -19.3,
+        "rms_dbfs": -36.25,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_06_example_05.mp3",
+        "text": "I'm sick of waiting for the bus.",
+        "batch": 12,
+        "slot": 6,
+        "start": 30.68,
+        "end": 33.43,
+        "active_duration": 2.34,
+        "duration": 2.75,
+        "peak_dbfs": -9.23,
+        "rms_dbfs": -28.54,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_07_example_01.mp3",
+        "text": "I often think of my old school.",
+        "batch": 12,
+        "slot": 7,
+        "start": 36.62,
+        "end": 39.39,
+        "active_duration": 2.36,
+        "duration": 2.77,
+        "peak_dbfs": -10.65,
+        "rms_dbfs": -28.52,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_07_example_02.mp3",
+        "text": "Have you heard of this store?",
+        "batch": 12,
+        "slot": 8,
+        "start": 42.68,
+        "end": 45.01,
+        "active_duration": 1.92,
+        "duration": 2.33,
+        "peak_dbfs": -10.4,
+        "rms_dbfs": -27.83,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_07_example_03.mp3",
+        "text": "Do you know of a good place to eat?",
+        "batch": 12,
+        "slot": 9,
+        "start": 48.68,
+        "end": 52.07,
+        "active_duration": 2.98,
+        "duration": 3.39,
+        "peak_dbfs": -11.58,
+        "rms_dbfs": -28.66,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_07_example_04.mp3",
+        "text": "I can't think of his name right now.",
+        "batch": 12,
+        "slot": 10,
+        "start": 54.7,
+        "end": 57.73,
+        "active_duration": 2.62,
+        "duration": 3.03,
+        "peak_dbfs": -9.87,
+        "rms_dbfs": -29.67,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/examples/sense_07_example_05.mp3",
+        "text": "This song reminds me of my mom.",
+        "batch": 12,
+        "slot": 11,
+        "start": 60.64,
+        "end": 63.43,
+        "active_duration": 2.38,
+        "duration": 2.79,
+        "peak_dbfs": -10.7,
+        "rms_dbfs": -28.41,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "of",
+        "file": "audio/word.mp3",
+        "source": "existing project headword recording",
+        "duration": 1.55,
+        "peak_dbfs": -7.72,
+        "rms_dbfs": -21.03,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
