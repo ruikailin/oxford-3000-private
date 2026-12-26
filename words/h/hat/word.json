@@ -2,26 +2,172 @@
   "word_id": "ox3000-hat",
   "word": "hat",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/hæt/",
+  "syllables": [
+    "hat"
+  ],
+  "display_word": "hat",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "hat-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A piece of clothing that you wear on your head.",
+      "definition_zh": "帽子；戴在头上的衣物。",
+      "grammar_zh": "wear a hat；put on a hat；take off a hat。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一名戴蓝色帽子的人。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I wear a hat in the sun.",
+          "zh": "我在太阳下戴帽子。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wear a hat",
+              "phrase": "wear a hat",
+              "zh": "戴帽子"
+            }
+          ]
+        },
+        {
+          "en": "Please put on your hat.",
+          "zh": "请戴上你的帽子。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "put on your hat",
+              "phrase": "put on your hat",
+              "zh": "戴上你的帽子"
+            }
+          ]
+        },
+        {
+          "en": "She bought a new hat yesterday.",
+          "zh": "她昨天买了一顶新帽子。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He took off his hat at the door.",
+          "zh": "他在门口摘下了帽子。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "took off his hat",
+              "phrase": "took off his hat",
+              "zh": "摘下帽子"
+            }
+          ]
+        },
+        {
+          "en": "Is this blue hat yours?",
+          "zh": "这顶蓝色帽子是你的吗？",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hat-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Used to talk about a role or job that someone has.",
+      "definition_zh": "（比喻）身份；职责；一个人承担的不同角色。",
+      "grammar_zh": "wear many hats；常用比喻，表示身兼数职。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "同一个人戴三顶不同蓝色帽子，分别对应工作、家庭与学习的角色。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My mother wears many hats at work.",
+          "zh": "我的妈妈在工作中身兼数职。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wears many hats",
+              "phrase": "wears many hats",
+              "zh": "身兼数职"
+            }
+          ]
+        },
+        {
+          "en": "As a teacher and a parent, I wear two hats.",
+          "zh": "作为老师和家长，我承担两种角色。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He wears many hats in his small business.",
+          "zh": "他在自己的小公司里承担许多职责。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She has to wear several hats every day.",
+          "zh": "她每天要承担好几种角色。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "In this job, you may wear different hats.",
+          "zh": "在这份工作中，你可能承担不同角色。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "hat",
+      "hats"
+    ],
+    "note_zh": "可数名词，复数 hats；表示戴帽子用 wear a hat 或 put on a hat。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "cap",
+      "meaning_zh": "便帽"
+    },
+    {
+      "word": "head",
+      "meaning_zh": "头"
+    },
+    {
+      "word": "wear",
+      "meaning_zh": "穿戴"
+    },
+    {
+      "word": "clothes",
+      "meaning_zh": "衣服"
+    }
+  ],
   "source_entries": [
     {
       "entry": "hat",
@@ -29,7 +175,323 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH AE1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 60,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "clothing": [
+        "clothing"
+      ],
+      "that": [
+        "that"
+      ],
+      "you": [
+        "you"
+      ],
+      "wear": [
+        "wear"
+      ],
+      "on": [
+        "on"
+      ],
+      "your": [
+        "your"
+      ],
+      "head": [
+        "head"
+      ],
+      "I": [
+        "i"
+      ],
+      "a": [
+        "a"
+      ],
+      "hat": [
+        "hat"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "sun": [
+        "sun"
+      ],
+      "Please": [
+        "please"
+      ],
+      "put": [
+        "put"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "new": [
+        "new"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "He": [
+        "he"
+      ],
+      "took": [
+        "take"
+      ],
+      "off": [
+        "off"
+      ],
+      "his": [
+        "his"
+      ],
+      "at": [
+        "at"
+      ],
+      "door": [
+        "door"
+      ],
+      "Is": [
+        "be"
+      ],
+      "this": [
+        "this"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "yours": [
+        "yours"
+      ],
+      "Used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "talk": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "role": [
+        "role"
+      ],
+      "or": [
+        "or"
+      ],
+      "job": [
+        "job"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "has": [
+        "have"
+      ],
+      "My": [
+        "my"
+      ],
+      "mother": [
+        "mother"
+      ],
+      "wears": [
+        "wear"
+      ],
+      "many": [
+        "many"
+      ],
+      "hats": [
+        "hat"
+      ],
+      "work": [
+        "work"
+      ],
+      "As": [
+        "as"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "and": [
+        "and"
+      ],
+      "parent": [
+        "parent"
+      ],
+      "two": [
+        "two"
+      ],
+      "small": [
+        "small"
+      ],
+      "business": [
+        "business"
+      ],
+      "several": [
+        "several"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "In": [
+        "in"
+      ],
+      "may": [
+        "may"
+      ],
+      "different": [
+        "different"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"hat\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "hat",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -15.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I wear a hat in the sun.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Please put on your hat.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She bought a new hat yesterday.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He took off his hat at the door.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Is this blue hat yours?",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "My mother wears many hats at work.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -16.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "As a teacher and a parent, I wear two hats.",
+        "duration_sec": 2.868,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -20.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He wears many hats in his small business.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She has to wear several hats every day.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "In this job, you may wear different hats.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
