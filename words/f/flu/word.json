@@ -2,26 +2,121 @@
   "word_id": "ox3000-flu",
   "word": "flu",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/fluː/",
+  "syllables": [
+    "flu"
+  ],
+  "display_word": "flu",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "flu-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "An illness caused by a virus that can make you feel very sick, with a high temperature and pain in your body.",
+      "definition_zh": "流感；由病毒引起的疾病，可能出现发热及全身不适。",
+      "grammar_zh": "have the flu；get the flu；flu season。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "病人躺在床上休息，蓝色体温计表示发热。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I had the flu last week.",
+          "zh": "我上周得了流感。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "had the flu",
+              "phrase": "had the flu",
+              "zh": "得了流感"
+            }
+          ]
+        },
+        {
+          "en": "She stayed home because she had the flu.",
+          "zh": "因为得了流感，她待在家里。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Many people get the flu in winter.",
+          "zh": "许多人冬天会得流感。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get the flu",
+              "phrase": "get the flu",
+              "zh": "得流感"
+            }
+          ]
+        },
+        {
+          "en": "He missed school during flu season.",
+          "zh": "他在流感季没去上学。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "flu season",
+              "phrase": "flu season",
+              "zh": "流感季"
+            }
+          ]
+        },
+        {
+          "en": "The doctor said I had the flu.",
+          "zh": "医生说我得了流感。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "flu",
+      "the flu"
+    ],
+    "note_zh": "通常不可数；美式英语常说 the flu。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "illness",
+      "meaning_zh": "疾病"
+    },
+    {
+      "word": "sick",
+      "meaning_zh": "生病的"
+    },
+    {
+      "word": "fever",
+      "meaning_zh": "发烧"
+    },
+    {
+      "word": "cold",
+      "meaning_zh": "感冒"
+    }
+  ],
   "source_entries": [
     {
       "entry": "flu",
@@ -29,7 +124,225 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F L UW1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 44,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "An": [
+        "an"
+      ],
+      "illness": [
+        "illness"
+      ],
+      "caused": [
+        "cause"
+      ],
+      "by": [
+        "by"
+      ],
+      "a": [
+        "a"
+      ],
+      "virus": [
+        "virus"
+      ],
+      "that": [
+        "that"
+      ],
+      "can": [
+        "can"
+      ],
+      "make": [
+        "make"
+      ],
+      "you": [
+        "you"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "very": [
+        "very"
+      ],
+      "sick": [
+        "sick"
+      ],
+      "with": [
+        "with"
+      ],
+      "high": [
+        "high"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "and": [
+        "and"
+      ],
+      "pain": [
+        "pain"
+      ],
+      "in": [
+        "in"
+      ],
+      "your": [
+        "your"
+      ],
+      "body": [
+        "body"
+      ],
+      "I": [
+        "i"
+      ],
+      "had": [
+        "have"
+      ],
+      "the": [
+        "the"
+      ],
+      "flu": [
+        "flu"
+      ],
+      "last": [
+        "last"
+      ],
+      "week": [
+        "week"
+      ],
+      "She": [
+        "she"
+      ],
+      "stayed": [
+        "stay"
+      ],
+      "home": [
+        "home"
+      ],
+      "because": [
+        "because"
+      ],
+      "she": [
+        "she"
+      ],
+      "Many": [
+        "many"
+      ],
+      "people": [
+        "people"
+      ],
+      "get": [
+        "get"
+      ],
+      "winter": [
+        "winter"
+      ],
+      "He": [
+        "he"
+      ],
+      "missed": [
+        "miss"
+      ],
+      "school": [
+        "school"
+      ],
+      "during": [
+        "during"
+      ],
+      "season": [
+        "season"
+      ],
+      "The": [
+        "the"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "said": [
+        "say"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"flu\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "flu",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I had the flu last week.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She stayed home because she had the flu.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -21.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Many people get the flu in winter.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He missed school during flu season.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The doctor said I had the flu.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
