@@ -2,26 +2,247 @@
   "word_id": "ox3000-box",
   "word": "box",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/bɑks/",
+  "syllables": [
+    "box"
+  ],
+  "display_word": "box",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": "AI-generated American English",
+  "audio_type": "Existing project en-US word recording; Kokoro v1.0 neural TTS for examples, af_heart, en-us.",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "box-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A thing with sides and usually a top, used to keep or carry things.",
+      "definition_zh": "盒子；箱子；用来存放或携带东西的容器。",
+      "grammar_zh": "cardboard box；in a box；open a box。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个蓝色打开的纸箱，里面装着一件物品。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "Put your toys in the box.",
+          "zh": "把玩具放进箱子里。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the box",
+              "phrase": "in the box",
+              "zh": "在箱子里"
+            }
+          ]
+        },
+        {
+          "en": "The shoes came in a big box.",
+          "zh": "鞋子装在一个大盒子里。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I found an empty box in the kitchen.",
+          "zh": "我在厨房发现一个空盒子。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "empty box",
+              "phrase": "empty box",
+              "zh": "空盒子"
+            }
+          ]
+        },
+        {
+          "en": "Can you help me open this box?",
+          "zh": "你能帮我打开这个盒子吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "open this box",
+              "phrase": "open this box",
+              "zh": "打开这个盒子"
+            }
+          ]
+        },
+        {
+          "en": "We use boxes when we move house.",
+          "zh": "我们搬家时用箱子装东西。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "box-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The amount of something kept or sold in one box.",
+      "definition_zh": "一盒；一箱的量。",
+      "grammar_zh": "a box of + 名词；two boxes of + 名词。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一盒蓝色包装的鸡蛋，突出一盒的量。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I bought a box of eggs.",
+          "zh": "我买了一盒鸡蛋。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a box of eggs",
+              "phrase": "a box of eggs",
+              "zh": "一盒鸡蛋"
+            }
+          ]
+        },
+        {
+          "en": "She gave me a box of chocolates.",
+          "zh": "她给了我一盒巧克力。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a box of chocolates",
+              "phrase": "a box of chocolates",
+              "zh": "一盒巧克力"
+            }
+          ]
+        },
+        {
+          "en": "We need two boxes of cookies.",
+          "zh": "我们需要两盒饼干。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He ate a whole box of candy.",
+          "zh": "他吃掉了一整盒糖果。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "whole box of",
+              "phrase": "whole box of",
+              "zh": "一整盒……"
+            }
+          ]
+        },
+        {
+          "en": "This box of tea cost ten dollars.",
+          "zh": "这盒茶花了十美元。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "box-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A small square or other space with lines around it, often on a form or screen.",
+      "definition_zh": "方框；表格或屏幕中供选择或填写的框。",
+      "grammar_zh": "check the box；write in the box；search box。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "表格上有三个方框，其中蓝色方框被勾选。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "Check the box if you agree.",
+          "zh": "如果你同意，请勾选方框。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Check the box",
+              "phrase": "Check the box",
+              "zh": "勾选方框"
+            }
+          ]
+        },
+        {
+          "en": "Write your name in the first box.",
+          "zh": "在第一个方框里写上你的名字。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the first box",
+              "phrase": "in the first box",
+              "zh": "在第一个方框里"
+            }
+          ]
+        },
+        {
+          "en": "Leave this box empty.",
+          "zh": "这个方框留空。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Type the word in the search box.",
+          "zh": "在搜索框里输入单词。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "search box",
+              "phrase": "search box",
+              "zh": "搜索框"
+            }
+          ]
+        },
+        {
+          "en": "I marked the wrong box on the form.",
+          "zh": "我在表格上勾错了方框。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "box",
+      "boxes"
+    ],
+    "note_zh": "名词复数 boxes，-x 后加 -es。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "bag",
+      "meaning_zh": "袋子"
+    },
+    {
+      "word": "container",
+      "meaning_zh": "容器"
+    },
+    {
+      "word": "package",
+      "meaning_zh": "包裹"
+    },
+    {
+      "word": "square",
+      "meaning_zh": "正方形"
+    }
+  ],
   "source_entries": [
     {
       "entry": "box",
@@ -29,7 +250,457 @@
       "pos": "n."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B AA1 K S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 88,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "with": [
+        "with"
+      ],
+      "sides": [
+        "side"
+      ],
+      "and": [
+        "and"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "a": [
+        "a"
+      ],
+      "top": [
+        "top"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "keep": [
+        "keep"
+      ],
+      "or": [
+        "or"
+      ],
+      "carry": [
+        "carry"
+      ],
+      "things": [
+        "thing"
+      ],
+      "Put": [
+        "put"
+      ],
+      "your": [
+        "your"
+      ],
+      "toys": [
+        "toy"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "box": [
+        "box"
+      ],
+      "The": [
+        "the"
+      ],
+      "shoes": [
+        "shoe"
+      ],
+      "came": [
+        "come"
+      ],
+      "big": [
+        "big"
+      ],
+      "I": [
+        "i"
+      ],
+      "found": [
+        "found"
+      ],
+      "an": [
+        "an"
+      ],
+      "empty": [
+        "empty"
+      ],
+      "kitchen": [
+        "kitchen"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "help": [
+        "help"
+      ],
+      "me": [
+        "me"
+      ],
+      "open": [
+        "open"
+      ],
+      "this": [
+        "this"
+      ],
+      "We": [
+        "we"
+      ],
+      "use": [
+        "use"
+      ],
+      "boxes": [
+        "box"
+      ],
+      "when": [
+        "when"
+      ],
+      "we": [
+        "we"
+      ],
+      "move": [
+        "move"
+      ],
+      "house": [
+        "house"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "of": [
+        "of"
+      ],
+      "something": [
+        "something"
+      ],
+      "kept": [
+        "keep"
+      ],
+      "sold": [
+        "sell"
+      ],
+      "one": [
+        "one"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "eggs": [
+        "egg"
+      ],
+      "She": [
+        "she"
+      ],
+      "gave": [
+        "give"
+      ],
+      "chocolates": [
+        "chocolate"
+      ],
+      "need": [
+        "need"
+      ],
+      "two": [
+        "two"
+      ],
+      "cookies": [
+        "cookie"
+      ],
+      "He": [
+        "he"
+      ],
+      "ate": [
+        "eat"
+      ],
+      "whole": [
+        "whole"
+      ],
+      "candy": [
+        "candy"
+      ],
+      "This": [
+        "this"
+      ],
+      "tea": [
+        "tea"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "dollars": [
+        "dollar"
+      ],
+      "small": [
+        "small"
+      ],
+      "square": [
+        "square"
+      ],
+      "other": [
+        "other"
+      ],
+      "space": [
+        "space"
+      ],
+      "lines": [
+        "line"
+      ],
+      "around": [
+        "around"
+      ],
+      "it": [
+        "it"
+      ],
+      "often": [
+        "often"
+      ],
+      "on": [
+        "on"
+      ],
+      "form": [
+        "form"
+      ],
+      "screen": [
+        "screen"
+      ],
+      "Check": [
+        "check"
+      ],
+      "if": [
+        "if"
+      ],
+      "agree": [
+        "agree"
+      ],
+      "Write": [
+        "write"
+      ],
+      "name": [
+        "name"
+      ],
+      "first": [
+        "first"
+      ],
+      "Leave": [
+        "leave"
+      ],
+      "Type": [
+        "type"
+      ],
+      "word": [
+        "word"
+      ],
+      "search": [
+        "search"
+      ],
+      "marked": [
+        "mark"
+      ],
+      "wrong": [
+        "wrong"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked; existing big, box and but word recordings retained.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"box\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "box",
+        "duration_sec": 2.0,
+        "peak_dbfs": -6.89,
+        "rms_dbfs": -20.73,
+        "source": "existing project en-US word recording",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Put your toys in the box.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The shoes came in a big box.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I found an empty box in the kitchen.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -18.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Can you help me open this box?",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We use boxes when we move house.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I bought a box of eggs.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She gave me a box of chocolates.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We need two boxes of cookies.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He ate a whole box of candy.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "This box of tea cost ten dollars.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -20.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Check the box if you agree.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Write your name in the first box.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Leave this box empty.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Type the word in the search box.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I marked the wrong box on the form.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

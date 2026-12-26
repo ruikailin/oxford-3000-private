@@ -2,27 +2,224 @@
   "word_id": "ox3000-but",
   "word": "but",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B2"
+  ],
   "part_of_speech": [
     "conj.",
     "prep."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/bʌt/",
+  "syllables": [
+    "but"
+  ],
+  "display_word": "but",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": "AI-generated American English",
+  "audio_type": "Existing project en-US word recording; Kokoro v1.0 neural TTS for examples, af_heart, en-us.",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "but-01",
+      "pos": "conj.",
+      "level": "A1",
+      "pos_zh": "连词",
+      "definition_en": "Used to connect two ideas when the second is different from what you might expect after the first.",
+      "definition_zh": "但是；可是；连接有转折关系的两个观点或情况。",
+      "grammar_zh": "A, but B；可连接两个完整句子，通常在 but 前加逗号。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "虽然下雨，人物仍开心地撑着蓝伞前行。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "It is raining, but we can still go out.",
+          "zh": "下雨了，但我们还是可以出去。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I am tired, but I need to finish my work.",
+          "zh": "我累了，但我需要完成工作。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The room is small, but it is comfortable.",
+          "zh": "房间很小，但很舒适。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She tried hard, but she did not win.",
+          "zh": "她很努力，但没有赢。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The food is expensive but good.",
+          "zh": "食物价格高，但很好吃。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "but-02",
+      "pos": "conj.",
+      "level": "A1",
+      "pos_zh": "连词",
+      "definition_en": "Used after a negative idea to show what is true instead.",
+      "definition_zh": "而是；用于否定前一项，并说明正确或实际的情况。",
+      "grammar_zh": "not A but B；后半部分纠正前面的否定。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两杯饮料对比，茶杯被划掉，蓝色咖啡杯被选中。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "It is not tea but coffee.",
+          "zh": "这不是茶，而是咖啡。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "not tea but coffee",
+              "phrase": "not tea but coffee",
+              "zh": "不是茶而是咖啡"
+            }
+          ]
+        },
+        {
+          "en": "She was not singing but laughing.",
+          "zh": "她不是在唱歌，而是在笑。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He is not angry but sad.",
+          "zh": "他不是生气，而是难过。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We did not buy a new car but fixed the old one.",
+          "zh": "我们没有买新车，而是修好了旧车。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I came not to stay but to help.",
+          "zh": "我来不是为了留下，而是为了帮忙。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "but-03",
+      "pos": "prep.",
+      "level": "B2",
+      "pos_zh": "介词",
+      "definition_en": "Used to mean except for someone or something.",
+      "definition_zh": "除了；表示排除某人或某物。",
+      "grammar_zh": "everyone but；all but；nothing but。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一排苹果中只有一个蓝色苹果被分开，表示例外。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "Everyone but my brother is here.",
+          "zh": "除了我哥哥，大家都在这里。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Everyone but",
+              "phrase": "Everyone but",
+              "zh": "除了……每个人"
+            }
+          ]
+        },
+        {
+          "en": "I ate everything but the fish.",
+          "zh": "除了鱼，我什么都吃了。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She has nothing but good things to say about him.",
+          "zh": "她对他只有好话。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "nothing but",
+              "phrase": "nothing but",
+              "zh": "只有"
+            }
+          ]
+        },
+        {
+          "en": "All but one of the chairs are ready.",
+          "zh": "除了一把以外，所有椅子都准备好了。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "All but one",
+              "phrase": "All but one",
+              "zh": "除一个外全部"
+            }
+          ]
+        },
+        {
+          "en": "Nobody but you knows the answer.",
+          "zh": "除了你，没人知道答案。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Nobody but you",
+              "phrase": "Nobody but you",
+              "zh": "除了你没人"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "but"
+    ],
+    "note_zh": "连词和介词，无词形变化；口语弱读常为 /bət/。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "and",
+      "meaning_zh": "和"
+    },
+    {
+      "word": "although",
+      "meaning_zh": "虽然"
+    },
+    {
+      "word": "however",
+      "meaning_zh": "然而"
+    },
+    {
+      "word": "except",
+      "meaning_zh": "除了"
+    }
+  ],
   "source_entries": [
     {
       "entry": "but",
@@ -35,7 +232,484 @@
       "pos": "prep."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B AH1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 97,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "connect": [
+        "connect"
+      ],
+      "two": [
+        "two"
+      ],
+      "ideas": [
+        "idea"
+      ],
+      "when": [
+        "when"
+      ],
+      "the": [
+        "the"
+      ],
+      "second": [
+        "second"
+      ],
+      "is": [
+        "be"
+      ],
+      "different": [
+        "different"
+      ],
+      "from": [
+        "from"
+      ],
+      "what": [
+        "what"
+      ],
+      "you": [
+        "you"
+      ],
+      "might": [
+        "might"
+      ],
+      "expect": [
+        "expect"
+      ],
+      "after": [
+        "after"
+      ],
+      "first": [
+        "first"
+      ],
+      "It": [
+        "it"
+      ],
+      "raining": [
+        "rain"
+      ],
+      "but": [
+        "but"
+      ],
+      "we": [
+        "we"
+      ],
+      "can": [
+        "can"
+      ],
+      "still": [
+        "still"
+      ],
+      "go": [
+        "go"
+      ],
+      "out": [
+        "out"
+      ],
+      "I": [
+        "i"
+      ],
+      "am": [
+        "be"
+      ],
+      "tired": [
+        "tired"
+      ],
+      "need": [
+        "need"
+      ],
+      "finish": [
+        "finish"
+      ],
+      "my": [
+        "my"
+      ],
+      "work": [
+        "work"
+      ],
+      "The": [
+        "the"
+      ],
+      "room": [
+        "room"
+      ],
+      "small": [
+        "small"
+      ],
+      "it": [
+        "it"
+      ],
+      "comfortable": [
+        "comfortable"
+      ],
+      "She": [
+        "she"
+      ],
+      "tried": [
+        "try"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "she": [
+        "she"
+      ],
+      "did": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "win": [
+        "win"
+      ],
+      "food": [
+        "food"
+      ],
+      "expensive": [
+        "expensive"
+      ],
+      "good": [
+        "good"
+      ],
+      "a": [
+        "a"
+      ],
+      "negative": [
+        "negative"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "show": [
+        "show"
+      ],
+      "true": [
+        "true"
+      ],
+      "instead": [
+        "instead"
+      ],
+      "tea": [
+        "tea"
+      ],
+      "coffee": [
+        "coffee"
+      ],
+      "was": [
+        "be"
+      ],
+      "singing": [
+        "singing"
+      ],
+      "laughing": [
+        "laugh"
+      ],
+      "He": [
+        "he"
+      ],
+      "angry": [
+        "angry"
+      ],
+      "sad": [
+        "sad"
+      ],
+      "We": [
+        "we"
+      ],
+      "buy": [
+        "buy"
+      ],
+      "new": [
+        "new"
+      ],
+      "car": [
+        "car"
+      ],
+      "fixed": [
+        "fixed"
+      ],
+      "old": [
+        "old"
+      ],
+      "one": [
+        "one"
+      ],
+      "came": [
+        "come"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "help": [
+        "help"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "except": [
+        "except"
+      ],
+      "for": [
+        "for"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "or": [
+        "or"
+      ],
+      "something": [
+        "something"
+      ],
+      "Everyone": [
+        "everyone"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "here": [
+        "here"
+      ],
+      "ate": [
+        "eat"
+      ],
+      "everything": [
+        "everything"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "has": [
+        "have"
+      ],
+      "nothing": [
+        "nothing"
+      ],
+      "things": [
+        "thing"
+      ],
+      "say": [
+        "say"
+      ],
+      "about": [
+        "about"
+      ],
+      "him": [
+        "him"
+      ],
+      "All": [
+        "all"
+      ],
+      "of": [
+        "of"
+      ],
+      "chairs": [
+        "chair"
+      ],
+      "are": [
+        "be"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "Nobody": [
+        "nobody"
+      ],
+      "knows": [
+        "know"
+      ],
+      "answer": [
+        "answer"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked; existing big, box and but word recordings retained.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"but\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "but",
+        "duration_sec": 1.78,
+        "peak_dbfs": -7.63,
+        "rms_dbfs": -20.88,
+        "source": "existing project en-US word recording",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "It is raining, but we can still go out.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I am tired, but I need to finish my work.",
+        "duration_sec": 2.847,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The room is small, but it is comfortable.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She tried hard, but she did not win.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The food is expensive but good.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "It is not tea but coffee.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -17.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She was not singing but laughing.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He is not angry but sad.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -17.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We did not buy a new car but fixed the old one.",
+        "duration_sec": 2.975,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -16.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "I came not to stay but to help.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Everyone but my brother is here.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "I ate everything but the fish.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She has nothing but good things to say about him.",
+        "duration_sec": 2.868,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "All but one of the chairs are ready.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Nobody but you knows the answer.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
