@@ -2,26 +2,165 @@
   "word_id": "ox3000-nor",
   "word": "nor",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "conj./adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/nɔr/",
+  "syllables": [
+    "nor"
+  ],
+  "display_word": "nor",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "nor-01",
+      "pos": "conj.",
+      "level": "B1",
+      "pos_zh": "连词",
+      "definition_en": "Used after neither to connect two things that are both not true or not chosen.",
+      "definition_zh": "也不；与 neither 配合，表示两个选项都被否定。",
+      "grammar_zh": "neither A nor B；neither ... nor ...。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个蓝色选项都标叉，表示两者都不选。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I like neither tea nor coffee.",
+          "zh": "我既不喜欢茶也不喜欢咖啡。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "neither tea nor coffee",
+              "phrase": "neither tea nor coffee",
+              "zh": "既不喜欢茶也不喜欢咖啡"
+            }
+          ]
+        },
+        {
+          "en": "Neither my sister nor my brother came.",
+          "zh": "我姐姐和哥哥都没来。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The room is neither big nor small.",
+          "zh": "房间既不大也不小。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "neither big nor small",
+              "phrase": "neither big nor small",
+              "zh": "既不大也不小"
+            }
+          ]
+        },
+        {
+          "en": "She has neither time nor money.",
+          "zh": "她既没有时间也没有钱。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It is neither hot nor cold outside.",
+          "zh": "外面既不热也不冷。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "nor-02",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "Used after a negative statement to add another negative statement.",
+      "definition_zh": "也不；在前一否定句后增加另一否定情况，常用倒装。",
+      "grammar_zh": "nor do I；nor did he；nor can she。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两个人先后摇头，蓝色双叉表示两人都不。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I do not like fish, nor does my brother.",
+          "zh": "我不喜欢鱼，我哥哥也不喜欢。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She cannot swim, nor can I.",
+          "zh": "她不会游泳，我也不会。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "nor can I",
+              "phrase": "nor can I",
+              "zh": "我也不会"
+            }
+          ]
+        },
+        {
+          "en": "He did not call, nor did he write.",
+          "zh": "他既没打电话也没写信。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I have not seen the movie, nor has she.",
+          "zh": "我没看过那部电影，她也没看过。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We did not go to the park, nor did they.",
+          "zh": "我们没去公园，他们也没去。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "nor"
+    ],
+    "note_zh": "连词或副词，常与 neither 连用连接两个否定选项；接在否定句后时常用倒装，如 nor do I。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "neither",
+      "meaning_zh": "两者都不"
+    },
+    {
+      "word": "or",
+      "meaning_zh": "或者"
+    },
+    {
+      "word": "not",
+      "meaning_zh": "不"
+    },
+    {
+      "word": "either",
+      "meaning_zh": "也（否定句）"
+    }
+  ],
   "source_entries": [
     {
       "entry": "nor",
@@ -29,7 +168,329 @@
       "pos": "conj./adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): N AO1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 62,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "after": [
+        "after"
+      ],
+      "neither": [
+        "neither"
+      ],
+      "to": [
+        "to"
+      ],
+      "connect": [
+        "connect"
+      ],
+      "two": [
+        "two"
+      ],
+      "things": [
+        "thing"
+      ],
+      "that": [
+        "that"
+      ],
+      "are": [
+        "be"
+      ],
+      "both": [
+        "both"
+      ],
+      "not": [
+        "not"
+      ],
+      "true": [
+        "true"
+      ],
+      "or": [
+        "or"
+      ],
+      "chosen": [
+        "choose"
+      ],
+      "I": [
+        "i"
+      ],
+      "like": [
+        "like"
+      ],
+      "tea": [
+        "tea"
+      ],
+      "nor": [
+        "nor"
+      ],
+      "coffee": [
+        "coffee"
+      ],
+      "Neither": [
+        "neither"
+      ],
+      "my": [
+        "my"
+      ],
+      "sister": [
+        "sister"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "came": [
+        "come"
+      ],
+      "The": [
+        "the"
+      ],
+      "room": [
+        "room"
+      ],
+      "is": [
+        "be"
+      ],
+      "big": [
+        "big"
+      ],
+      "small": [
+        "small"
+      ],
+      "She": [
+        "she"
+      ],
+      "has": [
+        "have"
+      ],
+      "time": [
+        "time"
+      ],
+      "money": [
+        "money"
+      ],
+      "It": [
+        "it"
+      ],
+      "hot": [
+        "hot"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "a": [
+        "a"
+      ],
+      "negative": [
+        "negative"
+      ],
+      "statement": [
+        "statement"
+      ],
+      "add": [
+        "add"
+      ],
+      "another": [
+        "another"
+      ],
+      "do": [
+        "do"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "does": [
+        "do"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "swim": [
+        "swim"
+      ],
+      "can": [
+        "can"
+      ],
+      "He": [
+        "he"
+      ],
+      "did": [
+        "do"
+      ],
+      "call": [
+        "call"
+      ],
+      "he": [
+        "he"
+      ],
+      "write": [
+        "write"
+      ],
+      "have": [
+        "have"
+      ],
+      "seen": [
+        "see"
+      ],
+      "the": [
+        "the"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "she": [
+        "she"
+      ],
+      "We": [
+        "we"
+      ],
+      "go": [
+        "go"
+      ],
+      "park": [
+        "park"
+      ],
+      "they": [
+        "they"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"nor\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "nor",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -15.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I like neither tea nor coffee.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -18.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Neither my sister nor my brother came.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The room is neither big nor small.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She has neither time nor money.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "It is neither hot nor cold outside.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I do not like fish, nor does my brother.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She cannot swim, nor can I.",
+        "duration_sec": 2.119,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He did not call, nor did he write.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "I have not seen the movie, nor has she.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We did not go to the park, nor did they.",
+        "duration_sec": 2.515,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
