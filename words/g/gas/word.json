@@ -2,26 +2,235 @@
   "word_id": "ox3000-gas",
   "word": "gas",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ɡæs/",
+  "syllables": [
+    "gas"
+  ],
+  "display_word": "gas",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "gas-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A substance like air that is not solid or liquid.",
+      "definition_zh": "气体；不是固体或液体的物质。",
+      "grammar_zh": "a gas；natural gas；different gases。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "三种物质示意，蓝色分散点表示气体。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Air is made up of several gases.",
+          "zh": "空气由几种气体组成。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Water can change into a gas.",
+          "zh": "水可以变成气体。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This gas has no color.",
+          "zh": "这种气体没有颜色。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The gas filled the room.",
+          "zh": "气体充满了房间。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We learned about gases in science class.",
+          "zh": "我们在科学课上学习了气体。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "gas-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A fuel used to cook food or heat a home.",
+      "definition_zh": "燃气；用来做饭或供暖的燃料。",
+      "grammar_zh": "gas stove；gas bill；turn off the gas。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "燃气灶上方一朵蓝色火焰和锅。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We cook with gas at home.",
+          "zh": "我们家用燃气做饭。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cook with gas",
+              "phrase": "cook with gas",
+              "zh": "用燃气做饭"
+            }
+          ]
+        },
+        {
+          "en": "The gas bill is due today.",
+          "zh": "燃气费今天到期。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gas bill",
+              "phrase": "gas bill",
+              "zh": "燃气费"
+            }
+          ]
+        },
+        {
+          "en": "This house uses gas for heat.",
+          "zh": "这栋房子用燃气供暖。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The gas stove is new.",
+          "zh": "燃气灶是新的。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gas stove",
+              "phrase": "gas stove",
+              "zh": "燃气灶"
+            }
+          ]
+        },
+        {
+          "en": "Turn off the gas after cooking.",
+          "zh": "做完饭后关掉燃气。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Turn off the gas",
+              "phrase": "Turn off the gas",
+              "zh": "关掉燃气"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "gas-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Fuel for cars and buses.",
+      "definition_zh": "（美式英语）汽油；汽车等机动车使用的燃料。",
+      "grammar_zh": "get gas；gas station；run out of gas。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "汽车停在加油站，蓝色加油机。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I need to get gas before the trip.",
+          "zh": "我旅行前需要加油。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get gas",
+              "phrase": "get gas",
+              "zh": "给车加油"
+            }
+          ]
+        },
+        {
+          "en": "Where is the nearest gas station?",
+          "zh": "最近的加油站在哪里？",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gas station",
+              "phrase": "gas station",
+              "zh": "加油站"
+            }
+          ]
+        },
+        {
+          "en": "Gas is more expensive today.",
+          "zh": "今天汽油更贵了。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Our car ran out of gas.",
+          "zh": "我们的汽车没油了。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ran out of gas",
+              "phrase": "ran out of gas",
+              "zh": "用完汽油"
+            }
+          ]
+        },
+        {
+          "en": "How much do you spend on gas each week?",
+          "zh": "你每周花多少钱买汽油？",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "gas",
+      "gases"
+    ],
+    "note_zh": "物质或燃料通常不可数；表示不同种类气体时用复数 gases；美式英语 gas 常指汽油。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "air",
+      "meaning_zh": "空气"
+    },
+    {
+      "word": "fuel",
+      "meaning_zh": "燃料"
+    },
+    {
+      "word": "oil",
+      "meaning_zh": "油"
+    },
+    {
+      "word": "energy",
+      "meaning_zh": "能源"
+    }
+  ],
   "source_entries": [
     {
       "entry": "gas",
@@ -29,7 +238,445 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): G AE1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 84,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "substance": [
+        "substance"
+      ],
+      "like": [
+        "like"
+      ],
+      "air": [
+        "air"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "not": [
+        "not"
+      ],
+      "solid": [
+        "solid"
+      ],
+      "or": [
+        "or"
+      ],
+      "liquid": [
+        "liquid"
+      ],
+      "Air": [
+        "air"
+      ],
+      "made": [
+        "make"
+      ],
+      "up": [
+        "up"
+      ],
+      "of": [
+        "of"
+      ],
+      "several": [
+        "several"
+      ],
+      "gases": [
+        "gas"
+      ],
+      "Water": [
+        "water"
+      ],
+      "can": [
+        "can"
+      ],
+      "change": [
+        "change"
+      ],
+      "into": [
+        "into"
+      ],
+      "a": [
+        "a"
+      ],
+      "gas": [
+        "gas"
+      ],
+      "This": [
+        "this"
+      ],
+      "has": [
+        "have"
+      ],
+      "no": [
+        "no"
+      ],
+      "color": [
+        "color"
+      ],
+      "The": [
+        "the"
+      ],
+      "filled": [
+        "fill"
+      ],
+      "the": [
+        "the"
+      ],
+      "room": [
+        "room"
+      ],
+      "We": [
+        "we"
+      ],
+      "learned": [
+        "learn"
+      ],
+      "about": [
+        "about"
+      ],
+      "in": [
+        "in"
+      ],
+      "science": [
+        "science"
+      ],
+      "class": [
+        "class"
+      ],
+      "fuel": [
+        "fuel"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "cook": [
+        "cook"
+      ],
+      "food": [
+        "food"
+      ],
+      "heat": [
+        "heat"
+      ],
+      "home": [
+        "home"
+      ],
+      "with": [
+        "with"
+      ],
+      "at": [
+        "at"
+      ],
+      "bill": [
+        "bill"
+      ],
+      "due": [
+        "due"
+      ],
+      "today": [
+        "today"
+      ],
+      "house": [
+        "house"
+      ],
+      "uses": [
+        "use"
+      ],
+      "for": [
+        "for"
+      ],
+      "stove": [
+        "stove"
+      ],
+      "new": [
+        "new"
+      ],
+      "Turn": [
+        "turn"
+      ],
+      "off": [
+        "off"
+      ],
+      "after": [
+        "after"
+      ],
+      "cooking": [
+        "cooking"
+      ],
+      "Fuel": [
+        "fuel"
+      ],
+      "cars": [
+        "car"
+      ],
+      "and": [
+        "and"
+      ],
+      "buses": [
+        "bus"
+      ],
+      "I": [
+        "i"
+      ],
+      "need": [
+        "need"
+      ],
+      "get": [
+        "get"
+      ],
+      "before": [
+        "before"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "Where": [
+        "where"
+      ],
+      "nearest": [
+        "near"
+      ],
+      "station": [
+        "station"
+      ],
+      "Gas": [
+        "gas"
+      ],
+      "more": [
+        "more"
+      ],
+      "expensive": [
+        "expensive"
+      ],
+      "Our": [
+        "our"
+      ],
+      "car": [
+        "car"
+      ],
+      "ran": [
+        "run"
+      ],
+      "out": [
+        "out"
+      ],
+      "How": [
+        "how"
+      ],
+      "much": [
+        "much"
+      ],
+      "do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "spend": [
+        "spend"
+      ],
+      "on": [
+        "on"
+      ],
+      "each": [
+        "each"
+      ],
+      "week": [
+        "week"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"gas\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "gas",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -20.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Air is made up of several gases.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Water can change into a gas.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "This gas has no color.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The gas filled the room.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We learned about gases in science class.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We cook with gas at home.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The gas bill is due today.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "This house uses gas for heat.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The gas stove is new.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Turn off the gas after cooking.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I need to get gas before the trip.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.4,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Where is the nearest gas station?",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Gas is more expensive today.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Our car ran out of gas.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "How much do you spend on gas each week?",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

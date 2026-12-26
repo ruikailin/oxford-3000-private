@@ -2,26 +2,177 @@
   "word_id": "ox3000-fur",
   "word": "fur",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/fɝ/",
+  "syllables": [
+    "fur"
+  ],
+  "display_word": "fur",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "fur-01",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "The thick soft hair that covers the body of some animals.",
+      "definition_zh": "（动物的）毛；覆盖身体的柔软厚毛。",
+      "grammar_zh": "soft fur；thick fur；animal fur。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一只兔子及蓝色毛发近景。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The cat has soft fur.",
+          "zh": "这只猫的毛很柔软。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "soft fur",
+              "phrase": "soft fur",
+              "zh": "柔软的毛"
+            }
+          ]
+        },
+        {
+          "en": "The bear has thick fur.",
+          "zh": "熊长着厚厚的毛。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "thick fur",
+              "phrase": "thick fur",
+              "zh": "厚毛"
+            }
+          ]
+        },
+        {
+          "en": "The fur on the dog is wet.",
+          "zh": "狗的毛是湿的。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She touched the fur on the cat.",
+          "zh": "她摸了摸猫的毛。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The animal has white fur in winter.",
+          "zh": "这种动物在冬天长着白色的毛。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fur-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "The skin and hair of an animal used to make clothes or other things.",
+      "definition_zh": "毛皮；用于制作衣物或其他物品的动物皮毛。",
+      "grammar_zh": "fur coat；made of fur；real fur。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一件毛皮外套，蓝色毛绒领口。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The old coat is made of fur.",
+          "zh": "那件旧外套是用毛皮做的。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made of fur",
+              "phrase": "made of fur",
+              "zh": "用毛皮做的"
+            }
+          ]
+        },
+        {
+          "en": "She found a fur coat in the store.",
+          "zh": "她在商店里发现了一件毛皮外套。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fur coat",
+              "phrase": "fur coat",
+              "zh": "毛皮大衣"
+            }
+          ]
+        },
+        {
+          "en": "This hat is not made of real fur.",
+          "zh": "这顶帽子不是用真毛皮做的。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "real fur",
+              "phrase": "real fur",
+              "zh": "真毛皮"
+            }
+          ]
+        },
+        {
+          "en": "Some people choose not to buy fur.",
+          "zh": "有些人选择不购买毛皮制品。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The shop does not sell fur.",
+          "zh": "这家商店不卖毛皮制品。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "fur"
+    ],
+    "note_zh": "多为不可数名词，表示动物的毛，也可指用于衣物等的毛皮。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "hair",
+      "meaning_zh": "毛发"
+    },
+    {
+      "word": "animal",
+      "meaning_zh": "动物"
+    },
+    {
+      "word": "coat",
+      "meaning_zh": "外套"
+    },
+    {
+      "word": "skin",
+      "meaning_zh": "皮肤"
+    }
+  ],
   "source_entries": [
     {
       "entry": "fur",
@@ -29,7 +180,299 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F ER1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 52,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "thick": [
+        "thick"
+      ],
+      "soft": [
+        "soft"
+      ],
+      "hair": [
+        "hair"
+      ],
+      "that": [
+        "that"
+      ],
+      "covers": [
+        "cover"
+      ],
+      "the": [
+        "the"
+      ],
+      "body": [
+        "body"
+      ],
+      "of": [
+        "of"
+      ],
+      "some": [
+        "some"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "cat": [
+        "cat"
+      ],
+      "has": [
+        "have"
+      ],
+      "fur": [
+        "fur"
+      ],
+      "bear": [
+        "bear"
+      ],
+      "on": [
+        "on"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "is": [
+        "be"
+      ],
+      "wet": [
+        "wet"
+      ],
+      "She": [
+        "she"
+      ],
+      "touched": [
+        "touch"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "white": [
+        "white"
+      ],
+      "in": [
+        "in"
+      ],
+      "winter": [
+        "winter"
+      ],
+      "skin": [
+        "skin"
+      ],
+      "and": [
+        "and"
+      ],
+      "an": [
+        "an"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "make": [
+        "make"
+      ],
+      "clothes": [
+        "clothes"
+      ],
+      "or": [
+        "or"
+      ],
+      "other": [
+        "other"
+      ],
+      "things": [
+        "thing"
+      ],
+      "old": [
+        "old"
+      ],
+      "coat": [
+        "coat"
+      ],
+      "made": [
+        "make"
+      ],
+      "found": [
+        "found"
+      ],
+      "a": [
+        "a"
+      ],
+      "store": [
+        "store"
+      ],
+      "This": [
+        "this"
+      ],
+      "hat": [
+        "hat"
+      ],
+      "not": [
+        "not"
+      ],
+      "real": [
+        "real"
+      ],
+      "Some": [
+        "some"
+      ],
+      "people": [
+        "people"
+      ],
+      "choose": [
+        "choose"
+      ],
+      "buy": [
+        "buy"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "does": [
+        "do"
+      ],
+      "sell": [
+        "sell"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"fur\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "fur",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The cat has soft fur.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -20.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The bear has thick fur.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -21.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The fur on the dog is wet.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She touched the fur on the cat.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The animal has white fur in winter.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.11,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The old coat is made of fur.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She found a fur coat in the store.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "This hat is not made of real fur.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Some people choose not to buy fur.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The shop does not sell fur.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

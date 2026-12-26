@@ -2,26 +2,235 @@
   "word_id": "ox3000-gap",
   "word": "gap",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ɡæp/",
+  "syllables": [
+    "gap"
+  ],
+  "display_word": "gap",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "gap-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "An empty space between two things or parts of something.",
+      "definition_zh": "缝隙；空隙；两个物体之间的空处。",
+      "grammar_zh": "gap between；a small gap；fill a gap。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两块积木中间蓝色箭头标出缝隙。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There is a gap between the two chairs.",
+          "zh": "两把椅子之间有空隙。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gap between",
+              "phrase": "gap between",
+              "zh": "……之间的空隙"
+            }
+          ]
+        },
+        {
+          "en": "The dog went through a gap in the wall.",
+          "zh": "狗穿过墙上的缝隙。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Leave a small gap between the boxes.",
+          "zh": "箱子之间留一点空隙。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "small gap",
+              "phrase": "small gap",
+              "zh": "小空隙"
+            }
+          ]
+        },
+        {
+          "en": "I can see light through the gap.",
+          "zh": "我可以透过缝隙看到光。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Fill the gap with paper.",
+          "zh": "用纸填上这个空隙。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Fill the gap",
+              "phrase": "Fill the gap",
+              "zh": "填补空隙"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "gap-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A difference between two groups, amounts, or levels.",
+      "definition_zh": "差距；两个群体、数量或水平之间的区别。",
+      "grammar_zh": "the gap between；a wide gap；close the gap。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "高低两个蓝色柱状条，箭头显示高度差。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There is a big gap between the two prices.",
+          "zh": "两个价格差距很大。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The gap between the teams is small.",
+          "zh": "两队之间的差距很小。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to close the gap.",
+          "zh": "我们需要缩小差距。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "close the gap",
+              "phrase": "close the gap",
+              "zh": "缩小差距"
+            }
+          ]
+        },
+        {
+          "en": "The gap in pay is a problem.",
+          "zh": "薪酬差距是一个问题。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gap in pay",
+              "phrase": "gap in pay",
+              "zh": "薪酬差距"
+            }
+          ]
+        },
+        {
+          "en": "The gap between rich and poor is growing.",
+          "zh": "贫富差距正在扩大。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "gap-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A period of time when nothing happens or when you stop doing something.",
+      "definition_zh": "时间间隔；某项活动之间的空档。",
+      "grammar_zh": "a gap of；a gap between lessons；a gap year。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "两个日历时间段之间空白，蓝色括号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There is a gap of two hours between lessons.",
+          "zh": "两节课之间有两小时的空档。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gap of two hours",
+              "phrase": "gap of two hours",
+              "zh": "两个小时的间隔"
+            }
+          ]
+        },
+        {
+          "en": "I have a gap in my work history.",
+          "zh": "我的工作经历中有一段空档。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She took a gap year before college.",
+          "zh": "她上大学前休息了一年。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gap year",
+              "phrase": "gap year",
+              "zh": "间隔年"
+            }
+          ]
+        },
+        {
+          "en": "There was a long gap between his visits.",
+          "zh": "他两次来访之间间隔了很久。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We have a short gap before the next meeting.",
+          "zh": "下次会议前我们有一小段空闲时间。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "gap",
+      "gaps"
+    ],
+    "note_zh": "可数名词；gap between A and B 表示两者之间的间隔或差距。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "space",
+      "meaning_zh": "空间"
+    },
+    {
+      "word": "difference",
+      "meaning_zh": "差异"
+    },
+    {
+      "word": "break",
+      "meaning_zh": "间断"
+    },
+    {
+      "word": "distance",
+      "meaning_zh": "距离"
+    }
+  ],
   "source_entries": [
     {
       "entry": "gap",
@@ -29,7 +238,421 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): G AE1 P. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 76,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "An": [
+        "an"
+      ],
+      "empty": [
+        "empty"
+      ],
+      "space": [
+        "space"
+      ],
+      "between": [
+        "between"
+      ],
+      "two": [
+        "two"
+      ],
+      "things": [
+        "thing"
+      ],
+      "or": [
+        "or"
+      ],
+      "parts": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "something": [
+        "something"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "gap": [
+        "gap"
+      ],
+      "the": [
+        "the"
+      ],
+      "chairs": [
+        "chair"
+      ],
+      "The": [
+        "the"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "went": [
+        "go"
+      ],
+      "through": [
+        "through"
+      ],
+      "in": [
+        "in"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "Leave": [
+        "leave"
+      ],
+      "small": [
+        "small"
+      ],
+      "boxes": [
+        "box"
+      ],
+      "I": [
+        "i"
+      ],
+      "can": [
+        "can"
+      ],
+      "see": [
+        "see"
+      ],
+      "light": [
+        "light"
+      ],
+      "Fill": [
+        "fill"
+      ],
+      "with": [
+        "with"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "A": [
+        "a"
+      ],
+      "difference": [
+        "difference"
+      ],
+      "groups": [
+        "group"
+      ],
+      "amounts": [
+        "amount"
+      ],
+      "levels": [
+        "level"
+      ],
+      "big": [
+        "big"
+      ],
+      "prices": [
+        "price"
+      ],
+      "teams": [
+        "team"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "close": [
+        "close"
+      ],
+      "pay": [
+        "pay"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "rich": [
+        "rich"
+      ],
+      "and": [
+        "and"
+      ],
+      "poor": [
+        "poor"
+      ],
+      "growing": [
+        "grow"
+      ],
+      "period": [
+        "period"
+      ],
+      "time": [
+        "time"
+      ],
+      "when": [
+        "when"
+      ],
+      "nothing": [
+        "nothing"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "you": [
+        "you"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "doing": [
+        "do"
+      ],
+      "hours": [
+        "hour"
+      ],
+      "lessons": [
+        "lesson"
+      ],
+      "have": [
+        "have"
+      ],
+      "my": [
+        "my"
+      ],
+      "work": [
+        "work"
+      ],
+      "history": [
+        "history"
+      ],
+      "She": [
+        "she"
+      ],
+      "took": [
+        "take"
+      ],
+      "year": [
+        "year"
+      ],
+      "before": [
+        "before"
+      ],
+      "college": [
+        "college"
+      ],
+      "was": [
+        "be"
+      ],
+      "long": [
+        "long"
+      ],
+      "his": [
+        "his"
+      ],
+      "visits": [
+        "visit"
+      ],
+      "short": [
+        "short"
+      ],
+      "next": [
+        "next"
+      ],
+      "meeting": [
+        "meeting"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"gap\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "gap",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "There is a gap between the two chairs.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The dog went through a gap in the wall.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Leave a small gap between the boxes.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I can see light through the gap.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Fill the gap with paper.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "There is a big gap between the two prices.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The gap between the teams is small.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We need to close the gap.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -16.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The gap in pay is a problem.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The gap between rich and poor is growing.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "There is a gap of two hours between lessons.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "I have a gap in my work history.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -20.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She took a gap year before college.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "There was a long gap between his visits.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -17.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We have a short gap before the next meeting.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
