@@ -2,26 +2,235 @@
   "word_id": "ox3000-cup",
   "word": "cup",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kʌp/",
+  "syllables": [
+    "cup"
+  ],
+  "display_word": "cup",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "cup-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A small round container, often with a handle, used for drinking.",
+      "definition_zh": "杯子；通常带有把手的饮用容器。",
+      "grammar_zh": "coffee cup；tea cup；in a cup。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个带把手的蓝色陶瓷杯。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I put the cup on the table.",
+          "zh": "我把杯子放在桌子上。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please wash your cup.",
+          "zh": "请洗一下你的杯子。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This cup is too hot to hold.",
+          "zh": "这个杯子太烫，拿不了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She bought a new coffee cup.",
+          "zh": "她买了一个新咖啡杯。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "coffee cup",
+              "phrase": "coffee cup",
+              "zh": "咖啡杯"
+            }
+          ]
+        },
+        {
+          "en": "There are six cups in the kitchen.",
+          "zh": "厨房里有六个杯子。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cup-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The amount that a cup can hold, also used for measuring food or drink.",
+      "definition_zh": "一杯；也指烹饪中用来计量食物或液体的容量单位。",
+      "grammar_zh": "a cup of；one cup of flour；two cups of water。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个蓝色量杯装满面粉，旁边有搅拌碗。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I would like a cup of tea.",
+          "zh": "我想喝一杯茶。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a cup of tea",
+              "phrase": "a cup of tea",
+              "zh": "一杯茶"
+            }
+          ]
+        },
+        {
+          "en": "Add two cups of water.",
+          "zh": "加入两杯水。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "two cups of water",
+              "phrase": "two cups of water",
+              "zh": "两杯水"
+            }
+          ]
+        },
+        {
+          "en": "We need one cup of flour.",
+          "zh": "我们需要一杯面粉。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "one cup of flour",
+              "phrase": "one cup of flour",
+              "zh": "一杯面粉"
+            }
+          ]
+        },
+        {
+          "en": "He drinks a cup of coffee every morning.",
+          "zh": "他每天早上喝一杯咖啡。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Use half a cup of milk.",
+          "zh": "使用半杯牛奶。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "half a cup of",
+              "phrase": "half a cup of",
+              "zh": "半杯……"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cup-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A prize in the shape of a large cup, given to the winner of a game or competition.",
+      "definition_zh": "奖杯；授予比赛获胜者的杯状奖品。",
+      "grammar_zh": "win a cup；the cup；a cup competition。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个带双耳的蓝色冠军奖杯放在台座上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Our team won the cup.",
+          "zh": "我们队赢得了奖杯。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "won the cup",
+              "phrase": "won the cup",
+              "zh": "赢得奖杯"
+            }
+          ]
+        },
+        {
+          "en": "They held the cup up for everyone to see.",
+          "zh": "他们举起奖杯让大家看。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The cup is on display at the school.",
+          "zh": "奖杯正在学校展出。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on display",
+              "phrase": "on display",
+              "zh": "展出"
+            }
+          ]
+        },
+        {
+          "en": "She was happy to take home the cup.",
+          "zh": "她很高兴把奖杯带回家。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Last year we lost the cup to another team.",
+          "zh": "去年我们把奖杯输给了另一支队伍。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "cup",
+      "cups"
+    ],
+    "note_zh": "可数名词，复数 cups；美式食谱中 cup 是容量单位。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "glass",
+      "meaning_zh": "玻璃杯"
+    },
+    {
+      "word": "bowl",
+      "meaning_zh": "碗"
+    },
+    {
+      "word": "tea",
+      "meaning_zh": "茶"
+    },
+    {
+      "word": "trophy",
+      "meaning_zh": "奖杯"
+    }
+  ],
   "source_entries": [
     {
       "entry": "cup",
@@ -29,7 +238,463 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K AH1 P. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 90,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "small": [
+        "small"
+      ],
+      "round": [
+        "round"
+      ],
+      "container": [
+        "container"
+      ],
+      "often": [
+        "often"
+      ],
+      "with": [
+        "with"
+      ],
+      "a": [
+        "a"
+      ],
+      "handle": [
+        "handle"
+      ],
+      "used": [
+        "used"
+      ],
+      "for": [
+        "for"
+      ],
+      "drinking": [
+        "drink"
+      ],
+      "I": [
+        "i"
+      ],
+      "put": [
+        "put"
+      ],
+      "the": [
+        "the"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "on": [
+        "on"
+      ],
+      "table": [
+        "table"
+      ],
+      "Please": [
+        "please"
+      ],
+      "wash": [
+        "wash"
+      ],
+      "your": [
+        "your"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "too": [
+        "too"
+      ],
+      "hot": [
+        "hot"
+      ],
+      "to": [
+        "to"
+      ],
+      "hold": [
+        "hold"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "new": [
+        "new"
+      ],
+      "coffee": [
+        "coffee"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "six": [
+        "six"
+      ],
+      "cups": [
+        "cup"
+      ],
+      "in": [
+        "in"
+      ],
+      "kitchen": [
+        "kitchen"
+      ],
+      "The": [
+        "the"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "that": [
+        "that"
+      ],
+      "can": [
+        "can"
+      ],
+      "also": [
+        "also"
+      ],
+      "measuring": [
+        "measure"
+      ],
+      "food": [
+        "food"
+      ],
+      "or": [
+        "or"
+      ],
+      "drink": [
+        "drink"
+      ],
+      "would": [
+        "would"
+      ],
+      "like": [
+        "like"
+      ],
+      "of": [
+        "of"
+      ],
+      "tea": [
+        "tea"
+      ],
+      "Add": [
+        "add"
+      ],
+      "two": [
+        "two"
+      ],
+      "water": [
+        "water"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "one": [
+        "one"
+      ],
+      "flour": [
+        "flour"
+      ],
+      "He": [
+        "he"
+      ],
+      "drinks": [
+        "drink"
+      ],
+      "every": [
+        "every"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "Use": [
+        "use"
+      ],
+      "half": [
+        "half"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "prize": [
+        "prize"
+      ],
+      "shape": [
+        "shape"
+      ],
+      "large": [
+        "large"
+      ],
+      "given": [
+        "give"
+      ],
+      "winner": [
+        "winner"
+      ],
+      "game": [
+        "game"
+      ],
+      "competition": [
+        "competition"
+      ],
+      "Our": [
+        "our"
+      ],
+      "team": [
+        "team"
+      ],
+      "won": [
+        "win"
+      ],
+      "They": [
+        "they"
+      ],
+      "held": [
+        "hold"
+      ],
+      "up": [
+        "up"
+      ],
+      "everyone": [
+        "everyone"
+      ],
+      "see": [
+        "see"
+      ],
+      "display": [
+        "display"
+      ],
+      "at": [
+        "at"
+      ],
+      "school": [
+        "school"
+      ],
+      "was": [
+        "be"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "take": [
+        "take"
+      ],
+      "home": [
+        "home"
+      ],
+      "Last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "we": [
+        "we"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "another": [
+        "another"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"cup\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "cup",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I put the cup on the table.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -21.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Please wash your cup.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "This cup is too hot to hold.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She bought a new coffee cup.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There are six cups in the kitchen.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I would like a cup of tea.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Add two cups of water.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We need one cup of flour.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.41,
+        "rms_dbfs": -16.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He drinks a cup of coffee every morning.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Use half a cup of milk.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Our team won the cup.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -21.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "They held the cup up for everyone to see.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The cup is on display at the school.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She was happy to take home the cup.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Last year we lost the cup to another team.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,27 +2,497 @@
   "word_id": "ox3000-cut",
   "word": "cut",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B1"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kʌt/",
+  "syllables": [
+    "cut"
+  ],
+  "display_word": "cut",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "cut-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To make something into pieces or open it with a sharp tool.",
+      "definition_zh": "切；剪；割开；用锋利工具分开物体。",
+      "grammar_zh": "cut into pieces；cut in half；cut up。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "手在案板上将蓝色蔬菜切成小块。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Cut the apple in half.",
+          "zh": "把苹果切成两半。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Cut the apple in half",
+              "phrase": "Cut the apple in half",
+              "zh": "把苹果切成两半"
+            }
+          ]
+        },
+        {
+          "en": "She cut the paper into pieces.",
+          "zh": "她把纸剪成了小块。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut the paper into pieces",
+              "phrase": "cut the paper into pieces",
+              "zh": "把纸剪成小块"
+            }
+          ]
+        },
+        {
+          "en": "Can you cut up the vegetables?",
+          "zh": "你能把蔬菜切碎吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut up",
+              "phrase": "cut up",
+              "zh": "切碎"
+            }
+          ]
+        },
+        {
+          "en": "He cut a piece of bread for me.",
+          "zh": "他切了一块面包给我。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Use a knife to cut the cake.",
+          "zh": "用刀切蛋糕。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cut-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To hurt part of your body with something sharp.",
+      "definition_zh": "割伤；划伤身体的某一部位。",
+      "grammar_zh": "cut your finger；cut yourself；be cut by。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人物看见指尖被纸边轻微划伤，无血腥画面。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I cut my finger on a piece of paper.",
+          "zh": "我的手指被一张纸划伤了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut my finger",
+              "phrase": "cut my finger",
+              "zh": "割伤手指"
+            }
+          ]
+        },
+        {
+          "en": "Be careful not to cut yourself.",
+          "zh": "小心别割伤自己。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut yourself",
+              "phrase": "cut yourself",
+              "zh": "割伤自己"
+            }
+          ]
+        },
+        {
+          "en": "She cut her hand while cooking.",
+          "zh": "她做饭时划伤了手。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The broken glass cut his arm.",
+          "zh": "碎玻璃划伤了他的手臂。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He cut his leg when he fell.",
+          "zh": "他摔倒时划伤了腿。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cut-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To make hair, grass, or something similar shorter.",
+      "definition_zh": "剪短；修剪头发、草等。",
+      "grammar_zh": "cut your hair；cut the grass；have your hair cut。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "理发师用剪刀剪短蓝色头发末端。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I need to cut my hair.",
+          "zh": "我需要剪头发。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut my hair",
+              "phrase": "cut my hair",
+              "zh": "剪头发"
+            }
+          ]
+        },
+        {
+          "en": "He cuts the grass every Saturday.",
+          "zh": "他每星期六修剪草坪。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cuts the grass",
+              "phrase": "cuts the grass",
+              "zh": "修剪草坪"
+            }
+          ]
+        },
+        {
+          "en": "She had her hair cut yesterday.",
+          "zh": "她昨天理了发。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "had her hair cut",
+              "phrase": "had her hair cut",
+              "zh": "理了发"
+            }
+          ]
+        },
+        {
+          "en": "Can you cut my hair a little shorter?",
+          "zh": "能把我的头发剪短一点吗？",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We cut the grass before the party.",
+          "zh": "我们在聚会前修剪了草坪。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cut-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To make an amount, cost, or number smaller.",
+      "definition_zh": "减少；削减；降低数量或费用。",
+      "grammar_zh": "cut costs；cut prices；cut down on。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "较多硬币与较少蓝色硬币形成对比，箭头向下。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The store cut its prices last week.",
+          "zh": "商店上周降低了价格。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut its prices",
+              "phrase": "cut its prices",
+              "zh": "降低价格"
+            }
+          ]
+        },
+        {
+          "en": "We need to cut our costs.",
+          "zh": "我们需要削减成本。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut our costs",
+              "phrase": "cut our costs",
+              "zh": "削减成本"
+            }
+          ]
+        },
+        {
+          "en": "She cut down on sugar.",
+          "zh": "她减少了糖的摄入。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut down on",
+              "phrase": "cut down on",
+              "zh": "减少……"
+            }
+          ]
+        },
+        {
+          "en": "They cut the number of meetings.",
+          "zh": "他们减少了会议次数。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We can cut the time in half.",
+          "zh": "我们可以把时间减半。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut the time in half",
+              "phrase": "cut the time in half",
+              "zh": "把时间减半"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cut-05",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To remove something that is not wanted or needed from a piece of work, plan, or list.",
+      "definition_zh": "删去；删减；从作品、计划或列表中移除。",
+      "grammar_zh": "cut something out；cut a scene；cut from a list。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一段影片中间的蓝色画格被剪刀删去。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please cut this part out of the video.",
+          "zh": "请把视频的这一部分删掉。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut this part out",
+              "phrase": "cut this part out",
+              "zh": "删去这一部分"
+            }
+          ]
+        },
+        {
+          "en": "They cut a scene from the movie.",
+          "zh": "他们从电影里删掉了一个场景。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut a scene",
+              "phrase": "cut a scene",
+              "zh": "删减一个场景"
+            }
+          ]
+        },
+        {
+          "en": "I cut three words from the letter.",
+          "zh": "我从信里删掉了三个词。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The teacher told me to cut the last sentence.",
+          "zh": "老师让我删掉最后一句。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We cut one activity from the plan.",
+          "zh": "我们从计划中取消了一项活动。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cut-06",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A place where your skin has been hurt by something sharp.",
+      "definition_zh": "伤口；割伤处；皮肤被锋利物体划伤形成的伤口。",
+      "grammar_zh": "a small cut；a deep cut；a cut on your hand。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "一只手上有轻微划伤并贴了蓝色创可贴，无血腥。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I have a small cut on my finger.",
+          "zh": "我的手指上有一个小伤口。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "small cut",
+              "phrase": "small cut",
+              "zh": "小伤口"
+            }
+          ]
+        },
+        {
+          "en": "Wash the cut with clean water.",
+          "zh": "用清水清洗伤口。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She covered the cut with a clean piece of cloth.",
+          "zh": "她用一块干净的布盖住伤口。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He had a cut on his knee.",
+          "zh": "他的膝盖有个伤口。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a cut on his knee",
+              "phrase": "a cut on his knee",
+              "zh": "膝盖上的伤口"
+            }
+          ]
+        },
+        {
+          "en": "The cut is getting better.",
+          "zh": "伤口正在好转。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cut-07",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A reduction in an amount, number, or cost.",
+      "definition_zh": "削减；减少；降低的幅度。",
+      "grammar_zh": "a pay cut；a cut in costs；a price cut。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "前后两张工资袋对比，蓝色硬币减少。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He took a pay cut when he changed jobs.",
+          "zh": "他换工作时工资有所降低。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pay cut",
+              "phrase": "pay cut",
+              "zh": "降薪"
+            }
+          ]
+        },
+        {
+          "en": "The store made a price cut.",
+          "zh": "商店降低了价格。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "price cut",
+              "phrase": "price cut",
+              "zh": "降价"
+            }
+          ]
+        },
+        {
+          "en": "They plan a cut in spending next year.",
+          "zh": "他们计划明年削减支出。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut in spending",
+              "phrase": "cut in spending",
+              "zh": "削减支出"
+            }
+          ]
+        },
+        {
+          "en": "The company made a cut in costs.",
+          "zh": "公司削减了成本。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "That cut in price saved us money.",
+          "zh": "那次降价让我们省了钱。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cut in price",
+              "phrase": "cut in price",
+              "zh": "价格下降"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "cut",
+      "cuts",
+      "cut",
+      "cutting"
+    ],
+    "note_zh": "不规则动词，过去式和过去分词 cut；现在分词 cutting；名词复数 cuts。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "divide",
+      "meaning_zh": "分开"
+    },
+    {
+      "word": "slice",
+      "meaning_zh": "切片"
+    },
+    {
+      "word": "reduce",
+      "meaning_zh": "减少"
+    },
+    {
+      "word": "hurt",
+      "meaning_zh": "伤害"
+    }
+  ],
   "source_entries": [
     {
       "entry": "cut",
@@ -35,7 +505,831 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K AH1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 146,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "make": [
+        "make"
+      ],
+      "something": [
+        "something"
+      ],
+      "into": [
+        "into"
+      ],
+      "pieces": [
+        "piece"
+      ],
+      "or": [
+        "or"
+      ],
+      "open": [
+        "open"
+      ],
+      "it": [
+        "it"
+      ],
+      "with": [
+        "with"
+      ],
+      "a": [
+        "a"
+      ],
+      "sharp": [
+        "sharp"
+      ],
+      "tool": [
+        "tool"
+      ],
+      "Cut": [
+        "cut"
+      ],
+      "the": [
+        "the"
+      ],
+      "apple": [
+        "apple"
+      ],
+      "in": [
+        "in"
+      ],
+      "half": [
+        "half"
+      ],
+      "She": [
+        "she"
+      ],
+      "cut": [
+        "cut"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "up": [
+        "up"
+      ],
+      "vegetables": [
+        "vegetable"
+      ],
+      "He": [
+        "he"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "bread": [
+        "bread"
+      ],
+      "for": [
+        "for"
+      ],
+      "me": [
+        "me"
+      ],
+      "Use": [
+        "use"
+      ],
+      "knife": [
+        "knife"
+      ],
+      "to": [
+        "to"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "hurt": [
+        "hurt"
+      ],
+      "part": [
+        "part"
+      ],
+      "your": [
+        "your"
+      ],
+      "body": [
+        "body"
+      ],
+      "I": [
+        "i"
+      ],
+      "my": [
+        "my"
+      ],
+      "finger": [
+        "finger"
+      ],
+      "on": [
+        "on"
+      ],
+      "Be": [
+        "be"
+      ],
+      "careful": [
+        "careful"
+      ],
+      "not": [
+        "not"
+      ],
+      "yourself": [
+        "yourself"
+      ],
+      "her": [
+        "her"
+      ],
+      "hand": [
+        "hand"
+      ],
+      "while": [
+        "while"
+      ],
+      "cooking": [
+        "cooking"
+      ],
+      "The": [
+        "the"
+      ],
+      "broken": [
+        "broken"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "his": [
+        "his"
+      ],
+      "arm": [
+        "arm"
+      ],
+      "leg": [
+        "leg"
+      ],
+      "when": [
+        "when"
+      ],
+      "he": [
+        "he"
+      ],
+      "fell": [
+        "fall"
+      ],
+      "hair": [
+        "hair"
+      ],
+      "grass": [
+        "grass"
+      ],
+      "similar": [
+        "similar"
+      ],
+      "shorter": [
+        "short"
+      ],
+      "need": [
+        "need"
+      ],
+      "cuts": [
+        "cut"
+      ],
+      "every": [
+        "every"
+      ],
+      "Saturday": [
+        "saturday"
+      ],
+      "had": [
+        "have"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "little": [
+        "little"
+      ],
+      "We": [
+        "we"
+      ],
+      "before": [
+        "before"
+      ],
+      "party": [
+        "party"
+      ],
+      "an": [
+        "an"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "number": [
+        "number"
+      ],
+      "smaller": [
+        "small"
+      ],
+      "store": [
+        "store"
+      ],
+      "its": [
+        "its"
+      ],
+      "prices": [
+        "price"
+      ],
+      "last": [
+        "last"
+      ],
+      "week": [
+        "week"
+      ],
+      "our": [
+        "our"
+      ],
+      "costs": [
+        "cost"
+      ],
+      "down": [
+        "down"
+      ],
+      "sugar": [
+        "sugar"
+      ],
+      "They": [
+        "they"
+      ],
+      "meetings": [
+        "meeting"
+      ],
+      "can": [
+        "can"
+      ],
+      "time": [
+        "time"
+      ],
+      "remove": [
+        "remove"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "wanted": [
+        "want"
+      ],
+      "needed": [
+        "need"
+      ],
+      "from": [
+        "from"
+      ],
+      "work": [
+        "work"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "list": [
+        "list"
+      ],
+      "Please": [
+        "please"
+      ],
+      "this": [
+        "this"
+      ],
+      "out": [
+        "out"
+      ],
+      "video": [
+        "video"
+      ],
+      "scene": [
+        "scene"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "three": [
+        "three"
+      ],
+      "words": [
+        "word"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "told": [
+        "tell"
+      ],
+      "sentence": [
+        "sentence"
+      ],
+      "one": [
+        "one"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "A": [
+        "a"
+      ],
+      "place": [
+        "place"
+      ],
+      "where": [
+        "where"
+      ],
+      "skin": [
+        "skin"
+      ],
+      "has": [
+        "have"
+      ],
+      "been": [
+        "be"
+      ],
+      "by": [
+        "by"
+      ],
+      "have": [
+        "have"
+      ],
+      "small": [
+        "small"
+      ],
+      "Wash": [
+        "wash"
+      ],
+      "clean": [
+        "clean"
+      ],
+      "water": [
+        "water"
+      ],
+      "covered": [
+        "covered"
+      ],
+      "cloth": [
+        "cloth"
+      ],
+      "knee": [
+        "knee"
+      ],
+      "getting": [
+        "get"
+      ],
+      "better": [
+        "better"
+      ],
+      "reduction": [
+        "reduction"
+      ],
+      "took": [
+        "take"
+      ],
+      "pay": [
+        "pay"
+      ],
+      "changed": [
+        "change"
+      ],
+      "jobs": [
+        "job"
+      ],
+      "made": [
+        "make"
+      ],
+      "price": [
+        "price"
+      ],
+      "spending": [
+        "spending"
+      ],
+      "next": [
+        "next"
+      ],
+      "year": [
+        "year"
+      ],
+      "company": [
+        "company"
+      ],
+      "That": [
+        "that"
+      ],
+      "saved": [
+        "save"
+      ],
+      "us": [
+        "us"
+      ],
+      "money": [
+        "money"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"cut\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "cut",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Cut the apple in half.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She cut the paper into pieces.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Can you cut up the vegetables?",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He cut a piece of bread for me.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Use a knife to cut the cake.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I cut my finger on a piece of paper.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Be careful not to cut yourself.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She cut her hand while cooking.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The broken glass cut his arm.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He cut his leg when he fell.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I need to cut my hair.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He cuts the grass every Saturday.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She had her hair cut yesterday.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Can you cut my hair a little shorter?",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We cut the grass before the party.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The store cut its prices last week.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "We need to cut our costs.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She cut down on sugar.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "They cut the number of meetings.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "We can cut the time in half.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Please cut this part out of the video.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "They cut a scene from the movie.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "I cut three words from the letter.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The teacher told me to cut the last sentence.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "We cut one activity from the plan.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I have a small cut on my finger.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "Wash the cut with clean water.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "She covered the cut with a clean piece of cloth.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "He had a cut on his knee.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -16.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The cut is getting better.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "He took a pay cut when he changed jobs.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "The store made a price cut.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "They plan a cut in spending next year.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The company made a cut in costs.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "That cut in price saved us money.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,103 @@
   "word_id": "ox3000-cow",
   "word": "cow",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kaʊ/",
+  "syllables": [
+    "cow"
+  ],
+  "display_word": "cow",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "cow-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A large female animal kept on farms, especially for its milk.",
+      "definition_zh": "母牛；奶牛；常为产奶而饲养的大型农场动物。",
+      "grammar_zh": "milk a cow；cows on a farm。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一头奶牛站在蓝色小奶桶旁边。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The cows are eating grass.",
+          "zh": "牛群正在吃草。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We saw a cow on the farm.",
+          "zh": "我们在农场看到了一头牛。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Cows give us milk.",
+          "zh": "奶牛给我们提供牛奶。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My uncle has ten cows.",
+          "zh": "我叔叔养了十头牛。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The farmer gets milk from the cows every morning.",
+          "zh": "农民每天早上从奶牛身上获得牛奶。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "cow",
+      "cows"
+    ],
+    "note_zh": "可数名词，复数 cows；cow 指成年母牛，也常泛指牛。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "farm",
+      "meaning_zh": "农场"
+    },
+    {
+      "word": "milk",
+      "meaning_zh": "牛奶"
+    },
+    {
+      "word": "animal",
+      "meaning_zh": "动物"
+    },
+    {
+      "word": "grass",
+      "meaning_zh": "草"
+    }
+  ],
   "source_entries": [
     {
       "entry": "cow",
@@ -29,7 +106,195 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K AW1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 34,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "large": [
+        "large"
+      ],
+      "female": [
+        "female"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "kept": [
+        "keep"
+      ],
+      "on": [
+        "on"
+      ],
+      "farms": [
+        "farm"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "for": [
+        "for"
+      ],
+      "its": [
+        "its"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "The": [
+        "the"
+      ],
+      "cows": [
+        "cow"
+      ],
+      "are": [
+        "be"
+      ],
+      "eating": [
+        "eat"
+      ],
+      "grass": [
+        "grass"
+      ],
+      "We": [
+        "we"
+      ],
+      "saw": [
+        "see"
+      ],
+      "a": [
+        "a"
+      ],
+      "cow": [
+        "cow"
+      ],
+      "the": [
+        "the"
+      ],
+      "farm": [
+        "farm"
+      ],
+      "Cows": [
+        "cow"
+      ],
+      "give": [
+        "give"
+      ],
+      "us": [
+        "us"
+      ],
+      "My": [
+        "my"
+      ],
+      "uncle": [
+        "uncle"
+      ],
+      "has": [
+        "have"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "farmer": [
+        "farmer"
+      ],
+      "gets": [
+        "get"
+      ],
+      "from": [
+        "from"
+      ],
+      "every": [
+        "every"
+      ],
+      "morning": [
+        "morning"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"cow\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "cow",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The cows are eating grass.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We saw a cow on the farm.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Cows give us milk.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "My uncle has ten cows.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The farmer gets milk from the cows every morning.",
+        "duration_sec": 2.932,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
