@@ -2,26 +2,372 @@
   "word_id": "ox3000-pin",
   "word": "pin",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/pɪn/",
+  "syllables": [
+    "pin"
+  ],
+  "display_word": "pin",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "pin-01",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A small thin piece of metal with a sharp end, used to hold things together or in place.",
+      "definition_zh": "别针；大头针；用来固定物品的小尖金属针。",
+      "grammar_zh": "a pin；a safety pin；a pin on a board。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色图钉把纸固定在板上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She used a pin to hold the paper up.",
+          "zh": "她用大头针把纸固定起来。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Be careful with the sharp pin.",
+          "zh": "小心那枚尖针。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I found a pin on the floor.",
+          "zh": "我在地板上找到一枚针。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The pin held the picture on the board.",
+          "zh": "大头针把图片固定在板上。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He put a pin through the paper.",
+          "zh": "他用一枚针穿过纸张。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pin-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A mark shaped like a pin that shows a place on a map.",
+      "definition_zh": "地图图钉；用于标记地图位置的图标。",
+      "grammar_zh": "map pin；drop a pin；put a pin on the map。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色地图位置图钉突出一个地点。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Put a pin on the map.",
+          "zh": "在地图上标记一个位置。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pin on the map",
+              "phrase": "pin on the map",
+              "zh": "地图标记"
+            }
+          ]
+        },
+        {
+          "en": "The blue pin shows our hotel.",
+          "zh": "蓝色图钉显示了酒店的位置。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She sent me a map with a pin.",
+          "zh": "她发给我一张带标记的地图。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I put a pin where we will meet.",
+          "zh": "我标记了我们将见面的地点。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The pin marks the bus station.",
+          "zh": "图钉标记了公交车站。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pin-03",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A small group of numbers that you use to show who you are, usually written PIN.",
+      "definition_zh": "个人识别码；用于验证身份的一组数字，通常大写 PIN。不要向他人透露验证码或密码。",
+      "grammar_zh": "enter your PIN；keep your PIN safe。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "安全键盘与蓝色锁图标，屏幕为圆点，不显示真实数字。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Keep your PIN safe.",
+          "zh": "妥善保管你的个人识别码。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Keep your PIN safe",
+              "phrase": "Keep your PIN safe",
+              "zh": "保管好你的识别码"
+            }
+          ]
+        },
+        {
+          "en": "I forgot my PIN.",
+          "zh": "我忘了自己的个人识别码。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The machine asked me for a PIN.",
+          "zh": "机器要求我输入个人识别码。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Never tell anyone your PIN.",
+          "zh": "不要把你的识别码告诉其他人。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Enter your PIN on the screen.",
+          "zh": "在屏幕上输入你的个人识别码。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Enter your PIN",
+              "phrase": "Enter your PIN",
+              "zh": "输入个人识别码"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pin-04",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To attach or fix something to another thing with a pin.",
+      "definition_zh": "用针固定；别住；钉在某物上。",
+      "grammar_zh": "pin something to；pin something on。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "手用蓝色大头针把纸固定在公告板。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Pin the paper to the board.",
+          "zh": "把纸用大头针固定在板上。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Pin the paper to",
+              "phrase": "Pin the paper to",
+              "zh": "将纸固定在……"
+            }
+          ]
+        },
+        {
+          "en": "She pinned the picture on the wall.",
+          "zh": "她把图片别在墙上。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He pinned the note to his bag.",
+          "zh": "他把便条别在包上。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I pinned the list near the door.",
+          "zh": "我把清单别在门旁。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can you pin this card to the board?",
+          "zh": "你能把这张卡片固定在板上吗？",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pin-05",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To hold someone or something in one place so that they cannot move.",
+      "definition_zh": "按住；固定住；使无法移动。",
+      "grammar_zh": "pin something down；pin something against。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一本书的蓝色角被另一物固定住，无法移动，不涉及伤害。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The heavy book pinned the papers down.",
+          "zh": "那本重书压住了纸张。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pinned the papers down",
+              "phrase": "pinned the papers down",
+              "zh": "压住纸张"
+            }
+          ]
+        },
+        {
+          "en": "The box was pinned against the wall.",
+          "zh": "箱子被卡在墙边，无法移动。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The fallen tree pinned the bike to the ground.",
+          "zh": "倒下的树把自行车压在地上。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He pinned the map down with a book.",
+          "zh": "他用书把地图压住。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We pinned the paper down with two stones.",
+          "zh": "我们用两块石头把纸压住。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pin-06",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "Used with on to mean to put your hopes or the responsibility for something on someone or something.",
+      "definition_zh": "把希望或责任寄托、归在某人或某事上。",
+      "grammar_zh": "pin your hopes on；pin the blame on。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "蓝色希望星形箭头指向一位队员，表示寄托希望。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We pinned our hopes on the new plan.",
+          "zh": "我们把希望寄托在新计划上。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pinned our hopes on",
+              "phrase": "pinned our hopes on",
+              "zh": "把希望寄托在……"
+            }
+          ]
+        },
+        {
+          "en": "Do not pin the blame on her.",
+          "zh": "不要把责任归咎于她。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pin the blame on",
+              "phrase": "pin the blame on",
+              "zh": "把责任归咎于"
+            }
+          ]
+        },
+        {
+          "en": "He pinned his hopes on a good result.",
+          "zh": "他把希望寄托在好结果上。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They tried to pin the mistake on me.",
+          "zh": "他们试图把错误归咎于我。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She pinned her hopes on the team.",
+          "zh": "她把希望寄托在团队上。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "pin",
+      "pins",
+      "pinned",
+      "pinning"
+    ],
+    "note_zh": "名词为可数；动词表示固定，过去式、过去分词 pinned；PIN 大写可指个人识别号码。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "point",
+      "meaning_zh": "点"
+    },
+    {
+      "word": "sharp",
+      "meaning_zh": "尖的"
+    },
+    {
+      "word": "key",
+      "meaning_zh": "键"
+    },
+    {
+      "word": "needle",
+      "meaning_zh": "针"
+    }
+  ],
   "source_entries": [
     {
       "entry": "pin",
@@ -29,7 +375,739 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P IH1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 132,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "small": [
+        "small"
+      ],
+      "thin": [
+        "thin"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "metal": [
+        "metal"
+      ],
+      "with": [
+        "with"
+      ],
+      "a": [
+        "a"
+      ],
+      "sharp": [
+        "sharp"
+      ],
+      "end": [
+        "end"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "hold": [
+        "hold"
+      ],
+      "things": [
+        "thing"
+      ],
+      "together": [
+        "together"
+      ],
+      "or": [
+        "or"
+      ],
+      "in": [
+        "in"
+      ],
+      "place": [
+        "place"
+      ],
+      "She": [
+        "she"
+      ],
+      "pin": [
+        "pin"
+      ],
+      "the": [
+        "the"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "up": [
+        "up"
+      ],
+      "Be": [
+        "be"
+      ],
+      "careful": [
+        "careful"
+      ],
+      "I": [
+        "i"
+      ],
+      "found": [
+        "found"
+      ],
+      "on": [
+        "on"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "The": [
+        "the"
+      ],
+      "held": [
+        "hold"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "board": [
+        "board"
+      ],
+      "He": [
+        "he"
+      ],
+      "put": [
+        "put"
+      ],
+      "through": [
+        "through"
+      ],
+      "mark": [
+        "mark"
+      ],
+      "shaped": [
+        "shape"
+      ],
+      "like": [
+        "like"
+      ],
+      "that": [
+        "that"
+      ],
+      "shows": [
+        "show"
+      ],
+      "map": [
+        "map"
+      ],
+      "Put": [
+        "put"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "our": [
+        "our"
+      ],
+      "hotel": [
+        "hotel"
+      ],
+      "sent": [
+        "send"
+      ],
+      "me": [
+        "me"
+      ],
+      "where": [
+        "where"
+      ],
+      "we": [
+        "we"
+      ],
+      "will": [
+        "will"
+      ],
+      "meet": [
+        "meet"
+      ],
+      "marks": [
+        "mark"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "station": [
+        "station"
+      ],
+      "group": [
+        "group"
+      ],
+      "numbers": [
+        "number"
+      ],
+      "you": [
+        "you"
+      ],
+      "use": [
+        "use"
+      ],
+      "show": [
+        "show"
+      ],
+      "who": [
+        "who"
+      ],
+      "are": [
+        "be"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "written": [
+        "written"
+      ],
+      "PIN": [
+        "pin"
+      ],
+      "Keep": [
+        "keep"
+      ],
+      "your": [
+        "your"
+      ],
+      "safe": [
+        "safe"
+      ],
+      "forgot": [
+        "forget"
+      ],
+      "my": [
+        "my"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "for": [
+        "for"
+      ],
+      "Never": [
+        "never"
+      ],
+      "tell": [
+        "tell"
+      ],
+      "anyone": [
+        "anyone"
+      ],
+      "Enter": [
+        "enter"
+      ],
+      "screen": [
+        "screen"
+      ],
+      "To": [
+        "to"
+      ],
+      "attach": [
+        "attach"
+      ],
+      "fix": [
+        "fix"
+      ],
+      "something": [
+        "something"
+      ],
+      "another": [
+        "another"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "Pin": [
+        "pin"
+      ],
+      "pinned": [
+        "pin"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "note": [
+        "note"
+      ],
+      "his": [
+        "his"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "list": [
+        "list"
+      ],
+      "near": [
+        "near"
+      ],
+      "door": [
+        "door"
+      ],
+      "Can": [
+        "can"
+      ],
+      "this": [
+        "this"
+      ],
+      "card": [
+        "card"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "one": [
+        "one"
+      ],
+      "so": [
+        "so"
+      ],
+      "they": [
+        "they"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "move": [
+        "move"
+      ],
+      "heavy": [
+        "heavy"
+      ],
+      "book": [
+        "book"
+      ],
+      "papers": [
+        "paper"
+      ],
+      "down": [
+        "down"
+      ],
+      "box": [
+        "box"
+      ],
+      "was": [
+        "be"
+      ],
+      "against": [
+        "against"
+      ],
+      "fallen": [
+        "fall"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "bike": [
+        "bike"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "We": [
+        "we"
+      ],
+      "two": [
+        "two"
+      ],
+      "stones": [
+        "stone"
+      ],
+      "Used": [
+        "used"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "hopes": [
+        "hope"
+      ],
+      "responsibility": [
+        "responsibility"
+      ],
+      "new": [
+        "new"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "blame": [
+        "blame"
+      ],
+      "her": [
+        "her"
+      ],
+      "good": [
+        "good"
+      ],
+      "result": [
+        "result"
+      ],
+      "They": [
+        "they"
+      ],
+      "tried": [
+        "try"
+      ],
+      "mistake": [
+        "mistake"
+      ],
+      "team": [
+        "team"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"pin\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "pin",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -16.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She used a pin to hold the paper up.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Be careful with the sharp pin.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I found a pin on the floor.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -20.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The pin held the picture on the board.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He put a pin through the paper.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Put a pin on the map.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The blue pin shows our hotel.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She sent me a map with a pin.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "I put a pin where we will meet.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -22.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The pin marks the bus station.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Keep your PIN safe.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "I forgot my PIN.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The machine asked me for a PIN.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Never tell anyone your PIN.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -21.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Enter your PIN on the screen.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Pin the paper to the board.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She pinned the picture on the wall.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He pinned the note to his bag.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "I pinned the list near the door.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -21.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Can you pin this card to the board?",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The heavy book pinned the papers down.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The box was pinned against the wall.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The fallen tree pinned the bike to the ground.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "He pinned the map down with a book.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "We pinned the paper down with two stones.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "We pinned our hopes on the new plan.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "Do not pin the blame on her.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -17.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "He pinned his hopes on a good result.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "They tried to pin the mistake on me.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "She pinned her hopes on the team.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

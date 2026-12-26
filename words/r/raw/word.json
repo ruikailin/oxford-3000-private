@@ -2,26 +2,330 @@
   "word_id": "ox3000-raw",
   "word": "raw",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/rɔ/",
+  "syllables": [
+    "raw"
+  ],
+  "display_word": "raw",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "raw-01",
+      "pos": "adj.",
+      "level": "B2",
+      "pos_zh": "形容词",
+      "definition_en": "Not cooked.",
+      "definition_zh": "生的；未经烹调的食物。",
+      "grammar_zh": "raw meat；raw vegetables；raw fish。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "新鲜未烹调的蓝色盘中蔬菜与生食标记。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She likes to eat raw vegetables.",
+          "zh": "她喜欢吃生蔬菜。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "raw vegetables",
+              "phrase": "raw vegetables",
+              "zh": "生蔬菜"
+            }
+          ]
+        },
+        {
+          "en": "The meat is still raw.",
+          "zh": "肉还是生的。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do not eat the raw chicken.",
+          "zh": "不要吃生鸡肉。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "raw chicken",
+              "phrase": "raw chicken",
+              "zh": "生鸡肉"
+            }
+          ]
+        },
+        {
+          "en": "We bought some raw fish at the store.",
+          "zh": "我们在商店买了一些生鱼。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Tomatoes can be eaten raw.",
+          "zh": "番茄可以生吃。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "raw-02",
+      "pos": "adj.",
+      "level": "B2",
+      "pos_zh": "形容词",
+      "definition_en": "Not changed into a finished product or not yet treated in a particular way.",
+      "definition_zh": "未加工的；原材料状态的。",
+      "grammar_zh": "raw material；raw wood；raw sugar。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色标示原木，箭头通向成品桌子。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Wood is a raw material for furniture.",
+          "zh": "木材是家具的原材料。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "raw material",
+              "phrase": "raw material",
+              "zh": "原材料"
+            }
+          ]
+        },
+        {
+          "en": "The factory buys raw materials.",
+          "zh": "工厂购买原材料。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This is raw wood, not a finished table.",
+          "zh": "这是原木，不是做好的桌子。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They sell raw sugar at the store.",
+          "zh": "他们在商店出售原糖。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We use raw materials to make new things.",
+          "zh": "我们使用原材料制作新物品。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "raw-03",
+      "pos": "adj.",
+      "level": "B2",
+      "pos_zh": "形容词",
+      "definition_en": "Not yet studied, organized, or changed into a finished form, used about information or records.",
+      "definition_zh": "原始的；（数据、信息）未经整理、分析或处理。",
+      "grammar_zh": "raw data；raw information；raw numbers。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "蓝色未整理的数据点与整理后图表对比，无数字。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The team collected raw data.",
+          "zh": "团队收集了原始数据。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "raw data",
+              "phrase": "raw data",
+              "zh": "原始数据"
+            }
+          ]
+        },
+        {
+          "en": "We need to check the raw information.",
+          "zh": "我们需要检查原始信息。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She put the raw numbers in a table.",
+          "zh": "她把原始数字放进表格。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The raw data is not ready to use.",
+          "zh": "原始数据还未准备好使用。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He studied the raw data before writing the report.",
+          "zh": "他写报告前研究了原始数据。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "raw-04",
+      "pos": "adj.",
+      "level": "B2",
+      "pos_zh": "形容词",
+      "definition_en": "Painful because the skin has been hurt.",
+      "definition_zh": "（皮肤）擦痛的；磨损后疼痛的。",
+      "grammar_zh": "raw skin；hands feel raw。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "手指皮肤轻微不适，用蓝色区域示意，无伤口血液。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My hands felt raw after the work.",
+          "zh": "工作后我的双手感觉磨痛。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The skin on his foot was raw.",
+          "zh": "他脚上的皮肤磨伤了。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "was raw",
+              "phrase": "was raw",
+              "zh": "磨痛"
+            }
+          ]
+        },
+        {
+          "en": "Her hands became raw in the cold.",
+          "zh": "她的手在寒冷中变得疼痛。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The skin looked raw after the accident.",
+          "zh": "事故后皮肤看起来擦伤了。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The raw skin was painful.",
+          "zh": "擦伤的皮肤很痛。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "raw skin",
+              "phrase": "raw skin",
+              "zh": "擦伤的皮肤"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "raw-05",
+      "pos": "adj.",
+      "level": "B2",
+      "pos_zh": "形容词",
+      "definition_en": "Very strong and painful, used about feelings that have not had time to become less strong.",
+      "definition_zh": "强烈而未平复的；情感上的创伤或感受仍很痛苦。",
+      "grammar_zh": "raw feelings；raw emotion。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一个情绪悲伤的人，蓝色未愈合的心形图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Her feelings were still raw after the bad news.",
+          "zh": "听到坏消息后，她的感受仍很强烈。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He spoke with raw emotion.",
+          "zh": "他带着强烈而真实的情感说话。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "raw emotion",
+              "phrase": "raw emotion",
+              "zh": "强烈的情感"
+            }
+          ]
+        },
+        {
+          "en": "The pain of losing a friend was still raw.",
+          "zh": "失去朋友的痛苦仍未平复。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It brought back raw feelings.",
+          "zh": "这唤起了尚未平复的感受。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "raw feelings",
+              "phrase": "raw feelings",
+              "zh": "未平复的感情"
+            }
+          ]
+        },
+        {
+          "en": "The story was full of raw emotion.",
+          "zh": "故事充满了强烈的真实情感。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "raw"
+    ],
+    "note_zh": "形容词，表示生的、未加工的、未经处理的；也可表示皮肤擦伤或情绪尚未平复。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "cook",
+      "meaning_zh": "烹饪"
+    },
+    {
+      "word": "fresh",
+      "meaning_zh": "新鲜的"
+    },
+    {
+      "word": "material",
+      "meaning_zh": "材料"
+    },
+    {
+      "word": "natural",
+      "meaning_zh": "自然的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "raw",
@@ -29,7 +333,650 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): R AA1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 119,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Not": [
+        "not"
+      ],
+      "cooked": [
+        "cook"
+      ],
+      "She": [
+        "she"
+      ],
+      "likes": [
+        "like"
+      ],
+      "to": [
+        "to"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "raw": [
+        "raw"
+      ],
+      "vegetables": [
+        "vegetable"
+      ],
+      "The": [
+        "the"
+      ],
+      "meat": [
+        "meat"
+      ],
+      "is": [
+        "be"
+      ],
+      "still": [
+        "still"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "the": [
+        "the"
+      ],
+      "chicken": [
+        "chicken"
+      ],
+      "We": [
+        "we"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "some": [
+        "some"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "at": [
+        "at"
+      ],
+      "store": [
+        "store"
+      ],
+      "Tomatoes": [
+        "tomato"
+      ],
+      "can": [
+        "can"
+      ],
+      "be": [
+        "be"
+      ],
+      "eaten": [
+        "eat"
+      ],
+      "changed": [
+        "change"
+      ],
+      "into": [
+        "into"
+      ],
+      "a": [
+        "a"
+      ],
+      "finished": [
+        "finish"
+      ],
+      "product": [
+        "product"
+      ],
+      "or": [
+        "or"
+      ],
+      "yet": [
+        "yet"
+      ],
+      "treated": [
+        "treat"
+      ],
+      "in": [
+        "in"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "way": [
+        "way"
+      ],
+      "Wood": [
+        "wood"
+      ],
+      "material": [
+        "material"
+      ],
+      "for": [
+        "for"
+      ],
+      "furniture": [
+        "furniture"
+      ],
+      "factory": [
+        "factory"
+      ],
+      "buys": [
+        "buy"
+      ],
+      "materials": [
+        "material"
+      ],
+      "This": [
+        "this"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "table": [
+        "table"
+      ],
+      "They": [
+        "they"
+      ],
+      "sell": [
+        "sell"
+      ],
+      "sugar": [
+        "sugar"
+      ],
+      "use": [
+        "use"
+      ],
+      "make": [
+        "make"
+      ],
+      "new": [
+        "new"
+      ],
+      "things": [
+        "thing"
+      ],
+      "studied": [
+        "study"
+      ],
+      "organized": [
+        "organized"
+      ],
+      "form": [
+        "form"
+      ],
+      "used": [
+        "used"
+      ],
+      "about": [
+        "about"
+      ],
+      "information": [
+        "information"
+      ],
+      "records": [
+        "record"
+      ],
+      "team": [
+        "team"
+      ],
+      "collected": [
+        "collect"
+      ],
+      "data": [
+        "data"
+      ],
+      "need": [
+        "need"
+      ],
+      "check": [
+        "check"
+      ],
+      "put": [
+        "put"
+      ],
+      "numbers": [
+        "number"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "He": [
+        "he"
+      ],
+      "before": [
+        "before"
+      ],
+      "writing": [
+        "writing"
+      ],
+      "report": [
+        "report"
+      ],
+      "Painful": [
+        "painful"
+      ],
+      "because": [
+        "because"
+      ],
+      "skin": [
+        "skin"
+      ],
+      "has": [
+        "have"
+      ],
+      "been": [
+        "be"
+      ],
+      "hurt": [
+        "hurt"
+      ],
+      "My": [
+        "my"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "after": [
+        "after"
+      ],
+      "work": [
+        "work"
+      ],
+      "on": [
+        "on"
+      ],
+      "his": [
+        "his"
+      ],
+      "foot": [
+        "foot"
+      ],
+      "was": [
+        "be"
+      ],
+      "Her": [
+        "her"
+      ],
+      "became": [
+        "become"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "looked": [
+        "look"
+      ],
+      "accident": [
+        "accident"
+      ],
+      "painful": [
+        "painful"
+      ],
+      "Very": [
+        "very"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "and": [
+        "and"
+      ],
+      "feelings": [
+        "feeling"
+      ],
+      "that": [
+        "that"
+      ],
+      "have": [
+        "have"
+      ],
+      "had": [
+        "have"
+      ],
+      "time": [
+        "time"
+      ],
+      "become": [
+        "become"
+      ],
+      "less": [
+        "less"
+      ],
+      "were": [
+        "be"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "news": [
+        "news"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "with": [
+        "with"
+      ],
+      "emotion": [
+        "emotion"
+      ],
+      "pain": [
+        "pain"
+      ],
+      "of": [
+        "of"
+      ],
+      "losing": [
+        "lose"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "It": [
+        "it"
+      ],
+      "brought": [
+        "bring"
+      ],
+      "back": [
+        "back"
+      ],
+      "story": [
+        "story"
+      ],
+      "full": [
+        "full"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"raw\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "raw",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She likes to eat raw vegetables.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The meat is still raw.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Do not eat the raw chicken.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We bought some raw fish at the store.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Tomatoes can be eaten raw.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Wood is a raw material for furniture.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The factory buys raw materials.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "This is raw wood, not a finished table.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "They sell raw sugar at the store.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We use raw materials to make new things.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -20.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The team collected raw data.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "We need to check the raw information.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She put the raw numbers in a table.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The raw data is not ready to use.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "He studied the raw data before writing the report.",
+        "duration_sec": 3.273,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "My hands felt raw after the work.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The skin on his foot was raw.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "Her hands became raw in the cold.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The skin looked raw after the accident.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The raw skin was painful.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Her feelings were still raw after the bad news.",
+        "duration_sec": 2.825,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -21.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "He spoke with raw emotion.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The pain of losing a friend was still raw.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "It brought back raw feelings.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The story was full of raw emotion.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
