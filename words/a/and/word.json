@@ -2,26 +2,224 @@
   "word_id": "ox3000-and",
   "word": "and",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "conj."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/ænd/ · /ənd/ · /ən/",
+  "syllables": [
+    "and"
+  ],
+  "display_word": "and",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
   "audio_type": "AI-generated American English",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "and-01",
+      "pos": "conj.",
+      "level": "A1",
+      "pos_zh": "连词",
+      "definition_en": "Used to join two or more people, things, or ideas together.",
+      "definition_zh": "和；与；以及（并列）。",
+      "grammar_zh": "A and B；连接并列事物或描述。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色连接符把一个苹果和一个香蕉连接在一起，两样都选中",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I had eggs and bread for breakfast.",
+          "zh": "我早餐吃了鸡蛋和面包。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My brother and sister are at home.",
+          "zh": "我哥哥和妹妹在家。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need milk, fruit, and rice.",
+          "zh": "我们需要牛奶、水果和米饭。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The room is clean and bright.",
+          "zh": "这个房间干净又明亮。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She can read and write very well.",
+          "zh": "她阅读和写作都很不错。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read and write",
+              "phrase": "read and write",
+              "zh": "读和写"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "and-02",
+      "pos": "conj.",
+      "level": "A1",
+      "pos_zh": "连词",
+      "definition_en": "Used to join two actions when the second happens after the first.",
+      "definition_zh": "然后；接着（表示动作先后）。",
+      "grammar_zh": "先发生的动作 + and + 后发生的动作。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两步动作，先开门再走进门，蓝色箭头连接两步",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I opened the door and walked in.",
+          "zh": "我打开门，接着走了进去。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Go home and get some rest.",
+          "zh": "回家休息一下吧。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get some rest",
+              "phrase": "get some rest",
+              "zh": "休息一下"
+            }
+          ]
+        },
+        {
+          "en": "She got dressed and went to work.",
+          "zh": "她穿好衣服，然后去上班。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "got dressed",
+              "phrase": "got dressed",
+              "zh": "穿好衣服"
+            }
+          ]
+        },
+        {
+          "en": "He called me and told me the news.",
+          "zh": "他给我打电话，告诉了我这个消息。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We ate dinner and watched TV.",
+          "zh": "我们吃了晚饭，然后看了电视。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "and-03",
+      "pos": "conj.",
+      "level": "A1",
+      "pos_zh": "连词",
+      "definition_en": "Used to show that one thing happens as a result of another thing.",
+      "definition_zh": "那么；就会（表示结果）。",
+      "grammar_zh": "祈使句 + and + 结果；与 or 表示的否定后果相对。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人按蓝色电灯开关后灯亮起来，突出动作导致结果",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "Work hard and you'll do well.",
+          "zh": "努力学习，你就会取得好成绩。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Work hard",
+              "phrase": "Work hard",
+              "zh": "努力学习"
+            }
+          ]
+        },
+        {
+          "en": "Press this button and the light will come on.",
+          "zh": "按这个按钮，灯就会亮起来。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "come on",
+              "phrase": "come on",
+              "zh": "亮起"
+            }
+          ]
+        },
+        {
+          "en": "Take this road and you'll get to the park.",
+          "zh": "走这条路，你就会到公园。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Ask your dad and he'll help you.",
+          "zh": "问问你爸爸，他就会帮你的。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Come early and you can get a good seat.",
+          "zh": "早点来，你就能得到一个好座位。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get a good seat",
+              "phrase": "get a good seat",
+              "zh": "找到好座位"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "and（无词形变化）"
+    ],
+    "note_zh": "连接单词、短语或句子；自然连读中常弱读，不需每次重读。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "or",
+      "meaning_zh": "或者"
+    },
+    {
+      "word": "but",
+      "meaning_zh": "但是"
+    },
+    {
+      "word": "also",
+      "meaning_zh": "也"
+    }
+  ],
   "source_entries": [
     {
       "entry": "and",
@@ -29,7 +227,575 @@
       "pos": "conj."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American IPA, editorial transcription; listening verification pending",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided PDF), project index",
+    "distinct_surface_forms": 100,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "join": [
+        "join"
+      ],
+      "two": [
+        "two"
+      ],
+      "or": [
+        "or"
+      ],
+      "more": [
+        "more"
+      ],
+      "people": [
+        "people"
+      ],
+      "things": [
+        "thing"
+      ],
+      "ideas": [
+        "idea"
+      ],
+      "together": [
+        "together"
+      ],
+      "I": [
+        "i"
+      ],
+      "had": [
+        "have"
+      ],
+      "eggs": [
+        "egg"
+      ],
+      "and": [
+        "and"
+      ],
+      "bread": [
+        "bread"
+      ],
+      "for": [
+        "for"
+      ],
+      "breakfast": [
+        "breakfast"
+      ],
+      "My": [
+        "my"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "sister": [
+        "sister"
+      ],
+      "are": [
+        "be"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "fruit": [
+        "fruit"
+      ],
+      "rice": [
+        "rice"
+      ],
+      "The": [
+        "the"
+      ],
+      "room": [
+        "room"
+      ],
+      "is": [
+        "be"
+      ],
+      "clean": [
+        "clean"
+      ],
+      "bright": [
+        "bright"
+      ],
+      "She": [
+        "she"
+      ],
+      "can": [
+        "can"
+      ],
+      "read": [
+        "read"
+      ],
+      "write": [
+        "write"
+      ],
+      "very": [
+        "very"
+      ],
+      "well": [
+        "well"
+      ],
+      "actions": [
+        "action"
+      ],
+      "when": [
+        "when"
+      ],
+      "the": [
+        "the"
+      ],
+      "second": [
+        "second"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "after": [
+        "after"
+      ],
+      "first": [
+        "first"
+      ],
+      "opened": [
+        "open"
+      ],
+      "door": [
+        "door"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "in": [
+        "in"
+      ],
+      "Go": [
+        "go"
+      ],
+      "get": [
+        "get"
+      ],
+      "some": [
+        "some"
+      ],
+      "rest": [
+        "rest"
+      ],
+      "got": [
+        "get"
+      ],
+      "dressed": [
+        "dressed"
+      ],
+      "went": [
+        "go"
+      ],
+      "work": [
+        "work"
+      ],
+      "He": [
+        "he"
+      ],
+      "called": [
+        "call"
+      ],
+      "me": [
+        "me"
+      ],
+      "told": [
+        "tell"
+      ],
+      "news": [
+        "news"
+      ],
+      "ate": [
+        "eat"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "watched": [
+        "watch"
+      ],
+      "TV": [
+        "tv"
+      ],
+      "show": [
+        "show"
+      ],
+      "that": [
+        "that"
+      ],
+      "one": [
+        "one"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "as": [
+        "as"
+      ],
+      "a": [
+        "a"
+      ],
+      "result": [
+        "result"
+      ],
+      "of": [
+        "of"
+      ],
+      "another": [
+        "another"
+      ],
+      "Work": [
+        "work"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "you'll": [
+        "you",
+        "will"
+      ],
+      "do": [
+        "do"
+      ],
+      "Press": [
+        "press"
+      ],
+      "this": [
+        "this"
+      ],
+      "button": [
+        "button"
+      ],
+      "light": [
+        "light"
+      ],
+      "will": [
+        "will"
+      ],
+      "come": [
+        "come"
+      ],
+      "on": [
+        "on"
+      ],
+      "Take": [
+        "take"
+      ],
+      "road": [
+        "road"
+      ],
+      "park": [
+        "park"
+      ],
+      "Ask": [
+        "ask"
+      ],
+      "your": [
+        "your"
+      ],
+      "dad": [
+        "dad"
+      ],
+      "he'll": [
+        "he",
+        "will"
+      ],
+      "help": [
+        "help"
+      ],
+      "you": [
+        "you"
+      ],
+      "Come": [
+        "come"
+      ],
+      "early": [
+        "early"
+      ],
+      "good": [
+        "good"
+      ],
+      "seat": [
+        "seat"
+      ]
+    },
+    "validated_fields": [
+      "senses[].definition_en",
+      "senses[].example_sentences[].en",
+      "highlighted_phrases[].phrase"
+    ]
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "visual checked: isolated drawing, plain background and semantic blue focus; grammar meaning requires accompanying definition",
+    "audio_technical": "pass for present files: MP3 decode, duration and level checks; missing slots are disabled",
+    "audio_listening": "pending: exact script match and naturalness not confirmed by ear",
+    "interaction": "HTML, unique radio groups, language CSS selectors, audio mapping, JS syntax and V6 mount checked; live clicks/mobile and cloud sync not tested",
+    "audio_file_checks": [
+      {
+        "word": "and",
+        "file": "audio/examples/sense_01_example_01.mp3",
+        "text": "I had eggs and bread for breakfast.",
+        "batch": 13,
+        "slot": 5,
+        "start": 24.62,
+        "end": 27.37,
+        "active_duration": 2.34,
+        "duration": 2.75,
+        "peak_dbfs": -16.7,
+        "rms_dbfs": -37.1,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_01_example_02.mp3",
+        "text": "My brother and sister are at home.",
+        "batch": 13,
+        "slot": 6,
+        "start": 30.68,
+        "end": 33.37,
+        "active_duration": 2.28,
+        "duration": 2.69,
+        "peak_dbfs": -18.43,
+        "rms_dbfs": -37.46,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_01_example_03.mp3",
+        "text": "We need milk, fruit, and rice.",
+        "batch": 13,
+        "slot": 7,
+        "start": 36.62,
+        "end": 39.01,
+        "active_duration": 1.98,
+        "duration": 2.39,
+        "peak_dbfs": -22.3,
+        "rms_dbfs": -39.89,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_01_example_04.mp3",
+        "text": "The room is clean and bright.",
+        "batch": 13,
+        "slot": 8,
+        "start": 42.7,
+        "end": 45.03,
+        "active_duration": 1.92,
+        "duration": 2.33,
+        "peak_dbfs": -19.8,
+        "rms_dbfs": -38.16,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_01_example_05.mp3",
+        "text": "She can read and write very well.",
+        "batch": 13,
+        "slot": 9,
+        "start": 48.62,
+        "end": 51.33,
+        "active_duration": 2.3,
+        "duration": 2.71,
+        "peak_dbfs": -21.26,
+        "rms_dbfs": -38.98,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_02_example_01.mp3",
+        "text": "I opened the door and walked in.",
+        "batch": 13,
+        "slot": 10,
+        "start": 54.64,
+        "end": 57.35,
+        "active_duration": 2.3,
+        "duration": 2.71,
+        "peak_dbfs": -20.49,
+        "rms_dbfs": -38.43,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_02_example_02.mp3",
+        "text": "Go home and get some rest.",
+        "batch": 13,
+        "slot": 11,
+        "start": 60.66,
+        "end": 62.97,
+        "active_duration": 1.9,
+        "duration": 2.31,
+        "peak_dbfs": -20.92,
+        "rms_dbfs": -38.56,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_02_example_03.mp3",
+        "text": "She got dressed and went to work.",
+        "batch": 13,
+        "slot": 12,
+        "start": 66.88,
+        "end": 69.27,
+        "active_duration": 1.98,
+        "duration": 2.39,
+        "peak_dbfs": -19.07,
+        "rms_dbfs": -37.78,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_02_example_04.mp3",
+        "text": "He called me and told me the news.",
+        "batch": 14,
+        "slot": 1,
+        "start": 0.74,
+        "end": 3.69,
+        "active_duration": 2.54,
+        "duration": 2.95,
+        "peak_dbfs": -13.92,
+        "rms_dbfs": -28.82,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_02_example_05.mp3",
+        "text": "We ate dinner and watched TV.",
+        "batch": 14,
+        "slot": 2,
+        "start": 6.68,
+        "end": 9.03,
+        "active_duration": 1.94,
+        "duration": 2.35,
+        "peak_dbfs": -18.47,
+        "rms_dbfs": -35.74,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_03_example_01.mp3",
+        "text": "Work hard and you'll do well.",
+        "batch": 14,
+        "slot": 3,
+        "start": 12.66,
+        "end": 14.99,
+        "active_duration": 1.92,
+        "duration": 2.33,
+        "peak_dbfs": -17.38,
+        "rms_dbfs": -33.38,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_03_example_02.mp3",
+        "text": "Press this button and the light will come on.",
+        "batch": 14,
+        "slot": 4,
+        "start": 18.76,
+        "end": 21.89,
+        "active_duration": 2.72,
+        "duration": 3.13,
+        "peak_dbfs": -14.41,
+        "rms_dbfs": -34.87,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_03_example_03.mp3",
+        "text": "Take this road and you'll get to the park.",
+        "batch": 14,
+        "slot": 5,
+        "start": 24.72,
+        "end": 27.85,
+        "active_duration": 2.72,
+        "duration": 3.13,
+        "peak_dbfs": -16.3,
+        "rms_dbfs": -34.68,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_03_example_04.mp3",
+        "text": "Ask your dad and he'll help you.",
+        "batch": 14,
+        "slot": 6,
+        "start": 30.68,
+        "end": 33.29,
+        "active_duration": 2.2,
+        "duration": 2.61,
+        "peak_dbfs": -15.72,
+        "rms_dbfs": -33.55,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/examples/sense_03_example_05.mp3",
+        "text": "Come early and you can get a good seat.",
+        "batch": 14,
+        "slot": 7,
+        "start": 36.68,
+        "end": 39.85,
+        "active_duration": 2.76,
+        "duration": 3.17,
+        "peak_dbfs": -18.3,
+        "rms_dbfs": -35.37,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "and",
+        "file": "audio/word.mp3",
+        "source": "existing project headword recording",
+        "duration": 1.69,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.94,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
