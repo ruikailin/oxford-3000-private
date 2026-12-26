@@ -2,27 +2,461 @@
   "word_id": "ox3000-pay",
   "word": "pay",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/peɪ/",
+  "syllables": [
+    "pay"
+  ],
+  "display_word": "pay",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "pay-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To give money for something you buy, a service, or a bill.",
+      "definition_zh": "付钱；支付商品、服务或账单的费用。",
+      "grammar_zh": "pay for；pay a bill；pay in cash。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "顾客向收银员递蓝色付款卡。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I paid for the meal.",
+          "zh": "我付了这顿饭的钱。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "paid for",
+              "phrase": "paid for",
+              "zh": "支付……费用"
+            }
+          ]
+        },
+        {
+          "en": "Can I pay in cash?",
+          "zh": "我可以用现金支付吗？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pay in cash",
+              "phrase": "pay in cash",
+              "zh": "用现金付款"
+            }
+          ]
+        },
+        {
+          "en": "She paid the phone bill yesterday.",
+          "zh": "她昨天付了电话费。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "paid the phone bill",
+              "phrase": "paid the phone bill",
+              "zh": "付电话费"
+            }
+          ]
+        },
+        {
+          "en": "How much did you pay for the bag?",
+          "zh": "你买这个包花了多少钱？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to pay for the tickets.",
+          "zh": "我们需要付票钱。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pay-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To give money to a person for the work they do.",
+      "definition_zh": "付给；支付某人的工资、报酬。",
+      "grammar_zh": "pay someone；pay workers；be paid。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "雇主向工作者递蓝色工资信封。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The company pays its workers every Friday.",
+          "zh": "公司每周五给员工发工资。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is paid once a month.",
+          "zh": "她每月领一次工资。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "is paid",
+              "phrase": "is paid",
+              "zh": "获得工资"
+            }
+          ]
+        },
+        {
+          "en": "I paid him for his work.",
+          "zh": "我付给他工作报酬。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They pay me well at my new job.",
+          "zh": "我新工作的工资不错。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He gets paid every week.",
+          "zh": "他每周领工资。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gets paid",
+              "phrase": "gets paid",
+              "zh": "领工资"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pay-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used with attention to mean to look at, listen to, or think carefully about something.",
+      "definition_zh": "pay attention：注意；认真看、听或思考。",
+      "grammar_zh": "pay attention to；pay close attention。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "学生专心听老师讲课，蓝色注意力箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please pay attention to the teacher.",
+          "zh": "请认真听老师讲课。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pay attention to",
+              "phrase": "pay attention to",
+              "zh": "注意"
+            }
+          ]
+        },
+        {
+          "en": "He did not pay attention in class.",
+          "zh": "他上课没有认真听。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pay attention",
+              "phrase": "pay attention",
+              "zh": "集中注意力"
+            }
+          ]
+        },
+        {
+          "en": "She paid close attention to the news.",
+          "zh": "她密切关注了新闻。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Pay attention when you cross the road.",
+          "zh": "过马路时请注意。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to pay more attention to the details.",
+          "zh": "我们需要更加留意细节。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pay-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used with a visit or respect to mean to give someone a particular kind of action.",
+      "definition_zh": "作出（访问、致敬等行动）；常用 pay a visit、pay respect。",
+      "grammar_zh": "pay a visit to；pay respect to。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人敲门访问朋友，蓝色欢迎手势。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We paid a visit to our old teacher.",
+          "zh": "我们拜访了以前的老师。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "paid a visit",
+              "phrase": "paid a visit",
+              "zh": "拜访"
+            }
+          ]
+        },
+        {
+          "en": "She will pay a visit to her friend.",
+          "zh": "她将去拜访朋友。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He paid a visit to the city.",
+          "zh": "他访问了这座城市。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We paid respect to the people who helped us.",
+          "zh": "我们向帮助过我们的人致敬。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "paid respect",
+              "phrase": "paid respect",
+              "zh": "表示敬意"
+            }
+          ]
+        },
+        {
+          "en": "They paid a short visit to the museum.",
+          "zh": "他们短暂参观了博物馆。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pay-05",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To suffer a bad result because of something you have done.",
+      "definition_zh": "付出代价；因自己的行为而承担不良后果。",
+      "grammar_zh": "pay for a mistake；pay the price。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一个人因误操作失去蓝色时间或机会，后果箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He paid the price for his mistake.",
+          "zh": "他为自己的错误付出了代价。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "paid the price",
+              "phrase": "paid the price",
+              "zh": "付出代价"
+            }
+          ]
+        },
+        {
+          "en": "We may pay for this mistake later.",
+          "zh": "我们以后可能为这个错误付出代价。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She paid for her poor choice.",
+          "zh": "她为自己糟糕的选择付出了代价。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "You will pay the price if you do not prepare.",
+          "zh": "如果不准备，你会付出代价。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The team paid for its mistakes in the game.",
+          "zh": "球队为比赛中的错误付出了代价。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pay-06",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used with off to mean that work, effort, or a plan produces a good result.",
+      "definition_zh": "pay off：获得回报；努力或计划带来好的结果。",
+      "grammar_zh": "hard work pays off；pay off in the end。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "努力学习的人获得蓝色成绩对勾。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Her hard work paid off.",
+          "zh": "她的努力得到了回报。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "paid off",
+              "phrase": "paid off",
+              "zh": "得到回报"
+            }
+          ]
+        },
+        {
+          "en": "All our practice will pay off.",
+          "zh": "我们的练习终会有所回报。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It took time, but the plan paid off.",
+          "zh": "虽然花了时间，但计划取得了成效。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His hard work finally paid off.",
+          "zh": "他的努力终于得到了回报。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I hope the extra work pays off.",
+          "zh": "我希望额外的努力有回报。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pays off",
+              "phrase": "pays off",
+              "zh": "获得回报"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pay-07",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Money that you receive for the work you do.",
+      "definition_zh": "工资；薪水；工作报酬。",
+      "grammar_zh": "weekly pay；good pay；low pay。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "工资单与蓝色钱袋，不显示文字。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The job has good pay.",
+          "zh": "这份工作薪水不错。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good pay",
+              "phrase": "good pay",
+              "zh": "不错的薪水"
+            }
+          ]
+        },
+        {
+          "en": "He gets his pay every week.",
+          "zh": "他每周领取工资。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She wants a job with better pay.",
+          "zh": "她想找一份工资更好的工作。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "better pay",
+              "phrase": "better pay",
+              "zh": "更高的薪水"
+            }
+          ]
+        },
+        {
+          "en": "The workers asked for more pay.",
+          "zh": "工人们要求提高工资。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His pay is low, but he likes the job.",
+          "zh": "他工资不高，但喜欢这份工作。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "pay",
+      "pays",
+      "paid",
+      "paying"
+    ],
+    "note_zh": "动词过去式及过去分词 paid；pay someone、pay for something；名词通常不可数，表示工资或报酬。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "buy",
+      "meaning_zh": "购买"
+    },
+    {
+      "word": "money",
+      "meaning_zh": "钱"
+    },
+    {
+      "word": "price",
+      "meaning_zh": "价格"
+    },
+    {
+      "word": "salary",
+      "meaning_zh": "薪水"
+    }
+  ],
   "source_entries": [
     {
       "entry": "pay",
@@ -35,7 +469,819 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P EY1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 142,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "give": [
+        "give"
+      ],
+      "money": [
+        "money"
+      ],
+      "for": [
+        "for"
+      ],
+      "something": [
+        "something"
+      ],
+      "you": [
+        "you"
+      ],
+      "buy": [
+        "buy"
+      ],
+      "a": [
+        "a"
+      ],
+      "service": [
+        "service"
+      ],
+      "or": [
+        "or"
+      ],
+      "bill": [
+        "bill"
+      ],
+      "I": [
+        "i"
+      ],
+      "paid": [
+        "pay"
+      ],
+      "the": [
+        "the"
+      ],
+      "meal": [
+        "meal"
+      ],
+      "Can": [
+        "can"
+      ],
+      "pay": [
+        "pay"
+      ],
+      "in": [
+        "in"
+      ],
+      "cash": [
+        "cash"
+      ],
+      "She": [
+        "she"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "How": [
+        "how"
+      ],
+      "much": [
+        "much"
+      ],
+      "did": [
+        "do"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "tickets": [
+        "ticket"
+      ],
+      "person": [
+        "person"
+      ],
+      "work": [
+        "work"
+      ],
+      "they": [
+        "they"
+      ],
+      "do": [
+        "do"
+      ],
+      "The": [
+        "the"
+      ],
+      "company": [
+        "company"
+      ],
+      "pays": [
+        "pay"
+      ],
+      "its": [
+        "its"
+      ],
+      "workers": [
+        "worker"
+      ],
+      "every": [
+        "every"
+      ],
+      "Friday": [
+        "friday"
+      ],
+      "is": [
+        "be"
+      ],
+      "once": [
+        "once"
+      ],
+      "month": [
+        "month"
+      ],
+      "him": [
+        "him"
+      ],
+      "his": [
+        "his"
+      ],
+      "They": [
+        "they"
+      ],
+      "me": [
+        "me"
+      ],
+      "well": [
+        "well"
+      ],
+      "at": [
+        "at"
+      ],
+      "my": [
+        "my"
+      ],
+      "new": [
+        "new"
+      ],
+      "job": [
+        "job"
+      ],
+      "He": [
+        "he"
+      ],
+      "gets": [
+        "get"
+      ],
+      "week": [
+        "week"
+      ],
+      "Used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "attention": [
+        "attention"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "look": [
+        "look"
+      ],
+      "listen": [
+        "listen"
+      ],
+      "think": [
+        "think"
+      ],
+      "carefully": [
+        "carefully"
+      ],
+      "about": [
+        "about"
+      ],
+      "Please": [
+        "please"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "not": [
+        "not"
+      ],
+      "class": [
+        "class"
+      ],
+      "close": [
+        "close"
+      ],
+      "news": [
+        "news"
+      ],
+      "Pay": [
+        "pay"
+      ],
+      "when": [
+        "when"
+      ],
+      "cross": [
+        "cross"
+      ],
+      "road": [
+        "road"
+      ],
+      "more": [
+        "more"
+      ],
+      "details": [
+        "detail"
+      ],
+      "visit": [
+        "visit"
+      ],
+      "respect": [
+        "respect"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "kind": [
+        "kind"
+      ],
+      "of": [
+        "of"
+      ],
+      "action": [
+        "action"
+      ],
+      "our": [
+        "our"
+      ],
+      "old": [
+        "old"
+      ],
+      "will": [
+        "will"
+      ],
+      "her": [
+        "her"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "city": [
+        "city"
+      ],
+      "people": [
+        "people"
+      ],
+      "who": [
+        "who"
+      ],
+      "helped": [
+        "help"
+      ],
+      "us": [
+        "us"
+      ],
+      "short": [
+        "short"
+      ],
+      "museum": [
+        "museum"
+      ],
+      "suffer": [
+        "suffer"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "result": [
+        "result"
+      ],
+      "because": [
+        "because"
+      ],
+      "have": [
+        "have"
+      ],
+      "done": [
+        "do"
+      ],
+      "price": [
+        "price"
+      ],
+      "mistake": [
+        "mistake"
+      ],
+      "may": [
+        "may"
+      ],
+      "this": [
+        "this"
+      ],
+      "later": [
+        "later"
+      ],
+      "poor": [
+        "poor"
+      ],
+      "choice": [
+        "choice"
+      ],
+      "You": [
+        "you"
+      ],
+      "if": [
+        "if"
+      ],
+      "prepare": [
+        "prepare"
+      ],
+      "team": [
+        "team"
+      ],
+      "mistakes": [
+        "mistake"
+      ],
+      "game": [
+        "game"
+      ],
+      "off": [
+        "off"
+      ],
+      "that": [
+        "that"
+      ],
+      "effort": [
+        "effort"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "produces": [
+        "produce"
+      ],
+      "good": [
+        "good"
+      ],
+      "Her": [
+        "her"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "All": [
+        "all"
+      ],
+      "practice": [
+        "practice"
+      ],
+      "It": [
+        "it"
+      ],
+      "took": [
+        "take"
+      ],
+      "time": [
+        "time"
+      ],
+      "but": [
+        "but"
+      ],
+      "His": [
+        "his"
+      ],
+      "finally": [
+        "finally"
+      ],
+      "hope": [
+        "hope"
+      ],
+      "extra": [
+        "extra"
+      ],
+      "Money": [
+        "money"
+      ],
+      "receive": [
+        "receive"
+      ],
+      "has": [
+        "have"
+      ],
+      "wants": [
+        "want"
+      ],
+      "better": [
+        "better"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "low": [
+        "low"
+      ],
+      "he": [
+        "he"
+      ],
+      "likes": [
+        "like"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"pay\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "pay",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -16.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I paid for the meal.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Can I pay in cash?",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.37,
+        "rms_dbfs": -16.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She paid the phone bill yesterday.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -20.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "How much did you pay for the bag?",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -16.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We need to pay for the tickets.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -16.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The company pays its workers every Friday.",
+        "duration_sec": 2.804,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -21.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She is paid once a month.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -16.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "I paid him for his work.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -22.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "They pay me well at my new job.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He gets paid every week.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Please pay attention to the teacher.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -17.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He did not pay attention in class.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She paid close attention to the news.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Pay attention when you cross the road.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We need to pay more attention to the details.",
+        "duration_sec": 2.762,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -17.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "We paid a visit to our old teacher.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She will pay a visit to her friend.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He paid a visit to the city.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We paid respect to the people who helped us.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "They paid a short visit to the museum.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "He paid the price for his mistake.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "We may pay for this mistake later.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -16.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "She paid for her poor choice.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "You will pay the price if you do not prepare.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The team paid for its mistakes in the game.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "Her hard work paid off.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -16.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "All our practice will pay off.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "It took time, but the plan paid off.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "His hard work finally paid off.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "I hope the extra work pays off.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The job has good pay.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -20.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "He gets his pay every week.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "She wants a job with better pay.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.34,
+        "rms_dbfs": -17.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The workers asked for more pay.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "His pay is low, but he likes the job.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,241 @@
   "word_id": "ox3000-oil",
   "word": "oil",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ɔɪl/",
+  "syllables": [
+    "oil"
+  ],
+  "display_word": "oil",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "oil-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A liquid fat that is used for cooking food.",
+      "definition_zh": "食用油；用来烹饪食物的液态油脂。",
+      "grammar_zh": "cooking oil；a little oil；fry in oil。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色油瓶向平底锅倒食用油。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Put a little oil in the pan.",
+          "zh": "往锅里放一点油。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a little oil",
+              "phrase": "a little oil",
+              "zh": "一点油"
+            }
+          ]
+        },
+        {
+          "en": "We need to buy cooking oil.",
+          "zh": "我们需要买食用油。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cooking oil",
+              "phrase": "cooking oil",
+              "zh": "食用油"
+            }
+          ]
+        },
+        {
+          "en": "She fried the fish in oil.",
+          "zh": "她用油煎鱼。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in oil",
+              "phrase": "in oil",
+              "zh": "用油"
+            }
+          ]
+        },
+        {
+          "en": "I use less oil when I cook.",
+          "zh": "我做饭时少用油。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The salad is made with oil and vegetables.",
+          "zh": "这份沙拉用了油和蔬菜。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "oil-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A thick liquid that comes from the ground and is used to make fuel and other products.",
+      "definition_zh": "石油；从地下获得、用于生产燃料等产品的液体。",
+      "grammar_zh": "oil prices；oil company；oil industry。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "石油井架和蓝色油桶，简单示意。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The country sells a lot of oil.",
+          "zh": "这个国家出售许多石油。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Oil prices went up last week.",
+          "zh": "上周石油价格上涨了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Oil prices",
+              "phrase": "Oil prices",
+              "zh": "油价"
+            }
+          ]
+        },
+        {
+          "en": "He works for an oil company.",
+          "zh": "他在一家石油公司工作。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "oil company",
+              "phrase": "oil company",
+              "zh": "石油公司"
+            }
+          ]
+        },
+        {
+          "en": "People use oil to make fuel.",
+          "zh": "人们用石油生产燃料。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The oil industry is important in this area.",
+          "zh": "石油工业在这个地区很重要。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "oil industry",
+              "phrase": "oil industry",
+              "zh": "石油工业"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "oil-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A liquid used in machines to help moving parts work well.",
+      "definition_zh": "润滑油；使机器运动部件顺利运转的油。",
+      "grammar_zh": "motor oil；machine oil；change the oil。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "蓝色机油瓶与简单齿轮图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The car needs new oil.",
+          "zh": "汽车需要换新机油。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He checked the oil in the car.",
+          "zh": "他检查了汽车的机油。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We changed the oil last week.",
+          "zh": "我们上周换了机油。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "changed the oil",
+              "phrase": "changed the oil",
+              "zh": "换机油"
+            }
+          ]
+        },
+        {
+          "en": "You can buy motor oil at the store.",
+          "zh": "你可以在商店买到机油。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "motor oil",
+              "phrase": "motor oil",
+              "zh": "机油"
+            }
+          ]
+        },
+        {
+          "en": "The machine uses oil to work well.",
+          "zh": "机器使用润滑油来保持正常运转。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "oil",
+      "oils"
+    ],
+    "note_zh": "通常不可数名词；表示不同种类油时可数，如 oils；常见 cooking oil、motor oil 等。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "fuel",
+      "meaning_zh": "燃料"
+    },
+    {
+      "word": "gas",
+      "meaning_zh": "汽油；气体"
+    },
+    {
+      "word": "cook",
+      "meaning_zh": "烹饪"
+    },
+    {
+      "word": "liquid",
+      "meaning_zh": "液体"
+    }
+  ],
   "source_entries": [
     {
       "entry": "oil",
@@ -29,7 +244,430 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): OY1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 79,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "liquid": [
+        "liquid"
+      ],
+      "fat": [
+        "fat"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "used": [
+        "used"
+      ],
+      "for": [
+        "for"
+      ],
+      "cooking": [
+        "cooking"
+      ],
+      "food": [
+        "food"
+      ],
+      "Put": [
+        "put"
+      ],
+      "a": [
+        "a"
+      ],
+      "little": [
+        "little"
+      ],
+      "oil": [
+        "oil"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "pan": [
+        "pan"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "buy": [
+        "buy"
+      ],
+      "She": [
+        "she"
+      ],
+      "fried": [
+        "fry"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "I": [
+        "i"
+      ],
+      "use": [
+        "use"
+      ],
+      "less": [
+        "less"
+      ],
+      "when": [
+        "when"
+      ],
+      "cook": [
+        "cook"
+      ],
+      "The": [
+        "the"
+      ],
+      "salad": [
+        "salad"
+      ],
+      "made": [
+        "make"
+      ],
+      "with": [
+        "with"
+      ],
+      "and": [
+        "and"
+      ],
+      "vegetables": [
+        "vegetable"
+      ],
+      "thick": [
+        "thick"
+      ],
+      "comes": [
+        "come"
+      ],
+      "from": [
+        "from"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "make": [
+        "make"
+      ],
+      "fuel": [
+        "fuel"
+      ],
+      "other": [
+        "other"
+      ],
+      "products": [
+        "product"
+      ],
+      "country": [
+        "country"
+      ],
+      "sells": [
+        "sell"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ],
+      "Oil": [
+        "oil"
+      ],
+      "prices": [
+        "price"
+      ],
+      "went": [
+        "go"
+      ],
+      "up": [
+        "up"
+      ],
+      "last": [
+        "last"
+      ],
+      "week": [
+        "week"
+      ],
+      "He": [
+        "he"
+      ],
+      "works": [
+        "work"
+      ],
+      "an": [
+        "an"
+      ],
+      "company": [
+        "company"
+      ],
+      "People": [
+        "people"
+      ],
+      "industry": [
+        "industry"
+      ],
+      "important": [
+        "important"
+      ],
+      "this": [
+        "this"
+      ],
+      "area": [
+        "area"
+      ],
+      "machines": [
+        "machine"
+      ],
+      "help": [
+        "help"
+      ],
+      "moving": [
+        "move"
+      ],
+      "parts": [
+        "part"
+      ],
+      "work": [
+        "work"
+      ],
+      "well": [
+        "well"
+      ],
+      "car": [
+        "car"
+      ],
+      "needs": [
+        "need"
+      ],
+      "new": [
+        "new"
+      ],
+      "checked": [
+        "check"
+      ],
+      "changed": [
+        "change"
+      ],
+      "You": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "motor": [
+        "motor"
+      ],
+      "at": [
+        "at"
+      ],
+      "store": [
+        "store"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "uses": [
+        "use"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"oil\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "oil",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Put a little oil in the pan.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We need to buy cooking oil.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She fried the fish in oil.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I use less oil when I cook.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The salad is made with oil and vegetables.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The country sells a lot of oil.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Oil prices went up last week.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He works for an oil company.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "People use oil to make fuel.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The oil industry is important in this area.",
+        "duration_sec": 3.06,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The car needs new oil.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He checked the oil in the car.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "We changed the oil last week.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "You can buy motor oil at the store.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The machine uses oil to work well.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,325 @@
   "word_id": "ox3000-one",
   "word": "one",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "number/det., pron."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/wʌn/",
+  "syllables": [
+    "one"
+  ],
+  "display_word": "one",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": "AI-generated American English",
+  "audio_type": "Existing project en-US word recording; Kokoro v1.0 neural TTS for examples, af_heart, en-us.",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "one-01",
+      "pos": "number/det.",
+      "level": "A1",
+      "pos_zh": "数词／限定词",
+      "definition_en": "The number 1, or a single person or thing.",
+      "definition_zh": "一；一个；表示数量为1。",
+      "grammar_zh": "one day；one person；just one。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个蓝色苹果，其他空白。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I have one brother.",
+          "zh": "我有一个兄弟。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She bought one apple.",
+          "zh": "她买了一个苹果。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need just one chair.",
+          "zh": "我们只需要一把椅子。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "just one",
+              "phrase": "just one",
+              "zh": "只要一个"
+            }
+          ]
+        },
+        {
+          "en": "He waited for one hour.",
+          "zh": "他等了一个小时。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "one hour",
+              "phrase": "one hour",
+              "zh": "一小时"
+            }
+          ]
+        },
+        {
+          "en": "There is one book on the table.",
+          "zh": "桌上有一本书。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "one-02",
+      "pos": "det.",
+      "level": "A1",
+      "pos_zh": "限定词",
+      "definition_en": "Used before a time word to talk about a particular time, without saying exactly when.",
+      "definition_zh": "某一个；用于表示不明确的某一天、某个早晨等。",
+      "grammar_zh": "one day；one morning；one night。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "日历上某个蓝色日期被标出，不指定数字。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "One day, we will travel together.",
+          "zh": "有一天我们会一起旅行。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "One day",
+              "phrase": "One day",
+              "zh": "有一天"
+            }
+          ]
+        },
+        {
+          "en": "One morning, I found a letter at the door.",
+          "zh": "有一天早晨，我在门口发现了一封信。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "One morning",
+              "phrase": "One morning",
+              "zh": "有一天早晨"
+            }
+          ]
+        },
+        {
+          "en": "We met one night at a party.",
+          "zh": "我们某晚在聚会上相遇。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "One summer, we lived near the sea.",
+          "zh": "有一年夏天，我们住在海边。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "One day, she decided to learn to swim.",
+          "zh": "有一天，她决定学游泳。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "one-03",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "Used instead of repeating the name of a single thing or person that has already been mentioned.",
+      "definition_zh": "一个；用代词代替前面已提到的单数可数名词，避免重复。",
+      "grammar_zh": "the blue one；another one；ones 表示复数。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "两件不同颜色衣服，手指向蓝色一件。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I like the blue one.",
+          "zh": "我喜欢蓝色的那一个。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the blue one",
+              "phrase": "the blue one",
+              "zh": "蓝色的那个"
+            }
+          ]
+        },
+        {
+          "en": "This chair is old. I need a new one.",
+          "zh": "这把椅子旧了，我需要一把新的。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Which one is yours?",
+          "zh": "哪一个是你的？",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Which one",
+              "phrase": "Which one",
+              "zh": "哪一个"
+            }
+          ]
+        },
+        {
+          "en": "I have a small bag and a big one.",
+          "zh": "我有一个小包和一个大包。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "These shoes are nice, but I like the red ones.",
+          "zh": "这些鞋很好看，但我喜欢红色的那些。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "one-04",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "One person or thing from a group, often used with of.",
+      "definition_zh": "……中的一个；从一组人或事物中选出一个。",
+      "grammar_zh": "one of + 复数名词／宾格代词。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "四本书中一本蓝色突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This is one of my favorite books.",
+          "zh": "这是我最喜欢的书之一。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "one of",
+              "phrase": "one of",
+              "zh": "……之一"
+            }
+          ]
+        },
+        {
+          "en": "She is one of the best students.",
+          "zh": "她是最优秀的学生之一。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "One of them is my friend.",
+          "zh": "他们中有一个是我的朋友。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He bought one of the new chairs.",
+          "zh": "他买了新椅子中的一把。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "One of the children is ill today.",
+          "zh": "孩子们中有一个今天生病了。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "one-05",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "Used in formal speech or writing to mean a person in general, including the speaker.",
+      "definition_zh": "人们；任何人；较正式地泛指一般的人。",
+      "grammar_zh": "one should；one can；现代口语常用 you 或 people。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "多个人共同遵守蓝色规则图标，表示泛指任何人。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "One should always be honest.",
+          "zh": "人应该始终诚实。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "One can learn from a mistake.",
+          "zh": "人可以从错误中学习。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "One should respect other people.",
+          "zh": "人应该尊重他人。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "One can never know everything.",
+          "zh": "一个人不可能什么都知道。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "One needs time to learn a new skill.",
+          "zh": "人需要时间学习新技能。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "one",
+      "ones"
+    ],
+    "note_zh": "可作数词／限定词表示一个；也可作代词代替单数可数名词，复数 ones；one of 后接复数名词。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "two",
+      "meaning_zh": "两个"
+    },
+    {
+      "word": "single",
+      "meaning_zh": "单个"
+    },
+    {
+      "word": "first",
+      "meaning_zh": "第一"
+    },
+    {
+      "word": "each",
+      "meaning_zh": "每个"
+    }
+  ],
   "source_entries": [
     {
       "entry": "one",
@@ -29,7 +328,674 @@
       "pos": "number/det., pron."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W AH1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 127,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "number": [
+        "number"
+      ],
+      "or": [
+        "or"
+      ],
+      "a": [
+        "a"
+      ],
+      "single": [
+        "single"
+      ],
+      "person": [
+        "person"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "I": [
+        "i"
+      ],
+      "have": [
+        "have"
+      ],
+      "one": [
+        "one"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "apple": [
+        "apple"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "just": [
+        "just"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "He": [
+        "he"
+      ],
+      "waited": [
+        "wait"
+      ],
+      "for": [
+        "for"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "book": [
+        "book"
+      ],
+      "on": [
+        "on"
+      ],
+      "the": [
+        "the"
+      ],
+      "table": [
+        "table"
+      ],
+      "Used": [
+        "used"
+      ],
+      "before": [
+        "before"
+      ],
+      "time": [
+        "time"
+      ],
+      "word": [
+        "word"
+      ],
+      "to": [
+        "to"
+      ],
+      "talk": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "without": [
+        "without"
+      ],
+      "saying": [
+        "say"
+      ],
+      "exactly": [
+        "exactly"
+      ],
+      "when": [
+        "when"
+      ],
+      "One": [
+        "one"
+      ],
+      "day": [
+        "day"
+      ],
+      "we": [
+        "we"
+      ],
+      "will": [
+        "will"
+      ],
+      "travel": [
+        "travel"
+      ],
+      "together": [
+        "together"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "found": [
+        "found"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "at": [
+        "at"
+      ],
+      "door": [
+        "door"
+      ],
+      "met": [
+        "meet"
+      ],
+      "night": [
+        "night"
+      ],
+      "party": [
+        "party"
+      ],
+      "summer": [
+        "summer"
+      ],
+      "lived": [
+        "live"
+      ],
+      "near": [
+        "near"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "she": [
+        "she"
+      ],
+      "decided": [
+        "decide"
+      ],
+      "learn": [
+        "learn"
+      ],
+      "swim": [
+        "swim"
+      ],
+      "instead": [
+        "instead"
+      ],
+      "of": [
+        "of"
+      ],
+      "repeating": [
+        "repeat"
+      ],
+      "name": [
+        "name"
+      ],
+      "that": [
+        "that"
+      ],
+      "has": [
+        "have"
+      ],
+      "already": [
+        "already"
+      ],
+      "been": [
+        "be"
+      ],
+      "mentioned": [
+        "mention"
+      ],
+      "like": [
+        "like"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "This": [
+        "this"
+      ],
+      "old": [
+        "old"
+      ],
+      "new": [
+        "new"
+      ],
+      "Which": [
+        "which"
+      ],
+      "yours": [
+        "yours"
+      ],
+      "small": [
+        "small"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "and": [
+        "and"
+      ],
+      "big": [
+        "big"
+      ],
+      "These": [
+        "this"
+      ],
+      "shoes": [
+        "shoe"
+      ],
+      "are": [
+        "be"
+      ],
+      "nice": [
+        "nice"
+      ],
+      "but": [
+        "but"
+      ],
+      "red": [
+        "red"
+      ],
+      "ones": [
+        "one"
+      ],
+      "from": [
+        "from"
+      ],
+      "group": [
+        "group"
+      ],
+      "often": [
+        "often"
+      ],
+      "used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "my": [
+        "my"
+      ],
+      "favorite": [
+        "favorite"
+      ],
+      "books": [
+        "book"
+      ],
+      "best": [
+        "best"
+      ],
+      "students": [
+        "student"
+      ],
+      "them": [
+        "them"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "chairs": [
+        "chair"
+      ],
+      "children": [
+        "child"
+      ],
+      "ill": [
+        "ill"
+      ],
+      "today": [
+        "today"
+      ],
+      "in": [
+        "in"
+      ],
+      "formal": [
+        "formal"
+      ],
+      "speech": [
+        "speech"
+      ],
+      "writing": [
+        "writing"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "general": [
+        "general"
+      ],
+      "including": [
+        "including"
+      ],
+      "speaker": [
+        "speaker"
+      ],
+      "should": [
+        "should"
+      ],
+      "always": [
+        "always"
+      ],
+      "be": [
+        "be"
+      ],
+      "honest": [
+        "honest"
+      ],
+      "can": [
+        "can"
+      ],
+      "mistake": [
+        "mistake"
+      ],
+      "respect": [
+        "respect"
+      ],
+      "other": [
+        "other"
+      ],
+      "people": [
+        "people"
+      ],
+      "never": [
+        "never"
+      ],
+      "know": [
+        "know"
+      ],
+      "everything": [
+        "everything"
+      ],
+      "needs": [
+        "need"
+      ],
+      "skill": [
+        "skill"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"one\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "one",
+        "duration_sec": 1.42,
+        "peak_dbfs": -6.57,
+        "rms_dbfs": -22.04,
+        "source": "existing project en-US word recording",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I have one brother.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She bought one apple.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We need just one chair.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -16.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He waited for one hour.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There is one book on the table.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "One day, we will travel together.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "One morning, I found a letter at the door.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -23.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We met one night at a party.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -16.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "One summer, we lived near the sea.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "One day, she decided to learn to swim.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I like the blue one.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -20.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "This chair is old. I need a new one.",
+        "duration_sec": 2.387,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -20.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Which one is yours?",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "I have a small bag and a big one.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "These shoes are nice, but I like the red ones.",
+        "duration_sec": 2.847,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "This is one of my favorite books.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She is one of the best students.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "One of them is my friend.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "He bought one of the new chairs.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "One of the children is ill today.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "One should always be honest.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "One can learn from a mistake.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "One should respect other people.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "One can never know everything.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "One needs time to learn a new skill.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
