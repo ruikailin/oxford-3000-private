@@ -2,26 +2,166 @@
   "word_id": "ox3000-sea",
   "word": "sea",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/siː/",
+  "syllables": [
+    "sea"
+  ],
+  "display_word": "sea",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "sea-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The large area of salt water that covers much of the world.",
+      "definition_zh": "海；覆盖地球大量表面的咸水水域。",
+      "grammar_zh": "the sea；by the sea；at sea。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "海岸边蓝色大海和波浪。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We live near the sea.",
+          "zh": "我们住在海边。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "near the sea",
+              "phrase": "near the sea",
+              "zh": "靠近大海"
+            }
+          ]
+        },
+        {
+          "en": "The children played by the sea.",
+          "zh": "孩子们在海边玩。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "by the sea",
+              "phrase": "by the sea",
+              "zh": "在海边"
+            }
+          ]
+        },
+        {
+          "en": "The sea was calm this morning.",
+          "zh": "今天早晨海面很平静。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The boat is at sea.",
+          "zh": "船正在海上。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "at sea",
+              "phrase": "at sea",
+              "zh": "在海上"
+            }
+          ]
+        },
+        {
+          "en": "I love to look at the sea.",
+          "zh": "我喜欢看大海。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sea-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A particular large area of salt water that is part of or connected with an ocean.",
+      "definition_zh": "海域；海洋的一部分或与海洋相连的特定水域。",
+      "grammar_zh": "a sea；the northern sea；different seas。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "地图中一块蓝色海域被陆地半包围。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The sea is between two countries.",
+          "zh": "这片海位于两个国家之间。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The island is in a large sea.",
+          "zh": "那个岛位于一片大海域中。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They traveled across the sea by boat.",
+          "zh": "他们乘船穿越这片海域。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The map shows several different seas.",
+          "zh": "地图上显示了几个不同的海域。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Many animals live in these seas.",
+          "zh": "许多动物生活在这些海域。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "sea",
+      "seas"
+    ],
+    "note_zh": "名词，the sea 常泛指海；a sea 或 seas 指特定海域；at sea 表示在海上。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "ocean",
+      "meaning_zh": "海洋"
+    },
+    {
+      "word": "beach",
+      "meaning_zh": "海滩"
+    },
+    {
+      "word": "water",
+      "meaning_zh": "水"
+    },
+    {
+      "word": "coast",
+      "meaning_zh": "海岸"
+    }
+  ],
   "source_entries": [
     {
       "entry": "sea",
@@ -29,7 +169,305 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S IY1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 54,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "large": [
+        "large"
+      ],
+      "area": [
+        "area"
+      ],
+      "of": [
+        "of"
+      ],
+      "salt": [
+        "salt"
+      ],
+      "water": [
+        "water"
+      ],
+      "that": [
+        "that"
+      ],
+      "covers": [
+        "cover"
+      ],
+      "much": [
+        "much"
+      ],
+      "the": [
+        "the"
+      ],
+      "world": [
+        "world"
+      ],
+      "We": [
+        "we"
+      ],
+      "live": [
+        "live"
+      ],
+      "near": [
+        "near"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "children": [
+        "child"
+      ],
+      "played": [
+        "play"
+      ],
+      "by": [
+        "by"
+      ],
+      "was": [
+        "be"
+      ],
+      "calm": [
+        "calm"
+      ],
+      "this": [
+        "this"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "is": [
+        "be"
+      ],
+      "at": [
+        "at"
+      ],
+      "I": [
+        "i"
+      ],
+      "love": [
+        "love"
+      ],
+      "to": [
+        "to"
+      ],
+      "look": [
+        "look"
+      ],
+      "A": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "part": [
+        "part"
+      ],
+      "or": [
+        "or"
+      ],
+      "connected": [
+        "connected"
+      ],
+      "with": [
+        "with"
+      ],
+      "an": [
+        "an"
+      ],
+      "ocean": [
+        "ocean"
+      ],
+      "between": [
+        "between"
+      ],
+      "two": [
+        "two"
+      ],
+      "countries": [
+        "country"
+      ],
+      "island": [
+        "island"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "They": [
+        "they"
+      ],
+      "traveled": [
+        "travel"
+      ],
+      "across": [
+        "across"
+      ],
+      "map": [
+        "map"
+      ],
+      "shows": [
+        "show"
+      ],
+      "several": [
+        "several"
+      ],
+      "different": [
+        "different"
+      ],
+      "seas": [
+        "sea"
+      ],
+      "Many": [
+        "many"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "these": [
+        "this"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"sea\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "sea",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -16.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We live near the sea.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The children played by the sea.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The sea was calm this morning.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The boat is at sea.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I love to look at the sea.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -20.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The sea is between two countries.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The island is in a large sea.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "They traveled across the sea by boat.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The map shows several different seas.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Many animals live in these seas.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -17.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

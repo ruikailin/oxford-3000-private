@@ -2,27 +2,954 @@
   "word_id": "ox3000-set",
   "word": "set",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/sɛt/",
+  "syllables": [
+    "set"
+  ],
+  "display_word": "set",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "set-01",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To put or place something in a particular position.",
+      "definition_zh": "放置；安放；把某物放在指定位置。",
+      "grammar_zh": "set something on；set down。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "手把蓝色杯子放在桌面。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Set the cup on the table.",
+          "zh": "把杯子放在桌上。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She set the bag near the door.",
+          "zh": "她把包放在门旁。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He set the box down on the floor.",
+          "zh": "他把盒子放在地板上。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set the box down",
+              "phrase": "set the box down",
+              "zh": "放下盒子"
+            }
+          ]
+        },
+        {
+          "en": "We set the chairs by the wall.",
+          "zh": "我们把椅子放在墙边。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please set the plate here.",
+          "zh": "请把盘子放在这里。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-02",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To prepare a table for a meal by putting plates and other things on it.",
+      "definition_zh": "摆餐具；为用餐布置餐桌。",
+      "grammar_zh": "set the table；set a place。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色盘子、刀叉、杯子摆好在桌上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you set the table for dinner?",
+          "zh": "你能为晚饭摆好餐具吗？",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set the table",
+              "phrase": "set the table",
+              "zh": "摆餐具"
+            }
+          ]
+        },
+        {
+          "en": "She set the table for four people.",
+          "zh": "她给四个人摆好了餐具。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He set a place for our guest.",
+          "zh": "他给客人摆了一套餐具。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set a place",
+              "phrase": "set a place",
+              "zh": "摆一套餐具"
+            }
+          ]
+        },
+        {
+          "en": "We set the table before the food was ready.",
+          "zh": "食物准备好之前我们摆好了餐具。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please help me set the table.",
+          "zh": "请帮我摆餐具。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-03",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To make a machine, clock, or other thing work at a particular time, number, or state.",
+      "definition_zh": "设置；调节仪器、钟表或设备到特定值。",
+      "grammar_zh": "set an alarm；set the temperature；set a time。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "手调节蓝色时钟或按钮。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Set your alarm for six.",
+          "zh": "把闹钟设在六点。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Set your alarm",
+              "phrase": "set your alarm",
+              "zh": "设置闹钟"
+            }
+          ]
+        },
+        {
+          "en": "She set the clock to the right time.",
+          "zh": "她把钟调到正确时间。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please set the temperature to twenty degrees.",
+          "zh": "请把温度设到二十度。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set the temperature",
+              "phrase": "set the temperature",
+              "zh": "设置温度"
+            }
+          ]
+        },
+        {
+          "en": "He set his phone to silent.",
+          "zh": "他把手机设置为静音。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I set the machine to run for an hour.",
+          "zh": "我把机器设为运行一小时。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-04",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To decide or establish a time, price, rule, goal, or other limit.",
+      "definition_zh": "确定；制定；设定时间、价格、规则或目标。",
+      "grammar_zh": "set a date；set a goal；set a limit。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "蓝色日历目标日期和目标标记。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We need to set a date for the meeting.",
+          "zh": "我们需要确定会议日期。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set a date",
+              "phrase": "set a date",
+              "zh": "确定日期"
+            }
+          ]
+        },
+        {
+          "en": "She set a goal for the year.",
+          "zh": "她设定了年度目标。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set a goal",
+              "phrase": "set a goal",
+              "zh": "设定目标"
+            }
+          ]
+        },
+        {
+          "en": "The store set a new price.",
+          "zh": "商店设定了新价格。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The teacher set new rules for the class.",
+          "zh": "老师给班级制定了新规则。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Set a limit on your spending.",
+          "zh": "给你的支出设定限额。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Set a limit",
+              "phrase": "set a limit",
+              "zh": "设定限制"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-05",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To give someone a task, question, or piece of work to do.",
+      "definition_zh": "布置；给某人任务或练习。",
+      "grammar_zh": "set homework；set a question；set a task。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "老师给学生发蓝色作业纸。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The teacher set us some homework.",
+          "zh": "老师给我们布置了一些作业。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set us some homework",
+              "phrase": "set us some homework",
+              "zh": "给我们布置作业"
+            }
+          ]
+        },
+        {
+          "en": "She set a difficult question for the class.",
+          "zh": "她给全班布置了一道难题。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He set me a task for the day.",
+          "zh": "他给我安排了一项当天的任务。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set me a task",
+              "phrase": "set me a task",
+              "zh": "给我布置任务"
+            }
+          ]
+        },
+        {
+          "en": "The teacher set a test for Friday.",
+          "zh": "老师安排星期五的测试。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They set three problems for the students.",
+          "zh": "他们给学生布置了三道题。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-06",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To achieve or establish a new level or result that others will try to reach.",
+      "definition_zh": "创下；建立纪录或标准。",
+      "grammar_zh": "set a record；set a standard；set an example。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "图表达到蓝色新纪录线，星形标记。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She set a new record in the race.",
+          "zh": "她在比赛中创下新纪录。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set a new record",
+              "phrase": "set a new record",
+              "zh": "创下新纪录"
+            }
+          ]
+        },
+        {
+          "en": "He set a good example for the class.",
+          "zh": "他给全班树立了好榜样。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set a good example",
+              "phrase": "set a good example",
+              "zh": "树立好榜样"
+            }
+          ]
+        },
+        {
+          "en": "The team set a high standard.",
+          "zh": "团队树立了高标准。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They set a record last year.",
+          "zh": "他们去年创下了一项纪录。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We want to set a new record this month.",
+          "zh": "我们希望本月创下新纪录。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-07",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To cause something to start, happen, or be in a particular state.",
+      "definition_zh": "使开始；使处于某状态。",
+      "grammar_zh": "set someone free；set things right；set the mood；set your mind at rest。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "蓝色轮子开始转动，启动箭头，另一个小开放锁。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The team set the animal free.",
+          "zh": "团队让动物恢复自由。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set the animal free",
+              "phrase": "set the animal free",
+              "zh": "放动物自由"
+            }
+          ]
+        },
+        {
+          "en": "She set the bird free.",
+          "zh": "她放飞了那只鸟。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set the bird free",
+              "phrase": "set the bird free",
+              "zh": "放飞鸟"
+            }
+          ]
+        },
+        {
+          "en": "Her answer set my mind at rest.",
+          "zh": "她的回答让我安心。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set my mind at rest",
+              "phrase": "set my mind at rest",
+              "zh": "让我安心"
+            }
+          ]
+        },
+        {
+          "en": "He tried to set things right.",
+          "zh": "他试图纠正事情。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set things right",
+              "phrase": "set things right",
+              "zh": "纠正事情"
+            }
+          ]
+        },
+        {
+          "en": "The music set the mood for the party.",
+          "zh": "音乐为聚会营造了氛围。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-08",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To go down below the line where the sky seems to meet the ground, used about the sun.",
+      "definition_zh": "（太阳）落下；日落。",
+      "grammar_zh": "the sun sets；after sunset。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "蓝色海平线与太阳逐渐落下的线图。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The sun sets in the west.",
+          "zh": "太阳从西边落下。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sun sets",
+              "phrase": "sun sets",
+              "zh": "太阳落下"
+            }
+          ]
+        },
+        {
+          "en": "We watched the sun set.",
+          "zh": "我们看着太阳落山。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It gets dark when the sun sets.",
+          "zh": "太阳落下时天就黑了。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The sun will set at about seven.",
+          "zh": "太阳大约七点落山。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The sky was beautiful as the sun set.",
+          "zh": "太阳落山时天空很漂亮。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-09",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To become hard or solid after being soft or liquid.",
+      "definition_zh": "凝固；变硬。",
+      "grammar_zh": "let something set；set in the cold。",
+      "illustration": "illustrations/sense_09.png",
+      "illustration_alt_zh": "蓝色液体在小盘中凝固成固体。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Let the food set before you cut it.",
+          "zh": "先让食物凝固，再切开。",
+          "audio": "audio/examples/sense_09_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Let the food set",
+              "phrase": "Let the food set",
+              "zh": "让食物凝固"
+            }
+          ]
+        },
+        {
+          "en": "The chocolate will set when it is cold.",
+          "zh": "巧克力冷却后会凝固。",
+          "audio": "audio/examples/sense_09_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The mixture needs time to set.",
+          "zh": "混合物需要时间凝固。",
+          "audio": "audio/examples/sense_09_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Wait until the cake has set.",
+          "zh": "等蛋糕定型再说。",
+          "audio": "audio/examples/sense_09_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The liquid will set in a few minutes.",
+          "zh": "液体将在几分钟内凝固。",
+          "audio": "audio/examples/sense_09_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-10",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "Used with up to mean to start or arrange a business, system, meeting, or piece of equipment.",
+      "definition_zh": "set up：建立；设置；安排。",
+      "grammar_zh": "set up a business；set up a meeting；set up the computer。",
+      "illustration": "illustrations/sense_10.png",
+      "illustration_alt_zh": "一个人设置蓝色电脑设备，并有启动对勾。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She set up a small business.",
+          "zh": "她创办了一家小企业。",
+          "audio": "audio/examples/sense_10_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set up",
+              "phrase": "set up",
+              "zh": "建立"
+            }
+          ]
+        },
+        {
+          "en": "Can you set up a meeting?",
+          "zh": "你能安排一次会议吗？",
+          "audio": "audio/examples/sense_10_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He set up his new computer.",
+          "zh": "他设置好了新电脑。",
+          "audio": "audio/examples/sense_10_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We set up the chairs before the show.",
+          "zh": "我们演出前摆好了椅子。",
+          "audio": "audio/examples/sense_10_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They want to set up a reading group.",
+          "zh": "他们想建立一个阅读小组。",
+          "audio": "audio/examples/sense_10_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-11",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "Used with off or out to mean to start a journey or begin doing something.",
+      "definition_zh": "set off／set out：出发；开始某项行程或行动。",
+      "grammar_zh": "set off for；set out early；set out to do。",
+      "illustration": "illustrations/sense_11.png",
+      "illustration_alt_zh": "一个人从蓝色起点带行李出发。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We set off early in the morning.",
+          "zh": "我们一大早就出发了。",
+          "audio": "audio/examples/sense_11_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set off",
+              "phrase": "set off",
+              "zh": "出发"
+            }
+          ]
+        },
+        {
+          "en": "They set out for the city at six.",
+          "zh": "他们六点出发去城市。",
+          "audio": "audio/examples/sense_11_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set out",
+              "phrase": "set out",
+              "zh": "出发"
+            }
+          ]
+        },
+        {
+          "en": "She set off on a long trip.",
+          "zh": "她启程去长途旅行。",
+          "audio": "audio/examples/sense_11_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He set out to finish the project.",
+          "zh": "他开始着手完成项目。",
+          "audio": "audio/examples/sense_11_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Let us set off before it gets dark.",
+          "zh": "我们天黑前出发吧。",
+          "audio": "audio/examples/sense_11_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-12",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "Used with aside to mean to save or keep something for a particular purpose.",
+      "definition_zh": "set aside：留出；预留；暂时放在一边。",
+      "grammar_zh": "set aside time；set aside money。",
+      "illustration": "illustrations/sense_12.png",
+      "illustration_alt_zh": "一个人把蓝色硬币放入专门的储蓄罐。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I set aside some money each month.",
+          "zh": "我每月留出一些钱。",
+          "audio": "audio/examples/sense_12_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set aside",
+              "phrase": "set aside",
+              "zh": "留出"
+            }
+          ]
+        },
+        {
+          "en": "She set aside time to study.",
+          "zh": "她留出时间学习。",
+          "audio": "audio/examples/sense_12_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Let us set this question aside for now.",
+          "zh": "我们暂时把这个问题放一边。",
+          "audio": "audio/examples/sense_12_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He set aside a few books for me.",
+          "zh": "他为我留了几本书。",
+          "audio": "audio/examples/sense_12_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We should set aside an hour for the meeting.",
+          "zh": "我们应该为会议预留一个小时。",
+          "audio": "audio/examples/sense_12_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-13",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A group of things that belong together or are used together.",
+      "definition_zh": "一套；一组；配套使用或属于同组的物品。",
+      "grammar_zh": "a set of keys；a set of books；a complete set。",
+      "illustration": "illustrations/sense_13.png",
+      "illustration_alt_zh": "一套蓝色钥匙用钥匙环连在一起。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I lost a set of keys.",
+          "zh": "我丢了一串钥匙。",
+          "audio": "audio/examples/sense_13_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "set of keys",
+              "phrase": "set of keys",
+              "zh": "一串钥匙"
+            }
+          ]
+        },
+        {
+          "en": "She bought a set of dishes.",
+          "zh": "她买了一套餐具。",
+          "audio": "audio/examples/sense_13_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We have a complete set of books.",
+          "zh": "我们有一整套书。",
+          "audio": "audio/examples/sense_13_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "complete set",
+              "phrase": "complete set",
+              "zh": "完整的一套"
+            }
+          ]
+        },
+        {
+          "en": "He used a set of tools.",
+          "zh": "他使用了一套工具。",
+          "audio": "audio/examples/sense_13_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I need a new set of clothes.",
+          "zh": "我需要一套新衣服。",
+          "audio": "audio/examples/sense_13_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-14",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A television or radio machine.",
+      "definition_zh": "（电视、收音机）设备；一台电视机或收音机。",
+      "grammar_zh": "TV set；radio set。",
+      "illustration": "illustrations/sense_14.png",
+      "illustration_alt_zh": "一台蓝色电视机。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They bought a new TV set.",
+          "zh": "他们买了一台新电视机。",
+          "audio": "audio/examples/sense_14_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "TV set",
+              "phrase": "TV set",
+              "zh": "电视机"
+            }
+          ]
+        },
+        {
+          "en": "The old set still works.",
+          "zh": "那台旧电视仍能使用。",
+          "audio": "audio/examples/sense_14_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I turned the TV set off.",
+          "zh": "我关掉了电视机。",
+          "audio": "audio/examples/sense_14_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The radio set is on the table.",
+          "zh": "收音机在桌上。",
+          "audio": "audio/examples/sense_14_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "radio set",
+              "phrase": "radio set",
+              "zh": "收音机"
+            }
+          ]
+        },
+        {
+          "en": "He moved the TV set into the bedroom.",
+          "zh": "他把电视机搬进卧室。",
+          "audio": "audio/examples/sense_14_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-15",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "One part of a sports match, for example in tennis.",
+      "definition_zh": "（网球等运动）一盘；一局比赛的组成部分。",
+      "grammar_zh": "win a set；the first set。",
+      "illustration": "illustrations/sense_15.png",
+      "illustration_alt_zh": "网球场旁蓝色计分块表示一盘。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She won the first set.",
+          "zh": "她赢了第一盘。",
+          "audio": "audio/examples/sense_15_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "first set",
+              "phrase": "first set",
+              "zh": "第一盘"
+            }
+          ]
+        },
+        {
+          "en": "He lost the second set.",
+          "zh": "他输了第二盘。",
+          "audio": "audio/examples/sense_15_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We watched the last set of the match.",
+          "zh": "我们观看了比赛的最后一盘。",
+          "audio": "audio/examples/sense_15_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The player won two sets in a row.",
+          "zh": "运动员连续赢了两盘。",
+          "audio": "audio/examples/sense_15_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The match went to a final set.",
+          "zh": "比赛进入了决胜盘。",
+          "audio": "audio/examples/sense_15_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "set-16",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A place made for a film, television show, or play.",
+      "definition_zh": "布景；电影、电视或戏剧的拍摄场景。",
+      "grammar_zh": "on the set；a film set。",
+      "illustration": "illustrations/sense_16.png",
+      "illustration_alt_zh": "摄影机对着蓝色舞台布景。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The actors are on the set.",
+          "zh": "演员们在拍摄现场。",
+          "audio": "audio/examples/sense_16_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the set",
+              "phrase": "on the set",
+              "zh": "在拍摄现场"
+            }
+          ]
+        },
+        {
+          "en": "We visited a film set.",
+          "zh": "我们参观了电影拍摄现场。",
+          "audio": "audio/examples/sense_16_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "film set",
+              "phrase": "film set",
+              "zh": "电影布景"
+            }
+          ]
+        },
+        {
+          "en": "The crew built a new set for the play.",
+          "zh": "工作人员为戏剧搭建了新布景。",
+          "audio": "audio/examples/sense_16_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She works on the set of a TV show.",
+          "zh": "她在电视节目拍摄现场工作。",
+          "audio": "audio/examples/sense_16_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The set looked like a small house.",
+          "zh": "布景看起来像一栋小房子。",
+          "audio": "audio/examples/sense_16_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "set",
+      "sets",
+      "setting"
+    ],
+    "note_zh": "动词过去式、过去分词均为 set；现在分词 setting；名词 set 表示一套、一组等。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "put",
+      "meaning_zh": "放置"
+    },
+    {
+      "word": "place",
+      "meaning_zh": "放置"
+    },
+    {
+      "word": "arrange",
+      "meaning_zh": "安排"
+    },
+    {
+      "word": "group",
+      "meaning_zh": "一组"
+    }
+  ],
   "source_entries": [
     {
       "entry": "set (put)",
@@ -35,7 +962,1644 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S EH1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 267,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "put": [
+        "put"
+      ],
+      "or": [
+        "or"
+      ],
+      "place": [
+        "place"
+      ],
+      "something": [
+        "something"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "position": [
+        "position"
+      ],
+      "Set": [
+        "set"
+      ],
+      "the": [
+        "the"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "on": [
+        "on"
+      ],
+      "table": [
+        "table"
+      ],
+      "She": [
+        "she"
+      ],
+      "set": [
+        "set"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "near": [
+        "near"
+      ],
+      "door": [
+        "door"
+      ],
+      "He": [
+        "he"
+      ],
+      "box": [
+        "box"
+      ],
+      "down": [
+        "down"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "We": [
+        "we"
+      ],
+      "chairs": [
+        "chair"
+      ],
+      "by": [
+        "by"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "Please": [
+        "please"
+      ],
+      "plate": [
+        "plate"
+      ],
+      "here": [
+        "here"
+      ],
+      "prepare": [
+        "prepare"
+      ],
+      "for": [
+        "for"
+      ],
+      "meal": [
+        "meal"
+      ],
+      "putting": [
+        "put"
+      ],
+      "plates": [
+        "plate"
+      ],
+      "and": [
+        "and"
+      ],
+      "other": [
+        "other"
+      ],
+      "things": [
+        "thing"
+      ],
+      "it": [
+        "it"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "four": [
+        "four"
+      ],
+      "people": [
+        "people"
+      ],
+      "our": [
+        "our"
+      ],
+      "guest": [
+        "guest"
+      ],
+      "before": [
+        "before"
+      ],
+      "food": [
+        "food"
+      ],
+      "was": [
+        "be"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "help": [
+        "help"
+      ],
+      "me": [
+        "me"
+      ],
+      "make": [
+        "make"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "clock": [
+        "clock"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "work": [
+        "work"
+      ],
+      "at": [
+        "at"
+      ],
+      "time": [
+        "time"
+      ],
+      "number": [
+        "number"
+      ],
+      "state": [
+        "state"
+      ],
+      "your": [
+        "your"
+      ],
+      "alarm": [
+        "alarm"
+      ],
+      "six": [
+        "six"
+      ],
+      "to": [
+        "to"
+      ],
+      "right": [
+        "right"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "twenty": [
+        "twenty"
+      ],
+      "degrees": [
+        "degree"
+      ],
+      "his": [
+        "his"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "silent": [
+        "silent"
+      ],
+      "I": [
+        "i"
+      ],
+      "run": [
+        "run"
+      ],
+      "an": [
+        "an"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "decide": [
+        "decide"
+      ],
+      "establish": [
+        "establish"
+      ],
+      "price": [
+        "price"
+      ],
+      "rule": [
+        "rule"
+      ],
+      "goal": [
+        "goal"
+      ],
+      "limit": [
+        "limit"
+      ],
+      "need": [
+        "need"
+      ],
+      "date": [
+        "date"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "year": [
+        "year"
+      ],
+      "The": [
+        "the"
+      ],
+      "store": [
+        "store"
+      ],
+      "new": [
+        "new"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "rules": [
+        "rule"
+      ],
+      "class": [
+        "class"
+      ],
+      "spending": [
+        "spending"
+      ],
+      "give": [
+        "give"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "task": [
+        "task"
+      ],
+      "question": [
+        "question"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "do": [
+        "do"
+      ],
+      "us": [
+        "us"
+      ],
+      "some": [
+        "some"
+      ],
+      "homework": [
+        "homework"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "day": [
+        "day"
+      ],
+      "test": [
+        "test"
+      ],
+      "Friday": [
+        "friday"
+      ],
+      "They": [
+        "they"
+      ],
+      "three": [
+        "three"
+      ],
+      "problems": [
+        "problem"
+      ],
+      "students": [
+        "student"
+      ],
+      "achieve": [
+        "achieve"
+      ],
+      "level": [
+        "level"
+      ],
+      "result": [
+        "result"
+      ],
+      "that": [
+        "that"
+      ],
+      "others": [
+        "other"
+      ],
+      "will": [
+        "will"
+      ],
+      "try": [
+        "try"
+      ],
+      "reach": [
+        "reach"
+      ],
+      "record": [
+        "record"
+      ],
+      "race": [
+        "race"
+      ],
+      "good": [
+        "good"
+      ],
+      "example": [
+        "example"
+      ],
+      "team": [
+        "team"
+      ],
+      "high": [
+        "high"
+      ],
+      "standard": [
+        "standard"
+      ],
+      "last": [
+        "last"
+      ],
+      "want": [
+        "want"
+      ],
+      "this": [
+        "this"
+      ],
+      "month": [
+        "month"
+      ],
+      "cause": [
+        "cause"
+      ],
+      "start": [
+        "start"
+      ],
+      "happen": [
+        "happen"
+      ],
+      "be": [
+        "be"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "free": [
+        "free"
+      ],
+      "bird": [
+        "bird"
+      ],
+      "Her": [
+        "her"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "my": [
+        "my"
+      ],
+      "mind": [
+        "mind"
+      ],
+      "rest": [
+        "rest"
+      ],
+      "tried": [
+        "try"
+      ],
+      "music": [
+        "music"
+      ],
+      "mood": [
+        "mood"
+      ],
+      "party": [
+        "party"
+      ],
+      "go": [
+        "go"
+      ],
+      "below": [
+        "below"
+      ],
+      "line": [
+        "line"
+      ],
+      "where": [
+        "where"
+      ],
+      "sky": [
+        "sky"
+      ],
+      "seems": [
+        "seem"
+      ],
+      "meet": [
+        "meet"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "used": [
+        "used"
+      ],
+      "about": [
+        "about"
+      ],
+      "sun": [
+        "sun"
+      ],
+      "sets": [
+        "set"
+      ],
+      "west": [
+        "west"
+      ],
+      "watched": [
+        "watch"
+      ],
+      "It": [
+        "it"
+      ],
+      "gets": [
+        "get"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "when": [
+        "when"
+      ],
+      "seven": [
+        "seven"
+      ],
+      "beautiful": [
+        "beautiful"
+      ],
+      "as": [
+        "as"
+      ],
+      "become": [
+        "become"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "solid": [
+        "solid"
+      ],
+      "after": [
+        "after"
+      ],
+      "being": [
+        "being"
+      ],
+      "soft": [
+        "soft"
+      ],
+      "liquid": [
+        "liquid"
+      ],
+      "Let": [
+        "let"
+      ],
+      "cut": [
+        "cut"
+      ],
+      "chocolate": [
+        "chocolate"
+      ],
+      "is": [
+        "be"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "mixture": [
+        "mixture"
+      ],
+      "needs": [
+        "need"
+      ],
+      "Wait": [
+        "wait"
+      ],
+      "until": [
+        "until"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "has": [
+        "have"
+      ],
+      "few": [
+        "few"
+      ],
+      "minutes": [
+        "minute"
+      ],
+      "Used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "up": [
+        "up"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "arrange": [
+        "arrange"
+      ],
+      "business": [
+        "business"
+      ],
+      "system": [
+        "system"
+      ],
+      "equipment": [
+        "equipment"
+      ],
+      "small": [
+        "small"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "show": [
+        "show"
+      ],
+      "reading": [
+        "reading"
+      ],
+      "group": [
+        "group"
+      ],
+      "off": [
+        "off"
+      ],
+      "out": [
+        "out"
+      ],
+      "journey": [
+        "journey"
+      ],
+      "begin": [
+        "begin"
+      ],
+      "doing": [
+        "do"
+      ],
+      "early": [
+        "early"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "city": [
+        "city"
+      ],
+      "long": [
+        "long"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "finish": [
+        "finish"
+      ],
+      "project": [
+        "project"
+      ],
+      "aside": [
+        "aside"
+      ],
+      "save": [
+        "save"
+      ],
+      "keep": [
+        "keep"
+      ],
+      "purpose": [
+        "purpose"
+      ],
+      "money": [
+        "money"
+      ],
+      "each": [
+        "each"
+      ],
+      "study": [
+        "study"
+      ],
+      "now": [
+        "now"
+      ],
+      "books": [
+        "book"
+      ],
+      "should": [
+        "should"
+      ],
+      "A": [
+        "a"
+      ],
+      "belong": [
+        "belong"
+      ],
+      "together": [
+        "together"
+      ],
+      "are": [
+        "be"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "keys": [
+        "key"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "dishes": [
+        "dish"
+      ],
+      "have": [
+        "have"
+      ],
+      "complete": [
+        "complete"
+      ],
+      "tools": [
+        "tool"
+      ],
+      "clothes": [
+        "clothes"
+      ],
+      "television": [
+        "television"
+      ],
+      "radio": [
+        "radio"
+      ],
+      "TV": [
+        "tv"
+      ],
+      "old": [
+        "old"
+      ],
+      "still": [
+        "still"
+      ],
+      "works": [
+        "work"
+      ],
+      "turned": [
+        "turn"
+      ],
+      "moved": [
+        "move"
+      ],
+      "into": [
+        "into"
+      ],
+      "bedroom": [
+        "bedroom"
+      ],
+      "One": [
+        "one"
+      ],
+      "part": [
+        "part"
+      ],
+      "sports": [
+        "sport"
+      ],
+      "match": [
+        "match"
+      ],
+      "tennis": [
+        "tennis"
+      ],
+      "won": [
+        "win"
+      ],
+      "first": [
+        "first"
+      ],
+      "second": [
+        "second"
+      ],
+      "player": [
+        "player"
+      ],
+      "two": [
+        "two"
+      ],
+      "row": [
+        "row"
+      ],
+      "went": [
+        "go"
+      ],
+      "final": [
+        "final"
+      ],
+      "made": [
+        "make"
+      ],
+      "film": [
+        "film"
+      ],
+      "play": [
+        "play"
+      ],
+      "actors": [
+        "actor"
+      ],
+      "visited": [
+        "visit"
+      ],
+      "crew": [
+        "crew"
+      ],
+      "built": [
+        "build"
+      ],
+      "looked": [
+        "look"
+      ],
+      "like": [
+        "like"
+      ],
+      "house": [
+        "house"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 16,
+    "illustrations_present": 16,
+    "audio_expected": 81,
+    "audio_present": 81,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"set\", \"sense_count\": 16, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "set",
+        "duration_sec": 0.884,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Set the cup on the table.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She set the bag near the door.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He set the box down on the floor.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We set the chairs by the wall.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Please set the plate here.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Can you set the table for dinner?",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She set the table for four people.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He set a place for our guest.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We set the table before the food was ready.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Please help me set the table.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Set your alarm for six.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She set the clock to the right time.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Please set the temperature to twenty degrees.",
+        "duration_sec": 2.655,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He set his phone to silent.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I set the machine to run for an hour.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "We need to set a date for the meeting.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -20.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She set a goal for the year.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The store set a new price.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The teacher set new rules for the class.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Set a limit on your spending.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The teacher set us some homework.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "She set a difficult question for the class.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "He set me a task for the day.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The teacher set a test for Friday.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "They set three problems for the students.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "She set a new record in the race.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "He set a good example for the class.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The team set a high standard.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "They set a record last year.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "We want to set a new record this month.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -16.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The team set the animal free.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "She set the bird free.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "Her answer set my mind at rest.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "He tried to set things right.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -17.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "The music set the mood for the party.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "The sun sets in the west.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "We watched the sun set.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "It gets dark when the sun sets.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "The sun will set at about seven.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -20.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "The sky was beautiful as the sun set.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      },
+      {
+        "text": "Let the food set before you cut it.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_01.mp3"
+      },
+      {
+        "text": "The chocolate will set when it is cold.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_02.mp3"
+      },
+      {
+        "text": "The mixture needs time to set.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_03.mp3"
+      },
+      {
+        "text": "Wait until the cake has set.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -21.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_04.mp3"
+      },
+      {
+        "text": "The liquid will set in a few minutes.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_05.mp3"
+      },
+      {
+        "text": "She set up a small business.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_01.mp3"
+      },
+      {
+        "text": "Can you set up a meeting?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_02.mp3"
+      },
+      {
+        "text": "He set up his new computer.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_03.mp3"
+      },
+      {
+        "text": "We set up the chairs before the show.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_04.mp3"
+      },
+      {
+        "text": "They want to set up a reading group.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_05.mp3"
+      },
+      {
+        "text": "We set off early in the morning.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -16.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_01.mp3"
+      },
+      {
+        "text": "They set out for the city at six.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_02.mp3"
+      },
+      {
+        "text": "She set off on a long trip.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_03.mp3"
+      },
+      {
+        "text": "He set out to finish the project.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_04.mp3"
+      },
+      {
+        "text": "Let us set off before it gets dark.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_05.mp3"
+      },
+      {
+        "text": "I set aside some money each month.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_12_example_01.mp3"
+      },
+      {
+        "text": "She set aside time to study.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -18.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_12_example_02.mp3"
+      },
+      {
+        "text": "Let us set this question aside for now.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_12_example_03.mp3"
+      },
+      {
+        "text": "He set aside a few books for me.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_12_example_04.mp3"
+      },
+      {
+        "text": "We should set aside an hour for the meeting.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_12_example_05.mp3"
+      },
+      {
+        "text": "I lost a set of keys.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_13_example_01.mp3"
+      },
+      {
+        "text": "She bought a set of dishes.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_13_example_02.mp3"
+      },
+      {
+        "text": "We have a complete set of books.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.37,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_13_example_03.mp3"
+      },
+      {
+        "text": "He used a set of tools.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_13_example_04.mp3"
+      },
+      {
+        "text": "I need a new set of clothes.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_13_example_05.mp3"
+      },
+      {
+        "text": "They bought a new TV set.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_14_example_01.mp3"
+      },
+      {
+        "text": "The old set still works.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_14_example_02.mp3"
+      },
+      {
+        "text": "I turned the TV set off.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -20.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_14_example_03.mp3"
+      },
+      {
+        "text": "The radio set is on the table.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_14_example_04.mp3"
+      },
+      {
+        "text": "He moved the TV set into the bedroom.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_14_example_05.mp3"
+      },
+      {
+        "text": "She won the first set.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_15_example_01.mp3"
+      },
+      {
+        "text": "He lost the second set.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_15_example_02.mp3"
+      },
+      {
+        "text": "We watched the last set of the match.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_15_example_03.mp3"
+      },
+      {
+        "text": "The player won two sets in a row.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_15_example_04.mp3"
+      },
+      {
+        "text": "The match went to a final set.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_15_example_05.mp3"
+      },
+      {
+        "text": "The actors are on the set.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -22.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_16_example_01.mp3"
+      },
+      {
+        "text": "We visited a film set.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_16_example_02.mp3"
+      },
+      {
+        "text": "The crew built a new set for the play.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_16_example_03.mp3"
+      },
+      {
+        "text": "She works on the set of a TV show.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_16_example_04.mp3"
+      },
+      {
+        "text": "The set looked like a small house.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_16_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
