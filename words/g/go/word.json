@@ -2,27 +2,410 @@
   "word_id": "ox3000-go",
   "word": "go",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B1"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/ɡoʊ/",
+  "syllables": [
+    "go"
+  ],
+  "display_word": "go",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
   "audio_type": "AI-generated American English",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "go-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To move or travel to a place, or to leave a place.",
+      "definition_zh": "去；前往；离开。",
+      "grammar_zh": "go + to + 地点；go home / go out 不用 to。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "离开家朝目的地走",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I go to school by bus.",
+          "zh": "我坐公交车上学。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "go to school",
+              "phrase": "go to school",
+              "zh": "去上学"
+            }
+          ]
+        },
+        {
+          "en": "Let's go home now.",
+          "zh": "我们现在回家吧。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "go home",
+              "phrase": "go home",
+              "zh": "回家"
+            }
+          ]
+        },
+        {
+          "en": "She went to the store for milk.",
+          "zh": "她去商店买牛奶了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went to the store",
+              "phrase": "went to the store",
+              "zh": "去了商店"
+            }
+          ]
+        },
+        {
+          "en": "We go out for dinner on Fridays.",
+          "zh": "我们星期五出去吃饭。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "go out for dinner",
+              "phrase": "go out for dinner",
+              "zh": "出去吃饭"
+            }
+          ]
+        },
+        {
+          "en": "I have to go now.",
+          "zh": "我现在必须走了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "have to go",
+              "phrase": "have to go",
+              "zh": "必须离开"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "go-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To change and become different, often in a bad way.",
+      "definition_zh": "变成；进入某种状态（常指不好的变化）。",
+      "grammar_zh": "go + 形容词，表示变化。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "苹果从新鲜变坏",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "The milk has gone bad.",
+          "zh": "牛奶坏了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gone bad",
+              "phrase": "gone bad",
+              "zh": "变坏"
+            }
+          ]
+        },
+        {
+          "en": "My face went red.",
+          "zh": "我的脸红了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went red",
+              "phrase": "went red",
+              "zh": "变红"
+            }
+          ]
+        },
+        {
+          "en": "The room went dark.",
+          "zh": "房间变黑了。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went dark",
+              "phrase": "went dark",
+              "zh": "变黑"
+            }
+          ]
+        },
+        {
+          "en": "The children went quiet.",
+          "zh": "孩子们安静了下来。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went quiet",
+              "phrase": "went quiet",
+              "zh": "安静下来"
+            }
+          ]
+        },
+        {
+          "en": "Something went wrong with the car.",
+          "zh": "汽车出了问题。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went wrong",
+              "phrase": "went wrong",
+              "zh": "出问题"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "go-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used to say how something happens or ends.",
+      "definition_zh": "进行；进展；结果如何。",
+      "grammar_zh": "go well / badly；How did ... go? ",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "顺利完成任务",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "How did your test go?",
+          "zh": "你考试考得怎么样？",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "How did your test go",
+              "phrase": "How did ... go",
+              "zh": "……进展如何"
+            }
+          ]
+        },
+        {
+          "en": "The meeting went well.",
+          "zh": "会议进行得很顺利。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went well",
+              "phrase": "went well",
+              "zh": "进展顺利"
+            }
+          ]
+        },
+        {
+          "en": "Everything is going well at work.",
+          "zh": "工作上的一切都很顺利。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "going well",
+              "phrase": "going well",
+              "zh": "进展顺利"
+            }
+          ]
+        },
+        {
+          "en": "The party went really well.",
+          "zh": "聚会办得很成功。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I hope your first day goes well.",
+          "zh": "希望你第一天一切顺利。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "goes well",
+              "phrase": "goes well",
+              "zh": "进展顺利"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "go-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To belong in a place or fit with something.",
+      "definition_zh": "应放在某处；适合；相配。",
+      "grammar_zh": "go + 位置；go with + 相配之物。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "蓝钥匙放进对应的锁",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "This key goes in that lock.",
+          "zh": "这把钥匙插在那把锁里。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The plates go on this shelf.",
+          "zh": "盘子应该放在这个架子上。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Where does this book go?",
+          "zh": "这本书应该放在哪里？",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "That shirt goes well with these pants.",
+          "zh": "那件衬衫和这条裤子很搭。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "goes well with",
+              "phrase": "goes well with",
+              "zh": "和……很相配"
+            }
+          ]
+        },
+        {
+          "en": "These shoes go with your dress.",
+          "zh": "这双鞋和你的裙子相配。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "go with",
+              "phrase": "go with",
+              "zh": "和……相配"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "go-05",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A try at doing something.",
+      "definition_zh": "一次尝试。",
+      "grammar_zh": "give it a go；another go；美国日常口语也能听到，但 try 更常见。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "尝试投球",
+      "illustration_style": "minimal black-and-white line cartoon; semantic blue accent only",
+      "example_sentences": [
+        {
+          "en": "I'll give it a go.",
+          "zh": "我会试一试。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "give it a go",
+              "phrase": "give it a go",
+              "zh": "试一试"
+            }
+          ]
+        },
+        {
+          "en": "Let me have another go.",
+          "zh": "让我再试一次。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "another go",
+              "phrase": "another go",
+              "zh": "再试一次"
+            }
+          ]
+        },
+        {
+          "en": "She got it right on her first go.",
+          "zh": "她第一次尝试就做对了。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "first go",
+              "phrase": "first go",
+              "zh": "第一次尝试"
+            }
+          ]
+        },
+        {
+          "en": "Can I have one more go?",
+          "zh": "我可以再试一次吗？",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "one more go",
+              "phrase": "one more go",
+              "zh": "再试一次"
+            }
+          ]
+        },
+        {
+          "en": "It took me a second go to get it right.",
+          "zh": "我第二次尝试才做对。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a second go",
+              "phrase": "a second go",
+              "zh": "第二次尝试"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "go",
+      "goes",
+      "went",
+      "gone",
+      "going"
+    ],
+    "note_zh": "go 是不规则动词；went 是过去式，gone 是过去分词。名词 go 可表示一次尝试。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "come",
+      "meaning_zh": "来"
+    },
+    {
+      "word": "leave",
+      "meaning_zh": "离开"
+    },
+    {
+      "word": "move",
+      "meaning_zh": "移动"
+    }
+  ],
   "source_entries": [
     {
       "entry": "go",
@@ -35,7 +418,758 @@
       "pos": "n."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American IPA, editorial transcription; listening verification pending",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided PDF), project index",
+    "distinct_surface_forms": 111,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "move": [
+        "move"
+      ],
+      "or": [
+        "or"
+      ],
+      "travel": [
+        "travel"
+      ],
+      "to": [
+        "to"
+      ],
+      "a": [
+        "a"
+      ],
+      "place": [
+        "place"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "I": [
+        "i"
+      ],
+      "go": [
+        "go"
+      ],
+      "school": [
+        "school"
+      ],
+      "by": [
+        "by"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "Let's": [
+        "let",
+        "us"
+      ],
+      "home": [
+        "home"
+      ],
+      "now": [
+        "now"
+      ],
+      "She": [
+        "she"
+      ],
+      "went": [
+        "go"
+      ],
+      "the": [
+        "the"
+      ],
+      "store": [
+        "store"
+      ],
+      "for": [
+        "for"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "We": [
+        "we"
+      ],
+      "out": [
+        "out"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "on": [
+        "on"
+      ],
+      "Fridays": [
+        "friday"
+      ],
+      "have": [
+        "have"
+      ],
+      "change": [
+        "change"
+      ],
+      "and": [
+        "and"
+      ],
+      "become": [
+        "become"
+      ],
+      "different": [
+        "different"
+      ],
+      "often": [
+        "often"
+      ],
+      "in": [
+        "in"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "way": [
+        "way"
+      ],
+      "The": [
+        "the"
+      ],
+      "has": [
+        "have"
+      ],
+      "gone": [
+        "go"
+      ],
+      "My": [
+        "my"
+      ],
+      "face": [
+        "face"
+      ],
+      "red": [
+        "red"
+      ],
+      "room": [
+        "room"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "children": [
+        "child"
+      ],
+      "quiet": [
+        "quiet"
+      ],
+      "Something": [
+        "something"
+      ],
+      "wrong": [
+        "wrong"
+      ],
+      "with": [
+        "with"
+      ],
+      "car": [
+        "car"
+      ],
+      "Used": [
+        "used"
+      ],
+      "say": [
+        "say"
+      ],
+      "how": [
+        "how"
+      ],
+      "something": [
+        "something"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "ends": [
+        "end"
+      ],
+      "How": [
+        "how"
+      ],
+      "did": [
+        "do"
+      ],
+      "your": [
+        "your"
+      ],
+      "test": [
+        "test"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "well": [
+        "well"
+      ],
+      "Everything": [
+        "everything"
+      ],
+      "is": [
+        "be"
+      ],
+      "going": [
+        "go"
+      ],
+      "at": [
+        "at"
+      ],
+      "work": [
+        "work"
+      ],
+      "party": [
+        "party"
+      ],
+      "really": [
+        "really"
+      ],
+      "hope": [
+        "hope"
+      ],
+      "first": [
+        "first"
+      ],
+      "day": [
+        "day"
+      ],
+      "goes": [
+        "go"
+      ],
+      "belong": [
+        "belong"
+      ],
+      "fit": [
+        "fit"
+      ],
+      "This": [
+        "this"
+      ],
+      "key": [
+        "key"
+      ],
+      "that": [
+        "that"
+      ],
+      "lock": [
+        "lock"
+      ],
+      "plates": [
+        "plate"
+      ],
+      "this": [
+        "this"
+      ],
+      "shelf": [
+        "shelf"
+      ],
+      "Where": [
+        "where"
+      ],
+      "does": [
+        "do"
+      ],
+      "book": [
+        "book"
+      ],
+      "That": [
+        "that"
+      ],
+      "shirt": [
+        "shirt"
+      ],
+      "these": [
+        "this"
+      ],
+      "pants": [
+        "pants"
+      ],
+      "These": [
+        "this"
+      ],
+      "shoes": [
+        "shoe"
+      ],
+      "dress": [
+        "dress"
+      ],
+      "A": [
+        "a"
+      ],
+      "try": [
+        "try"
+      ],
+      "doing": [
+        "do"
+      ],
+      "I'll": [
+        "i",
+        "will"
+      ],
+      "give": [
+        "give"
+      ],
+      "it": [
+        "it"
+      ],
+      "Let": [
+        "let"
+      ],
+      "me": [
+        "me"
+      ],
+      "another": [
+        "another"
+      ],
+      "got": [
+        "get"
+      ],
+      "right": [
+        "right"
+      ],
+      "her": [
+        "her"
+      ],
+      "Can": [
+        "can"
+      ],
+      "one": [
+        "one"
+      ],
+      "more": [
+        "more"
+      ],
+      "It": [
+        "it"
+      ],
+      "took": [
+        "take"
+      ],
+      "second": [
+        "second"
+      ],
+      "get": [
+        "get"
+      ]
+    },
+    "validated_fields": [
+      "senses[].definition_en",
+      "senses[].example_sentences[].en",
+      "highlighted_phrases[].phrase"
+    ]
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "visual checked: isolated drawing, plain background and semantic blue focus; grammar meaning requires accompanying definition",
+    "audio_technical": "pass for present files: MP3 decode, duration and level checks; missing slots are disabled",
+    "audio_listening": "pending: exact script match and naturalness not confirmed by ear",
+    "interaction": "HTML, unique radio groups, language CSS selectors, audio mapping, JS syntax and V6 mount checked; live clicks/mobile and cloud sync not tested",
+    "audio_file_checks": [
+      {
+        "word": "go",
+        "file": "audio/examples/sense_01_example_01.mp3",
+        "text": "I go to school by bus.",
+        "batch": 14,
+        "slot": 3,
+        "start": 12.66,
+        "end": 14.89,
+        "active_duration": 1.82,
+        "duration": 2.23,
+        "peak_dbfs": -17.26,
+        "rms_dbfs": -37.19,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_01_example_02.mp3",
+        "text": "Let's go home now.",
+        "batch": 14,
+        "slot": 4,
+        "start": 18.72,
+        "end": 20.29,
+        "active_duration": 1.16,
+        "duration": 1.57,
+        "peak_dbfs": -22.62,
+        "rms_dbfs": -39.32,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_01_example_03.mp3",
+        "text": "She went to the store for milk.",
+        "batch": 14,
+        "slot": 5,
+        "start": 24.74,
+        "end": 27.17,
+        "active_duration": 2.02,
+        "duration": 2.43,
+        "peak_dbfs": -21.09,
+        "rms_dbfs": -37.82,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_01_example_04.mp3",
+        "text": "We go out for dinner on Fridays.",
+        "batch": 14,
+        "slot": 6,
+        "start": 30.66,
+        "end": 33.15,
+        "active_duration": 2.08,
+        "duration": 2.49,
+        "peak_dbfs": -17.81,
+        "rms_dbfs": -35.38,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_01_example_05.mp3",
+        "text": "I have to go now.",
+        "batch": 14,
+        "slot": 7,
+        "start": 36.7,
+        "end": 38.35,
+        "active_duration": 1.24,
+        "duration": 1.65,
+        "peak_dbfs": -16.66,
+        "rms_dbfs": -36.69,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_02_example_01.mp3",
+        "text": "The milk has gone bad.",
+        "batch": 14,
+        "slot": 8,
+        "start": 42.64,
+        "end": 44.61,
+        "active_duration": 1.56,
+        "duration": 1.97,
+        "peak_dbfs": -15.19,
+        "rms_dbfs": -33.65,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_02_example_02.mp3",
+        "text": "My face went red.",
+        "batch": 14,
+        "slot": 9,
+        "start": 48.64,
+        "end": 50.23,
+        "active_duration": 1.18,
+        "duration": 1.59,
+        "peak_dbfs": -19.2,
+        "rms_dbfs": -37.8,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_02_example_03.mp3",
+        "text": "The room went dark.",
+        "batch": 14,
+        "slot": 10,
+        "start": 54.62,
+        "end": 56.21,
+        "active_duration": 1.18,
+        "duration": 1.59,
+        "peak_dbfs": -19.29,
+        "rms_dbfs": -35.07,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_02_example_04.mp3",
+        "text": "The children went quiet.",
+        "batch": 14,
+        "slot": 11,
+        "start": 60.62,
+        "end": 62.33,
+        "active_duration": 1.3,
+        "duration": 1.71,
+        "peak_dbfs": -21.3,
+        "rms_dbfs": -35.5,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_02_example_05.mp3",
+        "text": "Something went wrong with the car.",
+        "batch": 14,
+        "slot": 12,
+        "start": 66.74,
+        "end": 68.99,
+        "active_duration": 1.84,
+        "duration": 2.25,
+        "peak_dbfs": -19.97,
+        "rms_dbfs": -36.13,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_03_example_01.mp3",
+        "text": "How did your test go?",
+        "batch": 15,
+        "slot": 1,
+        "start": 0.88,
+        "end": 2.47,
+        "active_duration": 1.18,
+        "duration": 1.59,
+        "peak_dbfs": -15.89,
+        "rms_dbfs": -36.58,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_03_example_02.mp3",
+        "text": "The meeting went well.",
+        "batch": 15,
+        "slot": 2,
+        "start": 6.74,
+        "end": 8.25,
+        "active_duration": 1.1,
+        "duration": 1.51,
+        "peak_dbfs": -21.47,
+        "rms_dbfs": -38.7,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_03_example_03.mp3",
+        "text": "Everything is going well at work.",
+        "batch": 15,
+        "slot": 3,
+        "start": 12.62,
+        "end": 14.81,
+        "active_duration": 1.78,
+        "duration": 2.19,
+        "peak_dbfs": -16.64,
+        "rms_dbfs": -38.06,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_03_example_04.mp3",
+        "text": "The party went really well.",
+        "batch": 15,
+        "slot": 4,
+        "start": 18.7,
+        "end": 20.63,
+        "active_duration": 1.52,
+        "duration": 1.93,
+        "peak_dbfs": -17.91,
+        "rms_dbfs": -38.26,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_03_example_05.mp3",
+        "text": "I hope your first day goes well.",
+        "batch": 15,
+        "slot": 5,
+        "start": 24.88,
+        "end": 27.27,
+        "active_duration": 1.98,
+        "duration": 2.39,
+        "peak_dbfs": -17.44,
+        "rms_dbfs": -39.48,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_04_example_01.mp3",
+        "text": "This key goes in that lock.",
+        "batch": 15,
+        "slot": 6,
+        "start": 30.78,
+        "end": 32.87,
+        "active_duration": 1.68,
+        "duration": 2.091,
+        "peak_dbfs": -19.55,
+        "rms_dbfs": -39.34,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_04_example_02.mp3",
+        "text": "The plates go on this shelf.",
+        "batch": 15,
+        "slot": 7,
+        "start": 36.9,
+        "end": 38.89,
+        "active_duration": 1.58,
+        "duration": 1.99,
+        "peak_dbfs": -22.09,
+        "rms_dbfs": -40.2,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_04_example_03.mp3",
+        "text": "Where does this book go?",
+        "batch": 15,
+        "slot": 8,
+        "start": 42.72,
+        "end": 44.41,
+        "active_duration": 1.28,
+        "duration": 1.69,
+        "peak_dbfs": -23.56,
+        "rms_dbfs": -39.92,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_04_example_04.mp3",
+        "text": "That shirt goes well with these pants.",
+        "batch": 15,
+        "slot": 9,
+        "start": 48.74,
+        "end": 51.13,
+        "active_duration": 1.98,
+        "duration": 2.39,
+        "peak_dbfs": -18.39,
+        "rms_dbfs": -39.33,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_04_example_05.mp3",
+        "text": "These shoes go with your dress.",
+        "batch": 15,
+        "slot": 10,
+        "start": 54.68,
+        "end": 56.75,
+        "active_duration": 1.66,
+        "duration": 2.07,
+        "peak_dbfs": -21.0,
+        "rms_dbfs": -39.82,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_05_example_01.mp3",
+        "text": "I'll give it a go.",
+        "batch": 15,
+        "slot": 11,
+        "start": 60.74,
+        "end": 61.99,
+        "active_duration": 0.84,
+        "duration": 1.25,
+        "peak_dbfs": -22.21,
+        "rms_dbfs": -39.69,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_05_example_02.mp3",
+        "text": "Let me have another go.",
+        "batch": 15,
+        "slot": 12,
+        "start": 66.86,
+        "end": 68.33,
+        "active_duration": 1.06,
+        "duration": 1.47,
+        "peak_dbfs": -22.23,
+        "rms_dbfs": -41.21,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_05_example_03.mp3",
+        "text": "She got it right on her first go.",
+        "batch": 16,
+        "slot": 1,
+        "start": 0.7,
+        "end": 3.67,
+        "active_duration": 2.56,
+        "duration": 2.97,
+        "peak_dbfs": -16.42,
+        "rms_dbfs": -37.09,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_05_example_04.mp3",
+        "text": "Can I have one more go?",
+        "batch": 16,
+        "slot": 2,
+        "start": 6.66,
+        "end": 9.03,
+        "active_duration": 1.96,
+        "duration": 2.37,
+        "peak_dbfs": -16.55,
+        "rms_dbfs": -35.07,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/examples/sense_05_example_05.mp3",
+        "text": "It took me a second go to get it right.",
+        "batch": 16,
+        "slot": 3,
+        "start": 12.66,
+        "end": 17.57,
+        "active_duration": 4.5,
+        "duration": 4.91,
+        "peak_dbfs": -17.77,
+        "rms_dbfs": -39.91,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      },
+      {
+        "word": "go",
+        "file": "audio/word.mp3",
+        "source": "existing project headword recording",
+        "duration": 1.45,
+        "peak_dbfs": -8.87,
+        "rms_dbfs": -21.14,
+        "decode": "pass",
+        "listening": "pending: audio input unavailable"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
