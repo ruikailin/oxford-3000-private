@@ -2,26 +2,345 @@
   "word_id": "ox3000-sum",
   "word": "sum",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/sʌm/",
+  "syllables": [
+    "sum"
+  ],
+  "display_word": "sum",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "sum-01",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "The total that you get when you add two or more numbers together.",
+      "definition_zh": "总和；两个或多个数字相加得到的结果。",
+      "grammar_zh": "the sum of；the sum is；find the sum。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两组蓝色圆点合并成一组，数字为可数的圆点。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The sum of two and three is five.",
+          "zh": "二加三的和是五。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "The sum of",
+              "phrase": "The sum of",
+              "zh": "……的和"
+            }
+          ]
+        },
+        {
+          "en": "Find the sum of these numbers.",
+          "zh": "求这些数字的和。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Find the sum",
+              "phrase": "Find the sum",
+              "zh": "求和"
+            }
+          ]
+        },
+        {
+          "en": "The sum is twenty.",
+          "zh": "总和是二十。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need the sum of all the prices.",
+          "zh": "我们需要所有价格的总和。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She checked the sum again.",
+          "zh": "她再次核对了总和。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sum-02",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "An amount of money.",
+      "definition_zh": "金额；一笔钱。",
+      "grammar_zh": "a large sum；a small sum；a sum of money。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一笔蓝色硬币装在钱袋中。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He paid a large sum for the car.",
+          "zh": "他为汽车支付了一大笔钱。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "large sum",
+              "phrase": "large sum",
+              "zh": "一大笔钱"
+            }
+          ]
+        },
+        {
+          "en": "She saved a small sum each month.",
+          "zh": "她每月存一小笔钱。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We received a sum of money.",
+          "zh": "我们收到了一笔钱。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sum of money",
+              "phrase": "sum of money",
+              "zh": "一笔钱"
+            }
+          ]
+        },
+        {
+          "en": "That is a large sum to spend in one day.",
+          "zh": "一天花这么多钱可是一大笔。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The total sum was fifty dollars.",
+          "zh": "总金额是五十美元。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sum-03",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A simple question or problem that uses numbers.",
+      "definition_zh": "算术题；涉及数字的简单计算题。",
+      "grammar_zh": "do a sum；a difficult sum；work out a sum。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "学生在蓝色纸上做简单加法题，用蓝色圆点表示运算。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The children did some sums in class.",
+          "zh": "孩子们在课堂上做了一些算术题。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can you do this sum?",
+          "zh": "你能做这道算术题吗？",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "do this sum",
+              "phrase": "do this sum",
+              "zh": "做这道计算题"
+            }
+          ]
+        },
+        {
+          "en": "She worked out the sum in her head.",
+          "zh": "她心算出了这道题。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worked out the sum",
+              "phrase": "worked out the sum",
+              "zh": "算出这道题"
+            }
+          ]
+        },
+        {
+          "en": "It was a difficult sum for me.",
+          "zh": "对我来说这是一道难算的题。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He finished all his sums before lunch.",
+          "zh": "他午饭前做完了所有计算题。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sum-04",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To add a group of numbers together to get a total.",
+      "definition_zh": "求和；把一组数字相加得到总数。",
+      "grammar_zh": "sum the numbers；sum up the amounts。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "蓝色圆点分两组，箭头合并到总组。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Sum all the numbers in the list.",
+          "zh": "把列表里的所有数字相加。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Sum all the numbers",
+              "phrase": "Sum all the numbers",
+              "zh": "求所有数字的和"
+            }
+          ]
+        },
+        {
+          "en": "We summed the two amounts.",
+          "zh": "我们把两个数量相加。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The computer sums the prices for us.",
+          "zh": "电脑帮我们求出所有价格的总和。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please sum the numbers in this row.",
+          "zh": "请把这一行数字求和。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I summed the results to find the total.",
+          "zh": "我把结果相加求总数。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sum-05",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "Used with up to mean to give the main points of something in a short way.",
+      "definition_zh": "sum up：总结；简要概括主要内容。",
+      "grammar_zh": "sum up a report；to sum up；sum up the main points。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "多张文件汇总为一张蓝色重点清单。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you sum up the story?",
+          "zh": "你能总结一下这个故事吗？",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sum up",
+              "phrase": "sum up",
+              "zh": "总结"
+            }
+          ]
+        },
+        {
+          "en": "Let me sum up what we learned.",
+          "zh": "让我总结我们学到的内容。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She summed up the main points.",
+          "zh": "她概括了主要内容。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "summed up the main points",
+              "phrase": "summed up the main points",
+              "zh": "概括要点"
+            }
+          ]
+        },
+        {
+          "en": "To sum up, we need a better plan.",
+          "zh": "总而言之，我们需要一个更好的计划。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "To sum up",
+              "phrase": "To sum up",
+              "zh": "总而言之"
+            }
+          ]
+        },
+        {
+          "en": "He summed up the report in three sentences.",
+          "zh": "他用三句话总结了报告。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "sum",
+      "sums",
+      "summed",
+      "summing"
+    ],
+    "note_zh": "名词表示总和、金额、算术题；动词表示求和，常见 sum up 表示总结。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "total",
+      "meaning_zh": "总数"
+    },
+    {
+      "word": "amount",
+      "meaning_zh": "数量"
+    },
+    {
+      "word": "add",
+      "meaning_zh": "加"
+    },
+    {
+      "word": "number",
+      "meaning_zh": "数字"
+    }
+  ],
   "source_entries": [
     {
       "entry": "sum",
@@ -29,7 +348,617 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S AH1 M. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 108,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "total": [
+        "total"
+      ],
+      "that": [
+        "that"
+      ],
+      "you": [
+        "you"
+      ],
+      "get": [
+        "get"
+      ],
+      "when": [
+        "when"
+      ],
+      "add": [
+        "add"
+      ],
+      "two": [
+        "two"
+      ],
+      "or": [
+        "or"
+      ],
+      "more": [
+        "more"
+      ],
+      "numbers": [
+        "number"
+      ],
+      "together": [
+        "together"
+      ],
+      "sum": [
+        "sum"
+      ],
+      "of": [
+        "of"
+      ],
+      "and": [
+        "and"
+      ],
+      "three": [
+        "three"
+      ],
+      "is": [
+        "be"
+      ],
+      "five": [
+        "five"
+      ],
+      "Find": [
+        "find"
+      ],
+      "the": [
+        "the"
+      ],
+      "these": [
+        "this"
+      ],
+      "twenty": [
+        "twenty"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "all": [
+        "all"
+      ],
+      "prices": [
+        "price"
+      ],
+      "She": [
+        "she"
+      ],
+      "checked": [
+        "check"
+      ],
+      "again": [
+        "again"
+      ],
+      "An": [
+        "an"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "money": [
+        "money"
+      ],
+      "He": [
+        "he"
+      ],
+      "paid": [
+        "pay"
+      ],
+      "a": [
+        "a"
+      ],
+      "large": [
+        "large"
+      ],
+      "for": [
+        "for"
+      ],
+      "car": [
+        "car"
+      ],
+      "saved": [
+        "save"
+      ],
+      "small": [
+        "small"
+      ],
+      "each": [
+        "each"
+      ],
+      "month": [
+        "month"
+      ],
+      "received": [
+        "receive"
+      ],
+      "That": [
+        "that"
+      ],
+      "to": [
+        "to"
+      ],
+      "spend": [
+        "spend"
+      ],
+      "in": [
+        "in"
+      ],
+      "one": [
+        "one"
+      ],
+      "day": [
+        "day"
+      ],
+      "was": [
+        "be"
+      ],
+      "fifty": [
+        "fifty"
+      ],
+      "dollars": [
+        "dollar"
+      ],
+      "A": [
+        "a"
+      ],
+      "simple": [
+        "simple"
+      ],
+      "question": [
+        "question"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "uses": [
+        "use"
+      ],
+      "children": [
+        "child"
+      ],
+      "did": [
+        "do"
+      ],
+      "some": [
+        "some"
+      ],
+      "sums": [
+        "sum"
+      ],
+      "class": [
+        "class"
+      ],
+      "Can": [
+        "can"
+      ],
+      "do": [
+        "do"
+      ],
+      "this": [
+        "this"
+      ],
+      "worked": [
+        "work"
+      ],
+      "out": [
+        "out"
+      ],
+      "her": [
+        "her"
+      ],
+      "head": [
+        "head"
+      ],
+      "It": [
+        "it"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "me": [
+        "me"
+      ],
+      "finished": [
+        "finish"
+      ],
+      "his": [
+        "his"
+      ],
+      "before": [
+        "before"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "To": [
+        "to"
+      ],
+      "group": [
+        "group"
+      ],
+      "Sum": [
+        "sum"
+      ],
+      "list": [
+        "list"
+      ],
+      "summed": [
+        "sum"
+      ],
+      "amounts": [
+        "amount"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "us": [
+        "us"
+      ],
+      "Please": [
+        "please"
+      ],
+      "row": [
+        "row"
+      ],
+      "I": [
+        "i"
+      ],
+      "results": [
+        "result"
+      ],
+      "find": [
+        "find"
+      ],
+      "Used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "up": [
+        "up"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "give": [
+        "give"
+      ],
+      "main": [
+        "main"
+      ],
+      "points": [
+        "point"
+      ],
+      "something": [
+        "something"
+      ],
+      "short": [
+        "short"
+      ],
+      "way": [
+        "way"
+      ],
+      "story": [
+        "story"
+      ],
+      "Let": [
+        "let"
+      ],
+      "what": [
+        "what"
+      ],
+      "we": [
+        "we"
+      ],
+      "learned": [
+        "learn"
+      ],
+      "better": [
+        "better"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "report": [
+        "report"
+      ],
+      "sentences": [
+        "sentence"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"sum\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "sum",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The sum of two and three is five.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Find the sum of these numbers.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -21.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The sum is twenty.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We need the sum of all the prices.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She checked the sum again.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "He paid a large sum for the car.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She saved a small sum each month.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We received a sum of money.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "That is a large sum to spend in one day.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The total sum was fifty dollars.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The children did some sums in class.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Can you do this sum?",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She worked out the sum in her head.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "It was a difficult sum for me.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "He finished all his sums before lunch.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Sum all the numbers in the list.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -16.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "We summed the two amounts.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The computer sums the prices for us.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Please sum the numbers in this row.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "I summed the results to find the total.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Can you sum up the story?",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "Let me sum up what we learned.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -16.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "She summed up the main points.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "To sum up, we need a better plan.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "He summed up the report in three sentences.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
