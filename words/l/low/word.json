@@ -2,27 +2,455 @@
   "word_id": "ox3000-low",
   "word": "low",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "adj., adv.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/loʊ/",
+  "syllables": [
+    "low"
+  ],
+  "display_word": "low",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "low-01",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Not high above the ground or another surface.",
+      "definition_zh": "低的；离地面或其他表面不高。",
+      "grammar_zh": "low wall；low shelf；low ceiling。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一道矮蓝色墙与高墙对比。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The wall is too low.",
+          "zh": "这堵墙太矮了。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Put the books on the low shelf.",
+          "zh": "把书放在低层的书架上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "low shelf",
+              "phrase": "low shelf",
+              "zh": "低层书架"
+            }
+          ]
+        },
+        {
+          "en": "The table is low enough for the child.",
+          "zh": "桌子够低，适合这个孩子。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The room has a low ceiling.",
+          "zh": "房间的天花板很低。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "low ceiling",
+              "phrase": "low ceiling",
+              "zh": "低天花板"
+            }
+          ]
+        },
+        {
+          "en": "We sat on a low wall.",
+          "zh": "我们坐在一道矮墙上。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "low-02",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Small in amount, number, price, or level.",
+      "definition_zh": "少的；低的；表示数量、价格或水平较低。",
+      "grammar_zh": "low price；low temperature；low level。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色价格标签明显较低，和高价格形成对比。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The store has low prices.",
+          "zh": "这家商店价格低。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "low prices",
+              "phrase": "low prices",
+              "zh": "低价格"
+            }
+          ]
+        },
+        {
+          "en": "The temperature is very low today.",
+          "zh": "今天气温很低。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She has a low income.",
+          "zh": "她收入较低。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "low income",
+              "phrase": "low income",
+              "zh": "低收入"
+            }
+          ]
+        },
+        {
+          "en": "The water level is low.",
+          "zh": "水位很低。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We bought the table at a low price.",
+          "zh": "我们以低价买了这张桌子。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "low price",
+              "phrase": "low price",
+              "zh": "低价"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "low-03",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Quiet, or not high in sound.",
+      "definition_zh": "（声音）低的；轻声的；音量或音调不高。",
+      "grammar_zh": "low voice；low sound；low volume。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人轻声说话，蓝色小声波。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please speak in a low voice.",
+          "zh": "请小声说话。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "low voice",
+              "phrase": "low voice",
+              "zh": "轻声"
+            }
+          ]
+        },
+        {
+          "en": "The music was very low.",
+          "zh": "音乐的声音很轻。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Keep the TV at a low volume.",
+          "zh": "让电视保持低音量。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "low volume",
+              "phrase": "low volume",
+              "zh": "低音量"
+            }
+          ]
+        },
+        {
+          "en": "He has a low voice.",
+          "zh": "他的声音低沉。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I heard a low sound from the kitchen.",
+          "zh": "我听到厨房传来很低的声音。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "low-04",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Not happy and without much energy or hope.",
+      "definition_zh": "情绪低落的；没有精神或希望的。",
+      "grammar_zh": "feel low；be low。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人坐着低头，蓝色向下的心情图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I feel a little low today.",
+          "zh": "我今天有些情绪低落。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feel a little low",
+              "phrase": "feel a little low",
+              "zh": "有些情绪低落"
+            }
+          ]
+        },
+        {
+          "en": "She felt low after the bad news.",
+          "zh": "听到坏消息后她情绪低落。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He was feeling low all week.",
+          "zh": "他整个星期心情都不好。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Talking to a friend helps when I feel low.",
+          "zh": "当我情绪低落时，和朋友聊天有帮助。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I feel low when I am alone for too long.",
+          "zh": "独处太久时我会情绪低落。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "low-05",
+      "pos": "adv.",
+      "level": "A2",
+      "pos_zh": "副词",
+      "definition_en": "At or to a position close to the ground or a surface.",
+      "definition_zh": "（位置）低地；靠近地面或表面地。",
+      "grammar_zh": "fly low；sit low；hang low。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一只鸟贴近蓝色地面飞行。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The plane flew low over the town.",
+          "zh": "飞机低空飞过小镇。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "flew low",
+              "phrase": "flew low",
+              "zh": "低空飞"
+            }
+          ]
+        },
+        {
+          "en": "The bird flew low over the water.",
+          "zh": "鸟贴近水面飞行。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The light hangs low over the table.",
+          "zh": "灯低低地悬在桌子上方。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Bend low so you can see under the table.",
+          "zh": "弯低身子，这样你就能看到桌子下面。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The car sits low to the ground.",
+          "zh": "这辆车的车身离地面很低。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "low-06",
+      "pos": "adv.",
+      "level": "A2",
+      "pos_zh": "副词",
+      "definition_en": "At a small level of sound or power.",
+      "definition_zh": "低声地；以较低声音或强度。",
+      "grammar_zh": "speak low；turn it down low；keep it low。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "蓝色音量旋钮指向最低档。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He spoke low so the baby would not wake.",
+          "zh": "他低声说话，以免吵醒宝宝。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Turn the music down low.",
+          "zh": "把音乐音量调低。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "down low",
+              "phrase": "down low",
+              "zh": "调低"
+            }
+          ]
+        },
+        {
+          "en": "The lights were turned down low.",
+          "zh": "灯光被调得很暗。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She sang low so the baby could sleep.",
+          "zh": "她轻声唱歌，让宝宝能睡着。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sang low",
+              "phrase": "sang low",
+              "zh": "轻声唱歌"
+            }
+          ]
+        },
+        {
+          "en": "The radio played low in the background.",
+          "zh": "收音机在背景中轻声播放。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "low-07",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A point when an amount, price, or level is very small.",
+      "definition_zh": "低点；数量、价格或水平很低的时刻。",
+      "grammar_zh": "a new low；a record low；highs and lows。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "折线图下降到蓝色最低点。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The price reached a new low.",
+          "zh": "价格达到新低。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a new low",
+              "phrase": "a new low",
+              "zh": "新低点"
+            }
+          ]
+        },
+        {
+          "en": "The number fell to a record low.",
+          "zh": "数字降至历史最低。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "record low",
+              "phrase": "record low",
+              "zh": "历史最低"
+            }
+          ]
+        },
+        {
+          "en": "The temperature hit a low last night.",
+          "zh": "昨晚气温达到低点。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We saw several highs and lows this year.",
+          "zh": "我们今年经历了几个高点和低点。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Sales fell to a low in winter.",
+          "zh": "销售额在冬天降至低点。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "low",
+      "lower",
+      "lowest",
+      "lows"
+    ],
+    "note_zh": "形容词、副词比较级 lower，最高级 lowest；名词 a low 表示低点或低水平。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "high",
+      "meaning_zh": "高"
+    },
+    {
+      "word": "small",
+      "meaning_zh": "小"
+    },
+    {
+      "word": "quiet",
+      "meaning_zh": "安静"
+    },
+    {
+      "word": "level",
+      "meaning_zh": "水平"
+    }
+  ],
   "source_entries": [
     {
       "entry": "low",
@@ -35,7 +463,801 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L OW1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 136,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Not": [
+        "not"
+      ],
+      "high": [
+        "high"
+      ],
+      "above": [
+        "above"
+      ],
+      "the": [
+        "the"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "or": [
+        "or"
+      ],
+      "another": [
+        "another"
+      ],
+      "surface": [
+        "surface"
+      ],
+      "The": [
+        "the"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "is": [
+        "be"
+      ],
+      "too": [
+        "too"
+      ],
+      "low": [
+        "low"
+      ],
+      "Put": [
+        "put"
+      ],
+      "books": [
+        "book"
+      ],
+      "on": [
+        "on"
+      ],
+      "shelf": [
+        "shelf"
+      ],
+      "table": [
+        "table"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "for": [
+        "for"
+      ],
+      "child": [
+        "child"
+      ],
+      "room": [
+        "room"
+      ],
+      "has": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "ceiling": [
+        "ceiling"
+      ],
+      "We": [
+        "we"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "Small": [
+        "small"
+      ],
+      "in": [
+        "in"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "number": [
+        "number"
+      ],
+      "price": [
+        "price"
+      ],
+      "level": [
+        "level"
+      ],
+      "store": [
+        "store"
+      ],
+      "prices": [
+        "price"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "very": [
+        "very"
+      ],
+      "today": [
+        "today"
+      ],
+      "She": [
+        "she"
+      ],
+      "income": [
+        "income"
+      ],
+      "water": [
+        "water"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "at": [
+        "at"
+      ],
+      "Quiet": [
+        "quiet"
+      ],
+      "not": [
+        "not"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "Please": [
+        "please"
+      ],
+      "speak": [
+        "speak"
+      ],
+      "voice": [
+        "voice"
+      ],
+      "music": [
+        "music"
+      ],
+      "was": [
+        "be"
+      ],
+      "Keep": [
+        "keep"
+      ],
+      "TV": [
+        "tv"
+      ],
+      "volume": [
+        "volume"
+      ],
+      "He": [
+        "he"
+      ],
+      "I": [
+        "i"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "from": [
+        "from"
+      ],
+      "kitchen": [
+        "kitchen"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "and": [
+        "and"
+      ],
+      "without": [
+        "without"
+      ],
+      "much": [
+        "much"
+      ],
+      "energy": [
+        "energy"
+      ],
+      "hope": [
+        "hope"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "little": [
+        "little"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "after": [
+        "after"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "news": [
+        "news"
+      ],
+      "feeling": [
+        "feeling"
+      ],
+      "all": [
+        "all"
+      ],
+      "week": [
+        "week"
+      ],
+      "Talking": [
+        "talk"
+      ],
+      "to": [
+        "to"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "helps": [
+        "help"
+      ],
+      "when": [
+        "when"
+      ],
+      "am": [
+        "be"
+      ],
+      "alone": [
+        "alone"
+      ],
+      "long": [
+        "long"
+      ],
+      "At": [
+        "at"
+      ],
+      "position": [
+        "position"
+      ],
+      "close": [
+        "close"
+      ],
+      "plane": [
+        "plane"
+      ],
+      "flew": [
+        "fly"
+      ],
+      "over": [
+        "over"
+      ],
+      "town": [
+        "town"
+      ],
+      "bird": [
+        "bird"
+      ],
+      "light": [
+        "light"
+      ],
+      "hangs": [
+        "hang"
+      ],
+      "Bend": [
+        "bend"
+      ],
+      "so": [
+        "so"
+      ],
+      "you": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "see": [
+        "see"
+      ],
+      "under": [
+        "under"
+      ],
+      "car": [
+        "car"
+      ],
+      "sits": [
+        "sit"
+      ],
+      "small": [
+        "small"
+      ],
+      "of": [
+        "of"
+      ],
+      "power": [
+        "power"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "would": [
+        "would"
+      ],
+      "wake": [
+        "wake"
+      ],
+      "Turn": [
+        "turn"
+      ],
+      "down": [
+        "down"
+      ],
+      "lights": [
+        "light"
+      ],
+      "were": [
+        "be"
+      ],
+      "turned": [
+        "turn"
+      ],
+      "sang": [
+        "sing"
+      ],
+      "could": [
+        "could"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "radio": [
+        "radio"
+      ],
+      "played": [
+        "play"
+      ],
+      "background": [
+        "background"
+      ],
+      "A": [
+        "a"
+      ],
+      "point": [
+        "point"
+      ],
+      "an": [
+        "an"
+      ],
+      "reached": [
+        "reach"
+      ],
+      "new": [
+        "new"
+      ],
+      "fell": [
+        "fall"
+      ],
+      "record": [
+        "record"
+      ],
+      "hit": [
+        "hit"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ],
+      "saw": [
+        "see"
+      ],
+      "several": [
+        "several"
+      ],
+      "highs": [
+        "high"
+      ],
+      "lows": [
+        "low"
+      ],
+      "this": [
+        "this"
+      ],
+      "year": [
+        "year"
+      ],
+      "Sales": [
+        "sale"
+      ],
+      "winter": [
+        "winter"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"low\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "low",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -18.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The wall is too low.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Put the books on the low shelf.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -20.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The table is low enough for the child.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The room has a low ceiling.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We sat on a low wall.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -16.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The store has low prices.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The temperature is very low today.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She has a low income.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The water level is low.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We bought the table at a low price.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Please speak in a low voice.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The music was very low.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -16.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Keep the TV at a low volume.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He has a low voice.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I heard a low sound from the kitchen.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -21.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I feel a little low today.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -22.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She felt low after the bad news.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He was feeling low all week.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Talking to a friend helps when I feel low.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "I feel low when I am alone for too long.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The plane flew low over the town.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The bird flew low over the water.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The light hangs low over the table.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "Bend low so you can see under the table.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The car sits low to the ground.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "He spoke low so the baby would not wake.",
+        "duration_sec": 2.655,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "Turn the music down low.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The lights were turned down low.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "She sang low so the baby could sleep.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The radio played low in the background.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The price reached a new low.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "The number fell to a record low.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "The temperature hit a low last night.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "We saw several highs and lows this year.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "Sales fell to a low in winter.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

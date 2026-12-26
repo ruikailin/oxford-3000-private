@@ -2,26 +2,166 @@
   "word_id": "ox3000-man",
   "word": "man",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/mæn/",
+  "syllables": [
+    "man"
+  ],
+  "display_word": "man",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": "AI-generated American English",
+  "audio_type": "Existing project en-US word recording; Kokoro v1.0 neural TTS for examples, af_heart, en-us.",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "man-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "An adult male person.",
+      "definition_zh": "成年男子；男人。",
+      "grammar_zh": "a young man；an old man；many men。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一名成年男子穿蓝色衬衫。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The man is waiting outside.",
+          "zh": "那名男子正在外面等候。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I saw an old man in the park.",
+          "zh": "我在公园里看见一位老人。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "old man",
+              "phrase": "old man",
+              "zh": "老年男子"
+            }
+          ]
+        },
+        {
+          "en": "A young man helped me carry the bag.",
+          "zh": "一位年轻男子帮我拿包。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "young man",
+              "phrase": "young man",
+              "zh": "年轻男子"
+            }
+          ]
+        },
+        {
+          "en": "Two men came into the store.",
+          "zh": "两名男子走进了商店。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "That man is my teacher.",
+          "zh": "那名男子是我的老师。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "man-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "People in general, used especially in older writing.",
+      "definition_zh": "人类；传统表达中泛指人类，现代用 people 更包容。",
+      "grammar_zh": "early man；man and nature；现代避免用 man 泛指所有人。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "不同年龄和性别的人类群体，蓝色地球。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Early man lived in small groups.",
+          "zh": "早期人类以小群体生活。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Early man",
+              "phrase": "Early man",
+              "zh": "早期人类"
+            }
+          ]
+        },
+        {
+          "en": "The book is about man and nature.",
+          "zh": "这本书是关于人类与自然的。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Man has changed the world in many ways.",
+          "zh": "人类以多种方式改变了世界。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The story is about the history of man.",
+          "zh": "这个故事讲述了人类历史。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The museum shows the life of early man.",
+          "zh": "博物馆展示了早期人类的生活。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "man",
+      "men"
+    ],
+    "note_zh": "可数名词，复数 men；历史用法 man 可泛指人类，现代英语常用 humans、people。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "woman",
+      "meaning_zh": "女人"
+    },
+    {
+      "word": "boy",
+      "meaning_zh": "男孩"
+    },
+    {
+      "word": "person",
+      "meaning_zh": "人"
+    },
+    {
+      "word": "male",
+      "meaning_zh": "男性"
+    }
+  ],
   "source_entries": [
     {
       "entry": "man",
@@ -29,7 +169,314 @@
       "pos": "n."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M AE1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 57,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "An": [
+        "an"
+      ],
+      "adult": [
+        "adult"
+      ],
+      "male": [
+        "male"
+      ],
+      "person": [
+        "person"
+      ],
+      "The": [
+        "the"
+      ],
+      "man": [
+        "man"
+      ],
+      "is": [
+        "be"
+      ],
+      "waiting": [
+        "wait"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "I": [
+        "i"
+      ],
+      "saw": [
+        "see"
+      ],
+      "an": [
+        "an"
+      ],
+      "old": [
+        "old"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "park": [
+        "park"
+      ],
+      "A": [
+        "a"
+      ],
+      "young": [
+        "young"
+      ],
+      "helped": [
+        "help"
+      ],
+      "me": [
+        "me"
+      ],
+      "carry": [
+        "carry"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "Two": [
+        "two"
+      ],
+      "men": [
+        "man"
+      ],
+      "came": [
+        "come"
+      ],
+      "into": [
+        "into"
+      ],
+      "store": [
+        "store"
+      ],
+      "That": [
+        "that"
+      ],
+      "my": [
+        "my"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "People": [
+        "people"
+      ],
+      "general": [
+        "general"
+      ],
+      "used": [
+        "used"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "older": [
+        "old"
+      ],
+      "writing": [
+        "writing"
+      ],
+      "Early": [
+        "early"
+      ],
+      "lived": [
+        "live"
+      ],
+      "small": [
+        "small"
+      ],
+      "groups": [
+        "group"
+      ],
+      "book": [
+        "book"
+      ],
+      "about": [
+        "about"
+      ],
+      "and": [
+        "and"
+      ],
+      "nature": [
+        "nature"
+      ],
+      "Man": [
+        "man"
+      ],
+      "has": [
+        "have"
+      ],
+      "changed": [
+        "change"
+      ],
+      "world": [
+        "world"
+      ],
+      "many": [
+        "many"
+      ],
+      "ways": [
+        "way"
+      ],
+      "story": [
+        "story"
+      ],
+      "history": [
+        "history"
+      ],
+      "of": [
+        "of"
+      ],
+      "museum": [
+        "museum"
+      ],
+      "shows": [
+        "show"
+      ],
+      "life": [
+        "life"
+      ],
+      "early": [
+        "early"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"man\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "man",
+        "duration_sec": 1.34,
+        "peak_dbfs": -9.61,
+        "rms_dbfs": -21.22,
+        "source": "existing project en-US word recording",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The man is waiting outside.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I saw an old man in the park.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "A young man helped me carry the bag.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.39,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Two men came into the store.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "That man is my teacher.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Early man lived in small groups.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The book is about man and nature.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Man has changed the world in many ways.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The story is about the history of man.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The museum shows the life of early man.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
