@@ -2,26 +2,102 @@
   "word_id": "ox3000-wow",
   "word": "wow",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "exclam."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/waʊ/",
+  "syllables": [
+    "wow"
+  ],
+  "display_word": "wow",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "wow-01",
+      "pos": "exclam.",
+      "level": "A2",
+      "pos_zh": "感叹词",
+      "definition_en": "Used when you are very surprised, pleased, or excited by something.",
+      "definition_zh": "哇；表示惊讶、赞叹或兴奋。",
+      "grammar_zh": "Wow!；Wow, that's ...；多用于口语。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人惊喜地看见蓝色星形彩灯，眼睛睁大。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Wow, that is beautiful!",
+          "zh": "哇，真漂亮！",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Wow! You did a great job.",
+          "zh": "哇！你做得很棒。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Wow, I did not expect that!",
+          "zh": "哇，我没有想到会这样！",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Wow, this cake tastes great!",
+          "zh": "哇，这蛋糕真好吃！",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Wow, look at the sky!",
+          "zh": "哇，看看天空！",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "wow"
+    ],
+    "note_zh": "感叹词，表示惊讶、赞叹、兴奋等；语气和场合决定具体含义，通常较非正式。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "surprise",
+      "meaning_zh": "惊讶"
+    },
+    {
+      "word": "great",
+      "meaning_zh": "棒的"
+    },
+    {
+      "word": "amazing",
+      "meaning_zh": "令人惊讶的"
+    },
+    {
+      "word": "wonderful",
+      "meaning_zh": "精彩的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "wow",
@@ -29,7 +105,183 @@
       "pos": "exclam."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W AW1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 30,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "when": [
+        "when"
+      ],
+      "you": [
+        "you"
+      ],
+      "are": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "surprised": [
+        "surprised"
+      ],
+      "pleased": [
+        "pleased"
+      ],
+      "or": [
+        "or"
+      ],
+      "excited": [
+        "excited"
+      ],
+      "by": [
+        "by"
+      ],
+      "something": [
+        "something"
+      ],
+      "Wow": [
+        "wow"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "beautiful": [
+        "beautiful"
+      ],
+      "You": [
+        "you"
+      ],
+      "did": [
+        "do"
+      ],
+      "a": [
+        "a"
+      ],
+      "great": [
+        "great"
+      ],
+      "job": [
+        "job"
+      ],
+      "I": [
+        "i"
+      ],
+      "not": [
+        "not"
+      ],
+      "expect": [
+        "expect"
+      ],
+      "this": [
+        "this"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "tastes": [
+        "taste"
+      ],
+      "look": [
+        "look"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "sky": [
+        "sky"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"wow\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "wow",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Wow, that is beautiful!",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Wow! You did a great job.",
+        "duration_sec": 2.163,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Wow, I did not expect that!",
+        "duration_sec": 2.022,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Wow, this cake tastes great!",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Wow, look at the sky!",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
