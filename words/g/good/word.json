@@ -2,27 +2,582 @@
   "word_id": "ox3000-good",
   "word": "good",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "adj.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ɡʊd/",
+  "syllables": [
+    "good"
+  ],
+  "display_word": "good",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "good-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Of a high or acceptable quality.",
+      "definition_zh": "好的；质量好的；令人满意的",
+      "grammar_zh": "good + 名词；be good；比较级 better。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一件结实整洁的衣服旁有蓝色对勾。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This is a good book.",
+          "zh": "这是一本好书。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good book",
+              "phrase": "good book",
+              "zh": "好书"
+            }
+          ]
+        },
+        {
+          "en": "The shop sells good quality food.",
+          "zh": "商店出售优质食品。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good quality food",
+              "phrase": "good quality food",
+              "zh": "优质食品"
+            }
+          ]
+        },
+        {
+          "en": "That is a good idea.",
+          "zh": "那是个好主意。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good idea",
+              "phrase": "good idea",
+              "zh": "好主意"
+            }
+          ]
+        },
+        {
+          "en": "We got a good result.",
+          "zh": "我们得到了不错的结果。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good result",
+              "phrase": "good result",
+              "zh": "好结果"
+            }
+          ]
+        },
+        {
+          "en": "Your work is very good.",
+          "zh": "你的工作做得很好。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "very good",
+              "phrase": "very good",
+              "zh": "很好"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "good-02",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Pleasant or making someone feel happy.",
+      "definition_zh": "愉快的；令人满意的",
+      "grammar_zh": "have a good time；good news。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "家庭在公园野餐，人人微笑。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We had a good time at the party.",
+          "zh": "我们在聚会上玩得很开心。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good time",
+              "phrase": "good time",
+              "zh": "愉快时光"
+            }
+          ]
+        },
+        {
+          "en": "I have some good news.",
+          "zh": "我有一些好消息。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good news",
+              "phrase": "good news",
+              "zh": "好消息"
+            }
+          ]
+        },
+        {
+          "en": "Have a good day!",
+          "zh": "祝你今天愉快！",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good day",
+              "phrase": "good day",
+              "zh": "愉快的一天"
+            }
+          ]
+        },
+        {
+          "en": "The food tastes good.",
+          "zh": "食物味道很好。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tastes good",
+              "phrase": "tastes good",
+              "zh": "味道好"
+            }
+          ]
+        },
+        {
+          "en": "It was a very good trip.",
+          "zh": "这是一次很愉快的旅行。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good trip",
+              "phrase": "good trip",
+              "zh": "愉快旅行"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "good-03",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Able to do something well.",
+      "definition_zh": "擅长的；有能力的",
+      "grammar_zh": "be good at + 名词／动名词；a good teacher 等。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "学生轻松完成数学题并获得对勾。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She is good at math.",
+          "zh": "她擅长数学。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good at math",
+              "phrase": "good at math",
+              "zh": "擅长数学"
+            }
+          ]
+        },
+        {
+          "en": "He is a good player.",
+          "zh": "他是一名优秀的球员。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good player",
+              "phrase": "good player",
+              "zh": "优秀球员"
+            }
+          ]
+        },
+        {
+          "en": "I am not very good at cooking.",
+          "zh": "我不太擅长做饭。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good at cooking",
+              "phrase": "good at cooking",
+              "zh": "擅长做饭"
+            }
+          ]
+        },
+        {
+          "en": "My sister is good at art.",
+          "zh": "我姐姐擅长艺术。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good at art",
+              "phrase": "good at art",
+              "zh": "擅长艺术"
+            }
+          ]
+        },
+        {
+          "en": "She is a good teacher.",
+          "zh": "她是个好老师。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good teacher",
+              "phrase": "good teacher",
+              "zh": "好老师"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "good-04",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Helpful or useful for someone or something.",
+      "definition_zh": "有益的；有用的",
+      "grammar_zh": "be good for + 人／事物。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "人吃水果和蔬菜，旁有健康心形图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Exercise is good for your health.",
+          "zh": "锻炼有益于健康。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good for your health",
+              "phrase": "good for your health",
+              "zh": "有益健康"
+            }
+          ]
+        },
+        {
+          "en": "Fresh fruit is good for you.",
+          "zh": "新鲜水果对你有益。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good for you",
+              "phrase": "good for you",
+              "zh": "对你有益"
+            }
+          ]
+        },
+        {
+          "en": "Sleep is good for the body.",
+          "zh": "睡眠有益于身体。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good for the body",
+              "phrase": "good for the body",
+              "zh": "有益身体"
+            }
+          ]
+        },
+        {
+          "en": "This weather is good for the plants.",
+          "zh": "这种天气对植物有利。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good for the plants",
+              "phrase": "good for the plants",
+              "zh": "对植物有利"
+            }
+          ]
+        },
+        {
+          "en": "Reading is good for your mind.",
+          "zh": "阅读有益于思维。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good for your mind",
+              "phrase": "good for your mind",
+              "zh": "有益思维"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "good-05",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Kind, honest, or behaving in the right way.",
+      "definition_zh": "善良的；品行好的；乖的",
+      "grammar_zh": "a good person；be good to someone。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一个人善意地帮助另一人捡起掉落的书。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He is a good person.",
+          "zh": "他是个善良的人。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good person",
+              "phrase": "good person",
+              "zh": "好人"
+            }
+          ]
+        },
+        {
+          "en": "She was good to her neighbors.",
+          "zh": "她对邻居很友善。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good to her neighbors",
+              "phrase": "good to her neighbors",
+              "zh": "善待邻居"
+            }
+          ]
+        },
+        {
+          "en": "Be a good boy and listen.",
+          "zh": "做个乖孩子，认真听。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good boy",
+              "phrase": "good boy",
+              "zh": "乖孩子"
+            }
+          ]
+        },
+        {
+          "en": "The good man helped the child.",
+          "zh": "那个好心人帮助了孩子。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good man",
+              "phrase": "good man",
+              "zh": "好心人"
+            }
+          ]
+        },
+        {
+          "en": "They are good friends to us.",
+          "zh": "他们是我们真诚的朋友。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good friends",
+              "phrase": "good friends",
+              "zh": "好朋友"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "good-06",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Suitable, correct, or enough for a particular purpose.",
+      "definition_zh": "合适的；适用的；足够的",
+      "grammar_zh": "a good time to do；good for + 一段时间。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "日历上一个合适的日期用蓝色对勾标示。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Now is a good time to leave.",
+          "zh": "现在是离开的好时机。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good time to leave",
+              "phrase": "good time to leave",
+              "zh": "离开的好时机"
+            }
+          ]
+        },
+        {
+          "en": "This is a good place to study.",
+          "zh": "这是学习的好地方。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good place to study",
+              "phrase": "good place to study",
+              "zh": "适合学习的地方"
+            }
+          ]
+        },
+        {
+          "en": "Is Friday a good day for you?",
+          "zh": "星期五对你来说合适吗？",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good day for you",
+              "phrase": "good day for you",
+              "zh": "对你合适的日子"
+            }
+          ]
+        },
+        {
+          "en": "The ticket is good for one week.",
+          "zh": "这张票有效期为一周。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good for one week",
+              "phrase": "good for one week",
+              "zh": "一周内有效"
+            }
+          ]
+        },
+        {
+          "en": "That is good enough for now.",
+          "zh": "那暂时够用了。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good enough",
+              "phrase": "good enough",
+              "zh": "足够好"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "good-07",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "What is right rather than wrong, or something that helps people.",
+      "definition_zh": "善；好处；利益",
+      "grammar_zh": "do good；for the good of；no good 表示没有用。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "一名志愿者帮助社区居民。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We want to do good in the world.",
+          "zh": "我们想在世界上行善。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "do good",
+              "phrase": "do good",
+              "zh": "行善"
+            }
+          ]
+        },
+        {
+          "en": "They worked for the good of the town.",
+          "zh": "他们为小镇的利益努力工作。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "for the good of",
+              "phrase": "for the good of",
+              "zh": "为了……的利益"
+            }
+          ]
+        },
+        {
+          "en": "The change did a lot of good.",
+          "zh": "这项改变带来了很多好处。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a lot of good",
+              "phrase": "a lot of good",
+              "zh": "很多好处"
+            }
+          ]
+        },
+        {
+          "en": "It is no good to wait here.",
+          "zh": "在这里等没有用。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "no good",
+              "phrase": "no good",
+              "zh": "没有用"
+            }
+          ]
+        },
+        {
+          "en": "He tried to see the good in people.",
+          "zh": "他努力看到人们善良的一面。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the good in people",
+              "phrase": "the good in people",
+              "zh": "人们善良的一面"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "good",
+      "better",
+      "best"
+    ],
+    "note_zh": "不规则比较级 better、最高级 best；名词 good 通常不可数。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "bad",
+      "meaning_zh": "坏的"
+    },
+    {
+      "word": "well",
+      "meaning_zh": "好地"
+    },
+    {
+      "word": "great",
+      "meaning_zh": "很好的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "good",
@@ -35,7 +590,777 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): G UH1 D / G IH0 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 128,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Of": [
+        "of"
+      ],
+      "a": [
+        "a"
+      ],
+      "high": [
+        "high"
+      ],
+      "or": [
+        "or"
+      ],
+      "acceptable": [
+        "acceptable"
+      ],
+      "quality": [
+        "quality"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "good": [
+        "good"
+      ],
+      "book": [
+        "book"
+      ],
+      "The": [
+        "the"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "sells": [
+        "sell"
+      ],
+      "food": [
+        "food"
+      ],
+      "That": [
+        "that"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "We": [
+        "we"
+      ],
+      "got": [
+        "get"
+      ],
+      "result": [
+        "result"
+      ],
+      "Your": [
+        "your"
+      ],
+      "work": [
+        "work"
+      ],
+      "very": [
+        "very"
+      ],
+      "Pleasant": [
+        "pleasant"
+      ],
+      "making": [
+        "make"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "had": [
+        "have"
+      ],
+      "time": [
+        "time"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "party": [
+        "party"
+      ],
+      "I": [
+        "i"
+      ],
+      "have": [
+        "have"
+      ],
+      "some": [
+        "some"
+      ],
+      "news": [
+        "news"
+      ],
+      "Have": [
+        "have"
+      ],
+      "day": [
+        "day"
+      ],
+      "tastes": [
+        "taste"
+      ],
+      "It": [
+        "it"
+      ],
+      "was": [
+        "be"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "Able": [
+        "able"
+      ],
+      "to": [
+        "to"
+      ],
+      "do": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "well": [
+        "well"
+      ],
+      "She": [
+        "she"
+      ],
+      "math": [
+        "math"
+      ],
+      "He": [
+        "he"
+      ],
+      "player": [
+        "player"
+      ],
+      "am": [
+        "be"
+      ],
+      "not": [
+        "not"
+      ],
+      "cooking": [
+        "cooking"
+      ],
+      "My": [
+        "my"
+      ],
+      "sister": [
+        "sister"
+      ],
+      "art": [
+        "art"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "Helpful": [
+        "helpful"
+      ],
+      "useful": [
+        "useful"
+      ],
+      "for": [
+        "for"
+      ],
+      "Exercise": [
+        "exercise"
+      ],
+      "your": [
+        "your"
+      ],
+      "health": [
+        "health"
+      ],
+      "Fresh": [
+        "fresh"
+      ],
+      "fruit": [
+        "fruit"
+      ],
+      "you": [
+        "you"
+      ],
+      "Sleep": [
+        "sleep"
+      ],
+      "body": [
+        "body"
+      ],
+      "weather": [
+        "weather"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "Reading": [
+        "reading"
+      ],
+      "mind": [
+        "mind"
+      ],
+      "Kind": [
+        "kind"
+      ],
+      "honest": [
+        "honest"
+      ],
+      "behaving": [
+        "behave"
+      ],
+      "in": [
+        "in"
+      ],
+      "right": [
+        "right"
+      ],
+      "way": [
+        "way"
+      ],
+      "person": [
+        "person"
+      ],
+      "her": [
+        "her"
+      ],
+      "neighbors": [
+        "neighbor"
+      ],
+      "Be": [
+        "be"
+      ],
+      "boy": [
+        "boy"
+      ],
+      "and": [
+        "and"
+      ],
+      "listen": [
+        "listen"
+      ],
+      "man": [
+        "man"
+      ],
+      "helped": [
+        "help"
+      ],
+      "child": [
+        "child"
+      ],
+      "They": [
+        "they"
+      ],
+      "are": [
+        "be"
+      ],
+      "friends": [
+        "friend"
+      ],
+      "us": [
+        "us"
+      ],
+      "Suitable": [
+        "suitable"
+      ],
+      "correct": [
+        "correct"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "purpose": [
+        "purpose"
+      ],
+      "Now": [
+        "now"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "place": [
+        "place"
+      ],
+      "study": [
+        "study"
+      ],
+      "Is": [
+        "be"
+      ],
+      "Friday": [
+        "friday"
+      ],
+      "ticket": [
+        "ticket"
+      ],
+      "one": [
+        "one"
+      ],
+      "week": [
+        "week"
+      ],
+      "now": [
+        "now"
+      ],
+      "What": [
+        "what"
+      ],
+      "rather": [
+        "rather"
+      ],
+      "than": [
+        "than"
+      ],
+      "wrong": [
+        "wrong"
+      ],
+      "that": [
+        "that"
+      ],
+      "helps": [
+        "help"
+      ],
+      "people": [
+        "people"
+      ],
+      "want": [
+        "want"
+      ],
+      "world": [
+        "world"
+      ],
+      "worked": [
+        "work"
+      ],
+      "of": [
+        "of"
+      ],
+      "town": [
+        "town"
+      ],
+      "change": [
+        "change"
+      ],
+      "did": [
+        "do"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "no": [
+        "no"
+      ],
+      "wait": [
+        "wait"
+      ],
+      "here": [
+        "here"
+      ],
+      "tried": [
+        "try"
+      ],
+      "see": [
+        "see"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"good\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "good",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "This is a good book.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The shop sells good quality food.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "That is a good idea.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We got a good result.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Your work is very good.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We had a good time at the party.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -22.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "I have some good news.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -21.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Have a good day!",
+        "duration_sec": 1.353,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The food tastes good.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "It was a very good trip.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "She is good at math.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He is a good player.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "I am not very good at cooking.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -20.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "My sister is good at art.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -16.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "She is a good teacher.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Exercise is good for your health.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -23.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Fresh fruit is good for you.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "Sleep is good for the body.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "This weather is good for the plants.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Reading is good for your mind.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "He is a good person.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "She was good to her neighbors.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Be a good boy and listen.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The good man helped the child.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "They are good friends to us.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "Now is a good time to leave.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "This is a good place to study.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "Is Friday a good day for you?",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "The ticket is good for one week.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "That is good enough for now.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "We want to do good in the world.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -16.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "They worked for the good of the town.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "The change did a lot of good.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "It is no good to wait here.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "He tried to see the good in people.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
