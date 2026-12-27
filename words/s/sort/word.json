@@ -2,27 +2,287 @@
   "word_id": "ox3000-sort",
   "word": "sort",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/sɔːrt/",
+  "syllables": [
+    "sort"
+  ],
+  "display_word": "sort",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "sort-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a kind or type of thing or person",
+      "definition_zh": "种类；类型",
+      "grammar_zh": "what sort of + 名词；all sorts of；a sort of。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "三组不同类型的水果分开陈列，突出其中一组。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "What sort of food do you like?",
+          "zh": "你喜欢哪种食物？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "What sort of food",
+              "phrase": "What sort of food",
+              "zh": "哪种食物"
+            }
+          ]
+        },
+        {
+          "en": "There are all sorts of books here.",
+          "zh": "这里有各种各样的书。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "all sorts of books",
+              "phrase": "all sorts of books",
+              "zh": "各种各样的书"
+            }
+          ]
+        },
+        {
+          "en": "This is a sort of game.",
+          "zh": "这是一种游戏。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a sort of game",
+              "phrase": "a sort of game",
+              "zh": "一种游戏"
+            }
+          ]
+        },
+        {
+          "en": "I do not like that sort of music.",
+          "zh": "我不喜欢那种音乐。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "that sort of music",
+              "phrase": "that sort of music",
+              "zh": "那种音乐"
+            }
+          ]
+        },
+        {
+          "en": "She is the sort of person I can trust.",
+          "zh": "她是我可以信任的那种人。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sort of person",
+              "phrase": "sort of person",
+              "zh": "那种人"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sort-02",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "to put things into groups or in a particular order",
+      "definition_zh": "分类；排序；整理",
+      "grammar_zh": "sort things by size/color；sort into groups。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人把不同形状积木分类放入几个盒子，突出分类后的蓝色积木。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please sort the books by size.",
+          "zh": "请按大小给这些书排序。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sort the books by size",
+              "phrase": "sort the books by size",
+              "zh": "按大小给书排序"
+            }
+          ]
+        },
+        {
+          "en": "We sorted the clothes into groups.",
+          "zh": "我们把衣服分成了几组。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sorted the clothes into groups",
+              "phrase": "sorted the clothes into groups",
+              "zh": "把衣服分类"
+            }
+          ]
+        },
+        {
+          "en": "Sort the names in order.",
+          "zh": "按顺序排列名字。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Sort the names",
+              "phrase": "Sort the names",
+              "zh": "排列名字"
+            }
+          ]
+        },
+        {
+          "en": "She is sorting the old photos.",
+          "zh": "她正在整理旧照片。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sorting the old photos",
+              "phrase": "sorting the old photos",
+              "zh": "整理旧照片"
+            }
+          ]
+        },
+        {
+          "en": "The machine sorts the letters.",
+          "zh": "机器给信件分类。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sorts the letters",
+              "phrase": "sorts the letters",
+              "zh": "给信件分类"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sort-03",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "to deal with a problem and make things right",
+      "definition_zh": "解决；处理",
+      "grammar_zh": "常用 sort out + 问题；sort a problem out。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人在桌边整理问题清单并完成勾选，突出勾号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We need to sort out this problem.",
+          "zh": "我们需要解决这个问题。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sort out this problem",
+              "phrase": "sort out this problem",
+              "zh": "解决这个问题"
+            }
+          ]
+        },
+        {
+          "en": "She helped me sort things out.",
+          "zh": "她帮我把事情处理好。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sort things out",
+              "phrase": "sort things out",
+              "zh": "把事情处理好"
+            }
+          ]
+        },
+        {
+          "en": "Can you sort out the payment today?",
+          "zh": "你能今天处理好付款吗？",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sort out the payment",
+              "phrase": "sort out the payment",
+              "zh": "处理好付款"
+            }
+          ]
+        },
+        {
+          "en": "They sorted out the details.",
+          "zh": "他们解决了细节问题。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sorted out the details",
+              "phrase": "sorted out the details",
+              "zh": "解决细节问题"
+            }
+          ]
+        },
+        {
+          "en": "I will sort it out before Friday.",
+          "zh": "我会在星期五之前把它处理好。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sort it out",
+              "phrase": "sort it out",
+              "zh": "把它处理好"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "sort",
+      "sorts",
+      "sorted",
+      "sorting"
+    ],
+    "note_zh": "名词可数；a sort of；动词 sort by/into；sort out 表解决或整理；sort of 修饰形容词或动词时表示有点。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "kind",
+      "meaning_zh": "种类"
+    },
+    {
+      "word": "type",
+      "meaning_zh": "类型"
+    },
+    {
+      "word": "arrange",
+      "meaning_zh": "排列"
+    },
+    {
+      "word": "organize",
+      "meaning_zh": "组织"
+    }
+  ],
   "source_entries": [
     {
       "entry": "sort",
@@ -35,7 +295,409 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S AO1 R T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 72,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "kind": [
+        "kind"
+      ],
+      "or": [
+        "or"
+      ],
+      "type": [
+        "type"
+      ],
+      "of": [
+        "of"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "person": [
+        "person"
+      ],
+      "What": [
+        "what"
+      ],
+      "sort": [
+        "sort"
+      ],
+      "food": [
+        "food"
+      ],
+      "do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "like": [
+        "like"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "all": [
+        "all"
+      ],
+      "sorts": [
+        "sort"
+      ],
+      "books": [
+        "book"
+      ],
+      "here": [
+        "here"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "game": [
+        "game"
+      ],
+      "I": [
+        "i"
+      ],
+      "not": [
+        "not"
+      ],
+      "that": [
+        "that"
+      ],
+      "music": [
+        "music"
+      ],
+      "She": [
+        "she"
+      ],
+      "the": [
+        "the"
+      ],
+      "can": [
+        "can"
+      ],
+      "trust": [
+        "trust"
+      ],
+      "to": [
+        "to"
+      ],
+      "put": [
+        "put"
+      ],
+      "things": [
+        "thing"
+      ],
+      "into": [
+        "into"
+      ],
+      "groups": [
+        "group"
+      ],
+      "in": [
+        "in"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "order": [
+        "order"
+      ],
+      "Please": [
+        "please"
+      ],
+      "by": [
+        "by"
+      ],
+      "size": [
+        "size"
+      ],
+      "We": [
+        "we"
+      ],
+      "sorted": [
+        "sort"
+      ],
+      "clothes": [
+        "clothes"
+      ],
+      "Sort": [
+        "sort"
+      ],
+      "names": [
+        "name"
+      ],
+      "sorting": [
+        "sort"
+      ],
+      "old": [
+        "old"
+      ],
+      "photos": [
+        "photo"
+      ],
+      "The": [
+        "the"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "letters": [
+        "letter"
+      ],
+      "deal": [
+        "deal"
+      ],
+      "with": [
+        "with"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "and": [
+        "and"
+      ],
+      "make": [
+        "make"
+      ],
+      "right": [
+        "right"
+      ],
+      "need": [
+        "need"
+      ],
+      "out": [
+        "out"
+      ],
+      "this": [
+        "this"
+      ],
+      "helped": [
+        "help"
+      ],
+      "me": [
+        "me"
+      ],
+      "Can": [
+        "can"
+      ],
+      "payment": [
+        "payment"
+      ],
+      "today": [
+        "today"
+      ],
+      "They": [
+        "they"
+      ],
+      "details": [
+        "detail"
+      ],
+      "will": [
+        "will"
+      ],
+      "it": [
+        "it"
+      ],
+      "before": [
+        "before"
+      ],
+      "Friday": [
+        "friday"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"sort\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "sort",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "What sort of food do you like?",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "There are all sorts of books here.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "This is a sort of game.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I do not like that sort of music.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She is the sort of person I can trust.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.36,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please sort the books by size.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "We sorted the clothes into groups.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Sort the names in order.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -16.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She is sorting the old photos.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The machine sorts the letters.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We need to sort out this problem.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She helped me sort things out.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Can you sort out the payment today?",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "They sorted out the details.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -19.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I will sort it out before Friday.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
