@@ -2,26 +2,392 @@
   "word_id": "ox3000-flow",
   "word": "flow",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/floʊ/",
+  "syllables": [
+    "flow"
+  ],
+  "display_word": "flow",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "flow-01",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To move along in a continuous and smooth way, especially when talking about water or air.",
+      "definition_zh": "流动；流淌",
+      "grammar_zh": "flow into 流入；flow through 流经。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一条蓝色河流顺着地形流动。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The river flows into the sea.",
+          "zh": "河水流入大海。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "flows into",
+              "phrase": "flows into",
+              "zh": "流入"
+            }
+          ]
+        },
+        {
+          "en": "Water flows through the pipe.",
+          "zh": "水流经管道。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "flows through",
+              "phrase": "flows through",
+              "zh": "流经"
+            }
+          ]
+        },
+        {
+          "en": "The air flows into the room.",
+          "zh": "空气流入房间。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The water flowed over the stones.",
+          "zh": "水流过石头。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The river is flowing fast after the rain.",
+          "zh": "下雨后河水流得很快。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "flow-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "The movement of a liquid, air, or electricity in a particular direction.",
+      "definition_zh": "流；流动；流量",
+      "grammar_zh": "water flow 水流；the flow of air 空气流动。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "管道中的蓝色水流，箭头示方向。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The flow of water was slow.",
+          "zh": "水流缓慢。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "flow of water",
+              "phrase": "flow of water",
+              "zh": "水流"
+            }
+          ]
+        },
+        {
+          "en": "The pipe controls the flow of air.",
+          "zh": "管道控制空气的流动。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The flow of the river changes after rain.",
+          "zh": "下雨后河水流量变化。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The machine needs a steady flow of water.",
+          "zh": "机器需要稳定的水流。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "steady flow",
+              "phrase": "steady flow",
+              "zh": "稳定流动"
+            }
+          ]
+        },
+        {
+          "en": "We studied the flow of electricity.",
+          "zh": "我们学习了电流的流动。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "flow-03",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To move or be passed in a steady stream, especially people, money, or information.",
+      "definition_zh": "涌入；流通；连续传递",
+      "grammar_zh": "information flows 信息流通；money flows 资金流动。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人群沿蓝色箭头连续通过车站入口。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "People flowed into the station.",
+          "zh": "人们不断涌入车站。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "flowed into",
+              "phrase": "flowed into",
+              "zh": "涌入"
+            }
+          ]
+        },
+        {
+          "en": "Money flows between countries.",
+          "zh": "资金在国家之间流动。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Information flows through the system.",
+          "zh": "信息在系统中传递。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Visitors flowed into the park.",
+          "zh": "游客不断涌进公园。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Traffic flowed slowly along the road.",
+          "zh": "交通车流缓慢前进。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "flow-04",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A continuous movement or supply of people, vehicles, money, or information.",
+      "definition_zh": "人流；车流；资金流；信息流",
+      "grammar_zh": "traffic flow 交通流；cash flow 现金流；flow of information 信息流。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "同向连续车流从上方看，蓝色箭头表示流向。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The traffic flow was slow.",
+          "zh": "车流速度很慢。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "traffic flow",
+              "phrase": "traffic flow",
+              "zh": "交通流"
+            }
+          ]
+        },
+        {
+          "en": "We need a good flow of information.",
+          "zh": "我们需要畅通的信息流。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "flow of information",
+              "phrase": "flow of information",
+              "zh": "信息流"
+            }
+          ]
+        },
+        {
+          "en": "The business has a strong cash flow.",
+          "zh": "企业现金流强劲。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cash flow",
+              "phrase": "cash flow",
+              "zh": "现金流"
+            }
+          ]
+        },
+        {
+          "en": "There was a steady flow of people into the building.",
+          "zh": "人们持续进入大楼。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The new road improved the flow of traffic.",
+          "zh": "新道路改善了交通流动。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "flow-05",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To happen or develop in a smooth and natural way.",
+      "definition_zh": "顺畅推进；自然展开",
+      "grammar_zh": "conversation flows 谈话流畅；ideas flow 思路顺畅。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "两人自然交谈，对话泡用连续蓝色线相连。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The conversation flowed easily.",
+          "zh": "谈话自然流畅。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "conversation flowed",
+              "phrase": "conversation flowed",
+              "zh": "谈话顺畅"
+            }
+          ]
+        },
+        {
+          "en": "The music flowed from one part to the next.",
+          "zh": "音乐自然地从一部分过渡到下一部分。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The ideas began to flow.",
+          "zh": "思路开始顺畅起来。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The story flows well.",
+          "zh": "故事叙述很流畅。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The work flowed well after the meeting.",
+          "zh": "会后工作顺利推进。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "flow-06",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "The smooth way in which ideas, words, or events develop without stopping.",
+      "definition_zh": "连贯性；流畅性",
+      "grammar_zh": "the flow of a story 故事流畅性；interrupt the flow 打断连贯进程。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "几个相连的蓝色文本框组成连续逻辑顺序。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I like the flow of the story.",
+          "zh": "我喜欢故事的流畅性。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "flow of the story",
+              "phrase": "flow of the story",
+              "zh": "故事的流畅性"
+            }
+          ]
+        },
+        {
+          "en": "The change interrupted the flow of the meeting.",
+          "zh": "这一变化打断了会议的连贯性。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She improved the flow of her writing.",
+          "zh": "她改善了文章的流畅性。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The music has a natural flow.",
+          "zh": "音乐自然流畅。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "natural flow",
+              "phrase": "natural flow",
+              "zh": "自然流畅"
+            }
+          ]
+        },
+        {
+          "en": "Make sure the ideas have a clear flow.",
+          "zh": "确保观点之间逻辑衔接清晰。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "flow",
+      "flows",
+      "flowing",
+      "flowed"
+    ],
+    "note_zh": "名词和动词；液体、气体或电流流动，并引申到人员、信息等连续变化。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "move",
+      "meaning_zh": "移动"
+    },
+    {
+      "word": "stream",
+      "meaning_zh": "流"
+    },
+    {
+      "word": "current",
+      "meaning_zh": "电流"
+    }
+  ],
   "source_entries": [
     {
       "entry": "flow",
@@ -29,7 +395,688 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F L OW1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 115,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "move": [
+        "move"
+      ],
+      "along": [
+        "along"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "continuous": [
+        "continuous"
+      ],
+      "and": [
+        "and"
+      ],
+      "smooth": [
+        "smooth"
+      ],
+      "way": [
+        "way"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "when": [
+        "when"
+      ],
+      "talking": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "water": [
+        "water"
+      ],
+      "or": [
+        "or"
+      ],
+      "air": [
+        "air"
+      ],
+      "The": [
+        "the"
+      ],
+      "river": [
+        "river"
+      ],
+      "flows": [
+        "flow"
+      ],
+      "into": [
+        "into"
+      ],
+      "the": [
+        "the"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "Water": [
+        "water"
+      ],
+      "through": [
+        "through"
+      ],
+      "pipe": [
+        "pipe"
+      ],
+      "room": [
+        "room"
+      ],
+      "flowed": [
+        "flow"
+      ],
+      "over": [
+        "over"
+      ],
+      "stones": [
+        "stone"
+      ],
+      "is": [
+        "be"
+      ],
+      "flowing": [
+        "flow"
+      ],
+      "fast": [
+        "fast"
+      ],
+      "after": [
+        "after"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "movement": [
+        "movement"
+      ],
+      "of": [
+        "of"
+      ],
+      "liquid": [
+        "liquid"
+      ],
+      "electricity": [
+        "electricity"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "direction": [
+        "direction"
+      ],
+      "flow": [
+        "flow"
+      ],
+      "was": [
+        "be"
+      ],
+      "slow": [
+        "slow"
+      ],
+      "controls": [
+        "control"
+      ],
+      "changes": [
+        "change"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "needs": [
+        "need"
+      ],
+      "steady": [
+        "steady"
+      ],
+      "We": [
+        "we"
+      ],
+      "studied": [
+        "study"
+      ],
+      "be": [
+        "be"
+      ],
+      "passed": [
+        "pass"
+      ],
+      "stream": [
+        "stream"
+      ],
+      "people": [
+        "people"
+      ],
+      "money": [
+        "money"
+      ],
+      "information": [
+        "information"
+      ],
+      "People": [
+        "people"
+      ],
+      "station": [
+        "station"
+      ],
+      "Money": [
+        "money"
+      ],
+      "between": [
+        "between"
+      ],
+      "countries": [
+        "country"
+      ],
+      "Information": [
+        "information"
+      ],
+      "system": [
+        "system"
+      ],
+      "Visitors": [
+        "visitor"
+      ],
+      "park": [
+        "park"
+      ],
+      "Traffic": [
+        "traffic"
+      ],
+      "slowly": [
+        "slowly"
+      ],
+      "road": [
+        "road"
+      ],
+      "A": [
+        "a"
+      ],
+      "supply": [
+        "supply"
+      ],
+      "vehicles": [
+        "vehicle"
+      ],
+      "traffic": [
+        "traffic"
+      ],
+      "need": [
+        "need"
+      ],
+      "good": [
+        "good"
+      ],
+      "business": [
+        "business"
+      ],
+      "has": [
+        "have"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "cash": [
+        "cash"
+      ],
+      "There": [
+        "there"
+      ],
+      "building": [
+        "building"
+      ],
+      "new": [
+        "new"
+      ],
+      "improved": [
+        "improve"
+      ],
+      "happen": [
+        "happen"
+      ],
+      "develop": [
+        "develop"
+      ],
+      "natural": [
+        "natural"
+      ],
+      "conversation": [
+        "conversation"
+      ],
+      "easily": [
+        "easily"
+      ],
+      "music": [
+        "music"
+      ],
+      "from": [
+        "from"
+      ],
+      "one": [
+        "one"
+      ],
+      "part": [
+        "part"
+      ],
+      "to": [
+        "to"
+      ],
+      "next": [
+        "next"
+      ],
+      "ideas": [
+        "idea"
+      ],
+      "began": [
+        "begin"
+      ],
+      "story": [
+        "story"
+      ],
+      "well": [
+        "well"
+      ],
+      "work": [
+        "work"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "which": [
+        "which"
+      ],
+      "words": [
+        "word"
+      ],
+      "events": [
+        "event"
+      ],
+      "without": [
+        "without"
+      ],
+      "stopping": [
+        "stop"
+      ],
+      "I": [
+        "i"
+      ],
+      "like": [
+        "like"
+      ],
+      "change": [
+        "change"
+      ],
+      "interrupted": [
+        "interrupt"
+      ],
+      "She": [
+        "she"
+      ],
+      "her": [
+        "her"
+      ],
+      "writing": [
+        "writing"
+      ],
+      "Make": [
+        "make"
+      ],
+      "sure": [
+        "sure"
+      ],
+      "have": [
+        "have"
+      ],
+      "clear": [
+        "clear"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"flow\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "flow",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The river flows into the sea.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Water flows through the pipe.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The air flows into the room.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The water flowed over the stones.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The river is flowing fast after the rain.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -21.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The flow of water was slow.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The pipe controls the flow of air.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -17.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The flow of the river changes after rain.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -21.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The machine needs a steady flow of water.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We studied the flow of electricity.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "People flowed into the station.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Money flows between countries.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Information flows through the system.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Visitors flowed into the park.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Traffic flowed slowly along the road.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -20.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The traffic flow was slow.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "We need a good flow of information.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The business has a strong cash flow.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "There was a steady flow of people into the building.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The new road improved the flow of traffic.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.34,
+        "rms_dbfs": -17.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The conversation flowed easily.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The music flowed from one part to the next.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The ideas began to flow.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -21.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The story flows well.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The work flowed well after the meeting.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I like the flow of the story.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -21.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "The change interrupted the flow of the meeting.",
+        "duration_sec": 2.825,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -20.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "She improved the flow of her writing.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "The music has a natural flow.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "Make sure the ideas have a clear flow.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

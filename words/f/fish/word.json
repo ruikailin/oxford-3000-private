@@ -2,27 +2,268 @@
   "word_id": "ox3000-fish",
   "word": "fish",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/fɪʃ/",
+  "syllables": [
+    "fish"
+  ],
+  "display_word": "fish",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "fish-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "An animal that lives in water and uses its body to swim.",
+      "definition_zh": "鱼；鱼类",
+      "grammar_zh": "a small fish 小鱼；fish in a lake 湖中的鱼。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一条蓝色鱼在水中游泳。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We saw many fish in the lake.",
+          "zh": "我们在湖里看到许多鱼。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The fish is swimming.",
+          "zh": "鱼正在游泳。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He keeps fish at home.",
+          "zh": "他在家养鱼。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is a small fish in the water.",
+          "zh": "水里有一条小鱼。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Some fish live in the sea.",
+          "zh": "有些鱼生活在海洋中。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fish-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The meat of a fish eaten as food.",
+      "definition_zh": "鱼肉；鱼类食物",
+      "grammar_zh": "eat fish 吃鱼；fish and rice 鱼肉配米饭。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "餐盘上摆着一份熟鱼肉和米饭。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We had fish for dinner.",
+          "zh": "我们晚餐吃了鱼。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fish for dinner",
+              "phrase": "fish for dinner",
+              "zh": "晚餐吃鱼"
+            }
+          ]
+        },
+        {
+          "en": "Do you like fish?",
+          "zh": "你喜欢吃鱼吗？",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She cooked fish and rice.",
+          "zh": "她做了鱼肉和米饭。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The fish tastes good.",
+          "zh": "鱼肉味道很好。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He does not eat fish.",
+          "zh": "他不吃鱼。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fish-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To try to catch fish in water.",
+      "definition_zh": "捕鱼；钓鱼",
+      "grammar_zh": "go fishing 去钓鱼；fish in a river 在河中捕鱼。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人在湖边用鱼竿钓鱼。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We went fishing last weekend.",
+          "zh": "我们上周末去钓鱼了。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went fishing",
+              "phrase": "went fishing",
+              "zh": "去钓鱼"
+            }
+          ]
+        },
+        {
+          "en": "He likes to fish in the river.",
+          "zh": "他喜欢在河里钓鱼。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They fished from a small boat.",
+          "zh": "他们从小船上钓鱼。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is fishing by the lake.",
+          "zh": "她在湖边钓鱼。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can we fish here?",
+          "zh": "我们可以在这里钓鱼吗？",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fish-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To reach around with your hands to find something, or try to get information without asking for it directly.",
+      "definition_zh": "摸索；试探性地寻找或索取",
+      "grammar_zh": "fish for something 摸索、试探获取；fish around 摸索寻找。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人把手伸进蓝色大包里摸索钥匙。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She fished in her bag for the key.",
+          "zh": "她在包里摸索钥匙。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He fished around in his pocket.",
+          "zh": "他在口袋里摸索。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fished around",
+              "phrase": "fished around",
+              "zh": "摸索"
+            }
+          ]
+        },
+        {
+          "en": "I fished out my phone.",
+          "zh": "我摸索着掏出了手机。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fished out",
+              "phrase": "fished out",
+              "zh": "摸索取出"
+            }
+          ]
+        },
+        {
+          "en": "They were fishing for information.",
+          "zh": "他们在试探着打探消息。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fishing for information",
+              "phrase": "fishing for information",
+              "zh": "打探消息"
+            }
+          ]
+        },
+        {
+          "en": "She fished a coin out of her bag.",
+          "zh": "她从包里摸出了一枚硬币。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "fish",
+      "fishes",
+      "fishing",
+      "fished"
+    ],
+    "note_zh": "名词 A1，动词 A2；fish 常作为复数，fishes 用于不同种类。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "water",
+      "meaning_zh": "水"
+    },
+    {
+      "word": "animal",
+      "meaning_zh": "动物"
+    },
+    {
+      "word": "seafood",
+      "meaning_zh": "海鲜"
+    }
+  ],
   "source_entries": [
     {
       "entry": "fish",
@@ -35,7 +276,519 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F IH1 SH. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 92,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "An": [
+        "an"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "that": [
+        "that"
+      ],
+      "lives": [
+        "live"
+      ],
+      "in": [
+        "in"
+      ],
+      "water": [
+        "water"
+      ],
+      "and": [
+        "and"
+      ],
+      "uses": [
+        "use"
+      ],
+      "its": [
+        "its"
+      ],
+      "body": [
+        "body"
+      ],
+      "to": [
+        "to"
+      ],
+      "swim": [
+        "swim"
+      ],
+      "We": [
+        "we"
+      ],
+      "saw": [
+        "see"
+      ],
+      "many": [
+        "many"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "the": [
+        "the"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "The": [
+        "the"
+      ],
+      "is": [
+        "be"
+      ],
+      "swimming": [
+        "swimming"
+      ],
+      "He": [
+        "he"
+      ],
+      "keeps": [
+        "keep"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "There": [
+        "there"
+      ],
+      "a": [
+        "a"
+      ],
+      "small": [
+        "small"
+      ],
+      "Some": [
+        "some"
+      ],
+      "live": [
+        "live"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "meat": [
+        "meat"
+      ],
+      "of": [
+        "of"
+      ],
+      "eaten": [
+        "eat"
+      ],
+      "as": [
+        "as"
+      ],
+      "food": [
+        "food"
+      ],
+      "had": [
+        "have"
+      ],
+      "for": [
+        "for"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "Do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "like": [
+        "like"
+      ],
+      "She": [
+        "she"
+      ],
+      "cooked": [
+        "cook"
+      ],
+      "rice": [
+        "rice"
+      ],
+      "tastes": [
+        "taste"
+      ],
+      "good": [
+        "good"
+      ],
+      "does": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "To": [
+        "to"
+      ],
+      "try": [
+        "try"
+      ],
+      "catch": [
+        "catch"
+      ],
+      "went": [
+        "go"
+      ],
+      "fishing": [
+        "fishing"
+      ],
+      "last": [
+        "last"
+      ],
+      "weekend": [
+        "weekend"
+      ],
+      "likes": [
+        "like"
+      ],
+      "river": [
+        "river"
+      ],
+      "They": [
+        "they"
+      ],
+      "fished": [
+        "fish"
+      ],
+      "from": [
+        "from"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "by": [
+        "by"
+      ],
+      "Can": [
+        "can"
+      ],
+      "we": [
+        "we"
+      ],
+      "here": [
+        "here"
+      ],
+      "reach": [
+        "reach"
+      ],
+      "around": [
+        "around"
+      ],
+      "with": [
+        "with"
+      ],
+      "your": [
+        "your"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "find": [
+        "find"
+      ],
+      "something": [
+        "something"
+      ],
+      "or": [
+        "or"
+      ],
+      "get": [
+        "get"
+      ],
+      "information": [
+        "information"
+      ],
+      "without": [
+        "without"
+      ],
+      "asking": [
+        "ask"
+      ],
+      "it": [
+        "it"
+      ],
+      "directly": [
+        "directly"
+      ],
+      "her": [
+        "her"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "key": [
+        "key"
+      ],
+      "his": [
+        "his"
+      ],
+      "pocket": [
+        "pocket"
+      ],
+      "I": [
+        "i"
+      ],
+      "out": [
+        "out"
+      ],
+      "my": [
+        "my"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "were": [
+        "be"
+      ],
+      "coin": [
+        "coin"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"fish\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "fish",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We saw many fish in the lake.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The fish is swimming.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He keeps fish at home.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "There is a small fish in the water.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Some fish live in the sea.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We had fish for dinner.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -16.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Do you like fish?",
+        "duration_sec": 1.396,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She cooked fish and rice.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The fish tastes good.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He does not eat fish.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -17.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We went fishing last weekend.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He likes to fish in the river.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "They fished from a small boat.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She is fishing by the lake.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -22.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Can we fish here?",
+        "duration_sec": 1.353,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "She fished in her bag for the key.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "He fished around in his pocket.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "I fished out my phone.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -21.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "They were fishing for information.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "She fished a coin out of her bag.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
