@@ -2,27 +2,658 @@
   "word_id": "ox3000-pass",
   "word": "pass",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/pæs/",
+  "syllables": [
+    "pass"
+  ],
+  "display_word": "pass",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "pass-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to go past a person, place or thing",
+      "definition_zh": "经过；通过；越过",
+      "grammar_zh": "pass + 宾语；pass by。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "公交车经过路旁的学校",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I pass the park on my way to work.",
+          "zh": "我上班路上经过公园。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pass the park",
+              "phrase": "pass the park",
+              "zh": "经过公园"
+            }
+          ]
+        },
+        {
+          "en": "The train passed our town.",
+          "zh": "火车经过了我们的小镇。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed our town",
+              "phrase": "passed our town",
+              "zh": "经过小镇"
+            }
+          ]
+        },
+        {
+          "en": "She passed me on the street.",
+          "zh": "她在街上从我身边经过。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed me",
+              "phrase": "passed me",
+              "zh": "从我身边经过"
+            }
+          ]
+        },
+        {
+          "en": "We passed through the gate.",
+          "zh": "我们穿过了大门。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed through the gate",
+              "phrase": "passed through the gate",
+              "zh": "穿过大门"
+            }
+          ]
+        },
+        {
+          "en": "The car passed by the school.",
+          "zh": "汽车从学校旁边经过。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed by",
+              "phrase": "passed by",
+              "zh": "经过"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pass-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to move something from one person to another",
+      "definition_zh": "递；传递",
+      "grammar_zh": "pass someone something；pass something to someone。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "餐桌旁一人把水杯递给另一人",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please pass me the salt.",
+          "zh": "请把盐递给我。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pass me the salt",
+              "phrase": "pass me the salt",
+              "zh": "递盐给我"
+            }
+          ]
+        },
+        {
+          "en": "She passed the book to her friend.",
+          "zh": "她把书递给朋友。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed the book",
+              "phrase": "passed the book",
+              "zh": "递书"
+            }
+          ]
+        },
+        {
+          "en": "Can you pass me that pen?",
+          "zh": "你能把那支笔递给我吗？",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pass me that pen",
+              "phrase": "pass me that pen",
+              "zh": "把那支笔递给我"
+            }
+          ]
+        },
+        {
+          "en": "He passed the letter to his mother.",
+          "zh": "他把信递给了母亲。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed the letter",
+              "phrase": "passed the letter",
+              "zh": "递信"
+            }
+          ]
+        },
+        {
+          "en": "Pass the cup to the next person.",
+          "zh": "把杯子传给下一个人。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Pass the cup",
+              "phrase": "pass the cup",
+              "zh": "传递杯子"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pass-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to send a ball to another player in a game",
+      "definition_zh": "传球",
+      "grammar_zh": "pass the ball；pass to another player。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "足球运动员把球传给队友",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Pass the ball to me.",
+          "zh": "把球传给我。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Pass the ball",
+              "phrase": "pass the ball",
+              "zh": "传球"
+            }
+          ]
+        },
+        {
+          "en": "She passed to the player on her left.",
+          "zh": "她把球传给了左边的球员。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed to",
+              "phrase": "passed to",
+              "zh": "传给"
+            }
+          ]
+        },
+        {
+          "en": "He passed the ball across the field.",
+          "zh": "他把球传到了场地另一边。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed the ball",
+              "phrase": "passed the ball",
+              "zh": "传球"
+            }
+          ]
+        },
+        {
+          "en": "You must pass before they get close.",
+          "zh": "你必须在他们靠近前传球。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "must pass",
+              "phrase": "must pass",
+              "zh": "必须传球"
+            }
+          ]
+        },
+        {
+          "en": "The player passed to the other player.",
+          "zh": "球员把球传给了另一名队员。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed to the other player",
+              "phrase": "passed to the other player",
+              "zh": "传给另一名队员"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pass-04",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "an act of sending a ball to another player",
+      "definition_zh": "传球；一次传球",
+      "grammar_zh": "make a pass；a long pass。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "球场上球沿蓝色箭头从一名队员传到另一名",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "That was a good pass.",
+          "zh": "那是一次不错的传球。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good pass",
+              "phrase": "good pass",
+              "zh": "好传球"
+            }
+          ]
+        },
+        {
+          "en": "She made a long pass.",
+          "zh": "她进行了一次长传。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long pass",
+              "phrase": "long pass",
+              "zh": "长传"
+            }
+          ]
+        },
+        {
+          "en": "He caught the pass.",
+          "zh": "他接住了传球。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "caught the pass",
+              "phrase": "caught the pass",
+              "zh": "接住传球"
+            }
+          ]
+        },
+        {
+          "en": "The player made a quick pass.",
+          "zh": "球员快速传球。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "quick pass",
+              "phrase": "quick pass",
+              "zh": "快速传球"
+            }
+          ]
+        },
+        {
+          "en": "His pass reached the other player.",
+          "zh": "他的传球传到了另一名队员手里。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pass reached",
+              "phrase": "pass reached",
+              "zh": "传球到达"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pass-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to move by or go by, when speaking about time",
+      "definition_zh": "（时间）流逝；度过",
+      "grammar_zh": "time passes；pass the time 表消磨时间。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "时钟指针随时间转动",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Time passes quickly.",
+          "zh": "时间过得很快。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Time passes",
+              "phrase": "time passes",
+              "zh": "时间流逝"
+            }
+          ]
+        },
+        {
+          "en": "Two days passed before he returned.",
+          "zh": "两天过去了，他才回来。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Two days passed",
+              "phrase": "two days passed",
+              "zh": "两天过去"
+            }
+          ]
+        },
+        {
+          "en": "The years passed slowly.",
+          "zh": "岁月慢慢流逝。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "years passed",
+              "phrase": "years passed",
+              "zh": "岁月流逝"
+            }
+          ]
+        },
+        {
+          "en": "We played games to pass the time.",
+          "zh": "我们玩游戏打发时间。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pass the time",
+              "phrase": "pass the time",
+              "zh": "打发时间"
+            }
+          ]
+        },
+        {
+          "en": "An hour passed without any news.",
+          "zh": "一个小时过去了，仍没有消息。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "An hour passed",
+              "phrase": "an hour passed",
+              "zh": "一个小时过去了"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pass-06",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to succeed in a test or examination",
+      "definition_zh": "通过（考试）；及格",
+      "grammar_zh": "pass a test；pass an exam；与 fail 相对。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "学生的考试卷上有清楚的对勾",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I passed my driving test.",
+          "zh": "我通过了驾照考试。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed my driving test",
+              "phrase": "passed my driving test",
+              "zh": "通过驾照考试"
+            }
+          ]
+        },
+        {
+          "en": "Did you pass the exam?",
+          "zh": "你考试及格了吗？",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pass the exam",
+              "phrase": "pass the exam",
+              "zh": "通过考试"
+            }
+          ]
+        },
+        {
+          "en": "She worked hard to pass the test.",
+          "zh": "她努力学习以通过考试。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pass the test",
+              "phrase": "pass the test",
+              "zh": "通过考试"
+            }
+          ]
+        },
+        {
+          "en": "Every student passed.",
+          "zh": "每个学生都及格了。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "student passed",
+              "phrase": "student passed",
+              "zh": "学生及格"
+            }
+          ]
+        },
+        {
+          "en": "He hopes to pass math this year.",
+          "zh": "他希望今年数学能及格。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pass math",
+              "phrase": "pass math",
+              "zh": "数学及格"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pass-07",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to accept a law or decision in a formal vote",
+      "definition_zh": "通过（法案、决议）",
+      "grammar_zh": "pass a law；pass a rule。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "一群议员通过投票表决法案",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The government passed a new law.",
+          "zh": "政府通过了一项新法律。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed a new law",
+              "phrase": "passed a new law",
+              "zh": "通过新法律"
+            }
+          ]
+        },
+        {
+          "en": "They passed the rule yesterday.",
+          "zh": "他们昨天通过了这项规则。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed the rule",
+              "phrase": "passed the rule",
+              "zh": "通过规则"
+            }
+          ]
+        },
+        {
+          "en": "The bill passed last week.",
+          "zh": "该法案上周获得通过。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bill passed",
+              "phrase": "bill passed",
+              "zh": "法案通过"
+            }
+          ]
+        },
+        {
+          "en": "The group voted to pass the plan.",
+          "zh": "小组投票通过计划。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pass the plan",
+              "phrase": "pass the plan",
+              "zh": "通过计划"
+            }
+          ]
+        },
+        {
+          "en": "The new law was passed last year.",
+          "zh": "新法律去年获得通过。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "law was passed",
+              "phrase": "law was passed",
+              "zh": "法律获通过"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pass-08",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "a card or document allowing someone to enter or travel",
+      "definition_zh": "通行证；乘车证；门票",
+      "grammar_zh": "a bus pass；a travel pass；show a pass。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "一个人向入口工作人员出示通行证",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I have a bus pass.",
+          "zh": "我有一张公交乘车证。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bus pass",
+              "phrase": "bus pass",
+              "zh": "公交乘车证"
+            }
+          ]
+        },
+        {
+          "en": "Please show your pass at the door.",
+          "zh": "请在门口出示通行证。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "show your pass",
+              "phrase": "show your pass",
+              "zh": "出示通行证"
+            }
+          ]
+        },
+        {
+          "en": "She lost her travel pass.",
+          "zh": "她丢失了交通通行证。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "travel pass",
+              "phrase": "travel pass",
+              "zh": "交通通行证"
+            }
+          ]
+        },
+        {
+          "en": "You need a pass to enter the building.",
+          "zh": "你需要通行证才能进入大楼。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a pass to enter",
+              "phrase": "a pass to enter",
+              "zh": "进入的通行证"
+            }
+          ]
+        },
+        {
+          "en": "He bought a day pass for the train.",
+          "zh": "他买了张火车一日通票。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "day pass",
+              "phrase": "day pass",
+              "zh": "一日通票"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "pass",
+      "passes",
+      "passed",
+      "passing"
+    ],
+    "note_zh": "规则动词；名词可数；注意 pass 与 past 不同。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "go",
+      "meaning_zh": "去"
+    },
+    {
+      "word": "give",
+      "meaning_zh": "给"
+    },
+    {
+      "word": "succeed",
+      "meaning_zh": "成功"
+    }
+  ],
   "source_entries": [
     {
       "entry": "pass",
@@ -35,7 +666,887 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P AE1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 148,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "go": [
+        "go"
+      ],
+      "past": [
+        "past"
+      ],
+      "a": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "place": [
+        "place"
+      ],
+      "or": [
+        "or"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "I": [
+        "i"
+      ],
+      "pass": [
+        "pass"
+      ],
+      "the": [
+        "the"
+      ],
+      "park": [
+        "park"
+      ],
+      "on": [
+        "on"
+      ],
+      "my": [
+        "my"
+      ],
+      "way": [
+        "way"
+      ],
+      "work": [
+        "work"
+      ],
+      "The": [
+        "the"
+      ],
+      "train": [
+        "train"
+      ],
+      "passed": [
+        "pass"
+      ],
+      "our": [
+        "our"
+      ],
+      "town": [
+        "town"
+      ],
+      "She": [
+        "she"
+      ],
+      "me": [
+        "me"
+      ],
+      "street": [
+        "street"
+      ],
+      "We": [
+        "we"
+      ],
+      "through": [
+        "through"
+      ],
+      "gate": [
+        "gate"
+      ],
+      "car": [
+        "car"
+      ],
+      "by": [
+        "by"
+      ],
+      "school": [
+        "school"
+      ],
+      "move": [
+        "move"
+      ],
+      "something": [
+        "something"
+      ],
+      "from": [
+        "from"
+      ],
+      "one": [
+        "one"
+      ],
+      "another": [
+        "another"
+      ],
+      "Please": [
+        "please"
+      ],
+      "salt": [
+        "salt"
+      ],
+      "book": [
+        "book"
+      ],
+      "her": [
+        "her"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "that": [
+        "that"
+      ],
+      "pen": [
+        "pen"
+      ],
+      "He": [
+        "he"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "his": [
+        "his"
+      ],
+      "mother": [
+        "mother"
+      ],
+      "Pass": [
+        "pass"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "next": [
+        "next"
+      ],
+      "send": [
+        "send"
+      ],
+      "ball": [
+        "ball"
+      ],
+      "player": [
+        "player"
+      ],
+      "in": [
+        "in"
+      ],
+      "game": [
+        "game"
+      ],
+      "left": [
+        "left"
+      ],
+      "across": [
+        "across"
+      ],
+      "field": [
+        "field"
+      ],
+      "You": [
+        "you"
+      ],
+      "must": [
+        "must"
+      ],
+      "before": [
+        "before"
+      ],
+      "they": [
+        "they"
+      ],
+      "get": [
+        "get"
+      ],
+      "close": [
+        "close"
+      ],
+      "other": [
+        "other"
+      ],
+      "an": [
+        "an"
+      ],
+      "act": [
+        "act"
+      ],
+      "of": [
+        "of"
+      ],
+      "sending": [
+        "send"
+      ],
+      "That": [
+        "that"
+      ],
+      "was": [
+        "be"
+      ],
+      "good": [
+        "good"
+      ],
+      "made": [
+        "make"
+      ],
+      "long": [
+        "long"
+      ],
+      "caught": [
+        "catch"
+      ],
+      "quick": [
+        "quick"
+      ],
+      "His": [
+        "his"
+      ],
+      "reached": [
+        "reach"
+      ],
+      "when": [
+        "when"
+      ],
+      "speaking": [
+        "speak"
+      ],
+      "about": [
+        "about"
+      ],
+      "time": [
+        "time"
+      ],
+      "Time": [
+        "time"
+      ],
+      "passes": [
+        "pass"
+      ],
+      "quickly": [
+        "quickly"
+      ],
+      "Two": [
+        "two"
+      ],
+      "days": [
+        "day"
+      ],
+      "he": [
+        "he"
+      ],
+      "returned": [
+        "return"
+      ],
+      "two": [
+        "two"
+      ],
+      "years": [
+        "year"
+      ],
+      "slowly": [
+        "slowly"
+      ],
+      "played": [
+        "play"
+      ],
+      "games": [
+        "game"
+      ],
+      "An": [
+        "an"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "without": [
+        "without"
+      ],
+      "any": [
+        "any"
+      ],
+      "news": [
+        "news"
+      ],
+      "succeed": [
+        "succeed"
+      ],
+      "test": [
+        "test"
+      ],
+      "examination": [
+        "examination"
+      ],
+      "driving": [
+        "driving"
+      ],
+      "Did": [
+        "do"
+      ],
+      "exam": [
+        "exam"
+      ],
+      "worked": [
+        "work"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "Every": [
+        "every"
+      ],
+      "student": [
+        "student"
+      ],
+      "hopes": [
+        "hope"
+      ],
+      "math": [
+        "math"
+      ],
+      "this": [
+        "this"
+      ],
+      "year": [
+        "year"
+      ],
+      "accept": [
+        "accept"
+      ],
+      "law": [
+        "law"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "formal": [
+        "formal"
+      ],
+      "vote": [
+        "vote"
+      ],
+      "government": [
+        "government"
+      ],
+      "new": [
+        "new"
+      ],
+      "They": [
+        "they"
+      ],
+      "rule": [
+        "rule"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "bill": [
+        "bill"
+      ],
+      "last": [
+        "last"
+      ],
+      "week": [
+        "week"
+      ],
+      "group": [
+        "group"
+      ],
+      "voted": [
+        "vote"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "card": [
+        "card"
+      ],
+      "document": [
+        "document"
+      ],
+      "allowing": [
+        "allow"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "enter": [
+        "enter"
+      ],
+      "travel": [
+        "travel"
+      ],
+      "have": [
+        "have"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "show": [
+        "show"
+      ],
+      "your": [
+        "your"
+      ],
+      "at": [
+        "at"
+      ],
+      "door": [
+        "door"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "need": [
+        "need"
+      ],
+      "building": [
+        "building"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "day": [
+        "day"
+      ],
+      "for": [
+        "for"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 41,
+    "audio_present": 41,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"pass\", \"sense_count\": 8, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "pass",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -15.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I pass the park on my way to work.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The train passed our town.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -20.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She passed me on the street.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -16.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We passed through the gate.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The car passed by the school.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please pass me the salt.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She passed the book to her friend.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Can you pass me that pen?",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He passed the letter to his mother.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Pass the cup to the next person.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -19.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Pass the ball to me.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She passed to the player on her left.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "He passed the ball across the field.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "You must pass before they get close.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The player passed to the other player.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "That was a good pass.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She made a long pass.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.4,
+        "rms_dbfs": -16.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He caught the pass.",
+        "duration_sec": 1.396,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The player made a quick pass.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "His pass reached the other player.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Time passes quickly.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "Two days passed before he returned.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The years passed slowly.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "We played games to pass the time.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "An hour passed without any news.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.4,
+        "rms_dbfs": -21.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I passed my driving test.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "Did you pass the exam?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "She worked hard to pass the test.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "Every student passed.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -21.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "He hopes to pass math this year.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The government passed a new law.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "They passed the rule yesterday.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "The bill passed last week.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The group voted to pass the plan.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "The new law was passed last year.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "I have a bus pass.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "Please show your pass at the door.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "She lost her travel pass.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "You need a pass to enter the building.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "He bought a day pass for the train.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
