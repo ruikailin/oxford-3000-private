@@ -2,26 +2,341 @@
   "word_id": "ox3000-care",
   "word": "care",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ker/",
+  "syllables": [
+    "care"
+  ],
+  "display_word": "care",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "care-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The work of looking after someone or something and keeping them safe and well.",
+      "definition_zh": "照顾；护理",
+      "grammar_zh": "health care 医疗保健；take care of 照顾。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "护理员温和照料坐在椅子上的老人。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She takes care of her grandmother.",
+          "zh": "她照顾祖母。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "takes care of",
+              "phrase": "takes care of",
+              "zh": "照顾"
+            }
+          ]
+        },
+        {
+          "en": "The child needs medical care.",
+          "zh": "这个孩子需要医疗护理。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "medical care",
+              "phrase": "medical care",
+              "zh": "医疗护理"
+            }
+          ]
+        },
+        {
+          "en": "Good care is important for older people.",
+          "zh": "良好的照顾对老年人很重要。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The dog is in our care.",
+          "zh": "这只狗由我们照顾。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in our care",
+              "phrase": "in our care",
+              "zh": "由我们照顾"
+            }
+          ]
+        },
+        {
+          "en": "The hospital provides excellent care.",
+          "zh": "医院提供优质医疗服务。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "care-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To look after someone or something and give them what they need.",
+      "definition_zh": "照料；看护",
+      "grammar_zh": "care for someone 照料某人。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "家人给需要帮助的患者倒水。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She cares for her sick father.",
+          "zh": "她照顾生病的父亲。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cares for",
+              "phrase": "cares for",
+              "zh": "照顾"
+            }
+          ]
+        },
+        {
+          "en": "They care for animals at the center.",
+          "zh": "他们在中心照顾动物。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He cares for the plants in the garden.",
+          "zh": "他照料花园里的植物。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The nurse cares for the children.",
+          "zh": "护士照料孩子们。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need people to care for the pets.",
+          "zh": "我们需要有人照顾宠物。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "care-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Great attention to what you are doing, so that you do not make a mistake or cause harm.",
+      "definition_zh": "谨慎；小心",
+      "grammar_zh": "with care 小心地；take care 小心。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人小心翼翼地拿起玻璃杯。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Handle the glass with care.",
+          "zh": "小心拿玻璃杯。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "with care",
+              "phrase": "with care",
+              "zh": "小心地"
+            }
+          ]
+        },
+        {
+          "en": "She did the work with great care.",
+          "zh": "她非常仔细地完成了工作。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Take care when you cross the road.",
+          "zh": "过马路时请小心。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Take care",
+              "phrase": "Take care",
+              "zh": "小心"
+            }
+          ]
+        },
+        {
+          "en": "The old book needs special care.",
+          "zh": "这本旧书需要特别小心地保管。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He packed the dishes with care.",
+          "zh": "他小心地收拾了餐具。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "care-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To feel that someone or something is important to you.",
+      "definition_zh": "关心；在乎",
+      "grammar_zh": "care about 在乎；don't care 不在意。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "朋友认真倾听另一位朋友的烦恼。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I care about my family.",
+          "zh": "我关心我的家人。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "care about",
+              "phrase": "care about",
+              "zh": "关心"
+            }
+          ]
+        },
+        {
+          "en": "She cares deeply about the problem.",
+          "zh": "她非常关心这个问题。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He does not care what people think.",
+          "zh": "他不在乎别人怎么想。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do you care about the environment?",
+          "zh": "你关心环境吗？",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I do not care which seat I get.",
+          "zh": "我不在意坐哪个座位。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "do not care",
+              "phrase": "do not care",
+              "zh": "不在意"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "care-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To like something or want to do or have something, especially in questions and negative sentences.",
+      "definition_zh": "喜欢；愿意；想要",
+      "grammar_zh": "care for 喜欢、想要；care to do 愿意做。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "主人礼貌递出一杯茶，客人可选择接受。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Would you care for some tea?",
+          "zh": "您想喝点茶吗？",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "care for",
+              "phrase": "care for",
+              "zh": "想要"
+            }
+          ]
+        },
+        {
+          "en": "I do not care for hot weather.",
+          "zh": "我不喜欢炎热的天气。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Would you care to join us?",
+          "zh": "您愿意加入我们吗？",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "care to join",
+              "phrase": "care to join",
+              "zh": "愿意加入"
+            }
+          ]
+        },
+        {
+          "en": "She does not care for this kind of music.",
+          "zh": "她不喜欢这种音乐。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Would you care for another cup of coffee?",
+          "zh": "您想再来一杯咖啡吗？",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "care",
+      "cares",
+      "caring",
+      "cared"
+    ],
+    "note_zh": "care about 关心；care for 照料或喜欢；take care of 照顾。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "help",
+      "meaning_zh": "帮助"
+    },
+    {
+      "word": "concern",
+      "meaning_zh": "关心"
+    },
+    {
+      "word": "attention",
+      "meaning_zh": "注意"
+    }
+  ],
   "source_entries": [
     {
       "entry": "care",
@@ -29,7 +344,644 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K EH1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 117,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "work": [
+        "work"
+      ],
+      "of": [
+        "of"
+      ],
+      "looking": [
+        "look"
+      ],
+      "after": [
+        "after"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "or": [
+        "or"
+      ],
+      "something": [
+        "something"
+      ],
+      "and": [
+        "and"
+      ],
+      "keeping": [
+        "keep"
+      ],
+      "them": [
+        "them"
+      ],
+      "safe": [
+        "safe"
+      ],
+      "well": [
+        "well"
+      ],
+      "She": [
+        "she"
+      ],
+      "takes": [
+        "take"
+      ],
+      "care": [
+        "care"
+      ],
+      "her": [
+        "her"
+      ],
+      "grandmother": [
+        "grandmother"
+      ],
+      "child": [
+        "child"
+      ],
+      "needs": [
+        "need"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "Good": [
+        "good"
+      ],
+      "is": [
+        "be"
+      ],
+      "important": [
+        "important"
+      ],
+      "for": [
+        "for"
+      ],
+      "older": [
+        "old"
+      ],
+      "people": [
+        "people"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "in": [
+        "in"
+      ],
+      "our": [
+        "our"
+      ],
+      "hospital": [
+        "hospital"
+      ],
+      "provides": [
+        "provide"
+      ],
+      "excellent": [
+        "excellent"
+      ],
+      "To": [
+        "to"
+      ],
+      "look": [
+        "look"
+      ],
+      "give": [
+        "give"
+      ],
+      "what": [
+        "what"
+      ],
+      "they": [
+        "they"
+      ],
+      "need": [
+        "need"
+      ],
+      "cares": [
+        "care"
+      ],
+      "sick": [
+        "sick"
+      ],
+      "father": [
+        "father"
+      ],
+      "They": [
+        "they"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "center": [
+        "center"
+      ],
+      "He": [
+        "he"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "nurse": [
+        "nurse"
+      ],
+      "children": [
+        "child"
+      ],
+      "We": [
+        "we"
+      ],
+      "to": [
+        "to"
+      ],
+      "pets": [
+        "pet"
+      ],
+      "Great": [
+        "great"
+      ],
+      "attention": [
+        "attention"
+      ],
+      "you": [
+        "you"
+      ],
+      "are": [
+        "be"
+      ],
+      "doing": [
+        "do"
+      ],
+      "so": [
+        "so"
+      ],
+      "that": [
+        "that"
+      ],
+      "do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "make": [
+        "make"
+      ],
+      "a": [
+        "a"
+      ],
+      "mistake": [
+        "mistake"
+      ],
+      "cause": [
+        "cause"
+      ],
+      "harm": [
+        "harm"
+      ],
+      "Handle": [
+        "handle"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "with": [
+        "with"
+      ],
+      "did": [
+        "do"
+      ],
+      "great": [
+        "great"
+      ],
+      "Take": [
+        "take"
+      ],
+      "when": [
+        "when"
+      ],
+      "cross": [
+        "cross"
+      ],
+      "road": [
+        "road"
+      ],
+      "old": [
+        "old"
+      ],
+      "book": [
+        "book"
+      ],
+      "special": [
+        "special"
+      ],
+      "packed": [
+        "pack"
+      ],
+      "dishes": [
+        "dish"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "I": [
+        "i"
+      ],
+      "about": [
+        "about"
+      ],
+      "my": [
+        "my"
+      ],
+      "family": [
+        "family"
+      ],
+      "deeply": [
+        "deeply"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "does": [
+        "do"
+      ],
+      "think": [
+        "think"
+      ],
+      "Do": [
+        "do"
+      ],
+      "environment": [
+        "environment"
+      ],
+      "which": [
+        "which"
+      ],
+      "seat": [
+        "seat"
+      ],
+      "get": [
+        "get"
+      ],
+      "like": [
+        "like"
+      ],
+      "want": [
+        "want"
+      ],
+      "have": [
+        "have"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "questions": [
+        "question"
+      ],
+      "negative": [
+        "negative"
+      ],
+      "sentences": [
+        "sentence"
+      ],
+      "Would": [
+        "would"
+      ],
+      "some": [
+        "some"
+      ],
+      "tea": [
+        "tea"
+      ],
+      "hot": [
+        "hot"
+      ],
+      "weather": [
+        "weather"
+      ],
+      "join": [
+        "join"
+      ],
+      "us": [
+        "us"
+      ],
+      "this": [
+        "this"
+      ],
+      "kind": [
+        "kind"
+      ],
+      "music": [
+        "music"
+      ],
+      "another": [
+        "another"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "coffee": [
+        "coffee"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"care\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "care",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -17.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She takes care of her grandmother.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The child needs medical care.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Good care is important for older people.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The dog is in our care.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The hospital provides excellent care.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -22.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "She cares for her sick father.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "They care for animals at the center.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He cares for the plants in the garden.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The nurse cares for the children.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We need people to care for the pets.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -16.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Handle the glass with care.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.39,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She did the work with great care.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Take care when you cross the road.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The old book needs special care.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "He packed the dishes with care.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I care about my family.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.4,
+        "rms_dbfs": -20.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She cares deeply about the problem.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He does not care what people think.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Do you care about the environment?",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "I do not care which seat I get.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Would you care for some tea?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "I do not care for hot weather.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Would you care to join us?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "She does not care for this kind of music.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "Would you care for another cup of coffee?",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

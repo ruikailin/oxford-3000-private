@@ -2,26 +2,575 @@
   "word_id": "ox3000-call",
   "word": "call",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kɔl/",
+  "syllables": [
+    "call"
+  ],
+  "display_word": "call",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "call-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To say something loudly to get the attention of someone.",
+      "definition_zh": "呼喊；叫喊",
+      "grammar_zh": "call someone's name 喊某人的名字；call out 大声喊。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "孩子向远处的朋友招手并呼喊。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She called my name from the door.",
+          "zh": "她在门口喊我的名字。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "called my name",
+              "phrase": "called my name",
+              "zh": "喊我的名字"
+            }
+          ]
+        },
+        {
+          "en": "The child called for his mother.",
+          "zh": "孩子呼唤妈妈。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "called for",
+              "phrase": "called for",
+              "zh": "呼唤"
+            }
+          ]
+        },
+        {
+          "en": "He called out to his friend.",
+          "zh": "他向朋友大声喊。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "called out",
+              "phrase": "called out",
+              "zh": "大声喊"
+            }
+          ]
+        },
+        {
+          "en": "I heard someone call my name.",
+          "zh": "我听见有人喊我的名字。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The teacher called us into the room.",
+          "zh": "老师喊我们进教室。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "call-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A loud sound or a shout made to get someone's attention.",
+      "definition_zh": "呼喊声；叫声",
+      "grammar_zh": "a call for help 呼救声；bird call 鸟叫声。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "小鸟站在树枝上发出叫声。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We heard a call for help.",
+          "zh": "我们听到了呼救声。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "call for help",
+              "phrase": "call for help",
+              "zh": "呼救声"
+            }
+          ]
+        },
+        {
+          "en": "The bird made a strange call.",
+          "zh": "那只鸟发出奇怪的叫声。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He heard a child's call from the garden.",
+          "zh": "他听到花园里孩子的呼喊声。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bird's call woke me up.",
+          "zh": "鸟的叫声把我吵醒了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They stopped when they heard her call.",
+          "zh": "他们听到她的喊声后停下来。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "call-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To ask someone to come to a place or start an activity.",
+      "definition_zh": "召唤；请来；召集",
+      "grammar_zh": "call a doctor 请医生来；call a meeting 召集会议。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人请求医生来到身边。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please call a doctor.",
+          "zh": "请叫个医生来。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "call a doctor",
+              "phrase": "call a doctor",
+              "zh": "叫医生"
+            }
+          ]
+        },
+        {
+          "en": "She called a taxi for us.",
+          "zh": "她给我们叫了辆出租车。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "called a taxi",
+              "phrase": "called a taxi",
+              "zh": "叫出租车"
+            }
+          ]
+        },
+        {
+          "en": "The manager called a meeting.",
+          "zh": "经理召集了一次会议。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "called a meeting",
+              "phrase": "called a meeting",
+              "zh": "召集会议"
+            }
+          ]
+        },
+        {
+          "en": "We need to call someone to help.",
+          "zh": "我们需要叫个人来帮忙。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He called the children to dinner.",
+          "zh": "他叫孩子们来吃晚饭。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "call-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To give someone or something a name, or use a name for them.",
+      "definition_zh": "称呼；给……取名",
+      "grammar_zh": "call someone something 称某人为……；be called 被称为。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "孩子给新宠物取名字。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "What do you call this animal?",
+          "zh": "这种动物叫什么？",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They decided to call their new shop Home.",
+          "zh": "他们决定把新店取名为 Home（家）。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "You can call me by my first name.",
+          "zh": "你可以直接叫我的名字。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "call me by my first name",
+              "phrase": "call me by my first name",
+              "zh": "直接叫我的名字"
+            }
+          ]
+        },
+        {
+          "en": "This place is called the old market.",
+          "zh": "这个地方叫老市场。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "is called",
+              "phrase": "is called",
+              "zh": "被称为"
+            }
+          ]
+        },
+        {
+          "en": "She calls the little dog her best friend.",
+          "zh": "她称小狗为自己最好的朋友。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "call-05",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To speak to someone using a telephone.",
+      "definition_zh": "打电话",
+      "grammar_zh": "call someone 给某人打电话；call back 回电。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一个人拿起手机给家人打电话。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I will call you after work.",
+          "zh": "我下班后给你打电话。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please call me back.",
+          "zh": "请给我回电话。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "call me back",
+              "phrase": "call me back",
+              "zh": "给我回电话"
+            }
+          ]
+        },
+        {
+          "en": "She called her mother yesterday.",
+          "zh": "她昨天给妈妈打了电话。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can you call the restaurant?",
+          "zh": "你能给餐厅打电话吗？",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He called to say he was late.",
+          "zh": "他打电话来说自己会迟到。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "call-06",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A conversation with someone by telephone.",
+      "definition_zh": "电话；通话",
+      "grammar_zh": "make a call 打电话；a phone call 一通电话。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "手机屏幕显示正在通话，两端分别是两个人。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I need to make a call.",
+          "zh": "我需要打个电话。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "make a call",
+              "phrase": "make a call",
+              "zh": "打电话"
+            }
+          ]
+        },
+        {
+          "en": "There was a call for you this morning.",
+          "zh": "今天早上有你的电话。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She answered the phone call.",
+          "zh": "她接了电话。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "phone call",
+              "phrase": "phone call",
+              "zh": "电话"
+            }
+          ]
+        },
+        {
+          "en": "He got a call from his friend.",
+          "zh": "他接到朋友的电话。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "got a call",
+              "phrase": "got a call",
+              "zh": "接到电话"
+            }
+          ]
+        },
+        {
+          "en": "I was on a call when you arrived.",
+          "zh": "你到的时候我正在通话。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on a call",
+              "phrase": "on a call",
+              "zh": "正在通话"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "call-07",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To describe someone or something in a particular way, or say what you consider it to be.",
+      "definition_zh": "称为；认为；判定",
+      "grammar_zh": "call a game 宣布比赛结果；call something a success 判定某事成功。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "裁判作出明确判罚的手势。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The official called the ball out.",
+          "zh": "裁判判球出界。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They called the event a success.",
+          "zh": "他们认为活动成功了。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He called the result fair.",
+          "zh": "他认为结果公平。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She called his behavior strange.",
+          "zh": "她认为他的行为很奇怪。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I would call that a good result.",
+          "zh": "我认为那是个不错的结果。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "call-08",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A decision that someone has to make.",
+      "definition_zh": "决定；判断",
+      "grammar_zh": "your call 由你决定；a difficult call 难以作出的决定。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "一个人面对两扇门，认真作出选择。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "It is your call.",
+          "zh": "由你决定。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "your call",
+              "phrase": "your call",
+              "zh": "由你决定"
+            }
+          ]
+        },
+        {
+          "en": "That was a difficult call.",
+          "zh": "那是一个很难作出的决定。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I think you made the right call.",
+          "zh": "我想你作出了正确的判断。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made the right call",
+              "phrase": "made the right call",
+              "zh": "作出了正确判断"
+            }
+          ]
+        },
+        {
+          "en": "It was not my call to make.",
+          "zh": "那不是该由我作的决定。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She made the final call.",
+          "zh": "她作出了最终决定。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "final call",
+              "phrase": "final call",
+              "zh": "最终决定"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "call-09",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A strong request for something to happen.",
+      "definition_zh": "呼吁；要求",
+      "grammar_zh": "a call for change 要求改变。",
+      "illustration": "illustrations/sense_09.png",
+      "illustration_alt_zh": "一群人向工作人员递交请求文件。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There was a call for more help.",
+          "zh": "有人呼吁提供更多帮助。",
+          "audio": "audio/examples/sense_09_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The group made a call for change.",
+          "zh": "该团体发出了改变现状的呼吁。",
+          "audio": "audio/examples/sense_09_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "call for change",
+              "phrase": "call for change",
+              "zh": "呼吁改变"
+            }
+          ]
+        },
+        {
+          "en": "The report includes a call for action.",
+          "zh": "报告中包含采取行动的呼吁。",
+          "audio": "audio/examples/sense_09_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "call for action",
+              "phrase": "call for action",
+              "zh": "行动呼吁"
+            }
+          ]
+        },
+        {
+          "en": "He answered the call for support.",
+          "zh": "他响应了寻求支持的号召。",
+          "audio": "audio/examples/sense_09_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Their call for better schools was heard.",
+          "zh": "人们听到了他们改善学校的呼吁。",
+          "audio": "audio/examples/sense_09_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "call",
+      "calls",
+      "calling",
+      "called"
+    ],
+    "note_zh": "既可作动词也可作名词；注意 call someone 与 call for something。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "phone",
+      "meaning_zh": "电话"
+    },
+    {
+      "word": "shout",
+      "meaning_zh": "喊叫"
+    },
+    {
+      "word": "name",
+      "meaning_zh": "名字"
+    }
+  ],
   "source_entries": [
     {
       "entry": "call",
@@ -29,7 +578,964 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K AO1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 157,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "say": [
+        "say"
+      ],
+      "something": [
+        "something"
+      ],
+      "loudly": [
+        "loudly"
+      ],
+      "to": [
+        "to"
+      ],
+      "get": [
+        "get"
+      ],
+      "the": [
+        "the"
+      ],
+      "attention": [
+        "attention"
+      ],
+      "of": [
+        "of"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "She": [
+        "she"
+      ],
+      "called": [
+        "call"
+      ],
+      "my": [
+        "my"
+      ],
+      "name": [
+        "name"
+      ],
+      "from": [
+        "from"
+      ],
+      "door": [
+        "door"
+      ],
+      "The": [
+        "the"
+      ],
+      "child": [
+        "child"
+      ],
+      "for": [
+        "for"
+      ],
+      "his": [
+        "his"
+      ],
+      "mother": [
+        "mother"
+      ],
+      "He": [
+        "he"
+      ],
+      "out": [
+        "out"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "I": [
+        "i"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "call": [
+        "call"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "us": [
+        "us"
+      ],
+      "into": [
+        "into"
+      ],
+      "room": [
+        "room"
+      ],
+      "A": [
+        "a"
+      ],
+      "loud": [
+        "loud"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "or": [
+        "or"
+      ],
+      "a": [
+        "a"
+      ],
+      "shout": [
+        "shout"
+      ],
+      "made": [
+        "make"
+      ],
+      "someone's": [
+        "someone"
+      ],
+      "We": [
+        "we"
+      ],
+      "help": [
+        "help"
+      ],
+      "bird": [
+        "bird"
+      ],
+      "strange": [
+        "strange"
+      ],
+      "child's": [
+        "child"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "bird's": [
+        "bird"
+      ],
+      "woke": [
+        "wake"
+      ],
+      "me": [
+        "me"
+      ],
+      "up": [
+        "up"
+      ],
+      "They": [
+        "they"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "when": [
+        "when"
+      ],
+      "they": [
+        "they"
+      ],
+      "her": [
+        "her"
+      ],
+      "ask": [
+        "ask"
+      ],
+      "come": [
+        "come"
+      ],
+      "place": [
+        "place"
+      ],
+      "start": [
+        "start"
+      ],
+      "an": [
+        "an"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "Please": [
+        "please"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "taxi": [
+        "taxi"
+      ],
+      "manager": [
+        "manager"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "need": [
+        "need"
+      ],
+      "children": [
+        "child"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "give": [
+        "give"
+      ],
+      "use": [
+        "use"
+      ],
+      "them": [
+        "them"
+      ],
+      "What": [
+        "what"
+      ],
+      "do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "this": [
+        "this"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "decided": [
+        "decide"
+      ],
+      "their": [
+        "their"
+      ],
+      "new": [
+        "new"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "Home": [
+        "home"
+      ],
+      "You": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "by": [
+        "by"
+      ],
+      "first": [
+        "first"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "old": [
+        "old"
+      ],
+      "market": [
+        "market"
+      ],
+      "calls": [
+        "call"
+      ],
+      "little": [
+        "little"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "best": [
+        "best"
+      ],
+      "speak": [
+        "speak"
+      ],
+      "using": [
+        "use"
+      ],
+      "telephone": [
+        "telephone"
+      ],
+      "will": [
+        "will"
+      ],
+      "after": [
+        "after"
+      ],
+      "work": [
+        "work"
+      ],
+      "back": [
+        "back"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "Can": [
+        "can"
+      ],
+      "restaurant": [
+        "restaurant"
+      ],
+      "he": [
+        "he"
+      ],
+      "was": [
+        "be"
+      ],
+      "late": [
+        "late"
+      ],
+      "conversation": [
+        "conversation"
+      ],
+      "with": [
+        "with"
+      ],
+      "make": [
+        "make"
+      ],
+      "There": [
+        "there"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "answered": [
+        "answer"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "got": [
+        "get"
+      ],
+      "on": [
+        "on"
+      ],
+      "arrived": [
+        "arrive"
+      ],
+      "describe": [
+        "describe"
+      ],
+      "in": [
+        "in"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "way": [
+        "way"
+      ],
+      "what": [
+        "what"
+      ],
+      "consider": [
+        "consider"
+      ],
+      "it": [
+        "it"
+      ],
+      "be": [
+        "be"
+      ],
+      "official": [
+        "official"
+      ],
+      "ball": [
+        "ball"
+      ],
+      "event": [
+        "event"
+      ],
+      "success": [
+        "success"
+      ],
+      "result": [
+        "result"
+      ],
+      "fair": [
+        "fair"
+      ],
+      "behavior": [
+        "behavior"
+      ],
+      "would": [
+        "would"
+      ],
+      "that": [
+        "that"
+      ],
+      "good": [
+        "good"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "has": [
+        "have"
+      ],
+      "It": [
+        "it"
+      ],
+      "your": [
+        "your"
+      ],
+      "That": [
+        "that"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "think": [
+        "think"
+      ],
+      "right": [
+        "right"
+      ],
+      "not": [
+        "not"
+      ],
+      "final": [
+        "final"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "request": [
+        "request"
+      ],
+      "happen": [
+        "happen"
+      ],
+      "more": [
+        "more"
+      ],
+      "group": [
+        "group"
+      ],
+      "change": [
+        "change"
+      ],
+      "report": [
+        "report"
+      ],
+      "includes": [
+        "include"
+      ],
+      "action": [
+        "action"
+      ],
+      "support": [
+        "support"
+      ],
+      "Their": [
+        "their"
+      ],
+      "better": [
+        "better"
+      ],
+      "schools": [
+        "school"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 9,
+    "illustrations_present": 9,
+    "audio_expected": 46,
+    "audio_present": 46,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"call\", \"sense_count\": 9, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "call",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She called my name from the door.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The child called for his mother.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He called out to his friend.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I heard someone call my name.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -20.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The teacher called us into the room.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We heard a call for help.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The bird made a strange call.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He heard a child's call from the garden.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The bird's call woke me up.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "They stopped when they heard her call.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Please call a doctor.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She called a taxi for us.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The manager called a meeting.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -16.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "We need to call someone to help.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "He called the children to dinner.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "What do you call this animal?",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "They decided to call their new shop Home.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "You can call me by my first name.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "This place is called the old market.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "She calls the little dog her best friend.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "I will call you after work.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "Please call me back.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "She called her mother yesterday.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "Can you call the restaurant?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "He called to say he was late.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I need to make a call.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "There was a call for you this morning.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "She answered the phone call.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "He got a call from his friend.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "I was on a call when you arrived.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The official called the ball out.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "They called the event a success.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "He called the result fair.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "She called his behavior strange.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "I would call that a good result.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -20.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "It is your call.",
+        "duration_sec": 1.332,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "That was a difficult call.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "I think you made the right call.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "It was not my call to make.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "She made the final call.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      },
+      {
+        "text": "There was a call for more help.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_01.mp3"
+      },
+      {
+        "text": "The group made a call for change.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_02.mp3"
+      },
+      {
+        "text": "The report includes a call for action.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_03.mp3"
+      },
+      {
+        "text": "He answered the call for support.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -17.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_04.mp3"
+      },
+      {
+        "text": "Their call for better schools was heard.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

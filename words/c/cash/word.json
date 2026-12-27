@@ -2,26 +2,110 @@
   "word_id": "ox3000-cash",
   "word": "cash",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kæʃ/",
+  "syllables": [
+    "cash"
+  ],
+  "display_word": "cash",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "cash-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Money in the form of notes and coins rather than a card or check.",
+      "definition_zh": "现金",
+      "grammar_zh": "pay in cash 用现金支付；cash only 只收现金。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "手中拿着纸币和硬币，与银行卡形成对比。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Do you have any cash?",
+          "zh": "你有现金吗？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I paid in cash.",
+          "zh": "我用现金付了款。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "paid in cash",
+              "phrase": "paid in cash",
+              "zh": "用现金付款"
+            }
+          ]
+        },
+        {
+          "en": "The shop only takes cash.",
+          "zh": "这家店只收现金。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "takes cash",
+              "phrase": "takes cash",
+              "zh": "收现金"
+            }
+          ]
+        },
+        {
+          "en": "She keeps some cash in her bag.",
+          "zh": "她包里放着一些现金。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He took cash out of the bank.",
+          "zh": "他从银行取出了现金。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "cash"
+    ],
+    "note_zh": "通常不可数名词；pay in cash 付现金。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "money",
+      "meaning_zh": "钱"
+    },
+    {
+      "word": "coin",
+      "meaning_zh": "硬币"
+    },
+    {
+      "word": "card",
+      "meaning_zh": "卡"
+    }
+  ],
   "source_entries": [
     {
       "entry": "cash",
@@ -29,7 +113,195 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K AE1 SH. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 34,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Money": [
+        "money"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "form": [
+        "form"
+      ],
+      "of": [
+        "of"
+      ],
+      "notes": [
+        "note"
+      ],
+      "and": [
+        "and"
+      ],
+      "coins": [
+        "coin"
+      ],
+      "rather": [
+        "rather"
+      ],
+      "than": [
+        "than"
+      ],
+      "a": [
+        "a"
+      ],
+      "card": [
+        "card"
+      ],
+      "or": [
+        "or"
+      ],
+      "check": [
+        "check"
+      ],
+      "Do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "have": [
+        "have"
+      ],
+      "any": [
+        "any"
+      ],
+      "cash": [
+        "cash"
+      ],
+      "I": [
+        "i"
+      ],
+      "paid": [
+        "pay"
+      ],
+      "The": [
+        "the"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "only": [
+        "only"
+      ],
+      "takes": [
+        "take"
+      ],
+      "She": [
+        "she"
+      ],
+      "keeps": [
+        "keep"
+      ],
+      "some": [
+        "some"
+      ],
+      "her": [
+        "her"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "He": [
+        "he"
+      ],
+      "took": [
+        "take"
+      ],
+      "out": [
+        "out"
+      ],
+      "bank": [
+        "bank"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"cash\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "cash",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Do you have any cash?",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I paid in cash.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The shop only takes cash.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She keeps some cash in her bag.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He took cash out of the bank.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
