@@ -2,26 +2,300 @@
   "word_id": "ox3000-code",
   "word": "code",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/koʊd/",
+  "syllables": [
+    "code"
+  ],
+  "display_word": "code",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "code-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A system of letters, numbers, or signs used to send information in a special or secret way.",
+      "definition_zh": "密码；编码系统",
+      "grammar_zh": "secret code 秘密代码；in code 用密码。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两人传递带简单抽象符号的蓝色纸条。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They sent a message in code.",
+          "zh": "他们用密码发送了一条消息。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in code",
+              "phrase": "in code",
+              "zh": "用密码"
+            }
+          ]
+        },
+        {
+          "en": "Can you read this secret code?",
+          "zh": "你能看懂这个密码吗？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "secret code",
+              "phrase": "secret code",
+              "zh": "秘密代码"
+            }
+          ]
+        },
+        {
+          "en": "The children made their own code.",
+          "zh": "孩子们编出了自己的密码。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Only two people know the code.",
+          "zh": "只有两个人知道密码。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The code uses numbers and letters.",
+          "zh": "这套密码使用数字和字母。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "code-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A set of numbers or letters used to identify something or allow someone to use a service.",
+      "definition_zh": "编号；代码；识别码",
+      "grammar_zh": "area code 区号；access code 访问码；postal code 邮政编码。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一人输入数字识别码打开普通储物柜，画面不显示实际可用密码。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Enter the code to open the door.",
+          "zh": "输入密码打开门。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Enter the code",
+              "phrase": "Enter the code",
+              "zh": "输入密码"
+            }
+          ]
+        },
+        {
+          "en": "What is your area code?",
+          "zh": "你的电话区号是多少？",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "area code",
+              "phrase": "area code",
+              "zh": "电话区号"
+            }
+          ]
+        },
+        {
+          "en": "Each product has its own code.",
+          "zh": "每种商品都有自己的编码。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "You need a code to sign in.",
+          "zh": "你需要一个识别码才能登录。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sign in",
+              "phrase": "sign in",
+              "zh": "登录"
+            }
+          ]
+        },
+        {
+          "en": "I got a new access code.",
+          "zh": "我得到一个新的访问码。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "access code",
+              "phrase": "access code",
+              "zh": "访问码"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "code-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A set of instructions written in a language that a computer can use.",
+      "definition_zh": "计算机代码；程序代码",
+      "grammar_zh": "write code 编写代码；computer code 计算机代码。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "程序员在电脑屏幕上编写蓝色代码行。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She writes code for a living.",
+          "zh": "她以编写代码为生。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "writes code",
+              "phrase": "writes code",
+              "zh": "编写代码"
+            }
+          ]
+        },
+        {
+          "en": "The computer code has a mistake.",
+          "zh": "计算机代码有个错误。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "computer code",
+              "phrase": "computer code",
+              "zh": "计算机代码"
+            }
+          ]
+        },
+        {
+          "en": "He read the code to find the problem.",
+          "zh": "他阅读代码寻找问题。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to change this part of the code.",
+          "zh": "我们需要修改这部分代码。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I learned how to write simple code.",
+          "zh": "我学会了编写简单代码。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "code-04",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A set of rules about how people should behave or what they should do.",
+      "definition_zh": "规范；准则；规则体系",
+      "grammar_zh": "dress code 着装规范；a code of conduct 行为准则。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "工作场所入口旁有一张蓝色规范文件，员工着装符合规则。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The school has a dress code.",
+          "zh": "学校有着装规范。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dress code",
+              "phrase": "dress code",
+              "zh": "着装规范"
+            }
+          ]
+        },
+        {
+          "en": "All workers must follow the code.",
+          "zh": "所有员工都必须遵守准则。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The company has a code of conduct.",
+          "zh": "公司有行为准则。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "code of conduct",
+              "phrase": "code of conduct",
+              "zh": "行为准则"
+            }
+          ]
+        },
+        {
+          "en": "He read the building code before the project.",
+          "zh": "他在项目开始前阅读了建筑规范。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "building code",
+              "phrase": "building code",
+              "zh": "建筑规范"
+            }
+          ]
+        },
+        {
+          "en": "The new code sets out clear rules.",
+          "zh": "新规范规定了明确的规则。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "code",
+      "codes"
+    ],
+    "note_zh": "可数或不可数名词；符号系统、标识编码、程序代码和行为规则。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "rule",
+      "meaning_zh": "规则"
+    },
+    {
+      "word": "symbol",
+      "meaning_zh": "符号"
+    },
+    {
+      "word": "number",
+      "meaning_zh": "数字"
+    }
+  ],
   "source_entries": [
     {
       "entry": "code",
@@ -29,7 +303,552 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K OW1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 103,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "system": [
+        "system"
+      ],
+      "of": [
+        "of"
+      ],
+      "letters": [
+        "letter"
+      ],
+      "numbers": [
+        "number"
+      ],
+      "or": [
+        "or"
+      ],
+      "signs": [
+        "sign"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "send": [
+        "send"
+      ],
+      "information": [
+        "information"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "special": [
+        "special"
+      ],
+      "secret": [
+        "secret"
+      ],
+      "way": [
+        "way"
+      ],
+      "They": [
+        "they"
+      ],
+      "sent": [
+        "send"
+      ],
+      "message": [
+        "message"
+      ],
+      "code": [
+        "code"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "read": [
+        "read"
+      ],
+      "this": [
+        "this"
+      ],
+      "The": [
+        "the"
+      ],
+      "children": [
+        "child"
+      ],
+      "made": [
+        "make"
+      ],
+      "their": [
+        "their"
+      ],
+      "own": [
+        "own"
+      ],
+      "Only": [
+        "only"
+      ],
+      "two": [
+        "two"
+      ],
+      "people": [
+        "people"
+      ],
+      "know": [
+        "know"
+      ],
+      "the": [
+        "the"
+      ],
+      "uses": [
+        "use"
+      ],
+      "and": [
+        "and"
+      ],
+      "set": [
+        "set"
+      ],
+      "identify": [
+        "identify"
+      ],
+      "something": [
+        "something"
+      ],
+      "allow": [
+        "allow"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "use": [
+        "use"
+      ],
+      "service": [
+        "service"
+      ],
+      "Enter": [
+        "enter"
+      ],
+      "open": [
+        "open"
+      ],
+      "door": [
+        "door"
+      ],
+      "What": [
+        "what"
+      ],
+      "is": [
+        "be"
+      ],
+      "your": [
+        "your"
+      ],
+      "area": [
+        "area"
+      ],
+      "Each": [
+        "each"
+      ],
+      "product": [
+        "product"
+      ],
+      "has": [
+        "have"
+      ],
+      "its": [
+        "its"
+      ],
+      "You": [
+        "you"
+      ],
+      "need": [
+        "need"
+      ],
+      "sign": [
+        "sign"
+      ],
+      "I": [
+        "i"
+      ],
+      "got": [
+        "get"
+      ],
+      "new": [
+        "new"
+      ],
+      "access": [
+        "access"
+      ],
+      "instructions": [
+        "instruction"
+      ],
+      "written": [
+        "written"
+      ],
+      "language": [
+        "language"
+      ],
+      "that": [
+        "that"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "can": [
+        "can"
+      ],
+      "She": [
+        "she"
+      ],
+      "writes": [
+        "write"
+      ],
+      "for": [
+        "for"
+      ],
+      "living": [
+        "living"
+      ],
+      "mistake": [
+        "mistake"
+      ],
+      "He": [
+        "he"
+      ],
+      "find": [
+        "find"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "We": [
+        "we"
+      ],
+      "change": [
+        "change"
+      ],
+      "part": [
+        "part"
+      ],
+      "learned": [
+        "learn"
+      ],
+      "how": [
+        "how"
+      ],
+      "write": [
+        "write"
+      ],
+      "simple": [
+        "simple"
+      ],
+      "rules": [
+        "rule"
+      ],
+      "about": [
+        "about"
+      ],
+      "should": [
+        "should"
+      ],
+      "behave": [
+        "behave"
+      ],
+      "what": [
+        "what"
+      ],
+      "they": [
+        "they"
+      ],
+      "do": [
+        "do"
+      ],
+      "school": [
+        "school"
+      ],
+      "dress": [
+        "dress"
+      ],
+      "All": [
+        "all"
+      ],
+      "workers": [
+        "worker"
+      ],
+      "must": [
+        "must"
+      ],
+      "follow": [
+        "follow"
+      ],
+      "company": [
+        "company"
+      ],
+      "conduct": [
+        "conduct"
+      ],
+      "building": [
+        "building"
+      ],
+      "before": [
+        "before"
+      ],
+      "project": [
+        "project"
+      ],
+      "sets": [
+        "set"
+      ],
+      "out": [
+        "out"
+      ],
+      "clear": [
+        "clear"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"code\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "code",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -17.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "They sent a message in code.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -17.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Can you read this secret code?",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The children made their own code.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Only two people know the code.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The code uses numbers and letters.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Enter the code to open the door.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "What is your area code?",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Each product has its own code.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "You need a code to sign in.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "I got a new access code.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "She writes code for a living.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The computer code has a mistake.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "He read the code to find the problem.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "We need to change this part of the code.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I learned how to write simple code.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -20.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The school has a dress code.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "All workers must follow the code.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The company has a code of conduct.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "He read the building code before the project.",
+        "duration_sec": 2.762,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -21.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The new code sets out clear rules.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
