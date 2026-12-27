@@ -2,27 +2,353 @@
   "word_id": "ox3000-try",
   "word": "try",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/traɪ/",
+  "syllables": [
+    "try"
+  ],
+  "display_word": "try",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "try-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To make an effort to do something that may be difficult.",
+      "definition_zh": "尝试；努力做可能有困难的事。",
+      "grammar_zh": "try to do；try hard；try your best。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "学生努力把蓝色积木拼好，蓝色目标箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I will try to finish the work today.",
+          "zh": "我会努力今天完成工作。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "try to finish",
+              "phrase": "try to finish",
+              "zh": "努力完成"
+            }
+          ]
+        },
+        {
+          "en": "She tried to open the door.",
+          "zh": "她试着打开门。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He is trying to learn to swim.",
+          "zh": "他正在努力学习游泳。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Try your best on the test.",
+          "zh": "考试时尽你最大努力。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Try your best",
+              "phrase": "Try your best",
+              "zh": "尽你最大努力"
+            }
+          ]
+        },
+        {
+          "en": "We tried hard to win the game.",
+          "zh": "我们努力争取赢得比赛。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tried hard",
+              "phrase": "tried hard",
+              "zh": "努力尝试"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "try-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To do something to find out if it works or if you like it.",
+      "definition_zh": "试试；体验或采用某种方法，以了解效果。",
+      "grammar_zh": "try something new；try doing；try this way。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人尝试一种新的蓝色工具或方法，对比不同选择。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Let us try a new restaurant.",
+          "zh": "我们试试一家新餐厅吧。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Have you tried this game?",
+          "zh": "你试过这个游戏吗？",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Try using a different key.",
+          "zh": "试试用另一把钥匙。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Try using",
+              "phrase": "Try using",
+              "zh": "试着使用"
+            }
+          ]
+        },
+        {
+          "en": "She tried something new today.",
+          "zh": "她今天尝试了新事物。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tried something new",
+              "phrase": "tried something new",
+              "zh": "尝试了新东西"
+            }
+          ]
+        },
+        {
+          "en": "You can try this way first.",
+          "zh": "你可以先试试这个方法。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "try-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To taste or use something for the first time to decide if you like it, including clothes used with on.",
+      "definition_zh": "尝尝；试用；试穿（try on）。",
+      "grammar_zh": "try the food；try on；try a new drink。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "顾客试穿蓝色外套，镜子在旁。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Try this soup.",
+          "zh": "尝尝这个汤。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can I try on this shirt?",
+          "zh": "我可以试穿这件衬衫吗？",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "try on",
+              "phrase": "try on",
+              "zh": "试穿"
+            }
+          ]
+        },
+        {
+          "en": "She tried the new drink.",
+          "zh": "她尝了新的饮料。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He tried on two pairs of shoes.",
+          "zh": "他试穿了两双鞋。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Would you like to try the cake?",
+          "zh": "你想尝尝蛋糕吗？",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "try-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To decide in a court whether a person has broken the law.",
+      "definition_zh": "审理；法庭审理案件、判断是否违法。",
+      "grammar_zh": "try a case；be tried in court。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "法院建筑、蓝色正义天平与案卷，不显示真实人物。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The court will try the case next week.",
+          "zh": "法庭下周将审理这个案件。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "try the case",
+              "phrase": "try the case",
+              "zh": "审理案件"
+            }
+          ]
+        },
+        {
+          "en": "He was tried in court last year.",
+          "zh": "他去年在法庭受审。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tried in court",
+              "phrase": "tried in court",
+              "zh": "在法庭受审"
+            }
+          ]
+        },
+        {
+          "en": "The case was tried in a local court.",
+          "zh": "这起案件在地方法院审理。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They will try the man for the crime.",
+          "zh": "他们将就这项罪行审理该男子。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The court is ready to try the case.",
+          "zh": "法庭已经准备好审理案件。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "try-05",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "An attempt to do something.",
+      "definition_zh": "尝试；努力做某事的一次行动。",
+      "grammar_zh": "have a try；give it a try；another try。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一个人再次尝试完成蓝色拼图，箭头重复。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Let me have a try.",
+          "zh": "让我试一次。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "have a try",
+              "phrase": "have a try",
+              "zh": "试一次"
+            }
+          ]
+        },
+        {
+          "en": "Give it a try before you say no.",
+          "zh": "拒绝前先试试看。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Give it a try",
+              "phrase": "Give it a try",
+              "zh": "试试看"
+            }
+          ]
+        },
+        {
+          "en": "She got it right on the first try.",
+          "zh": "她第一次尝试就成功了。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He will give the game another try.",
+          "zh": "他会再试一次这个游戏。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "another try",
+              "phrase": "another try",
+              "zh": "再尝试一次"
+            }
+          ]
+        },
+        {
+          "en": "That was a good try.",
+          "zh": "那是一次不错的尝试。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "try",
+      "tries",
+      "tried",
+      "trying"
+    ],
+    "note_zh": "动词过去式及过去分词 tried，现在分词 trying；名词 a try 表示一次尝试。try to do 强调努力，try doing 强调试试某种方法。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "attempt",
+      "meaning_zh": "尝试"
+    },
+    {
+      "word": "effort",
+      "meaning_zh": "努力"
+    },
+    {
+      "word": "test",
+      "meaning_zh": "测试"
+    },
+    {
+      "word": "help",
+      "meaning_zh": "帮助"
+    }
+  ],
   "source_entries": [
     {
       "entry": "try",
@@ -35,7 +361,623 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): T R AY1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 110,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "make": [
+        "make"
+      ],
+      "an": [
+        "an"
+      ],
+      "effort": [
+        "effort"
+      ],
+      "to": [
+        "to"
+      ],
+      "do": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "that": [
+        "that"
+      ],
+      "may": [
+        "may"
+      ],
+      "be": [
+        "be"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "I": [
+        "i"
+      ],
+      "will": [
+        "will"
+      ],
+      "try": [
+        "try"
+      ],
+      "finish": [
+        "finish"
+      ],
+      "the": [
+        "the"
+      ],
+      "work": [
+        "work"
+      ],
+      "today": [
+        "today"
+      ],
+      "She": [
+        "she"
+      ],
+      "tried": [
+        "try"
+      ],
+      "open": [
+        "open"
+      ],
+      "door": [
+        "door"
+      ],
+      "He": [
+        "he"
+      ],
+      "is": [
+        "be"
+      ],
+      "trying": [
+        "try"
+      ],
+      "learn": [
+        "learn"
+      ],
+      "swim": [
+        "swim"
+      ],
+      "Try": [
+        "try"
+      ],
+      "your": [
+        "your"
+      ],
+      "best": [
+        "best"
+      ],
+      "on": [
+        "on"
+      ],
+      "test": [
+        "test"
+      ],
+      "We": [
+        "we"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "win": [
+        "win"
+      ],
+      "game": [
+        "game"
+      ],
+      "find": [
+        "find"
+      ],
+      "out": [
+        "out"
+      ],
+      "if": [
+        "if"
+      ],
+      "it": [
+        "it"
+      ],
+      "works": [
+        "work"
+      ],
+      "or": [
+        "or"
+      ],
+      "you": [
+        "you"
+      ],
+      "like": [
+        "like"
+      ],
+      "Let": [
+        "let"
+      ],
+      "us": [
+        "us"
+      ],
+      "a": [
+        "a"
+      ],
+      "new": [
+        "new"
+      ],
+      "restaurant": [
+        "restaurant"
+      ],
+      "Have": [
+        "have"
+      ],
+      "this": [
+        "this"
+      ],
+      "using": [
+        "use"
+      ],
+      "different": [
+        "different"
+      ],
+      "key": [
+        "key"
+      ],
+      "You": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "way": [
+        "way"
+      ],
+      "first": [
+        "first"
+      ],
+      "taste": [
+        "taste"
+      ],
+      "use": [
+        "use"
+      ],
+      "for": [
+        "for"
+      ],
+      "time": [
+        "time"
+      ],
+      "decide": [
+        "decide"
+      ],
+      "including": [
+        "including"
+      ],
+      "clothes": [
+        "clothes"
+      ],
+      "used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "soup": [
+        "soup"
+      ],
+      "Can": [
+        "can"
+      ],
+      "shirt": [
+        "shirt"
+      ],
+      "drink": [
+        "drink"
+      ],
+      "two": [
+        "two"
+      ],
+      "pairs": [
+        "pair"
+      ],
+      "of": [
+        "of"
+      ],
+      "shoes": [
+        "shoe"
+      ],
+      "Would": [
+        "would"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "in": [
+        "in"
+      ],
+      "court": [
+        "court"
+      ],
+      "whether": [
+        "whether"
+      ],
+      "person": [
+        "person"
+      ],
+      "has": [
+        "have"
+      ],
+      "broken": [
+        "broken"
+      ],
+      "law": [
+        "law"
+      ],
+      "The": [
+        "the"
+      ],
+      "case": [
+        "case"
+      ],
+      "next": [
+        "next"
+      ],
+      "week": [
+        "week"
+      ],
+      "was": [
+        "be"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "local": [
+        "local"
+      ],
+      "They": [
+        "they"
+      ],
+      "man": [
+        "man"
+      ],
+      "crime": [
+        "crime"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "An": [
+        "an"
+      ],
+      "attempt": [
+        "attempt"
+      ],
+      "me": [
+        "me"
+      ],
+      "have": [
+        "have"
+      ],
+      "Give": [
+        "give"
+      ],
+      "before": [
+        "before"
+      ],
+      "say": [
+        "say"
+      ],
+      "no": [
+        "no"
+      ],
+      "got": [
+        "get"
+      ],
+      "right": [
+        "right"
+      ],
+      "give": [
+        "give"
+      ],
+      "another": [
+        "another"
+      ],
+      "That": [
+        "that"
+      ],
+      "good": [
+        "good"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"try\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "try",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I will try to finish the work today.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She tried to open the door.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He is trying to learn to swim.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Try your best on the test.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We tried hard to win the game.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Let us try a new restaurant.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Have you tried this game?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Try using a different key.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She tried something new today.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "You can try this way first.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Try this soup.",
+        "duration_sec": 1.353,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Can I try on this shirt?",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She tried the new drink.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He tried on two pairs of shoes.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Would you like to try the cake?",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The court will try the case next week.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "He was tried in court last year.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The case was tried in a local court.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "They will try the man for the crime.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The court is ready to try the case.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Let me have a try.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "Give it a try before you say no.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "She got it right on the first try.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "He will give the game another try.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "That was a good try.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,27 +2,579 @@
   "word_id": "ox3000-way",
   "word": "way",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/weɪ/",
+  "syllables": [
+    "way"
+  ],
+  "display_word": "way",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "way-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A method of doing something or achieving a result.",
+      "definition_zh": "方法；达到目标或完成事情的方式。",
+      "grammar_zh": "a way to；the best way；in this way。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "学生用蓝色不同路线解决一个问题，表示不同方法。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This is a good way to learn new words.",
+          "zh": "这是学习新单词的好方法。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good way",
+              "phrase": "good way",
+              "zh": "好方法"
+            }
+          ]
+        },
+        {
+          "en": "What is the best way to get there?",
+          "zh": "去那里的最佳方法是什么？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "best way",
+              "phrase": "best way",
+              "zh": "最佳方法"
+            }
+          ]
+        },
+        {
+          "en": "We found a way to solve the problem.",
+          "zh": "我们找到了一个解决问题的方法。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do it this way.",
+          "zh": "用这种方法做。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this way",
+              "phrase": "this way",
+              "zh": "这种方式"
+            }
+          ]
+        },
+        {
+          "en": "There are many ways to cook an egg.",
+          "zh": "煎煮鸡蛋有许多方法。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "way-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A road, path, or route that you can use to go from one place to another.",
+      "definition_zh": "路；路线；从一地到另一地的通道。",
+      "grammar_zh": "the way to school；find the way；lose your way。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色小路从一个地点通向学校。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you show me the way to the station?",
+          "zh": "你能告诉我去车站的路吗？",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the way to",
+              "phrase": "the way to",
+              "zh": "去……的路"
+            }
+          ]
+        },
+        {
+          "en": "She lost her way in the city.",
+          "zh": "她在城里迷路了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lost her way",
+              "phrase": "lost her way",
+              "zh": "迷路"
+            }
+          ]
+        },
+        {
+          "en": "We found the way home.",
+          "zh": "我们找到了回家的路。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Is this the right way to the park?",
+          "zh": "这是去公园的正确路线吗？",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He knows the way to school.",
+          "zh": "他知道去学校的路。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "way-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A particular direction in which you move or look.",
+      "definition_zh": "方向；朝某个方向移动或看。",
+      "grammar_zh": "which way；this way；the other way。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "两个人面对两个蓝色方向箭头，选择方向。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Which way should we go?",
+          "zh": "我们该往哪个方向走？",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Which way",
+              "phrase": "Which way",
+              "zh": "哪个方向"
+            }
+          ]
+        },
+        {
+          "en": "Come this way, please.",
+          "zh": "请往这边来。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this way",
+              "phrase": "this way",
+              "zh": "这边"
+            }
+          ]
+        },
+        {
+          "en": "The bus is going the other way.",
+          "zh": "公交车正往另一个方向开。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Look both ways before you cross the road.",
+          "zh": "过马路前向两边看。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He walked away in the wrong direction, the wrong way.",
+          "zh": "他朝错误的方向走开了。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "way-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A distance between two places or along which someone travels.",
+      "definition_zh": "路程；距离；两地之间或旅行中的一段距离。",
+      "grammar_zh": "a long way；a short way；all the way。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "两个地点之间蓝色长箭头表示距离。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "It is a long way from here.",
+          "zh": "那里离这里很远。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a long way",
+              "phrase": "a long way",
+              "zh": "很远"
+            }
+          ]
+        },
+        {
+          "en": "We walked all the way home.",
+          "zh": "我们一路走回了家。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "all the way",
+              "phrase": "all the way",
+              "zh": "一路"
+            }
+          ]
+        },
+        {
+          "en": "The store is a short way down the road.",
+          "zh": "商店沿路走不远就到。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She traveled a long way to see us.",
+          "zh": "她远道而来看我们。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We still have a long way to go.",
+          "zh": "我们还有很长的路要走。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "way-05",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The particular manner in which someone behaves or something happens.",
+      "definition_zh": "方式；行为方式；某事发生的样子。",
+      "grammar_zh": "the way you speak；a kind way；in a particular way。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一个人以友好姿态对待他人，蓝色善意气泡。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I like the way you speak.",
+          "zh": "我喜欢你说话的方式。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the way you speak",
+              "phrase": "the way you speak",
+              "zh": "你说话的方式"
+            }
+          ]
+        },
+        {
+          "en": "She smiled in a friendly way.",
+          "zh": "她友好地微笑。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He did not like the way they treated him.",
+          "zh": "他不喜欢他们对待他的方式。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The way we live has changed.",
+          "zh": "我们的生活方式发生了变化。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please do not talk to me that way.",
+          "zh": "请不要用那种方式跟我说话。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "that way",
+              "phrase": "that way",
+              "zh": "那种方式"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "way-06",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Used in on the way to mean while travelling to a place or before reaching it.",
+      "definition_zh": "on the way：在路上；前往某地的途中。",
+      "grammar_zh": "on my way；on the way home；on the way to。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "蓝色路线中一个人物在起点和目的地之间行走。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I am on my way to school.",
+          "zh": "我正在去学校的路上。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on my way",
+              "phrase": "on my way",
+              "zh": "在路上"
+            }
+          ]
+        },
+        {
+          "en": "We stopped for food on the way home.",
+          "zh": "我们回家途中停下来买食物。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the way home",
+              "phrase": "on the way home",
+              "zh": "回家途中"
+            }
+          ]
+        },
+        {
+          "en": "She is on her way to work.",
+          "zh": "她正在去上班的路上。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I saw him on the way to the park.",
+          "zh": "我去公园途中看见了他。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bus is on its way.",
+          "zh": "公交车正在路上。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "way-07",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Used in in the way to mean blocking movement or making it difficult to do something.",
+      "definition_zh": "in the way：挡路；妨碍；阻挡某事。",
+      "grammar_zh": "get in the way；move out of the way。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "蓝色大箱子挡在通道中间，箭头无法通过。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The box is in the way.",
+          "zh": "箱子挡路了。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the way",
+              "phrase": "in the way",
+              "zh": "挡路"
+            }
+          ]
+        },
+        {
+          "en": "Please move out of the way.",
+          "zh": "请让开。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "out of the way",
+              "phrase": "out of the way",
+              "zh": "让开"
+            }
+          ]
+        },
+        {
+          "en": "Do not get in the way of the workers.",
+          "zh": "不要妨碍工人。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The car was in the way of the bus.",
+          "zh": "汽车挡住了公交车的路。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Move the chair out of the way.",
+          "zh": "把椅子移开，不要挡路。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "way-08",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Used in by the way to introduce a different topic or add something to a conversation.",
+      "definition_zh": "by the way：顺便说一下；用于转到另一件事或补充信息。",
+      "grammar_zh": "By the way, ...。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "两个人交谈，从一个蓝色气泡转到另一个话题气泡。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "By the way, are you free tomorrow?",
+          "zh": "顺便问一下，你明天有空吗？",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "By the way",
+              "phrase": "By the way",
+              "zh": "顺便说一下"
+            }
+          ]
+        },
+        {
+          "en": "By the way, I met your brother today.",
+          "zh": "顺便说一下，我今天见到了你哥哥。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "By the way, where is your new house?",
+          "zh": "顺便问一下，你的新家在哪里？",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "By the way, thanks for your help.",
+          "zh": "顺便谢谢你的帮助。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "By the way, the meeting starts at ten.",
+          "zh": "顺便说一下，会议十点开始。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "way-09",
+      "pos": "adv.",
+      "level": "B2",
+      "pos_zh": "副词",
+      "definition_en": "Very far, or much more than something else, used in informal speech.",
+      "definition_zh": "（非正式）远远地；非常；比……得多。",
+      "grammar_zh": "way too；way better；way over；way ahead。",
+      "illustration": "illustrations/sense_09.png",
+      "illustration_alt_zh": "蓝色箭头远远超过比较线，表示大幅超出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This bag is way too heavy.",
+          "zh": "这个包实在太重了。",
+          "audio": "audio/examples/sense_09_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "way too",
+              "phrase": "way too",
+              "zh": "太……了"
+            }
+          ]
+        },
+        {
+          "en": "The new phone is way better.",
+          "zh": "新手机好多了。",
+          "audio": "audio/examples/sense_09_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "way better",
+              "phrase": "way better",
+              "zh": "好得多"
+            }
+          ]
+        },
+        {
+          "en": "She lives way out in the country.",
+          "zh": "她住在很远的乡下。",
+          "audio": "audio/examples/sense_09_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The team is way ahead of us.",
+          "zh": "那个队远远领先我们。",
+          "audio": "audio/examples/sense_09_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "way ahead",
+              "phrase": "way ahead",
+              "zh": "远远领先"
+            }
+          ]
+        },
+        {
+          "en": "This price is way over my limit.",
+          "zh": "这个价格远远超过了我的预算上限。",
+          "audio": "audio/examples/sense_09_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "way",
+      "ways"
+    ],
+    "note_zh": "名词，表示方法、道路、方向、距离及固定短语；副词可非正式地表示远远地、非常。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "method",
+      "meaning_zh": "方法"
+    },
+    {
+      "word": "road",
+      "meaning_zh": "道路"
+    },
+    {
+      "word": "direction",
+      "meaning_zh": "方向"
+    },
+    {
+      "word": "distance",
+      "meaning_zh": "距离"
+    }
+  ],
   "source_entries": [
     {
       "entry": "way",
@@ -35,7 +587,1063 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W EY1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 190,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "method": [
+        "method"
+      ],
+      "of": [
+        "of"
+      ],
+      "doing": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "or": [
+        "or"
+      ],
+      "achieving": [
+        "achieve"
+      ],
+      "a": [
+        "a"
+      ],
+      "result": [
+        "result"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "good": [
+        "good"
+      ],
+      "way": [
+        "way"
+      ],
+      "to": [
+        "to"
+      ],
+      "learn": [
+        "learn"
+      ],
+      "new": [
+        "new"
+      ],
+      "words": [
+        "word"
+      ],
+      "What": [
+        "what"
+      ],
+      "the": [
+        "the"
+      ],
+      "best": [
+        "best"
+      ],
+      "get": [
+        "get"
+      ],
+      "there": [
+        "there"
+      ],
+      "We": [
+        "we"
+      ],
+      "found": [
+        "found"
+      ],
+      "solve": [
+        "solve"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "Do": [
+        "do"
+      ],
+      "it": [
+        "it"
+      ],
+      "this": [
+        "this"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "many": [
+        "many"
+      ],
+      "ways": [
+        "way"
+      ],
+      "cook": [
+        "cook"
+      ],
+      "an": [
+        "an"
+      ],
+      "egg": [
+        "egg"
+      ],
+      "road": [
+        "road"
+      ],
+      "path": [
+        "path"
+      ],
+      "route": [
+        "route"
+      ],
+      "that": [
+        "that"
+      ],
+      "you": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "use": [
+        "use"
+      ],
+      "go": [
+        "go"
+      ],
+      "from": [
+        "from"
+      ],
+      "one": [
+        "one"
+      ],
+      "place": [
+        "place"
+      ],
+      "another": [
+        "another"
+      ],
+      "Can": [
+        "can"
+      ],
+      "show": [
+        "show"
+      ],
+      "me": [
+        "me"
+      ],
+      "station": [
+        "station"
+      ],
+      "She": [
+        "she"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "her": [
+        "her"
+      ],
+      "in": [
+        "in"
+      ],
+      "city": [
+        "city"
+      ],
+      "home": [
+        "home"
+      ],
+      "Is": [
+        "be"
+      ],
+      "right": [
+        "right"
+      ],
+      "park": [
+        "park"
+      ],
+      "He": [
+        "he"
+      ],
+      "knows": [
+        "know"
+      ],
+      "school": [
+        "school"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "direction": [
+        "direction"
+      ],
+      "which": [
+        "which"
+      ],
+      "move": [
+        "move"
+      ],
+      "look": [
+        "look"
+      ],
+      "Which": [
+        "which"
+      ],
+      "should": [
+        "should"
+      ],
+      "we": [
+        "we"
+      ],
+      "Come": [
+        "come"
+      ],
+      "please": [
+        "please"
+      ],
+      "The": [
+        "the"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "going": [
+        "go"
+      ],
+      "other": [
+        "other"
+      ],
+      "Look": [
+        "look"
+      ],
+      "both": [
+        "both"
+      ],
+      "before": [
+        "before"
+      ],
+      "cross": [
+        "cross"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "away": [
+        "away"
+      ],
+      "wrong": [
+        "wrong"
+      ],
+      "distance": [
+        "distance"
+      ],
+      "between": [
+        "between"
+      ],
+      "two": [
+        "two"
+      ],
+      "places": [
+        "place"
+      ],
+      "along": [
+        "along"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "travels": [
+        "travel"
+      ],
+      "It": [
+        "it"
+      ],
+      "long": [
+        "long"
+      ],
+      "here": [
+        "here"
+      ],
+      "all": [
+        "all"
+      ],
+      "store": [
+        "store"
+      ],
+      "short": [
+        "short"
+      ],
+      "down": [
+        "down"
+      ],
+      "traveled": [
+        "travel"
+      ],
+      "see": [
+        "see"
+      ],
+      "us": [
+        "us"
+      ],
+      "still": [
+        "still"
+      ],
+      "have": [
+        "have"
+      ],
+      "manner": [
+        "manner"
+      ],
+      "behaves": [
+        "behave"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "I": [
+        "i"
+      ],
+      "like": [
+        "like"
+      ],
+      "speak": [
+        "speak"
+      ],
+      "smiled": [
+        "smile"
+      ],
+      "friendly": [
+        "friendly"
+      ],
+      "did": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "they": [
+        "they"
+      ],
+      "treated": [
+        "treat"
+      ],
+      "him": [
+        "him"
+      ],
+      "live": [
+        "live"
+      ],
+      "has": [
+        "have"
+      ],
+      "changed": [
+        "change"
+      ],
+      "Please": [
+        "please"
+      ],
+      "do": [
+        "do"
+      ],
+      "talk": [
+        "talk"
+      ],
+      "Used": [
+        "used"
+      ],
+      "on": [
+        "on"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "while": [
+        "while"
+      ],
+      "travelling": [
+        "travel"
+      ],
+      "reaching": [
+        "reach"
+      ],
+      "am": [
+        "be"
+      ],
+      "my": [
+        "my"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "for": [
+        "for"
+      ],
+      "food": [
+        "food"
+      ],
+      "work": [
+        "work"
+      ],
+      "saw": [
+        "see"
+      ],
+      "its": [
+        "its"
+      ],
+      "blocking": [
+        "block"
+      ],
+      "movement": [
+        "movement"
+      ],
+      "making": [
+        "make"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "box": [
+        "box"
+      ],
+      "out": [
+        "out"
+      ],
+      "workers": [
+        "worker"
+      ],
+      "car": [
+        "car"
+      ],
+      "was": [
+        "be"
+      ],
+      "Move": [
+        "move"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "by": [
+        "by"
+      ],
+      "introduce": [
+        "introduce"
+      ],
+      "different": [
+        "different"
+      ],
+      "topic": [
+        "topic"
+      ],
+      "add": [
+        "add"
+      ],
+      "conversation": [
+        "conversation"
+      ],
+      "By": [
+        "by"
+      ],
+      "free": [
+        "free"
+      ],
+      "tomorrow": [
+        "tomorrow"
+      ],
+      "met": [
+        "meet"
+      ],
+      "your": [
+        "your"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "today": [
+        "today"
+      ],
+      "where": [
+        "where"
+      ],
+      "house": [
+        "house"
+      ],
+      "thanks": [
+        "thanks"
+      ],
+      "help": [
+        "help"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "starts": [
+        "start"
+      ],
+      "at": [
+        "at"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "Very": [
+        "very"
+      ],
+      "far": [
+        "far"
+      ],
+      "much": [
+        "much"
+      ],
+      "more": [
+        "more"
+      ],
+      "than": [
+        "than"
+      ],
+      "else": [
+        "else"
+      ],
+      "used": [
+        "used"
+      ],
+      "informal": [
+        "informal"
+      ],
+      "speech": [
+        "speech"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "too": [
+        "too"
+      ],
+      "heavy": [
+        "heavy"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "better": [
+        "better"
+      ],
+      "lives": [
+        "live"
+      ],
+      "country": [
+        "country"
+      ],
+      "team": [
+        "team"
+      ],
+      "ahead": [
+        "ahead"
+      ],
+      "price": [
+        "price"
+      ],
+      "over": [
+        "over"
+      ],
+      "limit": [
+        "limit"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 9,
+    "illustrations_present": 9,
+    "audio_expected": 46,
+    "audio_present": 46,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"way\", \"sense_count\": 9, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "way",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "This is a good way to learn new words.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "What is the best way to get there?",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We found a way to solve the problem.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Do it this way.",
+        "duration_sec": 1.332,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There are many ways to cook an egg.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -16.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Can you show me the way to the station?",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She lost her way in the city.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We found the way home.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Is this the right way to the park?",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He knows the way to school.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Which way should we go?",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Come this way, please.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The bus is going the other way.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Look both ways before you cross the road.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "He walked away in the wrong direction, the wrong way.",
+        "duration_sec": 2.996,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "It is a long way from here.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "We walked all the way home.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The store is a short way down the road.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "She traveled a long way to see us.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "We still have a long way to go.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "I like the way you speak.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -19.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "She smiled in a friendly way.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "He did not like the way they treated him.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -16.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The way we live has changed.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "Please do not talk to me that way.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I am on my way to school.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "We stopped for food on the way home.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "She is on her way to work.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "I saw him on the way to the park.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The bus is on its way.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The box is in the way.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "Please move out of the way.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.31,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "Do not get in the way of the workers.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -16.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The car was in the way of the bus.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "Move the chair out of the way.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "By the way, are you free tomorrow?",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "By the way, I met your brother today.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "By the way, where is your new house?",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "By the way, thanks for your help.",
+        "duration_sec": 2.063,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "By the way, the meeting starts at ten.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      },
+      {
+        "text": "This bag is way too heavy.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_01.mp3"
+      },
+      {
+        "text": "The new phone is way better.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_02.mp3"
+      },
+      {
+        "text": "She lives way out in the country.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_03.mp3"
+      },
+      {
+        "text": "The team is way ahead of us.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_04.mp3"
+      },
+      {
+        "text": "This price is way over my limit.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
