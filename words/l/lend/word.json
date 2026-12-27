@@ -2,26 +2,206 @@
   "word_id": "ox3000-lend",
   "word": "lend",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/lend/",
+  "syllables": [
+    "lend"
+  ],
+  "display_word": "lend",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "lend-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To let someone use something for a period of time, expecting them to give it back.",
+      "definition_zh": "借给；借出",
+      "grammar_zh": "lend someone something 或 lend something to someone。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人借给朋友一本书。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you lend me your pen?",
+          "zh": "你能把笔借给我吗？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lend me your pen",
+              "phrase": "lend me your pen",
+              "zh": "借笔给我"
+            }
+          ]
+        },
+        {
+          "en": "She lent her book to a friend.",
+          "zh": "她把书借给了朋友。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lent her book",
+              "phrase": "lent her book",
+              "zh": "借出书"
+            }
+          ]
+        },
+        {
+          "en": "The bank lends money to families.",
+          "zh": "银行向家庭贷款。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lends money",
+              "phrase": "lends money",
+              "zh": "借出资金"
+            }
+          ]
+        },
+        {
+          "en": "I will lend you my bike.",
+          "zh": "我会把自行车借给你。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lend you my bike",
+              "phrase": "lend you my bike",
+              "zh": "借自行车给你"
+            }
+          ]
+        },
+        {
+          "en": "He lent me ten dollars.",
+          "zh": "他借给我十美元。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lent me ten dollars",
+              "phrase": "lent me ten dollars",
+              "zh": "借十美元给我"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lend-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To give help, support, or a quality to someone or something.",
+      "definition_zh": "提供（帮助、支持）；增添（某种特质）",
+      "grammar_zh": "lend a hand；lend support；lend a sense of + 名词。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人伸手帮助另一人搬箱子。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you lend me a hand?",
+          "zh": "你能帮我一把吗？",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lend me a hand",
+              "phrase": "lend me a hand",
+              "zh": "帮我一把"
+            }
+          ]
+        },
+        {
+          "en": "They lent their support to the project.",
+          "zh": "他们支持了这个项目。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lent their support",
+              "phrase": "lent their support",
+              "zh": "提供支持"
+            }
+          ]
+        },
+        {
+          "en": "The music lends a sense of peace to the room.",
+          "zh": "音乐为房间增添了宁静感。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lends a sense of peace",
+              "phrase": "lends a sense of peace",
+              "zh": "增添宁静感"
+            }
+          ]
+        },
+        {
+          "en": "Her experience lent value to the discussion.",
+          "zh": "她的经验为讨论增加了价值。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lent value",
+              "phrase": "lent value",
+              "zh": "增添价值"
+            }
+          ]
+        },
+        {
+          "en": "He came to lend a hand.",
+          "zh": "他来帮忙了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lend a hand",
+              "phrase": "lend a hand",
+              "zh": "帮忙"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "lend",
+      "lends",
+      "lent",
+      "lending"
+    ],
+    "note_zh": "不规则动词 lend–lent–lent；lend 是借出，borrow 是借入。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "borrow",
+      "meaning_zh": "借入"
+    },
+    {
+      "word": "loan",
+      "meaning_zh": "贷款"
+    },
+    {
+      "word": "give",
+      "meaning_zh": "给"
+    }
+  ],
   "source_entries": [
     {
       "entry": "lend",
@@ -29,7 +209,314 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L EH1 N D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 57,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "let": [
+        "let"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "use": [
+        "use"
+      ],
+      "something": [
+        "something"
+      ],
+      "for": [
+        "for"
+      ],
+      "a": [
+        "a"
+      ],
+      "period": [
+        "period"
+      ],
+      "of": [
+        "of"
+      ],
+      "time": [
+        "time"
+      ],
+      "expecting": [
+        "expect"
+      ],
+      "them": [
+        "them"
+      ],
+      "to": [
+        "to"
+      ],
+      "give": [
+        "give"
+      ],
+      "it": [
+        "it"
+      ],
+      "back": [
+        "back"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "lend": [
+        "lend"
+      ],
+      "me": [
+        "me"
+      ],
+      "your": [
+        "your"
+      ],
+      "pen": [
+        "pen"
+      ],
+      "She": [
+        "she"
+      ],
+      "lent": [
+        "lend"
+      ],
+      "her": [
+        "her"
+      ],
+      "book": [
+        "book"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "The": [
+        "the"
+      ],
+      "bank": [
+        "bank"
+      ],
+      "lends": [
+        "lend"
+      ],
+      "money": [
+        "money"
+      ],
+      "families": [
+        "family"
+      ],
+      "I": [
+        "i"
+      ],
+      "will": [
+        "will"
+      ],
+      "my": [
+        "my"
+      ],
+      "bike": [
+        "bike"
+      ],
+      "He": [
+        "he"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "dollars": [
+        "dollar"
+      ],
+      "help": [
+        "help"
+      ],
+      "support": [
+        "support"
+      ],
+      "or": [
+        "or"
+      ],
+      "quality": [
+        "quality"
+      ],
+      "hand": [
+        "hand"
+      ],
+      "They": [
+        "they"
+      ],
+      "their": [
+        "their"
+      ],
+      "the": [
+        "the"
+      ],
+      "project": [
+        "project"
+      ],
+      "music": [
+        "music"
+      ],
+      "sense": [
+        "sense"
+      ],
+      "peace": [
+        "peace"
+      ],
+      "room": [
+        "room"
+      ],
+      "Her": [
+        "her"
+      ],
+      "experience": [
+        "experience"
+      ],
+      "value": [
+        "value"
+      ],
+      "discussion": [
+        "discussion"
+      ],
+      "came": [
+        "come"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"lend\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "lend",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Can you lend me your pen?",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She lent her book to a friend.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The bank lends money to families.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I will lend you my bike.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He lent me ten dollars.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -17.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Can you lend me a hand?",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "They lent their support to the project.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The music lends a sense of peace to the room.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.41,
+        "rms_dbfs": -17.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Her experience lent value to the discussion.",
+        "duration_sec": 2.911,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He came to lend a hand.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

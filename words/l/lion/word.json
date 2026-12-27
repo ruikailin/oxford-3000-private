@@ -2,26 +2,130 @@
   "word_id": "ox3000-lion",
   "word": "lion",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈlaɪən/",
+  "syllables": [
+    "li",
+    "on"
+  ],
+  "display_word": "lion",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "lion-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A large wild cat with a strong body and a long tail; the male has long hair around its head.",
+      "definition_zh": "狮子",
+      "grammar_zh": "a lion；lions；male lion 指雄狮。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一只长鬃毛的雄狮自然站立。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We saw a lion in a film.",
+          "zh": "我们在电影里看见了一只狮子。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a lion",
+              "phrase": "a lion",
+              "zh": "一只狮子"
+            }
+          ]
+        },
+        {
+          "en": "The lion was sleeping.",
+          "zh": "狮子正在睡觉。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lion was sleeping",
+              "phrase": "lion was sleeping",
+              "zh": "狮子在睡觉"
+            }
+          ]
+        },
+        {
+          "en": "Lions live in groups.",
+          "zh": "狮子群居。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live in groups",
+              "phrase": "live in groups",
+              "zh": "群居"
+            }
+          ]
+        },
+        {
+          "en": "The male lion has long hair around its head.",
+          "zh": "雄狮头部周围有长毛。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "male lion",
+              "phrase": "male lion",
+              "zh": "雄狮"
+            }
+          ]
+        },
+        {
+          "en": "The lion is a wild animal.",
+          "zh": "狮子是一种野生动物。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wild animal",
+              "phrase": "wild animal",
+              "zh": "野生动物"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "lion",
+      "lions"
+    ],
+    "note_zh": "可数名词；male lion、a group of lions；狮子的一般名称。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "animal",
+      "meaning_zh": "动物"
+    },
+    {
+      "word": "cat",
+      "meaning_zh": "猫"
+    },
+    {
+      "word": "wild",
+      "meaning_zh": "野生的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "lion",
@@ -29,7 +133,186 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L AY1 AH0 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "large": [
+        "large"
+      ],
+      "wild": [
+        "wild"
+      ],
+      "cat": [
+        "cat"
+      ],
+      "with": [
+        "with"
+      ],
+      "a": [
+        "a"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "body": [
+        "body"
+      ],
+      "and": [
+        "and"
+      ],
+      "long": [
+        "long"
+      ],
+      "tail": [
+        "tail"
+      ],
+      "the": [
+        "the"
+      ],
+      "male": [
+        "male"
+      ],
+      "has": [
+        "have"
+      ],
+      "hair": [
+        "hair"
+      ],
+      "around": [
+        "around"
+      ],
+      "its": [
+        "its"
+      ],
+      "head": [
+        "head"
+      ],
+      "We": [
+        "we"
+      ],
+      "saw": [
+        "see"
+      ],
+      "lion": [
+        "lion"
+      ],
+      "in": [
+        "in"
+      ],
+      "film": [
+        "film"
+      ],
+      "The": [
+        "the"
+      ],
+      "was": [
+        "be"
+      ],
+      "sleeping": [
+        "sleep"
+      ],
+      "Lions": [
+        "lion"
+      ],
+      "live": [
+        "live"
+      ],
+      "groups": [
+        "group"
+      ],
+      "is": [
+        "be"
+      ],
+      "animal": [
+        "animal"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"lion\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "lion",
+        "duration_sec": 1.14,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -16.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We saw a lion in a film.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The lion was sleeping.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Lions live in groups.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The male lion has long hair around its head.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The lion is a wild animal.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.82,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

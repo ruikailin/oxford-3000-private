@@ -2,26 +2,353 @@
   "word_id": "ox3000-left",
   "word": "left",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adj., adv., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/left/",
+  "syllables": [
+    "left"
+  ],
+  "display_word": "left",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "left-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "On or toward the side of your body opposite to the right.",
+      "definition_zh": "左边的；左侧的",
+      "grammar_zh": "left hand、left foot、left side。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "背面人物举起左手，左手用蓝色标出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Raise your left hand.",
+          "zh": "举起你的左手。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "left hand",
+              "phrase": "left hand",
+              "zh": "左手"
+            }
+          ]
+        },
+        {
+          "en": "My left foot hurts.",
+          "zh": "我的左脚疼。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "left foot",
+              "phrase": "left foot",
+              "zh": "左脚"
+            }
+          ]
+        },
+        {
+          "en": "The shop is on the left side of the road.",
+          "zh": "商店在道路左侧。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "left side",
+              "phrase": "left side",
+              "zh": "左侧"
+            }
+          ]
+        },
+        {
+          "en": "She turned her left shoulder.",
+          "zh": "她转动左肩。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "left shoulder",
+              "phrase": "left shoulder",
+              "zh": "左肩"
+            }
+          ]
+        },
+        {
+          "en": "The left door is open.",
+          "zh": "左边的门开着。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "left door",
+              "phrase": "left door",
+              "zh": "左门"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "left-02",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "In or toward the direction on the side opposite to the right.",
+      "definition_zh": "向左；往左",
+      "grammar_zh": "turn left、look left、go left。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个明确指向左侧的蓝色方向箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Turn left at the next street.",
+          "zh": "在下一条街向左转。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Turn left",
+              "phrase": "turn left",
+              "zh": "向左转"
+            }
+          ]
+        },
+        {
+          "en": "Look left before you cross.",
+          "zh": "过马路前向左看。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Look left",
+              "phrase": "look left",
+              "zh": "向左看"
+            }
+          ]
+        },
+        {
+          "en": "The man went left.",
+          "zh": "那人向左走了。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went left",
+              "phrase": "went left",
+              "zh": "向左走"
+            }
+          ]
+        },
+        {
+          "en": "Move the chair left a little.",
+          "zh": "把椅子向左移一点。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Move the chair left",
+              "phrase": "move the chair left",
+              "zh": "把椅子左移"
+            }
+          ]
+        },
+        {
+          "en": "She turned left into the park.",
+          "zh": "她左转进了公园。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "turned left",
+              "phrase": "turned left",
+              "zh": "左转"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "left-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The side or direction opposite to the right.",
+      "definition_zh": "左边；左侧",
+      "grammar_zh": "on the left；to the left of。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一张桌子左侧放有杯子，并有向左箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The bank is on the left.",
+          "zh": "银行在左边。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the left",
+              "phrase": "on the left",
+              "zh": "在左边"
+            }
+          ]
+        },
+        {
+          "en": "Move to the left, please.",
+          "zh": "请向左移。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "to the left",
+              "phrase": "to the left",
+              "zh": "向左"
+            }
+          ]
+        },
+        {
+          "en": "The chair to the left of the door is mine.",
+          "zh": "门左边的椅子是我的。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "to the left of the door",
+              "phrase": "to the left of the door",
+              "zh": "在门的左边"
+            }
+          ]
+        },
+        {
+          "en": "We saw a lake on our left.",
+          "zh": "我们看见左边有个湖。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on our left",
+              "phrase": "on our left",
+              "zh": "在我们左边"
+            }
+          ]
+        },
+        {
+          "en": "The answer is on the left of the page.",
+          "zh": "答案在页面左侧。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the left of the page",
+              "phrase": "on the left of the page",
+              "zh": "页面左侧"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "left-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The part of politics that generally supports more equal treatment and public services.",
+      "definition_zh": "政治上的左派；左翼",
+      "grammar_zh": "the left；on the left；政治中非绝对固定的分类，不表示赞成或反对。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "简单政治方向示意，左半部分蓝色突出，无党派标志。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He is on the left in politics.",
+          "zh": "他在政治上属于左派。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the left",
+              "phrase": "on the left",
+              "zh": "属于左派"
+            }
+          ]
+        },
+        {
+          "en": "The left often supports public services.",
+          "zh": "左派通常支持公共服务。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "The left",
+              "phrase": "the left",
+              "zh": "左派"
+            }
+          ]
+        },
+        {
+          "en": "People on the left have different views.",
+          "zh": "左派人士也有不同观点。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "People on the left",
+              "phrase": "people on the left",
+              "zh": "左派人士"
+            }
+          ]
+        },
+        {
+          "en": "The party moved to the left.",
+          "zh": "该政党向左翼方向转变。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "moved to the left",
+              "phrase": "moved to the left",
+              "zh": "向左翼转变"
+            }
+          ]
+        },
+        {
+          "en": "The book discusses the political left.",
+          "zh": "这本书讨论政治左翼。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "political left",
+              "phrase": "political left",
+              "zh": "政治左翼"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "left"
+    ],
+    "note_zh": "左侧方向的形容词、副词、名词；leave 的过去式 left 属于另一词条，不在本义中混淆。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "right",
+      "meaning_zh": "右；正确"
+    },
+    {
+      "word": "side",
+      "meaning_zh": "一侧"
+    },
+    {
+      "word": "direction",
+      "meaning_zh": "方向"
+    }
+  ],
   "source_entries": [
     {
       "entry": "left",
@@ -29,7 +356,489 @@
       "pos": "adj., adv., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L EH1 F T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 82,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "On": [
+        "on"
+      ],
+      "or": [
+        "or"
+      ],
+      "toward": [
+        "toward"
+      ],
+      "the": [
+        "the"
+      ],
+      "side": [
+        "side"
+      ],
+      "of": [
+        "of"
+      ],
+      "your": [
+        "your"
+      ],
+      "body": [
+        "body"
+      ],
+      "opposite": [
+        "opposite"
+      ],
+      "to": [
+        "to"
+      ],
+      "right": [
+        "right"
+      ],
+      "Raise": [
+        "raise"
+      ],
+      "left": [
+        "left"
+      ],
+      "hand": [
+        "hand"
+      ],
+      "My": [
+        "my"
+      ],
+      "foot": [
+        "foot"
+      ],
+      "hurts": [
+        "hurt"
+      ],
+      "The": [
+        "the"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "is": [
+        "be"
+      ],
+      "on": [
+        "on"
+      ],
+      "road": [
+        "road"
+      ],
+      "She": [
+        "she"
+      ],
+      "turned": [
+        "turn"
+      ],
+      "her": [
+        "her"
+      ],
+      "shoulder": [
+        "shoulder"
+      ],
+      "door": [
+        "door"
+      ],
+      "open": [
+        "open"
+      ],
+      "In": [
+        "in"
+      ],
+      "direction": [
+        "direction"
+      ],
+      "Turn": [
+        "turn"
+      ],
+      "at": [
+        "at"
+      ],
+      "next": [
+        "next"
+      ],
+      "street": [
+        "street"
+      ],
+      "turn": [
+        "turn"
+      ],
+      "Look": [
+        "look"
+      ],
+      "before": [
+        "before"
+      ],
+      "you": [
+        "you"
+      ],
+      "cross": [
+        "cross"
+      ],
+      "look": [
+        "look"
+      ],
+      "man": [
+        "man"
+      ],
+      "went": [
+        "go"
+      ],
+      "Move": [
+        "move"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "a": [
+        "a"
+      ],
+      "little": [
+        "little"
+      ],
+      "move": [
+        "move"
+      ],
+      "into": [
+        "into"
+      ],
+      "park": [
+        "park"
+      ],
+      "bank": [
+        "bank"
+      ],
+      "please": [
+        "please"
+      ],
+      "mine": [
+        "mine"
+      ],
+      "We": [
+        "we"
+      ],
+      "saw": [
+        "see"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "our": [
+        "our"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "page": [
+        "page"
+      ],
+      "part": [
+        "part"
+      ],
+      "politics": [
+        "politics"
+      ],
+      "that": [
+        "that"
+      ],
+      "generally": [
+        "generally"
+      ],
+      "supports": [
+        "support"
+      ],
+      "more": [
+        "more"
+      ],
+      "equal": [
+        "equal"
+      ],
+      "treatment": [
+        "treatment"
+      ],
+      "and": [
+        "and"
+      ],
+      "public": [
+        "public"
+      ],
+      "services": [
+        "service"
+      ],
+      "He": [
+        "he"
+      ],
+      "in": [
+        "in"
+      ],
+      "often": [
+        "often"
+      ],
+      "People": [
+        "people"
+      ],
+      "have": [
+        "have"
+      ],
+      "different": [
+        "different"
+      ],
+      "views": [
+        "view"
+      ],
+      "people": [
+        "people"
+      ],
+      "party": [
+        "party"
+      ],
+      "moved": [
+        "move"
+      ],
+      "book": [
+        "book"
+      ],
+      "discusses": [
+        "discuss"
+      ],
+      "political": [
+        "political"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"left\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "left",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -16.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Raise your left hand.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "My left foot hurts.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The shop is on the left side of the road.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She turned her left shoulder.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The left door is open.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Turn left at the next street.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Look left before you cross.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The man went left.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Move the chair left a little.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She turned left into the park.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The bank is on the left.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Move to the left, please.",
+        "duration_sec": 1.755,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The chair to the left of the door is mine.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "We saw a lake on our left.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.27,
+        "rms_dbfs": -16.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The answer is on the left of the page.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.34,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "He is on the left in politics.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The left often supports public services.",
+        "duration_sec": 2.889,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "People on the left have different views.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The party moved to the left.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The book discusses the political left.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
