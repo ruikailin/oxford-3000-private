@@ -2,27 +2,359 @@
   "word_id": "ox3000-rise",
   "word": "rise",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/raɪz/",
+  "syllables": [
+    "rise"
+  ],
+  "display_word": "rise",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "rise-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to move up to a higher position",
+      "definition_zh": "上升；升起",
+      "grammar_zh": "rise 不及物；the sun rises。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "太阳从地平线升起",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The sun rises in the east.",
+          "zh": "太阳从东方升起。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sun rises",
+              "phrase": "sun rises",
+              "zh": "太阳升起"
+            }
+          ]
+        },
+        {
+          "en": "Smoke rose above the house.",
+          "zh": "烟升到了房屋上空。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Smoke rose",
+              "phrase": "smoke rose",
+              "zh": "烟升起"
+            }
+          ]
+        },
+        {
+          "en": "The water is rising.",
+          "zh": "水位正在上升。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "water is rising",
+              "phrase": "water is rising",
+              "zh": "水位上升"
+            }
+          ]
+        },
+        {
+          "en": "The plane rose into the sky.",
+          "zh": "飞机升入天空。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rose into the sky",
+              "phrase": "rose into the sky",
+              "zh": "升入天空"
+            }
+          ]
+        },
+        {
+          "en": "The sun has risen.",
+          "zh": "太阳已经升起来了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "has risen",
+              "phrase": "has risen",
+              "zh": "已经升起"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "rise-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to get up from sitting or lying down",
+      "definition_zh": "起身；站起",
+      "grammar_zh": "rise from a chair；rise to one's feet，较正式。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人物从椅子上起身",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He rose from his chair.",
+          "zh": "他从椅子上站起来。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rose from his chair",
+              "phrase": "rose from his chair",
+              "zh": "从椅子上起身"
+            }
+          ]
+        },
+        {
+          "en": "She rose to her feet.",
+          "zh": "她站起身来。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rose to her feet",
+              "phrase": "rose to her feet",
+              "zh": "站起身"
+            }
+          ]
+        },
+        {
+          "en": "The teacher rose to speak.",
+          "zh": "老师站起来发言。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rose to speak",
+              "phrase": "rose to speak",
+              "zh": "起身发言"
+            }
+          ]
+        },
+        {
+          "en": "They rose early in the morning.",
+          "zh": "他们一大早就起床了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rose early",
+              "phrase": "rose early",
+              "zh": "早起"
+            }
+          ]
+        },
+        {
+          "en": "He slowly rose from the bed.",
+          "zh": "他慢慢从床上起身。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rose from the bed",
+              "phrase": "rose from the bed",
+              "zh": "从床上起身"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "rise-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to become greater in number, level or amount",
+      "definition_zh": "增加；上涨；升高",
+      "grammar_zh": "prices rise；rise by + 增量；rise to + 新数值。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "三个逐渐增高的柱形图",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Prices are rising again.",
+          "zh": "价格又在上涨。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Prices are rising",
+              "phrase": "prices are rising",
+              "zh": "价格上涨"
+            }
+          ]
+        },
+        {
+          "en": "The temperature rose quickly.",
+          "zh": "气温迅速升高。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "temperature rose",
+              "phrase": "temperature rose",
+              "zh": "气温升高"
+            }
+          ]
+        },
+        {
+          "en": "The number of students has risen.",
+          "zh": "学生人数已经增加。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "number of students has risen",
+              "phrase": "number of students has risen",
+              "zh": "学生人数增加"
+            }
+          ]
+        },
+        {
+          "en": "Sales rose by ten percent.",
+          "zh": "销售额增长了百分之十。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rose by ten percent",
+              "phrase": "rose by ten percent",
+              "zh": "增长百分之十"
+            }
+          ]
+        },
+        {
+          "en": "The price rose to twenty dollars.",
+          "zh": "价格涨到了二十美元。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rose to twenty dollars",
+              "phrase": "rose to twenty dollars",
+              "zh": "涨到二十美元"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "rise-04",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "an increase in amount, level or number",
+      "definition_zh": "增加；上升；上涨",
+      "grammar_zh": "a rise in prices；a pay rise（英式，美式 raise）。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "折线图从低位升到高位",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There was a rise in prices.",
+          "zh": "价格有所上涨。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rise in prices",
+              "phrase": "rise in prices",
+              "zh": "价格上涨"
+            }
+          ]
+        },
+        {
+          "en": "We saw a sharp rise in sales.",
+          "zh": "我们看到销售额大幅上涨。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sharp rise",
+              "phrase": "sharp rise",
+              "zh": "大幅上涨"
+            }
+          ]
+        },
+        {
+          "en": "The rise in temperature was sudden.",
+          "zh": "气温突然升高。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rise in temperature",
+              "phrase": "rise in temperature",
+              "zh": "气温升高"
+            }
+          ]
+        },
+        {
+          "en": "She asked for a pay rise.",
+          "zh": "她要求加薪。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pay rise",
+              "phrase": "pay rise",
+              "zh": "加薪"
+            }
+          ]
+        },
+        {
+          "en": "There has been a rise in the number of visitors.",
+          "zh": "游客人数有所增加。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rise in the number",
+              "phrase": "rise in the number",
+              "zh": "人数增加"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "rise",
+      "rises",
+      "rose",
+      "risen",
+      "rising"
+    ],
+    "note_zh": "不规则动词，过去式 rose、过去分词 risen；不及物，与及物 raise 区别。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "raise",
+      "meaning_zh": "举起"
+    },
+    {
+      "word": "increase",
+      "meaning_zh": "增加"
+    },
+    {
+      "word": "fall",
+      "meaning_zh": "下降"
+    }
+  ],
   "source_entries": [
     {
       "entry": "rise",
@@ -35,7 +367,480 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): R AY1 Z. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 79,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "move": [
+        "move"
+      ],
+      "up": [
+        "up"
+      ],
+      "a": [
+        "a"
+      ],
+      "higher": [
+        "high"
+      ],
+      "position": [
+        "position"
+      ],
+      "The": [
+        "the"
+      ],
+      "sun": [
+        "sun"
+      ],
+      "rises": [
+        "rise"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "east": [
+        "east"
+      ],
+      "Smoke": [
+        "smoke"
+      ],
+      "rose": [
+        "rise"
+      ],
+      "above": [
+        "above"
+      ],
+      "house": [
+        "house"
+      ],
+      "smoke": [
+        "smoke"
+      ],
+      "water": [
+        "water"
+      ],
+      "is": [
+        "be"
+      ],
+      "rising": [
+        "rise"
+      ],
+      "plane": [
+        "plane"
+      ],
+      "into": [
+        "into"
+      ],
+      "sky": [
+        "sky"
+      ],
+      "has": [
+        "have"
+      ],
+      "risen": [
+        "rise"
+      ],
+      "get": [
+        "get"
+      ],
+      "from": [
+        "from"
+      ],
+      "sitting": [
+        "sit"
+      ],
+      "or": [
+        "or"
+      ],
+      "lying": [
+        "lie"
+      ],
+      "down": [
+        "down"
+      ],
+      "He": [
+        "he"
+      ],
+      "his": [
+        "his"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "She": [
+        "she"
+      ],
+      "her": [
+        "her"
+      ],
+      "feet": [
+        "foot"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "speak": [
+        "speak"
+      ],
+      "They": [
+        "they"
+      ],
+      "early": [
+        "early"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "slowly": [
+        "slowly"
+      ],
+      "bed": [
+        "bed"
+      ],
+      "become": [
+        "become"
+      ],
+      "greater": [
+        "great"
+      ],
+      "number": [
+        "number"
+      ],
+      "level": [
+        "level"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "Prices": [
+        "price"
+      ],
+      "are": [
+        "be"
+      ],
+      "again": [
+        "again"
+      ],
+      "prices": [
+        "price"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "quickly": [
+        "quickly"
+      ],
+      "of": [
+        "of"
+      ],
+      "students": [
+        "student"
+      ],
+      "Sales": [
+        "sale"
+      ],
+      "by": [
+        "by"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "percent": [
+        "percent"
+      ],
+      "price": [
+        "price"
+      ],
+      "twenty": [
+        "twenty"
+      ],
+      "dollars": [
+        "dollar"
+      ],
+      "an": [
+        "an"
+      ],
+      "increase": [
+        "increase"
+      ],
+      "There": [
+        "there"
+      ],
+      "was": [
+        "be"
+      ],
+      "rise": [
+        "rise"
+      ],
+      "We": [
+        "we"
+      ],
+      "saw": [
+        "see"
+      ],
+      "sharp": [
+        "sharp"
+      ],
+      "sales": [
+        "sale"
+      ],
+      "sudden": [
+        "sudden"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "for": [
+        "for"
+      ],
+      "pay": [
+        "pay"
+      ],
+      "been": [
+        "be"
+      ],
+      "visitors": [
+        "visitor"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"rise\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "rise",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -20.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The sun rises in the east.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Smoke rose above the house.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The water is rising.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The plane rose into the sky.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The sun has risen.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "He rose from his chair.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She rose to her feet.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The teacher rose to speak.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "They rose early in the morning.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He slowly rose from the bed.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Prices are rising again.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The temperature rose quickly.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The number of students has risen.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Sales rose by ten percent.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The price rose to twenty dollars.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "There was a rise in prices.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "We saw a sharp rise in sales.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The rise in temperature was sudden.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "She asked for a pay rise.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "There has been a rise in the number of visitors.",
+        "duration_sec": 2.804,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -16.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
