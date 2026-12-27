@@ -2,26 +2,508 @@
   "word_id": "ox3000-shot",
   "word": "shot",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ʃɑːt/",
+  "syllables": [
+    "shot"
+  ],
+  "display_word": "shot",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "shot-01",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "a single time when a gun is fired, or the sound it makes",
+      "definition_zh": "一次枪击；枪声",
+      "grammar_zh": "hear a shot；a shot rang out；仅为词义学习。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "有人听到远处突然的声音后惊讶地转身，突出声音波纹，不显示武器。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We heard a shot in the distance.",
+          "zh": "我们听到远处的一声枪响。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heard a shot",
+              "phrase": "heard a shot",
+              "zh": "听到一声枪响"
+            }
+          ]
+        },
+        {
+          "en": "A single shot broke the silence.",
+          "zh": "一声枪响打破了寂静。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "A single shot",
+              "phrase": "A single shot",
+              "zh": "一声枪响"
+            }
+          ]
+        },
+        {
+          "en": "She was afraid when she heard the shot.",
+          "zh": "她听到枪响时很害怕。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heard the shot",
+              "phrase": "heard the shot",
+              "zh": "听到枪响"
+            }
+          ]
+        },
+        {
+          "en": "The loud shot woke the baby.",
+          "zh": "那声响亮的枪声吵醒了宝宝。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "loud shot",
+              "phrase": "loud shot",
+              "zh": "响亮的枪声"
+            }
+          ]
+        },
+        {
+          "en": "The police heard two shots.",
+          "zh": "警察听到了两声枪响。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heard two shots",
+              "phrase": "heard two shots",
+              "zh": "听到两声枪响"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "shot-02",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "an attempt to send a ball toward a goal or target in a sport",
+      "definition_zh": "射门；投篮；击球",
+      "grammar_zh": "take a shot；a good/long shot；在球类运动中的一次尝试。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "篮球运动员把球投向篮筐，突出篮球。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He took a shot at the goal.",
+          "zh": "他朝球门射了一脚。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "took a shot",
+              "phrase": "took a shot",
+              "zh": "射门"
+            }
+          ]
+        },
+        {
+          "en": "That was a great shot!",
+          "zh": "那是一次精彩的投篮！",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "great shot",
+              "phrase": "great shot",
+              "zh": "精彩的一球"
+            }
+          ]
+        },
+        {
+          "en": "Her first shot went in.",
+          "zh": "她第一球投进了。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "first shot",
+              "phrase": "first shot",
+              "zh": "第一次投篮"
+            }
+          ]
+        },
+        {
+          "en": "The player missed the shot.",
+          "zh": "那名球员没有投中。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the shot",
+              "phrase": "missed the shot",
+              "zh": "投篮未中"
+            }
+          ]
+        },
+        {
+          "en": "She made the final shot of the game.",
+          "zh": "她投中了比赛的最后一球。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "final shot",
+              "phrase": "final shot",
+              "zh": "最后一投"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "shot-03",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "a photograph or a single part of a film",
+      "definition_zh": "照片；镜头",
+      "grammar_zh": "a shot of + 对象；a close shot；take/get a shot。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "摄影者拍摄一座山，突出相机屏幕中的山。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I took a shot of the mountains.",
+          "zh": "我拍了一张山景照片。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "took a shot",
+              "phrase": "took a shot",
+              "zh": "拍了一张照片"
+            }
+          ]
+        },
+        {
+          "en": "This is a beautiful shot of the sea.",
+          "zh": "这是一张美丽的海景照片。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a beautiful shot",
+              "phrase": "a beautiful shot",
+              "zh": "漂亮的照片"
+            }
+          ]
+        },
+        {
+          "en": "Can you get a shot of us together?",
+          "zh": "你能给我们拍张合照吗？",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get a shot",
+              "phrase": "get a shot",
+              "zh": "拍一张照片"
+            }
+          ]
+        },
+        {
+          "en": "The last shot in the film shows a river.",
+          "zh": "影片最后一个镜头展示了一条河。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last shot in the film",
+              "phrase": "last shot in the film",
+              "zh": "影片最后一个镜头"
+            }
+          ]
+        },
+        {
+          "en": "She showed me her favorite shot.",
+          "zh": "她给我看了她最喜欢的一张照片。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "favorite shot",
+              "phrase": "favorite shot",
+              "zh": "最喜欢的照片"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "shot-04",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "a small amount of medicine given through the skin by a medical worker",
+      "definition_zh": "注射；一针",
+      "grammar_zh": "get/have a shot；give someone a shot；美式日常说法。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "护士给患者上臂注射疫苗，突出小敷贴或注射部位。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I got a flu shot this year.",
+          "zh": "我今年接种了流感疫苗。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "flu shot",
+              "phrase": "flu shot",
+              "zh": "流感疫苗注射"
+            }
+          ]
+        },
+        {
+          "en": "The nurse gave him a shot.",
+          "zh": "护士给他打了一针。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gave him a shot",
+              "phrase": "gave him a shot",
+              "zh": "给他打了一针"
+            }
+          ]
+        },
+        {
+          "en": "My arm hurt after the shot.",
+          "zh": "打针后我的胳膊有点疼。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "after the shot",
+              "phrase": "after the shot",
+              "zh": "打针后"
+            }
+          ]
+        },
+        {
+          "en": "The child needs another shot.",
+          "zh": "这个孩子需要再打一针。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "another shot",
+              "phrase": "another shot",
+              "zh": "再打一针"
+            }
+          ]
+        },
+        {
+          "en": "She felt better after the shot.",
+          "zh": "打针后她感觉好些了。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "after the shot",
+              "phrase": "after the shot",
+              "zh": "打针后"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "shot-05",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "a small amount of a strong drink, such as strong coffee or alcohol",
+      "definition_zh": "一小杯；一小份浓饮料",
+      "grammar_zh": "a shot of coffee；double shot 指双份浓缩咖啡；也可指一小杯烈酒。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "大杯牛奶旁有一只盛少量浓咖啡的小杯，突出小杯。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She added a shot of strong coffee to her milk.",
+          "zh": "她在牛奶里加了一小份浓咖啡。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a shot of strong coffee",
+              "phrase": "a shot of strong coffee",
+              "zh": "一小份浓咖啡"
+            }
+          ]
+        },
+        {
+          "en": "I asked for a double shot of coffee.",
+          "zh": "我要了一份双份浓缩咖啡。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "double shot of coffee",
+              "phrase": "double shot of coffee",
+              "zh": "双份浓缩咖啡"
+            }
+          ]
+        },
+        {
+          "en": "The drink has a shot of alcohol.",
+          "zh": "这杯饮料含有一小份酒精饮品。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a shot of alcohol",
+              "phrase": "a shot of alcohol",
+              "zh": "一小份酒精饮品"
+            }
+          ]
+        },
+        {
+          "en": "One shot of coffee is enough for me.",
+          "zh": "一小份浓咖啡对我来说就够了。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "One shot of coffee",
+              "phrase": "One shot of coffee",
+              "zh": "一小份浓咖啡"
+            }
+          ]
+        },
+        {
+          "en": "I ordered a shot of strong coffee with dessert.",
+          "zh": "我点了一小份浓咖啡配甜点。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a shot of strong coffee",
+              "phrase": "a shot of strong coffee",
+              "zh": "一小份浓咖啡"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "shot-06",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "a chance or an attempt to do or achieve something",
+      "definition_zh": "尝试；机会",
+      "grammar_zh": "give it a shot 表示试一试；have a shot at + 名词或动名词。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "人面对一道难题，拿起铅笔尝试解答，突出铅笔。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I have never tried it, but I will give it a shot.",
+          "zh": "我从没试过，不过我愿意试一试。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "give it a shot",
+              "phrase": "give it a shot",
+              "zh": "试一试"
+            }
+          ]
+        },
+        {
+          "en": "She has a good shot at the job.",
+          "zh": "她很有机会得到这份工作。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a good shot at the job",
+              "phrase": "a good shot at the job",
+              "zh": "很有机会得到工作"
+            }
+          ]
+        },
+        {
+          "en": "Give your idea a shot.",
+          "zh": "试试你的想法吧。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Give your idea a shot",
+              "phrase": "Give your idea a shot",
+              "zh": "试试你的想法"
+            }
+          ]
+        },
+        {
+          "en": "This is our last shot at success.",
+          "zh": "这是我们最后一次成功的机会。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last shot at success",
+              "phrase": "last shot at success",
+              "zh": "最后一次成功机会"
+            }
+          ]
+        },
+        {
+          "en": "He deserves a shot at the new job.",
+          "zh": "他应该有机会尝试这份新工作。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a shot at the new job",
+              "phrase": "a shot at the new job",
+              "zh": "尝试新工作的机会"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "shot",
+      "shots"
+    ],
+    "note_zh": "此词条为名词；shot 也是动词 shoot 的过去式和过去分词，但本词条词性以名词为准。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "shoot",
+      "meaning_zh": "射击"
+    },
+    {
+      "word": "photo",
+      "meaning_zh": "照片"
+    },
+    {
+      "word": "chance",
+      "meaning_zh": "机会"
+    },
+    {
+      "word": "injection",
+      "meaning_zh": "注射"
+    }
+  ],
   "source_entries": [
     {
       "entry": "shot",
@@ -29,7 +511,748 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): SH AA1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 135,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "single": [
+        "single"
+      ],
+      "time": [
+        "time"
+      ],
+      "when": [
+        "when"
+      ],
+      "gun": [
+        "gun"
+      ],
+      "is": [
+        "be"
+      ],
+      "fired": [
+        "fire"
+      ],
+      "or": [
+        "or"
+      ],
+      "the": [
+        "the"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "it": [
+        "it"
+      ],
+      "makes": [
+        "make"
+      ],
+      "We": [
+        "we"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "shot": [
+        "shot"
+      ],
+      "in": [
+        "in"
+      ],
+      "distance": [
+        "distance"
+      ],
+      "A": [
+        "a"
+      ],
+      "broke": [
+        "break"
+      ],
+      "silence": [
+        "silence"
+      ],
+      "She": [
+        "she"
+      ],
+      "was": [
+        "be"
+      ],
+      "afraid": [
+        "afraid"
+      ],
+      "she": [
+        "she"
+      ],
+      "The": [
+        "the"
+      ],
+      "loud": [
+        "loud"
+      ],
+      "woke": [
+        "wake"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "police": [
+        "police"
+      ],
+      "two": [
+        "two"
+      ],
+      "shots": [
+        "shot"
+      ],
+      "an": [
+        "an"
+      ],
+      "attempt": [
+        "attempt"
+      ],
+      "to": [
+        "to"
+      ],
+      "send": [
+        "send"
+      ],
+      "ball": [
+        "ball"
+      ],
+      "toward": [
+        "toward"
+      ],
+      "goal": [
+        "goal"
+      ],
+      "target": [
+        "target"
+      ],
+      "sport": [
+        "sport"
+      ],
+      "He": [
+        "he"
+      ],
+      "took": [
+        "take"
+      ],
+      "at": [
+        "at"
+      ],
+      "That": [
+        "that"
+      ],
+      "great": [
+        "great"
+      ],
+      "Her": [
+        "her"
+      ],
+      "first": [
+        "first"
+      ],
+      "went": [
+        "go"
+      ],
+      "player": [
+        "player"
+      ],
+      "missed": [
+        "miss"
+      ],
+      "made": [
+        "make"
+      ],
+      "final": [
+        "final"
+      ],
+      "of": [
+        "of"
+      ],
+      "game": [
+        "game"
+      ],
+      "photograph": [
+        "photograph"
+      ],
+      "part": [
+        "part"
+      ],
+      "film": [
+        "film"
+      ],
+      "I": [
+        "i"
+      ],
+      "mountains": [
+        "mountain"
+      ],
+      "This": [
+        "this"
+      ],
+      "beautiful": [
+        "beautiful"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "get": [
+        "get"
+      ],
+      "us": [
+        "us"
+      ],
+      "together": [
+        "together"
+      ],
+      "last": [
+        "last"
+      ],
+      "shows": [
+        "show"
+      ],
+      "river": [
+        "river"
+      ],
+      "showed": [
+        "show"
+      ],
+      "me": [
+        "me"
+      ],
+      "her": [
+        "her"
+      ],
+      "favorite": [
+        "favorite"
+      ],
+      "small": [
+        "small"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "medicine": [
+        "medicine"
+      ],
+      "given": [
+        "give"
+      ],
+      "through": [
+        "through"
+      ],
+      "skin": [
+        "skin"
+      ],
+      "by": [
+        "by"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "worker": [
+        "worker"
+      ],
+      "got": [
+        "get"
+      ],
+      "flu": [
+        "flu"
+      ],
+      "this": [
+        "this"
+      ],
+      "year": [
+        "year"
+      ],
+      "nurse": [
+        "nurse"
+      ],
+      "gave": [
+        "give"
+      ],
+      "him": [
+        "him"
+      ],
+      "My": [
+        "my"
+      ],
+      "arm": [
+        "arm"
+      ],
+      "hurt": [
+        "hurt"
+      ],
+      "after": [
+        "after"
+      ],
+      "child": [
+        "child"
+      ],
+      "needs": [
+        "need"
+      ],
+      "another": [
+        "another"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "better": [
+        "better"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "drink": [
+        "drink"
+      ],
+      "such": [
+        "such"
+      ],
+      "as": [
+        "as"
+      ],
+      "coffee": [
+        "coffee"
+      ],
+      "alcohol": [
+        "alcohol"
+      ],
+      "added": [
+        "add"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "for": [
+        "for"
+      ],
+      "double": [
+        "double"
+      ],
+      "has": [
+        "have"
+      ],
+      "One": [
+        "one"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "ordered": [
+        "order"
+      ],
+      "with": [
+        "with"
+      ],
+      "dessert": [
+        "dessert"
+      ],
+      "chance": [
+        "chance"
+      ],
+      "do": [
+        "do"
+      ],
+      "achieve": [
+        "achieve"
+      ],
+      "something": [
+        "something"
+      ],
+      "have": [
+        "have"
+      ],
+      "never": [
+        "never"
+      ],
+      "tried": [
+        "try"
+      ],
+      "but": [
+        "but"
+      ],
+      "will": [
+        "will"
+      ],
+      "give": [
+        "give"
+      ],
+      "good": [
+        "good"
+      ],
+      "job": [
+        "job"
+      ],
+      "Give": [
+        "give"
+      ],
+      "your": [
+        "your"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "our": [
+        "our"
+      ],
+      "success": [
+        "success"
+      ],
+      "deserves": [
+        "deserve"
+      ],
+      "new": [
+        "new"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"shot\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "shot",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We heard a shot in the distance.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "A single shot broke the silence.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -20.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She was afraid when she heard the shot.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The loud shot woke the baby.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The police heard two shots.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "He took a shot at the goal.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "That was a great shot!",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Her first shot went in.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The player missed the shot.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She made the final shot of the game.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I took a shot of the mountains.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "This is a beautiful shot of the sea.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Can you get a shot of us together?",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The last shot in the film shows a river.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "She showed me her favorite shot.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I got a flu shot this year.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The nurse gave him a shot.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "My arm hurt after the shot.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -16.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The child needs another shot.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "She felt better after the shot.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.36,
+        "rms_dbfs": -17.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "She added a shot of strong coffee to her milk.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -20.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "I asked for a double shot of coffee.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -21.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The drink has a shot of alcohol.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "One shot of coffee is enough for me.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "I ordered a shot of strong coffee with dessert.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I have never tried it, but I will give it a shot.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "She has a good shot at the job.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "Give your idea a shot.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "This is our last shot at success.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "He deserves a shot at the new job.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
