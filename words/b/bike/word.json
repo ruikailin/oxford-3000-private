@@ -2,26 +2,162 @@
   "word_id": "ox3000-bike",
   "word": "bike",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/baɪk/",
+  "syllables": [
+    "bike"
+  ],
+  "display_word": "bike",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "bike-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A vehicle with two wheels that you ride by moving your feet.",
+      "definition_zh": "自行车",
+      "grammar_zh": "ride a bike 骑自行车；by bike 骑车出行。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人骑自行车经过公园。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I ride my bike to school.",
+          "zh": "我骑自行车上学。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ride my bike",
+              "phrase": "ride my bike",
+              "zh": "骑我的自行车"
+            }
+          ]
+        },
+        {
+          "en": "He has a new bike.",
+          "zh": "他有一辆新自行车。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We went to the park by bike.",
+          "zh": "我们骑自行车去公园。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "by bike",
+              "phrase": "by bike",
+              "zh": "骑自行车"
+            }
+          ]
+        },
+        {
+          "en": "She left her bike outside the shop.",
+          "zh": "她把自行车留在店外。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My bike has a red seat.",
+          "zh": "我的自行车有一个红色座椅。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "bike-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A vehicle with two wheels and an engine.",
+      "definition_zh": "摩托车",
+      "grammar_zh": "在口语中 bike 也可指 motorcycle。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "头戴安全头盔的人停在摩托车旁。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He has a large bike with an engine.",
+          "zh": "他有一辆配发动机的大摩托车。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She rode her bike to work.",
+          "zh": "她骑摩托车上班。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bike is very loud.",
+          "zh": "这辆摩托车声音很大。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is a bike outside the garage.",
+          "zh": "车库外有一辆摩托车。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He got on the bike and started the engine.",
+          "zh": "他骑上摩托车并启动了发动机。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "got on",
+              "phrase": "got on",
+              "zh": "上车"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "bike",
+      "bikes"
+    ],
+    "note_zh": "可数名词，bicycle 的常用简短形式。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "bicycle",
+      "meaning_zh": "自行车"
+    },
+    {
+      "word": "ride",
+      "meaning_zh": "骑"
+    },
+    {
+      "word": "wheel",
+      "meaning_zh": "车轮"
+    }
+  ],
   "source_entries": [
     {
       "entry": "bike",
@@ -29,7 +165,287 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B AY1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 48,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "vehicle": [
+        "vehicle"
+      ],
+      "with": [
+        "with"
+      ],
+      "two": [
+        "two"
+      ],
+      "wheels": [
+        "wheel"
+      ],
+      "that": [
+        "that"
+      ],
+      "you": [
+        "you"
+      ],
+      "ride": [
+        "ride"
+      ],
+      "by": [
+        "by"
+      ],
+      "moving": [
+        "move"
+      ],
+      "your": [
+        "your"
+      ],
+      "feet": [
+        "foot"
+      ],
+      "I": [
+        "i"
+      ],
+      "my": [
+        "my"
+      ],
+      "bike": [
+        "bike"
+      ],
+      "to": [
+        "to"
+      ],
+      "school": [
+        "school"
+      ],
+      "He": [
+        "he"
+      ],
+      "has": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "new": [
+        "new"
+      ],
+      "We": [
+        "we"
+      ],
+      "went": [
+        "go"
+      ],
+      "the": [
+        "the"
+      ],
+      "park": [
+        "park"
+      ],
+      "She": [
+        "she"
+      ],
+      "left": [
+        "left"
+      ],
+      "her": [
+        "her"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "My": [
+        "my"
+      ],
+      "red": [
+        "red"
+      ],
+      "seat": [
+        "seat"
+      ],
+      "and": [
+        "and"
+      ],
+      "an": [
+        "an"
+      ],
+      "engine": [
+        "engine"
+      ],
+      "large": [
+        "large"
+      ],
+      "rode": [
+        "ride"
+      ],
+      "work": [
+        "work"
+      ],
+      "The": [
+        "the"
+      ],
+      "is": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "loud": [
+        "loud"
+      ],
+      "There": [
+        "there"
+      ],
+      "garage": [
+        "garage"
+      ],
+      "got": [
+        "get"
+      ],
+      "on": [
+        "on"
+      ],
+      "started": [
+        "start"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"bike\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "bike",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -20.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I ride my bike to school.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "He has a new bike.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We went to the park by bike.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She left her bike outside the shop.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "My bike has a red seat.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "He has a large bike with an engine.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -16.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She rode her bike to work.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The bike is very loud.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -21.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "There is a bike outside the garage.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He got on the bike and started the engine.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
