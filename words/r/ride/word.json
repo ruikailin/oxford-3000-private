@@ -2,27 +2,359 @@
   "word_id": "ox3000-ride",
   "word": "ride",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/raɪd/",
+  "syllables": [
+    "ride"
+  ],
+  "display_word": "ride",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "ride-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to sit on and control a bicycle, horse or similar thing while moving",
+      "definition_zh": "骑；骑行",
+      "grammar_zh": "ride a bike；ride a horse。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物骑自行车",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you ride a bike?",
+          "zh": "你会骑自行车吗？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ride a bike",
+              "phrase": "ride a bike",
+              "zh": "骑自行车"
+            }
+          ]
+        },
+        {
+          "en": "She rides her bike to school.",
+          "zh": "她骑自行车上学。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rides her bike",
+              "phrase": "rides her bike",
+              "zh": "骑自行车"
+            }
+          ]
+        },
+        {
+          "en": "He rode a horse last week.",
+          "zh": "他上周骑了马。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rode a horse",
+              "phrase": "rode a horse",
+              "zh": "骑马"
+            }
+          ]
+        },
+        {
+          "en": "They are riding their bikes in the park.",
+          "zh": "他们在公园里骑自行车。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "riding their bikes",
+              "phrase": "riding their bikes",
+              "zh": "骑自行车"
+            }
+          ]
+        },
+        {
+          "en": "I have never ridden a horse.",
+          "zh": "我从未骑过马。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ridden a horse",
+              "phrase": "ridden a horse",
+              "zh": "骑过马"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "ride-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to travel in a vehicle as a passenger",
+      "definition_zh": "乘坐；搭乘",
+      "grammar_zh": "美式 ride the bus/train；ride in a car。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一名乘客坐在公交车内",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We ride the bus to work.",
+          "zh": "我们坐公交车上班。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ride the bus",
+              "phrase": "ride the bus",
+              "zh": "坐公交车"
+            }
+          ]
+        },
+        {
+          "en": "She rode the train yesterday.",
+          "zh": "她昨天坐了火车。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rode the train",
+              "phrase": "rode the train",
+              "zh": "坐火车"
+            }
+          ]
+        },
+        {
+          "en": "He likes to ride in the car.",
+          "zh": "他喜欢坐汽车。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ride in the car",
+              "phrase": "ride in the car",
+              "zh": "坐汽车"
+            }
+          ]
+        },
+        {
+          "en": "They rode in a taxi.",
+          "zh": "他们乘坐了一辆出租车。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rode in a taxi",
+              "phrase": "rode in a taxi",
+              "zh": "坐出租车"
+            }
+          ]
+        },
+        {
+          "en": "Can I ride with you?",
+          "zh": "我能和你一起搭车吗？",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ride with you",
+              "phrase": "ride with you",
+              "zh": "和你一起搭车"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "ride-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a journey in a vehicle or on a bicycle or horse",
+      "definition_zh": "一段车程；骑行；搭车",
+      "grammar_zh": "go for a ride；give someone a ride。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个朋友开车载另一个人回家",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you give me a ride home?",
+          "zh": "你能载我回家吗？",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "give me a ride home",
+              "phrase": "give me a ride home",
+              "zh": "载我回家"
+            }
+          ]
+        },
+        {
+          "en": "It was a long bus ride.",
+          "zh": "那是一段很长的公交车程。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long bus ride",
+              "phrase": "long bus ride",
+              "zh": "很长的公交车程"
+            }
+          ]
+        },
+        {
+          "en": "We went for a bike ride.",
+          "zh": "我们去骑了一趟自行车。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bike ride",
+              "phrase": "bike ride",
+              "zh": "骑行"
+            }
+          ]
+        },
+        {
+          "en": "The ride took twenty minutes.",
+          "zh": "车程用了二十分钟。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ride took twenty minutes",
+              "phrase": "ride took twenty minutes",
+              "zh": "车程二十分钟"
+            }
+          ]
+        },
+        {
+          "en": "Thanks for the ride.",
+          "zh": "谢谢你载我一程。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Thanks for the ride",
+              "phrase": "thanks for the ride",
+              "zh": "谢谢搭载"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "ride-04",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a machine at a park that people travel on for fun",
+      "definition_zh": "游乐设施；游乐项目",
+      "grammar_zh": "a ride at a park；go on a ride。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "游乐园里过山车上的游客",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The children went on a ride.",
+          "zh": "孩子们去玩了一个游乐项目。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went on a ride",
+              "phrase": "went on a ride",
+              "zh": "玩游乐设施"
+            }
+          ]
+        },
+        {
+          "en": "That ride was great fun.",
+          "zh": "那个游乐项目很好玩。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ride was great fun",
+              "phrase": "ride was great fun",
+              "zh": "游乐项目很好玩"
+            }
+          ]
+        },
+        {
+          "en": "We waited to get on the ride.",
+          "zh": "我们等着坐上游乐设施。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get on the ride",
+              "phrase": "get on the ride",
+              "zh": "坐上游乐设施"
+            }
+          ]
+        },
+        {
+          "en": "The park has many rides.",
+          "zh": "游乐园有很多游乐设施。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "many rides",
+              "phrase": "many rides",
+              "zh": "许多游乐设施"
+            }
+          ]
+        },
+        {
+          "en": "She wants to try the next ride.",
+          "zh": "她想尝试下一个游乐项目。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "next ride",
+              "phrase": "next ride",
+              "zh": "下一个游乐项目"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "ride",
+      "rides",
+      "rode",
+      "ridden",
+      "riding"
+    ],
+    "note_zh": "不规则动词，过去式 rode，过去分词 ridden；名词可数。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "bike",
+      "meaning_zh": "自行车"
+    },
+    {
+      "word": "travel",
+      "meaning_zh": "旅行"
+    },
+    {
+      "word": "drive",
+      "meaning_zh": "驾驶"
+    }
+  ],
   "source_entries": [
     {
       "entry": "ride",
@@ -35,7 +367,483 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): R AY1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 80,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "sit": [
+        "sit"
+      ],
+      "on": [
+        "on"
+      ],
+      "and": [
+        "and"
+      ],
+      "control": [
+        "control"
+      ],
+      "a": [
+        "a"
+      ],
+      "bicycle": [
+        "bicycle"
+      ],
+      "horse": [
+        "horse"
+      ],
+      "or": [
+        "or"
+      ],
+      "similar": [
+        "similar"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "while": [
+        "while"
+      ],
+      "moving": [
+        "move"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "ride": [
+        "ride"
+      ],
+      "bike": [
+        "bike"
+      ],
+      "She": [
+        "she"
+      ],
+      "rides": [
+        "ride"
+      ],
+      "her": [
+        "her"
+      ],
+      "school": [
+        "school"
+      ],
+      "He": [
+        "he"
+      ],
+      "rode": [
+        "ride"
+      ],
+      "last": [
+        "last"
+      ],
+      "week": [
+        "week"
+      ],
+      "They": [
+        "they"
+      ],
+      "are": [
+        "be"
+      ],
+      "riding": [
+        "ride"
+      ],
+      "their": [
+        "their"
+      ],
+      "bikes": [
+        "bike"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "park": [
+        "park"
+      ],
+      "I": [
+        "i"
+      ],
+      "have": [
+        "have"
+      ],
+      "never": [
+        "never"
+      ],
+      "ridden": [
+        "ride"
+      ],
+      "travel": [
+        "travel"
+      ],
+      "vehicle": [
+        "vehicle"
+      ],
+      "as": [
+        "as"
+      ],
+      "passenger": [
+        "passenger"
+      ],
+      "We": [
+        "we"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "work": [
+        "work"
+      ],
+      "train": [
+        "train"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "likes": [
+        "like"
+      ],
+      "car": [
+        "car"
+      ],
+      "taxi": [
+        "taxi"
+      ],
+      "with": [
+        "with"
+      ],
+      "journey": [
+        "journey"
+      ],
+      "give": [
+        "give"
+      ],
+      "me": [
+        "me"
+      ],
+      "home": [
+        "home"
+      ],
+      "It": [
+        "it"
+      ],
+      "was": [
+        "be"
+      ],
+      "long": [
+        "long"
+      ],
+      "went": [
+        "go"
+      ],
+      "for": [
+        "for"
+      ],
+      "The": [
+        "the"
+      ],
+      "took": [
+        "take"
+      ],
+      "twenty": [
+        "twenty"
+      ],
+      "minutes": [
+        "minute"
+      ],
+      "Thanks": [
+        "thanks"
+      ],
+      "thanks": [
+        "thanks"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "at": [
+        "at"
+      ],
+      "that": [
+        "that"
+      ],
+      "people": [
+        "people"
+      ],
+      "fun": [
+        "fun"
+      ],
+      "children": [
+        "child"
+      ],
+      "That": [
+        "that"
+      ],
+      "great": [
+        "great"
+      ],
+      "waited": [
+        "wait"
+      ],
+      "get": [
+        "get"
+      ],
+      "has": [
+        "have"
+      ],
+      "many": [
+        "many"
+      ],
+      "wants": [
+        "want"
+      ],
+      "try": [
+        "try"
+      ],
+      "next": [
+        "next"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"ride\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "ride",
+        "duration_sec": 0.799,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Can you ride a bike?",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She rides her bike to school.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -20.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He rode a horse last week.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "They are riding their bikes in the park.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I have never ridden a horse.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -20.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We ride the bus to work.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She rode the train yesterday.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He likes to ride in the car.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "They rode in a taxi.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Can I ride with you?",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Can you give me a ride home?",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "It was a long bus ride.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "We went for a bike ride.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The ride took twenty minutes.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Thanks for the ride.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The children went on a ride.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "That ride was great fun.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "We waited to get on the ride.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The park has many rides.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "She wants to try the next ride.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

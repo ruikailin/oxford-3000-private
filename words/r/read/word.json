@@ -2,26 +2,376 @@
   "word_id": "ox3000-read",
   "word": "read",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/riːd/",
+  "syllables": [
+    "read"
+  ],
+  "display_word": "read",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "read-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to look at written words and understand their meaning",
+      "definition_zh": "阅读；读懂",
+      "grammar_zh": "read a book；read something；过去式同形但读 /rɛd/。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物安静阅读打开的书",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I read a book every evening.",
+          "zh": "我每天晚上读书。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read a book",
+              "phrase": "read a book",
+              "zh": "读书"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        },
+        {
+          "en": "She reads the news online.",
+          "zh": "她在网上阅读新闻。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "reads the news",
+              "phrase": "reads the news",
+              "zh": "阅读新闻"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        },
+        {
+          "en": "I read that book last week.",
+          "zh": "我上周读了那本书。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read that book",
+              "phrase": "read that book",
+              "zh": "读了那本书"
+            }
+          ],
+          "read_pronunciation": "/rɛd/"
+        },
+        {
+          "en": "Have you read this story?",
+          "zh": "你读过这个故事吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read this story",
+              "phrase": "read this story",
+              "zh": "读过这个故事"
+            }
+          ],
+          "read_pronunciation": "/rɛd/"
+        },
+        {
+          "en": "He is reading a letter.",
+          "zh": "他正在读一封信。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "reading a letter",
+              "phrase": "reading a letter",
+              "zh": "正在读信"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "read-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to say written words out loud",
+      "definition_zh": "朗读；念出",
+      "grammar_zh": "read aloud；read something to someone。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "成人给孩子大声读故事",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please read the sentence out loud.",
+          "zh": "请大声读出这个句子。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read the sentence",
+              "phrase": "read the sentence",
+              "zh": "朗读句子"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        },
+        {
+          "en": "She reads to her children every night.",
+          "zh": "她每晚给孩子们朗读。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "reads to her children",
+              "phrase": "reads to her children",
+              "zh": "给孩子朗读"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        },
+        {
+          "en": "He read the story to us yesterday.",
+          "zh": "他昨天给我们朗读了故事。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read the story",
+              "phrase": "read the story",
+              "zh": "朗读了故事"
+            }
+          ],
+          "read_pronunciation": "/rɛd/"
+        },
+        {
+          "en": "Can you read this to me?",
+          "zh": "你能把这个读给我听吗？",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read this to me",
+              "phrase": "read this to me",
+              "zh": "读给我听"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        },
+        {
+          "en": "We have read the poem out loud.",
+          "zh": "我们已经大声朗读了这首诗。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read the poem",
+              "phrase": "read the poem",
+              "zh": "朗读了诗"
+            }
+          ],
+          "read_pronunciation": "/rɛd/"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "read-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to look at a number, sign or other information and understand what it shows",
+      "definition_zh": "读取；看懂（数据、标志）",
+      "grammar_zh": "read a map；read a clock；read a sign。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人查看仪表显示的读数",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you read this map?",
+          "zh": "你能看懂这张地图吗？",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read this map",
+              "phrase": "read this map",
+              "zh": "看懂地图"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        },
+        {
+          "en": "She read the sign before entering.",
+          "zh": "她进门前看了标志。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read the sign",
+              "phrase": "read the sign",
+              "zh": "看了标志"
+            }
+          ],
+          "read_pronunciation": "/rɛd/"
+        },
+        {
+          "en": "Learn to read a clock.",
+          "zh": "学会看时钟。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read a clock",
+              "phrase": "read a clock",
+              "zh": "看懂时钟"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        },
+        {
+          "en": "He read the number on the screen.",
+          "zh": "他读出了屏幕上的数字。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read the number",
+              "phrase": "read the number",
+              "zh": "读出数字"
+            }
+          ],
+          "read_pronunciation": "/rɛd/"
+        },
+        {
+          "en": "I cannot read the small print.",
+          "zh": "我看不清这些小字。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read the small print",
+              "phrase": "read the small print",
+              "zh": "阅读小字"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "read-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to show a particular number or piece of information",
+      "definition_zh": "显示；写着（主语为仪表或文字）",
+      "grammar_zh": "the sign reads...；the clock reads...。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个屏幕显示数字12",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The sign reads \"Stop.\"",
+          "zh": "标志上写着停车。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sign reads",
+              "phrase": "sign reads",
+              "zh": "标志写着"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        },
+        {
+          "en": "The clock reads twelve.",
+          "zh": "时钟显示十二点。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "clock reads",
+              "phrase": "clock reads",
+              "zh": "时钟显示"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        },
+        {
+          "en": "The note read, \"Come home soon.\"",
+          "zh": "便条上写着早点回家。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "note read",
+              "phrase": "note read",
+              "zh": "便条上写着"
+            }
+          ],
+          "read_pronunciation": "/rɛd/"
+        },
+        {
+          "en": "The screen reads zero.",
+          "zh": "屏幕显示零。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "screen reads",
+              "phrase": "screen reads",
+              "zh": "屏幕显示"
+            }
+          ],
+          "read_pronunciation": "/riːd/"
+        },
+        {
+          "en": "Yesterday the sign read \"Closed.\"",
+          "zh": "昨天标志上写着不营业。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sign read",
+              "phrase": "sign read",
+              "zh": "标志写着"
+            }
+          ],
+          "read_pronunciation": "/rɛd/"
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "read",
+      "reads",
+      "read",
+      "reading"
+    ],
+    "note_zh": "不规则动词：原形、现在时 read /riːd/；过去式和过去分词同形 read /rɛd/。两种读音独立播放；具体时态由句子决定。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "book",
+      "meaning_zh": "书"
+    },
+    {
+      "word": "study",
+      "meaning_zh": "学习"
+    },
+    {
+      "word": "understand",
+      "meaning_zh": "理解"
+    }
+  ],
   "source_entries": [
     {
       "entry": "read",
@@ -29,11 +379,549 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): R EH1 D / R IY1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 78,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "look": [
+        "look"
+      ],
+      "at": [
+        "at"
+      ],
+      "written": [
+        "written"
+      ],
+      "words": [
+        "word"
+      ],
+      "and": [
+        "and"
+      ],
+      "understand": [
+        "understand"
+      ],
+      "their": [
+        "their"
+      ],
+      "meaning": [
+        "meaning"
+      ],
+      "I": [
+        "i"
+      ],
+      "read": [
+        "read"
+      ],
+      "a": [
+        "a"
+      ],
+      "book": [
+        "book"
+      ],
+      "every": [
+        "every"
+      ],
+      "evening": [
+        "evening"
+      ],
+      "She": [
+        "she"
+      ],
+      "reads": [
+        "read"
+      ],
+      "the": [
+        "the"
+      ],
+      "news": [
+        "news"
+      ],
+      "online": [
+        "online"
+      ],
+      "that": [
+        "that"
+      ],
+      "last": [
+        "last"
+      ],
+      "week": [
+        "week"
+      ],
+      "Have": [
+        "have"
+      ],
+      "you": [
+        "you"
+      ],
+      "this": [
+        "this"
+      ],
+      "story": [
+        "story"
+      ],
+      "He": [
+        "he"
+      ],
+      "is": [
+        "be"
+      ],
+      "reading": [
+        "reading"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "say": [
+        "say"
+      ],
+      "out": [
+        "out"
+      ],
+      "loud": [
+        "loud"
+      ],
+      "Please": [
+        "please"
+      ],
+      "sentence": [
+        "sentence"
+      ],
+      "her": [
+        "her"
+      ],
+      "children": [
+        "child"
+      ],
+      "night": [
+        "night"
+      ],
+      "us": [
+        "us"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "Can": [
+        "can"
+      ],
+      "me": [
+        "me"
+      ],
+      "We": [
+        "we"
+      ],
+      "have": [
+        "have"
+      ],
+      "poem": [
+        "poem"
+      ],
+      "number": [
+        "number"
+      ],
+      "sign": [
+        "sign"
+      ],
+      "or": [
+        "or"
+      ],
+      "other": [
+        "other"
+      ],
+      "information": [
+        "information"
+      ],
+      "what": [
+        "what"
+      ],
+      "it": [
+        "it"
+      ],
+      "shows": [
+        "show"
+      ],
+      "map": [
+        "map"
+      ],
+      "before": [
+        "before"
+      ],
+      "entering": [
+        "enter"
+      ],
+      "Learn": [
+        "learn"
+      ],
+      "clock": [
+        "clock"
+      ],
+      "on": [
+        "on"
+      ],
+      "screen": [
+        "screen"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "small": [
+        "small"
+      ],
+      "print": [
+        "print"
+      ],
+      "show": [
+        "show"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "The": [
+        "the"
+      ],
+      "Stop": [
+        "stop"
+      ],
+      "twelve": [
+        "twelve"
+      ],
+      "note": [
+        "note"
+      ],
+      "Come": [
+        "come"
+      ],
+      "home": [
+        "home"
+      ],
+      "soon": [
+        "soon"
+      ],
+      "zero": [
+        "zero"
+      ],
+      "Yesterday": [
+        "yesterday"
+      ],
+      "Closed": [
+        "closed"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 22,
+    "audio_present": 22,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"read\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played; past variant played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "read",
+        "phonemes": "ɹˈiːd",
+        "pronunciation_form": "base/present",
+        "duration_sec": 0.777,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ɹˈiːd",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "read",
+        "phonemes": "ɹˈɛd",
+        "pronunciation_form": "past/past participle",
+        "duration_sec": 0.863,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ɹˈɛd",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word_past.mp3"
+      },
+      {
+        "text": "I read a book every evening.",
+        "phonemes": "aɪ ɹˈiːd ɐ bˈʊk ˈɛvɹi ˈiːvnɪŋ.",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -21.22,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪ ɹˈiːd ɐ bˈʊk ˈɛvɹi ˈiːvnɪŋ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She reads the news online.",
+        "phonemes": "ʃiː ɹˈiːdz ðə nˈuːz ˈɑːnlaɪn.",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː ɹˈiːdz ðə nˈuːz ˈɑːnlaɪn.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I read that book last week.",
+        "phonemes": "aɪ ɹˈɛd ðæt bˈʊk lˈæst wˈiːk.",
+        "read_pronunciation_expected": "/rɛd/",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪ ɹˈɛd ðæt bˈʊk lˈæst wˈiːk.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Have you read this story?",
+        "phonemes": "hæv juː ɹˈɛd ðɪs stˈɔːɹi?",
+        "read_pronunciation_expected": "/rɛd/",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.95,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hæv juː ɹˈɛd ðɪs stˈɔːɹi?",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He is reading a letter.",
+        "phonemes": "hiː ɪz ɹˈiːdɪŋ ɐ lˈɛɾɚ.",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -17.54,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː ɪz ɹˈiːdɪŋ ɐ lˈɛɾɚ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please read the sentence out loud.",
+        "phonemes": "plˈiːz ɹˈiːd ðə sˈɛntəns ˈaʊt lˈaʊd.",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes plˈiːz ɹˈiːd ðə sˈɛntəns ˈaʊt lˈaʊd.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She reads to her children every night.",
+        "phonemes": "ʃiː ɹˈiːdz tə hɜː tʃˈɪldɹən ˈɛvɹi nˈaɪt.",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -20.48,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː ɹˈiːdz tə hɜː tʃˈɪldɹən ˈɛvɹi nˈaɪt.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He read the story to us yesterday.",
+        "phonemes": "hiː ɹˈɛd ðə stˈɔːɹi tʊ ˌʌs jˈɛstɚdˌeɪ.",
+        "read_pronunciation_expected": "/rɛd/",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.18,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː ɹˈɛd ðə stˈɔːɹi tʊ ˌʌs jˈɛstɚdˌeɪ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Can you read this to me?",
+        "phonemes": "kæn juː ɹˈiːd ðɪs tə mˌiː?",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -18.52,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes kæn juː ɹˈiːd ðɪs tə mˌiː?",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We have read the poem out loud.",
+        "phonemes": "wiː hæv ɹˈɛd ðə pˈoʊᵻm ˈaʊt lˈaʊd.",
+        "read_pronunciation_expected": "/rɛd/",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wiː hæv ɹˈɛd ðə pˈoʊᵻm ˈaʊt lˈaʊd.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Can you read this map?",
+        "phonemes": "kæn juː ɹˈiːd ðɪs mˈæp?",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.14,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes kæn juː ɹˈiːd ðɪs mˈæp?",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She read the sign before entering.",
+        "phonemes": "ʃiː ɹˈɛd ðə sˈaɪn bᵻfˌɔːɹ ˈɛntɚɹɪŋ.",
+        "read_pronunciation_expected": "/rɛd/",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.08,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː ɹˈɛd ðə sˈaɪn bᵻfˌɔːɹ ˈɛntɚɹɪŋ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Learn to read a clock.",
+        "phonemes": "lˈɜːn tə ɹˈiːd ɐ klˈɑːk.",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -16.54,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes lˈɜːn tə ɹˈiːd ɐ klˈɑːk.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He read the number on the screen.",
+        "phonemes": "hiː ɹˈɛd ðə nˈʌmbɚɹ ɔnðə skɹˈiːn.",
+        "read_pronunciation_expected": "/rɛd/",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.89,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː ɹˈɛd ðə nˈʌmbɚɹ ɔnðə skɹˈiːn.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I cannot read the small print.",
+        "phonemes": "aɪ kænˈɑːt ɹˈiːd ðə smˈɔːl pɹˈɪnt.",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪ kænˈɑːt ɹˈiːd ðə smˈɔːl pɹˈɪnt.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The sign reads \"Stop.\"",
+        "phonemes": "ðə sˈaɪn ɹˈiːdz \"stˈɑːp.\"",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə sˈaɪn ɹˈiːdz \"stˈɑːp.\"",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The clock reads twelve.",
+        "phonemes": "ðə klˈɑːk ɹˈiːdz twˈɛlv.",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -20.49,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə klˈɑːk ɹˈiːdz twˈɛlv.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The note read, \"Come home soon.\"",
+        "phonemes": "ðə nˈoʊt ɹˈɛd, \"kˈʌm hˈoʊm sˈuːn.\"",
+        "read_pronunciation_expected": "/rɛd/",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə nˈoʊt ɹˈɛd, \"kˈʌm hˈoʊm sˈuːn.\"",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The screen reads zero.",
+        "phonemes": "ðə skɹˈiːn ɹˈiːdz zˈiəɹoʊ.",
+        "read_pronunciation_expected": "/riːd/",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə skɹˈiːn ɹˈiːdz zˈiəɹoʊ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Yesterday the sign read \"Closed.\"",
+        "phonemes": "jˈɛstɚdˌeɪ ðə sˈaɪn ɹˈɛd \"klˈoʊzd.\"",
+        "read_pronunciation_expected": "/rɛd/",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes jˈɛstɚdˌeɪ ðə sˈaɪn ɹˈɛd \"klˈoʊzd.\"",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "pronunciations": [
+    {
+      "pos": "v.",
+      "form": "base/present",
+      "ipa": "/riːd/",
+      "audio": "audio/word.mp3"
+    },
+    {
+      "pos": "v.",
+      "form": "past/past participle",
+      "ipa": "/rɛd/",
+      "audio": "audio/word_past.mp3"
+    }
+  ]
 }

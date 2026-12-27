@@ -2,27 +2,358 @@
   "word_id": "ox3000-rate",
   "word": "rate",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/reɪt/",
+  "syllables": [
+    "rate"
+  ],
+  "display_word": "rate",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "rate-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "the speed at which something happens or changes",
+      "definition_zh": "速率；速度",
+      "grammar_zh": "at a rate of；heart rate。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "时钟旁有计数器显示单位时间内的变化",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The rate of change is high.",
+          "zh": "变化速度很快。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rate of change",
+              "phrase": "rate of change",
+              "zh": "变化率"
+            }
+          ]
+        },
+        {
+          "en": "The machine works at a fast rate.",
+          "zh": "机器以很快的速度工作。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fast rate",
+              "phrase": "fast rate",
+              "zh": "快速"
+            }
+          ]
+        },
+        {
+          "en": "Her heart rate went up.",
+          "zh": "她的心率升高了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heart rate",
+              "phrase": "heart rate",
+              "zh": "心率"
+            }
+          ]
+        },
+        {
+          "en": "The plants grow at a slow rate.",
+          "zh": "植物生长速度很慢。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow rate",
+              "phrase": "slow rate",
+              "zh": "慢速"
+            }
+          ]
+        },
+        {
+          "en": "They work at the same rate.",
+          "zh": "他们以相同的速度工作。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "same rate",
+              "phrase": "same rate",
+              "zh": "相同速率"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "rate-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "the number or amount of something compared with a total or another amount",
+      "definition_zh": "比率；比例",
+      "grammar_zh": "birth rate；success rate；interest rate。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "100个小格中25格标蓝，标明25%",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The birth rate fell last year.",
+          "zh": "出生率去年下降了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "birth rate",
+              "phrase": "birth rate",
+              "zh": "出生率"
+            }
+          ]
+        },
+        {
+          "en": "The success rate is high.",
+          "zh": "成功率很高。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "success rate",
+              "phrase": "success rate",
+              "zh": "成功率"
+            }
+          ]
+        },
+        {
+          "en": "The interest rate is five percent.",
+          "zh": "利率是百分之五。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "interest rate",
+              "phrase": "interest rate",
+              "zh": "利率"
+            }
+          ]
+        },
+        {
+          "en": "The school has a low failure rate.",
+          "zh": "学校的不及格率很低。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "failure rate",
+              "phrase": "failure rate",
+              "zh": "不及格率"
+            }
+          ]
+        },
+        {
+          "en": "They compared the rates in two cities.",
+          "zh": "他们比较了两个城市的比率。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "compared the rates",
+              "phrase": "compared the rates",
+              "zh": "比较比率"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "rate-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "an amount of money charged or paid for a unit of something",
+      "definition_zh": "价格；费率",
+      "grammar_zh": "hourly rate；a rate of pay；hotel rate。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "日历一天价格牌或每小时费用标记",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "What is the rate per hour?",
+          "zh": "每小时的收费是多少？",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rate per hour",
+              "phrase": "rate per hour",
+              "zh": "每小时费率"
+            }
+          ]
+        },
+        {
+          "en": "The hotel offers a low rate.",
+          "zh": "酒店提供较低的房价。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "low rate",
+              "phrase": "low rate",
+              "zh": "低价格"
+            }
+          ]
+        },
+        {
+          "en": "They pay a good rate for the work.",
+          "zh": "他们为这份工作支付不错的报酬。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good rate",
+              "phrase": "good rate",
+              "zh": "不错的报酬"
+            }
+          ]
+        },
+        {
+          "en": "We agreed on a daily rate.",
+          "zh": "我们就每日费用达成一致。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "daily rate",
+              "phrase": "daily rate",
+              "zh": "每日费率"
+            }
+          ]
+        },
+        {
+          "en": "The new rate starts next month.",
+          "zh": "新费率从下个月开始生效。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "new rate",
+              "phrase": "new rate",
+              "zh": "新费率"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "rate-04",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "to judge how good or important something is",
+      "definition_zh": "评价；评级",
+      "grammar_zh": "rate something；rate ... as ...；rate highly。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一位用户在五个星形中选择四颗来评价",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "How do you rate the service?",
+          "zh": "你如何评价这项服务？",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rate the service",
+              "phrase": "rate the service",
+              "zh": "评价服务"
+            }
+          ]
+        },
+        {
+          "en": "I rate this book very highly.",
+          "zh": "我对这本书评价很高。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rate this book",
+              "phrase": "rate this book",
+              "zh": "评价这本书"
+            }
+          ]
+        },
+        {
+          "en": "She rated the film as excellent.",
+          "zh": "她给这部电影评了优秀。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rated the film",
+              "phrase": "rated the film",
+              "zh": "评价电影"
+            }
+          ]
+        },
+        {
+          "en": "Customers can rate their experience.",
+          "zh": "顾客可以评价他们的体验。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rate their experience",
+              "phrase": "rate their experience",
+              "zh": "评价体验"
+            }
+          ]
+        },
+        {
+          "en": "He asked us to rate the product.",
+          "zh": "他请我们评价这个产品。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rate the product",
+              "phrase": "rate the product",
+              "zh": "评价产品"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "rate",
+      "rates",
+      "rated",
+      "rating"
+    ],
+    "note_zh": "名词可数；动词规则变化；rate 可表示比率、速率或评价。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "speed",
+      "meaning_zh": "速度"
+    },
+    {
+      "word": "level",
+      "meaning_zh": "水平"
+    },
+    {
+      "word": "percent",
+      "meaning_zh": "百分之……"
+    }
+  ],
   "source_entries": [
     {
       "entry": "rate",
@@ -35,7 +366,534 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): R EY1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 97,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "the": [
+        "the"
+      ],
+      "speed": [
+        "speed"
+      ],
+      "at": [
+        "at"
+      ],
+      "which": [
+        "which"
+      ],
+      "something": [
+        "something"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "or": [
+        "or"
+      ],
+      "changes": [
+        "change"
+      ],
+      "The": [
+        "the"
+      ],
+      "rate": [
+        "rate"
+      ],
+      "of": [
+        "of"
+      ],
+      "change": [
+        "change"
+      ],
+      "is": [
+        "be"
+      ],
+      "high": [
+        "high"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "works": [
+        "work"
+      ],
+      "a": [
+        "a"
+      ],
+      "fast": [
+        "fast"
+      ],
+      "Her": [
+        "her"
+      ],
+      "heart": [
+        "heart"
+      ],
+      "went": [
+        "go"
+      ],
+      "up": [
+        "up"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "grow": [
+        "grow"
+      ],
+      "slow": [
+        "slow"
+      ],
+      "They": [
+        "they"
+      ],
+      "work": [
+        "work"
+      ],
+      "same": [
+        "same"
+      ],
+      "number": [
+        "number"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "compared": [
+        "compare"
+      ],
+      "with": [
+        "with"
+      ],
+      "total": [
+        "total"
+      ],
+      "another": [
+        "another"
+      ],
+      "birth": [
+        "birth"
+      ],
+      "fell": [
+        "fall"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "success": [
+        "success"
+      ],
+      "interest": [
+        "interest"
+      ],
+      "five": [
+        "five"
+      ],
+      "percent": [
+        "percent"
+      ],
+      "school": [
+        "school"
+      ],
+      "has": [
+        "have"
+      ],
+      "low": [
+        "low"
+      ],
+      "failure": [
+        "failure"
+      ],
+      "rates": [
+        "rate"
+      ],
+      "in": [
+        "in"
+      ],
+      "two": [
+        "two"
+      ],
+      "cities": [
+        "city"
+      ],
+      "an": [
+        "an"
+      ],
+      "money": [
+        "money"
+      ],
+      "charged": [
+        "charge"
+      ],
+      "paid": [
+        "pay"
+      ],
+      "for": [
+        "for"
+      ],
+      "unit": [
+        "unit"
+      ],
+      "What": [
+        "what"
+      ],
+      "per": [
+        "per"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "hotel": [
+        "hotel"
+      ],
+      "offers": [
+        "offer"
+      ],
+      "pay": [
+        "pay"
+      ],
+      "good": [
+        "good"
+      ],
+      "We": [
+        "we"
+      ],
+      "agreed": [
+        "agree"
+      ],
+      "on": [
+        "on"
+      ],
+      "daily": [
+        "daily"
+      ],
+      "new": [
+        "new"
+      ],
+      "starts": [
+        "start"
+      ],
+      "next": [
+        "next"
+      ],
+      "month": [
+        "month"
+      ],
+      "to": [
+        "to"
+      ],
+      "judge": [
+        "judge"
+      ],
+      "how": [
+        "how"
+      ],
+      "important": [
+        "important"
+      ],
+      "How": [
+        "how"
+      ],
+      "do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "service": [
+        "service"
+      ],
+      "I": [
+        "i"
+      ],
+      "this": [
+        "this"
+      ],
+      "book": [
+        "book"
+      ],
+      "very": [
+        "very"
+      ],
+      "highly": [
+        "highly"
+      ],
+      "She": [
+        "she"
+      ],
+      "rated": [
+        "rate"
+      ],
+      "film": [
+        "film"
+      ],
+      "as": [
+        "as"
+      ],
+      "excellent": [
+        "excellent"
+      ],
+      "Customers": [
+        "customer"
+      ],
+      "can": [
+        "can"
+      ],
+      "their": [
+        "their"
+      ],
+      "experience": [
+        "experience"
+      ],
+      "He": [
+        "he"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "us": [
+        "us"
+      ],
+      "product": [
+        "product"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"rate\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "rate",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The rate of change is high.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The machine works at a fast rate.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Her heart rate went up.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The plants grow at a slow rate.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "They work at the same rate.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The birth rate fell last year.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The success rate is high.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -20.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The interest rate is five percent.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The school has a low failure rate.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "They compared the rates in two cities.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "What is the rate per hour?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The hotel offers a low rate.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "They pay a good rate for the work.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "We agreed on a daily rate.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The new rate starts next month.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "How do you rate the service?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "I rate this book very highly.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She rated the film as excellent.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -23.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Customers can rate their experience.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -20.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He asked us to rate the product.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -22.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
