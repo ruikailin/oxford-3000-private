@@ -2,27 +2,508 @@
   "word_id": "ox3000-feel",
   "word": "feel",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/fiːl/",
+  "syllables": [
+    "feel"
+  ],
+  "display_word": "feel",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "feel-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To become aware of something through your body or sense of touch.",
+      "definition_zh": "感觉到；感受到（身体感知）",
+      "grammar_zh": "feel the wind 感受到风；feel pain 感到疼痛。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人伸手感受吹来的蓝色微风。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I can feel the wind.",
+          "zh": "我能感觉到风。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feel the wind",
+              "phrase": "feel the wind",
+              "zh": "感受到风"
+            }
+          ]
+        },
+        {
+          "en": "She felt the ground move.",
+          "zh": "她感觉到地面在动。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He felt a pain in his leg.",
+          "zh": "他感到腿疼。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "felt a pain",
+              "phrase": "felt a pain",
+              "zh": "感到疼痛"
+            }
+          ]
+        },
+        {
+          "en": "Can you feel the heat from the fire?",
+          "zh": "你能感受到火的热量吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I felt a hand on my shoulder.",
+          "zh": "我感觉有人把手放在我肩膀上。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feel-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To touch something with your hands to find out what it is like.",
+      "definition_zh": "触摸；摸一摸",
+      "grammar_zh": "feel something 摸某物；feel for something 摸索寻找。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "手摸一片柔软蓝色布料。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Feel this cloth.",
+          "zh": "摸摸这块布。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She felt the wall with her hand.",
+          "zh": "她用手摸了摸墙。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He felt for his keys in his pocket.",
+          "zh": "他在口袋里摸索钥匙。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "felt for",
+              "phrase": "felt for",
+              "zh": "摸索寻找"
+            }
+          ]
+        },
+        {
+          "en": "Can I feel the material?",
+          "zh": "我能摸一下这块材料吗？",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I felt the bag to see how strong it was.",
+          "zh": "我摸了摸包，看看它结不结实。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feel-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To have a particular physical condition or a particular emotion.",
+      "definition_zh": "感到；觉得（身体或情绪）",
+      "grammar_zh": "feel tired 感到累；feel happy 感到快乐；feel better 感觉好些。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "同一个人有不同表情和身体感受，强调主观感觉。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I feel tired today.",
+          "zh": "我今天觉得累。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feel tired",
+              "phrase": "feel tired",
+              "zh": "感觉累"
+            }
+          ]
+        },
+        {
+          "en": "She feels happy at home.",
+          "zh": "她在家感到快乐。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He felt sick in the morning.",
+          "zh": "他早上感觉不舒服。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "felt sick",
+              "phrase": "felt sick",
+              "zh": "感觉不舒服"
+            }
+          ]
+        },
+        {
+          "en": "Do you feel better now?",
+          "zh": "你现在感觉好些了吗？",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feel better",
+              "phrase": "feel better",
+              "zh": "感觉好些"
+            }
+          ]
+        },
+        {
+          "en": "We felt sad when she left.",
+          "zh": "她离开时我们感到难过。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feel-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To have a particular quality when someone touches or experiences something.",
+      "definition_zh": "摸起来；给人……感觉",
+      "grammar_zh": "feel soft 摸起来柔软；feel cold 摸起来冷。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人触摸柔软物品和坚硬物品，表情体现不同触感。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The cloth feels soft.",
+          "zh": "这块布摸起来柔软。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feels soft",
+              "phrase": "feels soft",
+              "zh": "摸起来柔软"
+            }
+          ]
+        },
+        {
+          "en": "The water feels cold.",
+          "zh": "水摸起来很凉。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This chair feels comfortable.",
+          "zh": "这把椅子坐起来很舒服。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The floor feels hard.",
+          "zh": "地板摸起来很硬。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The room feels warm and friendly.",
+          "zh": "这个房间给人温暖友好的感觉。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feel-05",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "The quality of something that you notice when touching it.",
+      "definition_zh": "手感；触感",
+      "grammar_zh": "the feel of something 某物的触感。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "手指摸粗糙木头和光滑布料，两种触感对照。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I like the feel of this cloth.",
+          "zh": "我喜欢这块布的手感。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feel of this cloth",
+              "phrase": "feel of this cloth",
+              "zh": "这块布的触感"
+            }
+          ]
+        },
+        {
+          "en": "The wood has a smooth feel.",
+          "zh": "木头摸起来光滑。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "smooth feel",
+              "phrase": "smooth feel",
+              "zh": "光滑手感"
+            }
+          ]
+        },
+        {
+          "en": "The two materials have a different feel.",
+          "zh": "这两种材料触感不同。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The cover has a soft feel.",
+          "zh": "封面手感柔软。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He liked the feel of the old chair.",
+          "zh": "他喜欢那把旧椅子的触感。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feel-06",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To think or believe something, especially as a personal opinion.",
+      "definition_zh": "认为；觉得（观点）",
+      "grammar_zh": "feel that 认为……；feel strongly about 对……有强烈看法。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "一个人在会议中表达自己的看法，蓝色观点泡。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I feel that this is the right decision.",
+          "zh": "我认为这是正确的决定。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feel that",
+              "phrase": "feel that",
+              "zh": "认为"
+            }
+          ]
+        },
+        {
+          "en": "She feels strongly about the issue.",
+          "zh": "她对这个问题有强烈的看法。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feels strongly about",
+              "phrase": "feels strongly about",
+              "zh": "有强烈看法"
+            }
+          ]
+        },
+        {
+          "en": "He felt that the plan was not fair.",
+          "zh": "他认为计划不公平。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do you feel we should wait?",
+          "zh": "你认为我们应该等待吗？",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We feel the same way.",
+          "zh": "我们的看法一样。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feel-07",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To want to do or have something, used in the expression feel like.",
+      "definition_zh": "想要；想做（feel like）",
+      "grammar_zh": "feel like doing something 想做某事；feel like a drink 想喝一杯。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "一个人想象吃冰淇淋，蓝色思维泡中的食物。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I feel like eating some cake.",
+          "zh": "我想吃点蛋糕。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feel like eating",
+              "phrase": "feel like eating",
+              "zh": "想吃"
+            }
+          ]
+        },
+        {
+          "en": "Do you feel like going for a walk?",
+          "zh": "你想散步吗？",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feel like going",
+              "phrase": "feel like going",
+              "zh": "想去"
+            }
+          ]
+        },
+        {
+          "en": "She does not feel like working today.",
+          "zh": "她今天不想工作。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He felt like a hot drink.",
+          "zh": "他想喝杯热饮。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We feel like watching a movie.",
+          "zh": "我们想看电影。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feel-08",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "The atmosphere or impression that a place or situation gives you.",
+      "definition_zh": "氛围；整体感觉",
+      "grammar_zh": "a friendly feel 友好氛围；the feel of a place 一个地方给人的感觉。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "舒适的咖啡馆里人们友好聊天，蓝色温馨小灯。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The cafe has a friendly feel.",
+          "zh": "咖啡馆有友好的氛围。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "friendly feel",
+              "phrase": "friendly feel",
+              "zh": "友好氛围"
+            }
+          ]
+        },
+        {
+          "en": "I like the feel of this town.",
+          "zh": "我喜欢这个小镇给人的感觉。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The room has a modern feel.",
+          "zh": "这个房间有现代感。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "modern feel",
+              "phrase": "modern feel",
+              "zh": "现代感"
+            }
+          ]
+        },
+        {
+          "en": "The film has a strong feel of the past.",
+          "zh": "这部电影有浓厚的复古气息。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The school has a warm feel.",
+          "zh": "这所学校给人温馨的感觉。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "feel",
+      "feels",
+      "feeling",
+      "felt"
+    ],
+    "note_zh": "不规则动词 feel–felt–felt；感官、情绪、判断等由基本感知引申。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "touch",
+      "meaning_zh": "触摸"
+    },
+    {
+      "word": "emotion",
+      "meaning_zh": "情绪"
+    },
+    {
+      "word": "sense",
+      "meaning_zh": "感觉"
+    }
+  ],
   "source_entries": [
     {
       "entry": "feel",
@@ -35,7 +516,902 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F IY1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 153,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "become": [
+        "become"
+      ],
+      "aware": [
+        "aware"
+      ],
+      "of": [
+        "of"
+      ],
+      "something": [
+        "something"
+      ],
+      "through": [
+        "through"
+      ],
+      "your": [
+        "your"
+      ],
+      "body": [
+        "body"
+      ],
+      "or": [
+        "or"
+      ],
+      "sense": [
+        "sense"
+      ],
+      "touch": [
+        "touch"
+      ],
+      "I": [
+        "i"
+      ],
+      "can": [
+        "can"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "the": [
+        "the"
+      ],
+      "wind": [
+        "wind"
+      ],
+      "She": [
+        "she"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "move": [
+        "move"
+      ],
+      "He": [
+        "he"
+      ],
+      "a": [
+        "a"
+      ],
+      "pain": [
+        "pain"
+      ],
+      "in": [
+        "in"
+      ],
+      "his": [
+        "his"
+      ],
+      "leg": [
+        "leg"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "heat": [
+        "heat"
+      ],
+      "from": [
+        "from"
+      ],
+      "fire": [
+        "fire"
+      ],
+      "hand": [
+        "hand"
+      ],
+      "on": [
+        "on"
+      ],
+      "my": [
+        "my"
+      ],
+      "shoulder": [
+        "shoulder"
+      ],
+      "with": [
+        "with"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "to": [
+        "to"
+      ],
+      "find": [
+        "find"
+      ],
+      "out": [
+        "out"
+      ],
+      "what": [
+        "what"
+      ],
+      "it": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "like": [
+        "like"
+      ],
+      "Feel": [
+        "feel"
+      ],
+      "this": [
+        "this"
+      ],
+      "cloth": [
+        "cloth"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "her": [
+        "her"
+      ],
+      "for": [
+        "for"
+      ],
+      "keys": [
+        "key"
+      ],
+      "pocket": [
+        "pocket"
+      ],
+      "material": [
+        "material"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "see": [
+        "see"
+      ],
+      "how": [
+        "how"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "was": [
+        "be"
+      ],
+      "have": [
+        "have"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "physical": [
+        "physical"
+      ],
+      "condition": [
+        "condition"
+      ],
+      "emotion": [
+        "emotion"
+      ],
+      "tired": [
+        "tired"
+      ],
+      "today": [
+        "today"
+      ],
+      "feels": [
+        "feel"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "sick": [
+        "sick"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "Do": [
+        "do"
+      ],
+      "better": [
+        "better"
+      ],
+      "now": [
+        "now"
+      ],
+      "We": [
+        "we"
+      ],
+      "sad": [
+        "sad"
+      ],
+      "when": [
+        "when"
+      ],
+      "she": [
+        "she"
+      ],
+      "left": [
+        "left"
+      ],
+      "quality": [
+        "quality"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "touches": [
+        "touch"
+      ],
+      "experiences": [
+        "experience"
+      ],
+      "The": [
+        "the"
+      ],
+      "soft": [
+        "soft"
+      ],
+      "water": [
+        "water"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "This": [
+        "this"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "comfortable": [
+        "comfortable"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "room": [
+        "room"
+      ],
+      "warm": [
+        "warm"
+      ],
+      "and": [
+        "and"
+      ],
+      "friendly": [
+        "friendly"
+      ],
+      "that": [
+        "that"
+      ],
+      "notice": [
+        "notice"
+      ],
+      "touching": [
+        "touch"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "has": [
+        "have"
+      ],
+      "smooth": [
+        "smooth"
+      ],
+      "two": [
+        "two"
+      ],
+      "materials": [
+        "material"
+      ],
+      "different": [
+        "different"
+      ],
+      "cover": [
+        "cover"
+      ],
+      "liked": [
+        "like"
+      ],
+      "old": [
+        "old"
+      ],
+      "think": [
+        "think"
+      ],
+      "believe": [
+        "believe"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "as": [
+        "as"
+      ],
+      "personal": [
+        "personal"
+      ],
+      "opinion": [
+        "opinion"
+      ],
+      "right": [
+        "right"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "strongly": [
+        "strongly"
+      ],
+      "about": [
+        "about"
+      ],
+      "issue": [
+        "issue"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "not": [
+        "not"
+      ],
+      "fair": [
+        "fair"
+      ],
+      "we": [
+        "we"
+      ],
+      "should": [
+        "should"
+      ],
+      "wait": [
+        "wait"
+      ],
+      "same": [
+        "same"
+      ],
+      "way": [
+        "way"
+      ],
+      "want": [
+        "want"
+      ],
+      "do": [
+        "do"
+      ],
+      "used": [
+        "used"
+      ],
+      "expression": [
+        "expression"
+      ],
+      "eating": [
+        "eat"
+      ],
+      "some": [
+        "some"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "going": [
+        "go"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "does": [
+        "do"
+      ],
+      "working": [
+        "working"
+      ],
+      "hot": [
+        "hot"
+      ],
+      "drink": [
+        "drink"
+      ],
+      "watching": [
+        "watch"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "atmosphere": [
+        "atmosphere"
+      ],
+      "impression": [
+        "impression"
+      ],
+      "place": [
+        "place"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "gives": [
+        "give"
+      ],
+      "cafe": [
+        "cafe"
+      ],
+      "town": [
+        "town"
+      ],
+      "modern": [
+        "modern"
+      ],
+      "film": [
+        "film"
+      ],
+      "past": [
+        "past"
+      ],
+      "school": [
+        "school"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 41,
+    "audio_present": 41,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"feel\", \"sense_count\": 8, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "feel",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I can feel the wind.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -20.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She felt the ground move.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He felt a pain in his leg.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Can you feel the heat from the fire?",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I felt a hand on my shoulder.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -21.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Feel this cloth.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She felt the wall with her hand.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He felt for his keys in his pocket.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Can I feel the material?",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -17.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "I felt the bag to see how strong it was.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I feel tired today.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She feels happy at home.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "He felt sick in the morning.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Do you feel better now?",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We felt sad when she left.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The cloth feels soft.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -21.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The water feels cold.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.41,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "This chair feels comfortable.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The floor feels hard.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The room feels warm and friendly.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "I like the feel of this cloth.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The wood has a smooth feel.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The two materials have a different feel.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -20.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The cover has a soft feel.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.38,
+        "rms_dbfs": -20.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "He liked the feel of the old chair.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I feel that this is the right decision.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "She feels strongly about the issue.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "He felt that the plan was not fair.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "Do you feel we should wait?",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "We feel the same way.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "I feel like eating some cake.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "Do you feel like going for a walk?",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "She does not feel like working today.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "He felt like a hot drink.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "We feel like watching a movie.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "The cafe has a friendly feel.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "I like the feel of this town.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "The room has a modern feel.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "The film has a strong feel of the past.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "The school has a warm feel.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

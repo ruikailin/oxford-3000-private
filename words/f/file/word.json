@@ -2,27 +2,433 @@
   "word_id": "ox3000-file",
   "word": "file",
   "level": "B1",
+  "levels": [
+    "B1",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/faɪl/",
+  "syllables": [
+    "file"
+  ],
+  "display_word": "file",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "file-01",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A collection of papers or records about a particular person or subject.",
+      "definition_zh": "文件；档案",
+      "grammar_zh": "personal file 个人档案；case file 案卷。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一叠关于同一个人的记录文件放在蓝色档案袋中。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The doctor opened my medical file.",
+          "zh": "医生打开了我的医疗档案。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "medical file",
+              "phrase": "medical file",
+              "zh": "医疗档案"
+            }
+          ]
+        },
+        {
+          "en": "The police have a file on the case.",
+          "zh": "警方有这起案件的档案。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The file contains all the reports.",
+          "zh": "档案包含所有报告。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She added the letter to the file.",
+          "zh": "她把信放进档案里。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He read the file before the meeting.",
+          "zh": "他会前阅读了档案。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "file-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A container used to keep papers together and in order.",
+      "definition_zh": "文件夹；档案夹",
+      "grammar_zh": "put papers in a file 将文件放进文件夹。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一只蓝色纸质文件夹，里面有几页文件。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Put the papers in a file.",
+          "zh": "把文件放入文件夹。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I bought a new blue file.",
+          "zh": "我买了一个新的蓝色文件夹。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The file is on the shelf.",
+          "zh": "文件夹在架子上。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This file is full of papers.",
+          "zh": "这个文件夹里满是文件。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She carried the file into the office.",
+          "zh": "她把文件夹带进办公室。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "file-03",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "Information or a document stored on a computer under one name.",
+      "definition_zh": "电子文件",
+      "grammar_zh": "open a file 打开文件；save a file 保存文件。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "电脑屏幕上一个蓝色电子文档图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Open the file on your computer.",
+          "zh": "在电脑上打开文件。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Open the file",
+              "phrase": "Open the file",
+              "zh": "打开文件"
+            }
+          ]
+        },
+        {
+          "en": "Please save the file.",
+          "zh": "请保存文件。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "save the file",
+              "phrase": "save the file",
+              "zh": "保存文件"
+            }
+          ]
+        },
+        {
+          "en": "She sent the file by email.",
+          "zh": "她通过电子邮件发送了文件。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The file is too large to send.",
+          "zh": "文件太大，无法发送。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I cannot find the file.",
+          "zh": "我找不到该文件。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "file-04",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To put documents in a particular place or order so that they can be found later.",
+      "definition_zh": "归档；整理文件",
+      "grammar_zh": "file documents 将文件归档；file away 归档保存。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "工作人员把一份文件放入标记好的蓝色档案柜。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please file these papers.",
+          "zh": "请把这些文件归档。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She filed the reports by date.",
+          "zh": "她按日期整理报告。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He filed the letter away.",
+          "zh": "他把信归档保存了。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "filed the letter away",
+              "phrase": "filed the letter away",
+              "zh": "把信归档"
+            }
+          ]
+        },
+        {
+          "en": "The office files all its records.",
+          "zh": "办公室将所有记录归档。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I need to file this document.",
+          "zh": "我需要把这份文件归档。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "file-05",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To present an official document, request, or complaint to an organization or court.",
+      "definition_zh": "正式提交；提出（申请、投诉等）",
+      "grammar_zh": "file a complaint 提交投诉；file a report 提交报告。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一个人在服务机构柜台提交蓝色正式文件。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She filed a complaint about the service.",
+          "zh": "她就服务问题提交了投诉。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "filed a complaint",
+              "phrase": "filed a complaint",
+              "zh": "提交投诉"
+            }
+          ]
+        },
+        {
+          "en": "He filed a report with the police.",
+          "zh": "他向警方提交了报告。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "filed a report",
+              "phrase": "filed a report",
+              "zh": "提交报告"
+            }
+          ]
+        },
+        {
+          "en": "They filed the document in court.",
+          "zh": "他们向法庭提交了文件。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I need to file my tax return.",
+          "zh": "我需要提交纳税申报表。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "file my tax return",
+              "phrase": "file my tax return",
+              "zh": "提交纳税申报表"
+            }
+          ]
+        },
+        {
+          "en": "The company filed an official request.",
+          "zh": "公司正式提出了申请。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "file-06",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A tool with a rough surface used to make a hard material smooth or change its shape.",
+      "definition_zh": "锉刀；锉",
+      "grammar_zh": "a nail file 指甲锉。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "一个普通手工具小锉刀和常规木块，凸显粗糙锉面。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She used a nail file.",
+          "zh": "她使用了指甲锉。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "nail file",
+              "phrase": "nail file",
+              "zh": "指甲锉"
+            }
+          ]
+        },
+        {
+          "en": "The file has a rough surface.",
+          "zh": "锉刀表面粗糙。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He picked up the small file.",
+          "zh": "他拿起了小锉刀。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This file is for wood.",
+          "zh": "这把锉刀用于木材。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The tool box has a metal file.",
+          "zh": "工具箱里有一把金属锉刀。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "file-07",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To make a hard surface smooth or change its shape using a file.",
+      "definition_zh": "锉平；磨锉",
+      "grammar_zh": "file your nails 锉指甲；file down 锉平。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "一个人使用指甲锉简单修整指甲，无锋利武器。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She filed her nails.",
+          "zh": "她锉了指甲。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "filed her nails",
+              "phrase": "filed her nails",
+              "zh": "锉指甲"
+            }
+          ]
+        },
+        {
+          "en": "He filed the rough edge of the wood.",
+          "zh": "他锉了木材粗糙的边。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I need to file this nail.",
+          "zh": "我需要锉这片指甲。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The worker filed the small piece of wood.",
+          "zh": "工人锉了一小块木材。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She filed down the rough part.",
+          "zh": "她把粗糙部分锉平了。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "filed down",
+              "phrase": "filed down",
+              "zh": "锉平"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "file",
+      "files",
+      "filing",
+      "filed"
+    ],
+    "note_zh": "名词 B1 和动词 B2；文件、档案夹、提交、归档等。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "document",
+      "meaning_zh": "文件"
+    },
+    {
+      "word": "folder",
+      "meaning_zh": "文件夹"
+    },
+    {
+      "word": "record",
+      "meaning_zh": "记录"
+    }
+  ],
   "source_entries": [
     {
       "entry": "file",
@@ -35,7 +441,783 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F AY1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 130,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "collection": [
+        "collection"
+      ],
+      "of": [
+        "of"
+      ],
+      "papers": [
+        "paper"
+      ],
+      "or": [
+        "or"
+      ],
+      "records": [
+        "record"
+      ],
+      "about": [
+        "about"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "person": [
+        "person"
+      ],
+      "subject": [
+        "subject"
+      ],
+      "The": [
+        "the"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "opened": [
+        "open"
+      ],
+      "my": [
+        "my"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "file": [
+        "file"
+      ],
+      "police": [
+        "police"
+      ],
+      "have": [
+        "have"
+      ],
+      "on": [
+        "on"
+      ],
+      "the": [
+        "the"
+      ],
+      "case": [
+        "case"
+      ],
+      "contains": [
+        "contain"
+      ],
+      "all": [
+        "all"
+      ],
+      "reports": [
+        "report"
+      ],
+      "She": [
+        "she"
+      ],
+      "added": [
+        "add"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "to": [
+        "to"
+      ],
+      "He": [
+        "he"
+      ],
+      "read": [
+        "read"
+      ],
+      "before": [
+        "before"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "container": [
+        "container"
+      ],
+      "used": [
+        "used"
+      ],
+      "keep": [
+        "keep"
+      ],
+      "together": [
+        "together"
+      ],
+      "and": [
+        "and"
+      ],
+      "in": [
+        "in"
+      ],
+      "order": [
+        "order"
+      ],
+      "Put": [
+        "put"
+      ],
+      "I": [
+        "i"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "new": [
+        "new"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "is": [
+        "be"
+      ],
+      "shelf": [
+        "shelf"
+      ],
+      "This": [
+        "this"
+      ],
+      "full": [
+        "full"
+      ],
+      "carried": [
+        "carry"
+      ],
+      "into": [
+        "into"
+      ],
+      "office": [
+        "office"
+      ],
+      "Information": [
+        "information"
+      ],
+      "document": [
+        "document"
+      ],
+      "stored": [
+        "store"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "under": [
+        "under"
+      ],
+      "one": [
+        "one"
+      ],
+      "name": [
+        "name"
+      ],
+      "Open": [
+        "open"
+      ],
+      "your": [
+        "your"
+      ],
+      "Please": [
+        "please"
+      ],
+      "save": [
+        "save"
+      ],
+      "sent": [
+        "send"
+      ],
+      "by": [
+        "by"
+      ],
+      "email": [
+        "email"
+      ],
+      "too": [
+        "too"
+      ],
+      "large": [
+        "large"
+      ],
+      "send": [
+        "send"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "find": [
+        "find"
+      ],
+      "To": [
+        "to"
+      ],
+      "put": [
+        "put"
+      ],
+      "documents": [
+        "document"
+      ],
+      "place": [
+        "place"
+      ],
+      "so": [
+        "so"
+      ],
+      "that": [
+        "that"
+      ],
+      "they": [
+        "they"
+      ],
+      "can": [
+        "can"
+      ],
+      "be": [
+        "be"
+      ],
+      "found": [
+        "found"
+      ],
+      "later": [
+        "later"
+      ],
+      "these": [
+        "this"
+      ],
+      "filed": [
+        "file"
+      ],
+      "date": [
+        "date"
+      ],
+      "away": [
+        "away"
+      ],
+      "files": [
+        "file"
+      ],
+      "its": [
+        "its"
+      ],
+      "need": [
+        "need"
+      ],
+      "this": [
+        "this"
+      ],
+      "present": [
+        "present"
+      ],
+      "an": [
+        "an"
+      ],
+      "official": [
+        "official"
+      ],
+      "request": [
+        "request"
+      ],
+      "complaint": [
+        "complaint"
+      ],
+      "organization": [
+        "organization"
+      ],
+      "court": [
+        "court"
+      ],
+      "service": [
+        "service"
+      ],
+      "report": [
+        "report"
+      ],
+      "with": [
+        "with"
+      ],
+      "They": [
+        "they"
+      ],
+      "tax": [
+        "tax"
+      ],
+      "return": [
+        "return"
+      ],
+      "company": [
+        "company"
+      ],
+      "tool": [
+        "tool"
+      ],
+      "rough": [
+        "rough"
+      ],
+      "surface": [
+        "surface"
+      ],
+      "make": [
+        "make"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "material": [
+        "material"
+      ],
+      "smooth": [
+        "smooth"
+      ],
+      "change": [
+        "change"
+      ],
+      "shape": [
+        "shape"
+      ],
+      "nail": [
+        "nail"
+      ],
+      "has": [
+        "have"
+      ],
+      "picked": [
+        "pick"
+      ],
+      "up": [
+        "up"
+      ],
+      "small": [
+        "small"
+      ],
+      "for": [
+        "for"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "box": [
+        "box"
+      ],
+      "metal": [
+        "metal"
+      ],
+      "using": [
+        "use"
+      ],
+      "her": [
+        "her"
+      ],
+      "nails": [
+        "nail"
+      ],
+      "edge": [
+        "edge"
+      ],
+      "worker": [
+        "worker"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "down": [
+        "down"
+      ],
+      "part": [
+        "part"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"file\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "file",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -21.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The doctor opened my medical file.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The police have a file on the case.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The file contains all the reports.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She added the letter to the file.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He read the file before the meeting.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Put the papers in a file.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "I bought a new blue file.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.41,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The file is on the shelf.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "This file is full of papers.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -19.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She carried the file into the office.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Open the file on your computer.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Please save the file.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She sent the file by email.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The file is too large to send.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I cannot find the file.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Please file these papers.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She filed the reports by date.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He filed the letter away.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The office files all its records.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "I need to file this document.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -22.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "She filed a complaint about the service.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "He filed a report with the police.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "They filed the document in court.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "I need to file my tax return.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The company filed an official request.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "She used a nail file.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "The file has a rough surface.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "He picked up the small file.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "This file is for wood.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The tool box has a metal file.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -20.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "She filed her nails.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "He filed the rough edge of the wood.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "I need to file this nail.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The worker filed the small piece of wood.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "She filed down the rough part.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

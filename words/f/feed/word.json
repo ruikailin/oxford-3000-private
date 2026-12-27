@@ -2,27 +2,376 @@
   "word_id": "ox3000-feed",
   "word": "feed",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/fiːd/",
+  "syllables": [
+    "feed"
+  ],
+  "display_word": "feed",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "feed-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To give food to a person or animal.",
+      "definition_zh": "喂养；给……食物",
+      "grammar_zh": "feed a baby 喂宝宝；feed the dog 喂狗。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人给宠物狗的蓝色食盆放食物。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please feed the dog.",
+          "zh": "请给狗喂食。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feed the dog",
+              "phrase": "feed the dog",
+              "zh": "喂狗"
+            }
+          ]
+        },
+        {
+          "en": "She feeds her baby every morning.",
+          "zh": "她每天早上给宝宝喂食。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He fed the birds in the garden.",
+          "zh": "他在花园里给鸟喂食。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to feed the animals.",
+          "zh": "我们需要给动物喂食。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The farmer fed the cows.",
+          "zh": "农民给奶牛喂食。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feed-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To eat food, especially used about an animal.",
+      "definition_zh": "进食；以……为食",
+      "grammar_zh": "feed on 以……为食。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一只鸟在吃种子，蓝色突出食物。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Birds feed on seeds.",
+          "zh": "鸟以种子为食。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feed on",
+              "phrase": "feed on",
+              "zh": "以……为食"
+            }
+          ]
+        },
+        {
+          "en": "The animals feed at night.",
+          "zh": "这些动物夜间进食。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This fish feeds on small plants.",
+          "zh": "这种鱼以小型植物为食。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The cows are feeding in the field.",
+          "zh": "奶牛正在田野里吃东西。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The young birds feed every morning.",
+          "zh": "幼鸟每天早上进食。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feed-03",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "Food given to animals, especially on a farm.",
+      "definition_zh": "饲料",
+      "grammar_zh": "animal feed 动物饲料；a bag of feed 一袋饲料。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "农场里有一袋动物饲料和一个蓝色饲料盆。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The farmer bought animal feed.",
+          "zh": "农民买了动物饲料。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "animal feed",
+              "phrase": "animal feed",
+              "zh": "动物饲料"
+            }
+          ]
+        },
+        {
+          "en": "The feed is stored in this building.",
+          "zh": "饲料存放在这栋建筑里。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need another bag of feed.",
+          "zh": "我们需要再买一袋饲料。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bag of feed",
+              "phrase": "bag of feed",
+              "zh": "一袋饲料"
+            }
+          ]
+        },
+        {
+          "en": "This feed is for the cows.",
+          "zh": "这种饲料是给奶牛吃的。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The price of feed went up.",
+          "zh": "饲料价格上涨了。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feed-04",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "An amount of milk or food given to a baby at one time.",
+      "definition_zh": "一次喂食；一顿奶（常见于英式英语）",
+      "grammar_zh": "a baby's feed 宝宝一次吃奶。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "父母抱着婴儿，蓝色奶瓶表示一次喂养。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The baby needs a feed.",
+          "zh": "宝宝需要喂一次奶。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She prepared the next feed.",
+          "zh": "她准备了下一顿奶。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "next feed",
+              "phrase": "next feed",
+              "zh": "下一顿奶"
+            }
+          ]
+        },
+        {
+          "en": "He slept after his evening feed.",
+          "zh": "他晚上喝完奶就睡着了。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The baby was happy after a feed.",
+          "zh": "喂奶后宝宝很开心。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is getting ready for the baby's feed.",
+          "zh": "她正在为宝宝这次喂食做准备。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feed-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To supply something over time or put it into a machine or system.",
+      "definition_zh": "输送；供给；输入",
+      "grammar_zh": "feed something into something 把某物送入……。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一张纸沿箭头送入普通打印机。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Feed the paper into the machine.",
+          "zh": "把纸送入机器。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Feed the paper into",
+              "phrase": "Feed the paper into",
+              "zh": "把纸送进"
+            }
+          ]
+        },
+        {
+          "en": "The river feeds the lake.",
+          "zh": "这条河给湖泊供水。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They fed the information into the computer.",
+          "zh": "他们把信息输入电脑。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The system feeds data to the screen.",
+          "zh": "系统向屏幕输送数据。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This pipe feeds water into the building.",
+          "zh": "这根管道向建筑物输水。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "feed-06",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A continuous supply of news, pictures, or information on a website or other system.",
+      "definition_zh": "信息流；动态消息",
+      "grammar_zh": "a news feed 新闻信息流；live feed 实时信息流。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "手机屏幕上连续出现多个蓝色新闻信息卡片。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I read the news feed every morning.",
+          "zh": "我每天早上阅读新闻信息流。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "news feed",
+              "phrase": "news feed",
+              "zh": "新闻信息流"
+            }
+          ]
+        },
+        {
+          "en": "She saw the story in her feed.",
+          "zh": "她在动态消息流中看到了这条新闻。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The website has a live feed.",
+          "zh": "网站提供实时信息流。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live feed",
+              "phrase": "live feed",
+              "zh": "实时信息流"
+            }
+          ]
+        },
+        {
+          "en": "He shared a photo from his feed.",
+          "zh": "他分享了信息流中的一张照片。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The feed shows new posts first.",
+          "zh": "信息流先显示新帖子。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "feed",
+      "feeds",
+      "feeding",
+      "fed"
+    ],
+    "note_zh": "不规则动词 feed–fed–fed；动词 A2，名词 B2。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "food",
+      "meaning_zh": "食物"
+    },
+    {
+      "word": "eat",
+      "meaning_zh": "吃"
+    },
+    {
+      "word": "supply",
+      "meaning_zh": "供应"
+    }
+  ],
   "source_entries": [
     {
       "entry": "feed",
@@ -35,7 +384,694 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F IY1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 117,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "give": [
+        "give"
+      ],
+      "food": [
+        "food"
+      ],
+      "to": [
+        "to"
+      ],
+      "a": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "or": [
+        "or"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "Please": [
+        "please"
+      ],
+      "feed": [
+        "feed"
+      ],
+      "the": [
+        "the"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "She": [
+        "she"
+      ],
+      "feeds": [
+        "feed"
+      ],
+      "her": [
+        "her"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "every": [
+        "every"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "He": [
+        "he"
+      ],
+      "fed": [
+        "feed"
+      ],
+      "birds": [
+        "bird"
+      ],
+      "in": [
+        "in"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "The": [
+        "the"
+      ],
+      "farmer": [
+        "farmer"
+      ],
+      "cows": [
+        "cow"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "used": [
+        "used"
+      ],
+      "about": [
+        "about"
+      ],
+      "an": [
+        "an"
+      ],
+      "Birds": [
+        "bird"
+      ],
+      "on": [
+        "on"
+      ],
+      "seeds": [
+        "seed"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ],
+      "This": [
+        "this"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "small": [
+        "small"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "are": [
+        "be"
+      ],
+      "feeding": [
+        "feed"
+      ],
+      "field": [
+        "field"
+      ],
+      "young": [
+        "young"
+      ],
+      "Food": [
+        "food"
+      ],
+      "given": [
+        "give"
+      ],
+      "farm": [
+        "farm"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "is": [
+        "be"
+      ],
+      "stored": [
+        "store"
+      ],
+      "this": [
+        "this"
+      ],
+      "building": [
+        "building"
+      ],
+      "another": [
+        "another"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "of": [
+        "of"
+      ],
+      "for": [
+        "for"
+      ],
+      "price": [
+        "price"
+      ],
+      "went": [
+        "go"
+      ],
+      "up": [
+        "up"
+      ],
+      "An": [
+        "an"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "one": [
+        "one"
+      ],
+      "time": [
+        "time"
+      ],
+      "needs": [
+        "need"
+      ],
+      "prepared": [
+        "prepared"
+      ],
+      "next": [
+        "next"
+      ],
+      "slept": [
+        "sleep"
+      ],
+      "after": [
+        "after"
+      ],
+      "his": [
+        "his"
+      ],
+      "evening": [
+        "evening"
+      ],
+      "was": [
+        "be"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "getting": [
+        "get"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "baby's": [
+        "baby"
+      ],
+      "supply": [
+        "supply"
+      ],
+      "something": [
+        "something"
+      ],
+      "over": [
+        "over"
+      ],
+      "put": [
+        "put"
+      ],
+      "it": [
+        "it"
+      ],
+      "into": [
+        "into"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "system": [
+        "system"
+      ],
+      "Feed": [
+        "feed"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "river": [
+        "river"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "They": [
+        "they"
+      ],
+      "information": [
+        "information"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "data": [
+        "data"
+      ],
+      "screen": [
+        "screen"
+      ],
+      "pipe": [
+        "pipe"
+      ],
+      "water": [
+        "water"
+      ],
+      "A": [
+        "a"
+      ],
+      "continuous": [
+        "continuous"
+      ],
+      "news": [
+        "news"
+      ],
+      "pictures": [
+        "picture"
+      ],
+      "website": [
+        "website"
+      ],
+      "other": [
+        "other"
+      ],
+      "I": [
+        "i"
+      ],
+      "read": [
+        "read"
+      ],
+      "saw": [
+        "see"
+      ],
+      "story": [
+        "story"
+      ],
+      "has": [
+        "have"
+      ],
+      "live": [
+        "live"
+      ],
+      "shared": [
+        "share"
+      ],
+      "photo": [
+        "photo"
+      ],
+      "from": [
+        "from"
+      ],
+      "shows": [
+        "show"
+      ],
+      "new": [
+        "new"
+      ],
+      "posts": [
+        "post"
+      ],
+      "first": [
+        "first"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"feed\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "feed",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Please feed the dog.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She feeds her baby every morning.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -21.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He fed the birds in the garden.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We need to feed the animals.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The farmer fed the cows.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Birds feed on seeds.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -20.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The animals feed at night.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.27,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "This fish feeds on small plants.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The cows are feeding in the field.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The young birds feed every morning.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The farmer bought animal feed.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The feed is stored in this building.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "We need another bag of feed.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -17.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "This feed is for the cows.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -20.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The price of feed went up.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The baby needs a feed.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -21.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She prepared the next feed.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He slept after his evening feed.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -21.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The baby was happy after a feed.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -20.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "She is getting ready for the baby's feed.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Feed the paper into the machine.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -20.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The river feeds the lake.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "They fed the information into the computer.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The system feeds data to the screen.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "This pipe feeds water into the building.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I read the news feed every morning.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -22.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "She saw the story in her feed.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The website has a live feed.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "He shared a photo from his feed.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The feed shows new posts first.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
