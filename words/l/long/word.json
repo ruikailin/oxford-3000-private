@@ -2,26 +2,355 @@
   "word_id": "ox3000-long",
   "word": "long",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adj., adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/lɔŋ/",
+  "syllables": [
+    "long"
+  ],
+  "display_word": "long",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "long-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Measuring a great distance from one end to the other.",
+      "definition_zh": "长的（长度）",
+      "grammar_zh": "a long road、long hair；数字 + long。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一把长尺与一把短尺对比。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She has long hair.",
+          "zh": "她有长头发。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long hair",
+              "phrase": "long hair",
+              "zh": "长头发"
+            }
+          ]
+        },
+        {
+          "en": "We walked along a long road.",
+          "zh": "我们沿着长路走。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long road",
+              "phrase": "long road",
+              "zh": "长路"
+            }
+          ]
+        },
+        {
+          "en": "The table is two meters long.",
+          "zh": "桌子长两米。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "two meters long",
+              "phrase": "two meters long",
+              "zh": "两米长"
+            }
+          ]
+        },
+        {
+          "en": "He wore a long coat.",
+          "zh": "他穿着长外套。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long coat",
+              "phrase": "long coat",
+              "zh": "长外套"
+            }
+          ]
+        },
+        {
+          "en": "This line is longer than that one.",
+          "zh": "这条线比那条长。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "longer than",
+              "phrase": "longer than",
+              "zh": "比……长"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "long-02",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Continuing for a great period of time.",
+      "definition_zh": "长时间的；漫长的",
+      "grammar_zh": "a long time、long day、long meeting。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一条长时间线旁有时钟。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "It was a long day.",
+          "zh": "那是漫长的一天。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long day",
+              "phrase": "long day",
+              "zh": "漫长的一天"
+            }
+          ]
+        },
+        {
+          "en": "We had a long meeting.",
+          "zh": "我们开了很久的会。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long meeting",
+              "phrase": "long meeting",
+              "zh": "长时间会议"
+            }
+          ]
+        },
+        {
+          "en": "The trip took a long time.",
+          "zh": "旅行花了很长时间。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a long time",
+              "phrase": "a long time",
+              "zh": "很长时间"
+            }
+          ]
+        },
+        {
+          "en": "She took a long vacation.",
+          "zh": "她休了一个长假。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long vacation",
+              "phrase": "long vacation",
+              "zh": "长假"
+            }
+          ]
+        },
+        {
+          "en": "That is a long wait.",
+          "zh": "那是漫长的等待。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long wait",
+              "phrase": "long wait",
+              "zh": "漫长等待"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "long-03",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "For a great period of time.",
+      "definition_zh": "长久地；很久",
+      "grammar_zh": "how long；not long；too long。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人在时钟旁长期等候，蓝色时间箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "How long have you been here?",
+          "zh": "你在这里多久了？",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "How long",
+              "phrase": "how long",
+              "zh": "多久"
+            }
+          ]
+        },
+        {
+          "en": "Do not stay too long.",
+          "zh": "不要待太久。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too long",
+              "phrase": "too long",
+              "zh": "太久"
+            }
+          ]
+        },
+        {
+          "en": "I waited long enough.",
+          "zh": "我等得够久了。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long enough",
+              "phrase": "long enough",
+              "zh": "够久"
+            }
+          ]
+        },
+        {
+          "en": "The rain did not last long.",
+          "zh": "雨没有持续很久。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last long",
+              "phrase": "last long",
+              "zh": "持续很久"
+            }
+          ]
+        },
+        {
+          "en": "She has not lived here long.",
+          "zh": "她住在这里没有多久。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lived here long",
+              "phrase": "lived here long",
+              "zh": "在这里住很久"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "long-04",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "Throughout a whole period of time.",
+      "definition_zh": "整整；全程",
+      "grammar_zh": "all day long、all night long；day/week + long。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "日出到日落的一天时间线。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We worked all day long.",
+          "zh": "我们工作了一整天。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "all day long",
+              "phrase": "all day long",
+              "zh": "一整天"
+            }
+          ]
+        },
+        {
+          "en": "The baby cried all night long.",
+          "zh": "宝宝哭了一整夜。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "all night long",
+              "phrase": "all night long",
+              "zh": "整夜"
+            }
+          ]
+        },
+        {
+          "en": "It rained all week long.",
+          "zh": "雨下了一整周。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "all week long",
+              "phrase": "all week long",
+              "zh": "整周"
+            }
+          ]
+        },
+        {
+          "en": "They played all afternoon long.",
+          "zh": "他们玩了整整一下午。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "all afternoon long",
+              "phrase": "all afternoon long",
+              "zh": "整下午"
+            }
+          ]
+        },
+        {
+          "en": "The shop was busy all month long.",
+          "zh": "商店整整一个月都很忙。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "all month long",
+              "phrase": "all month long",
+              "zh": "整月"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "long",
+      "longer",
+      "longest"
+    ],
+    "note_zh": "形容词与副词；比较级 longer；how long 问长度或时长。原索引 long1 不含渴望的动词义。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "short",
+      "meaning_zh": "短的"
+    },
+    {
+      "word": "length",
+      "meaning_zh": "长度"
+    },
+    {
+      "word": "time",
+      "meaning_zh": "时间"
+    }
+  ],
   "source_entries": [
     {
       "entry": "long1",
@@ -29,7 +358,480 @@
       "pos": "adj., adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L AO1 NG. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 79,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Measuring": [
+        "measure"
+      ],
+      "a": [
+        "a"
+      ],
+      "great": [
+        "great"
+      ],
+      "distance": [
+        "distance"
+      ],
+      "from": [
+        "from"
+      ],
+      "one": [
+        "one"
+      ],
+      "end": [
+        "end"
+      ],
+      "to": [
+        "to"
+      ],
+      "the": [
+        "the"
+      ],
+      "other": [
+        "other"
+      ],
+      "She": [
+        "she"
+      ],
+      "has": [
+        "have"
+      ],
+      "long": [
+        "long"
+      ],
+      "hair": [
+        "hair"
+      ],
+      "We": [
+        "we"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "along": [
+        "along"
+      ],
+      "road": [
+        "road"
+      ],
+      "The": [
+        "the"
+      ],
+      "table": [
+        "table"
+      ],
+      "is": [
+        "be"
+      ],
+      "two": [
+        "two"
+      ],
+      "meters": [
+        "meter"
+      ],
+      "He": [
+        "he"
+      ],
+      "wore": [
+        "wear"
+      ],
+      "coat": [
+        "coat"
+      ],
+      "This": [
+        "this"
+      ],
+      "line": [
+        "line"
+      ],
+      "longer": [
+        "long"
+      ],
+      "than": [
+        "than"
+      ],
+      "that": [
+        "that"
+      ],
+      "Continuing": [
+        "continue"
+      ],
+      "for": [
+        "for"
+      ],
+      "period": [
+        "period"
+      ],
+      "of": [
+        "of"
+      ],
+      "time": [
+        "time"
+      ],
+      "It": [
+        "it"
+      ],
+      "was": [
+        "be"
+      ],
+      "day": [
+        "day"
+      ],
+      "had": [
+        "have"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "took": [
+        "take"
+      ],
+      "vacation": [
+        "vacation"
+      ],
+      "That": [
+        "that"
+      ],
+      "wait": [
+        "wait"
+      ],
+      "For": [
+        "for"
+      ],
+      "How": [
+        "how"
+      ],
+      "have": [
+        "have"
+      ],
+      "you": [
+        "you"
+      ],
+      "been": [
+        "be"
+      ],
+      "here": [
+        "here"
+      ],
+      "how": [
+        "how"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "too": [
+        "too"
+      ],
+      "I": [
+        "i"
+      ],
+      "waited": [
+        "wait"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "did": [
+        "do"
+      ],
+      "last": [
+        "last"
+      ],
+      "lived": [
+        "live"
+      ],
+      "Throughout": [
+        "throughout"
+      ],
+      "whole": [
+        "whole"
+      ],
+      "worked": [
+        "work"
+      ],
+      "all": [
+        "all"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "cried": [
+        "cry"
+      ],
+      "night": [
+        "night"
+      ],
+      "rained": [
+        "rain"
+      ],
+      "week": [
+        "week"
+      ],
+      "They": [
+        "they"
+      ],
+      "played": [
+        "play"
+      ],
+      "afternoon": [
+        "afternoon"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "busy": [
+        "busy"
+      ],
+      "month": [
+        "month"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"long\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "long",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -16.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She has long hair.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We walked along a long road.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.42,
+        "rms_dbfs": -20.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The table is two meters long.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He wore a long coat.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "This line is longer than that one.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "It was a long day.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "We had a long meeting.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The trip took a long time.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She took a long vacation.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -17.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "That is a long wait.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -16.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "How long have you been here?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Do not stay too long.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -16.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "I waited long enough.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The rain did not last long.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "She has not lived here long.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "We worked all day long.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The baby cried all night long.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -21.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "It rained all week long.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "They played all afternoon long.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -21.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The shop was busy all month long.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

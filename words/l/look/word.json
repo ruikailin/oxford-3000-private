@@ -2,27 +2,583 @@
   "word_id": "ox3000-look",
   "word": "look",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/lʊk/",
+  "syllables": [
+    "look"
+  ],
+  "display_word": "look",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "look-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To turn your eyes toward someone or something in order to see.",
+      "definition_zh": "看；望；注视",
+      "grammar_zh": "look at + 宾语；look around；look up/down。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物眼睛望向画，蓝色视线箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Look at this picture.",
+          "zh": "看这张图片。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Look at this picture",
+              "phrase": "look at this picture",
+              "zh": "看这张图"
+            }
+          ]
+        },
+        {
+          "en": "She looked out of the window.",
+          "zh": "她朝窗外看。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looked out of the window",
+              "phrase": "looked out of the window",
+              "zh": "向窗外看"
+            }
+          ]
+        },
+        {
+          "en": "He looked around the room.",
+          "zh": "他环顾房间。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looked around",
+              "phrase": "looked around",
+              "zh": "环顾"
+            }
+          ]
+        },
+        {
+          "en": "Look up at the sky.",
+          "zh": "抬头看天空。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Look up",
+              "phrase": "look up",
+              "zh": "向上看"
+            }
+          ]
+        },
+        {
+          "en": "They looked at me.",
+          "zh": "他们看着我。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looked at me",
+              "phrase": "looked at me",
+              "zh": "看着我"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "look-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "An act of looking at someone or something.",
+      "definition_zh": "看；一眼",
+      "grammar_zh": "have/take a look；a quick look；take a look at。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人弯腰看桌上的照片。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can I have a look?",
+          "zh": "我可以看一眼吗？",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "have a look",
+              "phrase": "have a look",
+              "zh": "看一看"
+            }
+          ]
+        },
+        {
+          "en": "Take a look at this map.",
+          "zh": "看一下这张地图。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Take a look at",
+              "phrase": "take a look at",
+              "zh": "看一下"
+            }
+          ]
+        },
+        {
+          "en": "She gave the paper a quick look.",
+          "zh": "她快速看了一眼那张纸。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "quick look",
+              "phrase": "quick look",
+              "zh": "快速看一眼"
+            }
+          ]
+        },
+        {
+          "en": "We took a close look at the old house.",
+          "zh": "我们仔细看了那座老房子。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "close look",
+              "phrase": "close look",
+              "zh": "仔细看"
+            }
+          ]
+        },
+        {
+          "en": "He had another look at the picture.",
+          "zh": "他又看了一眼这张图片。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "another look",
+              "phrase": "another look",
+              "zh": "再看一眼"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "look-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To search for someone or something.",
+      "definition_zh": "寻找；搜寻",
+      "grammar_zh": "look for + 人／事物；look everywhere for。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人用放大镜找钥匙。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I am looking for my keys.",
+          "zh": "我正在找钥匙。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looking for my keys",
+              "phrase": "looking for my keys",
+              "zh": "找钥匙"
+            }
+          ]
+        },
+        {
+          "en": "She looked for a new job.",
+          "zh": "她找过新工作。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looked for a new job",
+              "phrase": "looked for a new job",
+              "zh": "寻找新工作"
+            }
+          ]
+        },
+        {
+          "en": "We are looking for a place to eat.",
+          "zh": "我们正在找吃饭的地方。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looking for a place",
+              "phrase": "looking for a place",
+              "zh": "寻找地方"
+            }
+          ]
+        },
+        {
+          "en": "He looked everywhere for the bag.",
+          "zh": "他到处找包。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looked everywhere for",
+              "phrase": "looked everywhere for",
+              "zh": "到处找"
+            }
+          ]
+        },
+        {
+          "en": "They look for help online.",
+          "zh": "他们在网上寻找帮助。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look for help",
+              "phrase": "look for help",
+              "zh": "寻求帮助"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "look-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To appear to be a certain way from what someone sees.",
+      "definition_zh": "看起来；显得",
+      "grammar_zh": "look + 形容词；look like + 名词。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个外观看起来疲惫的人，表情与姿态显示疲倦。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "You look tired today.",
+          "zh": "你今天看起来很累。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look tired",
+              "phrase": "look tired",
+              "zh": "看起来疲倦"
+            }
+          ]
+        },
+        {
+          "en": "The food looks good.",
+          "zh": "食物看起来不错。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looks good",
+              "phrase": "looks good",
+              "zh": "看起来不错"
+            }
+          ]
+        },
+        {
+          "en": "She looks like her sister.",
+          "zh": "她看起来像姐姐。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looks like",
+              "phrase": "looks like",
+              "zh": "看起来像"
+            }
+          ]
+        },
+        {
+          "en": "The sky looks dark.",
+          "zh": "天空看起来很暗。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looks dark",
+              "phrase": "looks dark",
+              "zh": "看起来很暗"
+            }
+          ]
+        },
+        {
+          "en": "He looked happy after the test.",
+          "zh": "考试后他看起来很开心。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looked happy",
+              "phrase": "looked happy",
+              "zh": "看起来开心"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "look-05",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The appearance of a person or thing, or an expression on someone's face.",
+      "definition_zh": "外观；样子；表情",
+      "grammar_zh": "the look of；a look of surprise；a new look。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "人物两种不同面部表情和外观示意。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I like the look of this room.",
+          "zh": "我喜欢这个房间的样子。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look of this room",
+              "phrase": "look of this room",
+              "zh": "房间的样子"
+            }
+          ]
+        },
+        {
+          "en": "She had a sad look on her face.",
+          "zh": "她脸上有悲伤的表情。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sad look",
+              "phrase": "sad look",
+              "zh": "悲伤表情"
+            }
+          ]
+        },
+        {
+          "en": "The new paint gives the house a fresh look.",
+          "zh": "新油漆让房子焕然一新。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fresh look",
+              "phrase": "fresh look",
+              "zh": "新面貌"
+            }
+          ]
+        },
+        {
+          "en": "He gave me a strange look.",
+          "zh": "他奇怪地看了我一眼。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "strange look",
+              "phrase": "strange look",
+              "zh": "奇怪的眼神"
+            }
+          ]
+        },
+        {
+          "en": "The child had a look of surprise.",
+          "zh": "孩子脸上露出惊讶表情。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look of surprise",
+              "phrase": "look of surprise",
+              "zh": "惊讶的表情"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "look-06",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To examine or consider information or a problem carefully.",
+      "definition_zh": "查看；审视；考虑",
+      "grammar_zh": "look at a problem、look into a matter；look up information。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "人物仔细查看多份文件及放大镜。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We need to look at the problem.",
+          "zh": "我们需要研究这个问题。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look at the problem",
+              "phrase": "look at the problem",
+              "zh": "研究问题"
+            }
+          ]
+        },
+        {
+          "en": "The police will look into the matter.",
+          "zh": "警方将调查此事。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look into the matter",
+              "phrase": "look into the matter",
+              "zh": "调查此事"
+            }
+          ]
+        },
+        {
+          "en": "Look up the word in a dictionary.",
+          "zh": "在词典里查找这个词。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Look up the word",
+              "phrase": "look up the word",
+              "zh": "查词"
+            }
+          ]
+        },
+        {
+          "en": "She looked over the report.",
+          "zh": "她审阅了报告。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looked over the report",
+              "phrase": "looked over the report",
+              "zh": "审阅报告"
+            }
+          ]
+        },
+        {
+          "en": "He will look at the facts first.",
+          "zh": "他会先查看事实。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look at the facts",
+              "phrase": "look at the facts",
+              "zh": "查看事实"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "look-07",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To take care of someone or something, used with after.",
+      "definition_zh": "照顾；照看",
+      "grammar_zh": "look after + 人／物。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "一个人照料幼儿，另一侧有水杯和玩具。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She looks after her young brother.",
+          "zh": "她照顾年幼的弟弟。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looks after",
+              "phrase": "looks after",
+              "zh": "照顾"
+            }
+          ]
+        },
+        {
+          "en": "Can you look after my dog?",
+          "zh": "你能照看我的狗吗？",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look after my dog",
+              "phrase": "look after my dog",
+              "zh": "照看狗"
+            }
+          ]
+        },
+        {
+          "en": "He looked after his parents.",
+          "zh": "他照顾了父母。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looked after his parents",
+              "phrase": "looked after his parents",
+              "zh": "照顾父母"
+            }
+          ]
+        },
+        {
+          "en": "We look after the plants at school.",
+          "zh": "我们照料学校的植物。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look after the plants",
+              "phrase": "look after the plants",
+              "zh": "照料植物"
+            }
+          ]
+        },
+        {
+          "en": "Please look after yourself.",
+          "zh": "请照顾好自己。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look after yourself",
+              "phrase": "look after yourself",
+              "zh": "照顾自己"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "look",
+      "looks",
+      "looked",
+      "looking"
+    ],
+    "note_zh": "动词 look at 主动看，look + 形容词表示看起来；名词可数或不可数依语义。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "see",
+      "meaning_zh": "看见"
+    },
+    {
+      "word": "watch",
+      "meaning_zh": "观看"
+    },
+    {
+      "word": "appear",
+      "meaning_zh": "显得"
+    }
+  ],
   "source_entries": [
     {
       "entry": "look",
@@ -35,7 +591,780 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L UH1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 129,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "turn": [
+        "turn"
+      ],
+      "your": [
+        "your"
+      ],
+      "eyes": [
+        "eye"
+      ],
+      "toward": [
+        "toward"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "or": [
+        "or"
+      ],
+      "something": [
+        "something"
+      ],
+      "in": [
+        "in"
+      ],
+      "order": [
+        "order"
+      ],
+      "to": [
+        "to"
+      ],
+      "see": [
+        "see"
+      ],
+      "Look": [
+        "look"
+      ],
+      "at": [
+        "at"
+      ],
+      "this": [
+        "this"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "look": [
+        "look"
+      ],
+      "She": [
+        "she"
+      ],
+      "looked": [
+        "look"
+      ],
+      "out": [
+        "out"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "window": [
+        "window"
+      ],
+      "He": [
+        "he"
+      ],
+      "around": [
+        "around"
+      ],
+      "room": [
+        "room"
+      ],
+      "up": [
+        "up"
+      ],
+      "sky": [
+        "sky"
+      ],
+      "They": [
+        "they"
+      ],
+      "me": [
+        "me"
+      ],
+      "An": [
+        "an"
+      ],
+      "act": [
+        "act"
+      ],
+      "looking": [
+        "look"
+      ],
+      "Can": [
+        "can"
+      ],
+      "I": [
+        "i"
+      ],
+      "have": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "Take": [
+        "take"
+      ],
+      "map": [
+        "map"
+      ],
+      "take": [
+        "take"
+      ],
+      "gave": [
+        "give"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "quick": [
+        "quick"
+      ],
+      "We": [
+        "we"
+      ],
+      "took": [
+        "take"
+      ],
+      "close": [
+        "close"
+      ],
+      "old": [
+        "old"
+      ],
+      "house": [
+        "house"
+      ],
+      "had": [
+        "have"
+      ],
+      "another": [
+        "another"
+      ],
+      "search": [
+        "search"
+      ],
+      "for": [
+        "for"
+      ],
+      "am": [
+        "be"
+      ],
+      "my": [
+        "my"
+      ],
+      "keys": [
+        "key"
+      ],
+      "new": [
+        "new"
+      ],
+      "job": [
+        "job"
+      ],
+      "are": [
+        "be"
+      ],
+      "place": [
+        "place"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "everywhere": [
+        "everywhere"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "help": [
+        "help"
+      ],
+      "online": [
+        "online"
+      ],
+      "appear": [
+        "appear"
+      ],
+      "be": [
+        "be"
+      ],
+      "certain": [
+        "certain"
+      ],
+      "way": [
+        "way"
+      ],
+      "from": [
+        "from"
+      ],
+      "what": [
+        "what"
+      ],
+      "sees": [
+        "see"
+      ],
+      "You": [
+        "you"
+      ],
+      "tired": [
+        "tired"
+      ],
+      "today": [
+        "today"
+      ],
+      "The": [
+        "the"
+      ],
+      "food": [
+        "food"
+      ],
+      "looks": [
+        "look"
+      ],
+      "good": [
+        "good"
+      ],
+      "like": [
+        "like"
+      ],
+      "her": [
+        "her"
+      ],
+      "sister": [
+        "sister"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "after": [
+        "after"
+      ],
+      "test": [
+        "test"
+      ],
+      "appearance": [
+        "appearance"
+      ],
+      "person": [
+        "person"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "an": [
+        "an"
+      ],
+      "expression": [
+        "expression"
+      ],
+      "on": [
+        "on"
+      ],
+      "someone's": [
+        "someone"
+      ],
+      "face": [
+        "face"
+      ],
+      "sad": [
+        "sad"
+      ],
+      "paint": [
+        "paint"
+      ],
+      "gives": [
+        "give"
+      ],
+      "fresh": [
+        "fresh"
+      ],
+      "strange": [
+        "strange"
+      ],
+      "child": [
+        "child"
+      ],
+      "surprise": [
+        "surprise"
+      ],
+      "examine": [
+        "examine"
+      ],
+      "consider": [
+        "consider"
+      ],
+      "information": [
+        "information"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "carefully": [
+        "carefully"
+      ],
+      "need": [
+        "need"
+      ],
+      "police": [
+        "police"
+      ],
+      "will": [
+        "will"
+      ],
+      "into": [
+        "into"
+      ],
+      "matter": [
+        "matter"
+      ],
+      "word": [
+        "word"
+      ],
+      "dictionary": [
+        "dictionary"
+      ],
+      "over": [
+        "over"
+      ],
+      "report": [
+        "report"
+      ],
+      "facts": [
+        "fact"
+      ],
+      "first": [
+        "first"
+      ],
+      "care": [
+        "care"
+      ],
+      "used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "young": [
+        "young"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "you": [
+        "you"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "his": [
+        "his"
+      ],
+      "parents": [
+        "parent"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "school": [
+        "school"
+      ],
+      "Please": [
+        "please"
+      ],
+      "yourself": [
+        "yourself"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"look\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "look",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -17.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Look at this picture.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She looked out of the window.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He looked around the room.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Look up at the sky.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "They looked at me.",
+        "duration_sec": 1.311,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Can I have a look?",
+        "duration_sec": 1.418,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Take a look at this map.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -17.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She gave the paper a quick look.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We took a close look at the old house.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He had another look at the picture.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I am looking for my keys.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.41,
+        "rms_dbfs": -21.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She looked for a new job.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "We are looking for a place to eat.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He looked everywhere for the bag.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -20.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "They look for help online.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "You look tired today.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -17.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The food looks good.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She looks like her sister.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The sky looks dark.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.4,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He looked happy after the test.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "I like the look of this room.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "She had a sad look on her face.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The new paint gives the house a fresh look.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "He gave me a strange look.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The child had a look of surprise.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -20.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "We need to look at the problem.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.48,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "The police will look into the matter.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "Look up the word in a dictionary.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "She looked over the report.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "He will look at the facts first.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -17.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "She looks after her young brother.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -22.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "Can you look after my dog?",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "He looked after his parents.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -22.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "We look after the plants at school.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "Please look after yourself.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,27 +2,674 @@
   "word_id": "ox3000-live",
   "word": "live",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B1"
+  ],
   "part_of_speech": [
     "v.",
     "adj., adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/lɪv/（v.）；/laɪv/（adj., adv.）",
+  "syllables": [
+    "live"
+  ],
+  "display_word": "live",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "live-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To be alive rather than dead.",
+      "definition_zh": "活着；生存",
+      "grammar_zh": "/lɪv/；live for + 时长；live to be + 年龄。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一株生长的植物和生命象征。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Fish live in water.",
+          "zh": "鱼生活在水中。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live in water",
+              "phrase": "live in water",
+              "zh": "生活在水中"
+            }
+          ]
+        },
+        {
+          "en": "Plants cannot live without water.",
+          "zh": "植物没有水就不能生存。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live without water",
+              "phrase": "live without water",
+              "zh": "没有水生存"
+            }
+          ]
+        },
+        {
+          "en": "He lived to be ninety.",
+          "zh": "他活到了九十岁。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lived to be ninety",
+              "phrase": "lived to be ninety",
+              "zh": "活到九十岁"
+            }
+          ]
+        },
+        {
+          "en": "Some birds live for many years.",
+          "zh": "有些鸟可以活很多年。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live for many years",
+              "phrase": "live for many years",
+              "zh": "活好多年"
+            }
+          ]
+        },
+        {
+          "en": "Every animal needs food to live.",
+          "zh": "每种动物都需要食物才能生存。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "needs food to live",
+              "phrase": "needs food to live",
+              "zh": "需要食物生存"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/lɪv/",
+      "pronunciation_audio": "audio/word.mp3"
+    },
+    {
+      "sense_id": "live-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To have your home in a particular place.",
+      "definition_zh": "居住；住在",
+      "grammar_zh": "/lɪv/；live in + 地点；live with + 人。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人在自己的房子门前。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I live in a small town.",
+          "zh": "我住在一个小镇。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live in a small town",
+              "phrase": "live in a small town",
+              "zh": "住在小镇"
+            }
+          ]
+        },
+        {
+          "en": "She lives with her parents.",
+          "zh": "她和父母住在一起。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lives with her parents",
+              "phrase": "lives with her parents",
+              "zh": "和父母同住"
+            }
+          ]
+        },
+        {
+          "en": "He lived near the school.",
+          "zh": "他住在学校附近。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lived near",
+              "phrase": "lived near",
+              "zh": "住在……附近"
+            }
+          ]
+        },
+        {
+          "en": "Where do you live?",
+          "zh": "你住在哪里？",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Where do you live",
+              "phrase": "where do you live",
+              "zh": "你住在哪里"
+            }
+          ]
+        },
+        {
+          "en": "They live on the second floor.",
+          "zh": "他们住在二楼。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live on the second floor",
+              "phrase": "live on the second floor",
+              "zh": "住在二楼"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/lɪv/",
+      "pronunciation_audio": "audio/word.mp3"
+    },
+    {
+      "sense_id": "live-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To spend your life in a particular way.",
+      "definition_zh": "生活；过（某种生活）",
+      "grammar_zh": "/lɪv/；live well；live a life；live through 表示经历。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人物日常健康生活的简图。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We want to live a happy life.",
+          "zh": "我们想过幸福的生活。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live a happy life",
+              "phrase": "live a happy life",
+              "zh": "过幸福生活"
+            }
+          ]
+        },
+        {
+          "en": "She lives a quiet life.",
+          "zh": "她过着平静的生活。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lives a quiet life",
+              "phrase": "lives a quiet life",
+              "zh": "过平静生活"
+            }
+          ]
+        },
+        {
+          "en": "He lived well in his old age.",
+          "zh": "他晚年生活得很好。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lived well",
+              "phrase": "lived well",
+              "zh": "生活得好"
+            }
+          ]
+        },
+        {
+          "en": "They lived through hard times.",
+          "zh": "他们度过了困难时期。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lived through hard times",
+              "phrase": "lived through hard times",
+              "zh": "经历困难时期"
+            }
+          ]
+        },
+        {
+          "en": "I try to live simply.",
+          "zh": "我尽量过简单的生活。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live simply",
+              "phrase": "live simply",
+              "zh": "简单生活"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/lɪv/",
+      "pronunciation_audio": "audio/word.mp3"
+    },
+    {
+      "sense_id": "live-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To use something as the main source of money or food that you need to survive.",
+      "definition_zh": "靠……维持生活",
+      "grammar_zh": "/lɪv/；live on + 钱／食物。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人依靠少量钱和食物生活。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They live on a small income.",
+          "zh": "他们靠微薄收入生活。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live on a small income",
+              "phrase": "live on a small income",
+              "zh": "靠微薄收入生活"
+            }
+          ]
+        },
+        {
+          "en": "Some animals live on plants.",
+          "zh": "有些动物以植物为食。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live on plants",
+              "phrase": "live on plants",
+              "zh": "以植物为食"
+            }
+          ]
+        },
+        {
+          "en": "He lived on very little money for a year.",
+          "zh": "他靠很少的钱生活了一年。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lived on very little money",
+              "phrase": "lived on very little money",
+              "zh": "靠很少的钱生活"
+            }
+          ]
+        },
+        {
+          "en": "Can you live on this much money?",
+          "zh": "你靠这么多钱能生活吗？",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live on this much money",
+              "phrase": "live on this much money",
+              "zh": "靠这些钱生活"
+            }
+          ]
+        },
+        {
+          "en": "The birds live on small insects.",
+          "zh": "鸟以小昆虫为食。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live on small insects",
+              "phrase": "live on small insects",
+              "zh": "以小昆虫为食"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/lɪv/",
+      "pronunciation_audio": "audio/word.mp3"
+    },
+    {
+      "sense_id": "live-05",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "Alive and not dead, especially when talking about animals or plants.",
+      "definition_zh": "活的；有生命的",
+      "grammar_zh": "/laɪv/；live animals、live fish；作定语。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "水箱中一条活鱼在游动。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The market sells live fish.",
+          "zh": "市场出售活鱼。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live fish",
+              "phrase": "live fish",
+              "zh": "活鱼"
+            }
+          ]
+        },
+        {
+          "en": "We saw live animals on the farm.",
+          "zh": "我们在农场看到了活的动物。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live animals",
+              "phrase": "live animals",
+              "zh": "活的动物"
+            }
+          ]
+        },
+        {
+          "en": "The box contains live insects.",
+          "zh": "箱子里装有活昆虫。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live insects",
+              "phrase": "live insects",
+              "zh": "活昆虫"
+            }
+          ]
+        },
+        {
+          "en": "She bought a live plant.",
+          "zh": "她买了一株活植物。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live plant",
+              "phrase": "live plant",
+              "zh": "活植物"
+            }
+          ]
+        },
+        {
+          "en": "They study live birds.",
+          "zh": "他们研究活鸟。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live birds",
+              "phrase": "live birds",
+              "zh": "活鸟"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/laɪv/",
+      "pronunciation_audio": "audio/word_adj_adv.mp3"
+    },
+    {
+      "sense_id": "live-06",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "Happening now in front of an audience or being sent out as it happens.",
+      "definition_zh": "现场的；直播的",
+      "grammar_zh": "/laɪv/；live show、live music、live broadcast。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "舞台上现场演出的人，旁边电视同步播放的图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We watched a live show.",
+          "zh": "我们观看了一场现场演出。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live show",
+              "phrase": "live show",
+              "zh": "现场演出"
+            }
+          ]
+        },
+        {
+          "en": "The cafe has live music.",
+          "zh": "咖啡馆有现场音乐演出。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live music",
+              "phrase": "live music",
+              "zh": "现场音乐"
+            }
+          ]
+        },
+        {
+          "en": "There is a live game on TV.",
+          "zh": "电视上有一场直播比赛。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live game",
+              "phrase": "live game",
+              "zh": "直播比赛"
+            }
+          ]
+        },
+        {
+          "en": "He gave a live talk online.",
+          "zh": "他在网上进行了直播演讲。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live talk",
+              "phrase": "live talk",
+              "zh": "直播演讲"
+            }
+          ]
+        },
+        {
+          "en": "We saw a live performance.",
+          "zh": "我们观看了现场表演。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live performance",
+              "phrase": "live performance",
+              "zh": "现场表演"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/laɪv/",
+      "pronunciation_audio": "audio/word_adj_adv.mp3"
+    },
+    {
+      "sense_id": "live-07",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "While an event is happening, rather than after it has been recorded.",
+      "definition_zh": "现场地；现场直播地",
+      "grammar_zh": "/laɪv/；broadcast live、perform live、watch live。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "摄像机同步把活动传到屏幕。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The game was shown live.",
+          "zh": "比赛进行了现场直播。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "shown live",
+              "phrase": "shown live",
+              "zh": "现场直播"
+            }
+          ]
+        },
+        {
+          "en": "She sang live on the show.",
+          "zh": "她在节目上现场演唱。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sang live",
+              "phrase": "sang live",
+              "zh": "现场演唱"
+            }
+          ]
+        },
+        {
+          "en": "We watched the event live.",
+          "zh": "我们实时观看了活动。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "watched the event live",
+              "phrase": "watched the event live",
+              "zh": "实时观看活动"
+            }
+          ]
+        },
+        {
+          "en": "The news was broadcast live.",
+          "zh": "新闻是直播的。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "broadcast live",
+              "phrase": "broadcast live",
+              "zh": "现场直播"
+            }
+          ]
+        },
+        {
+          "en": "The band performed live last night.",
+          "zh": "乐队昨晚现场表演。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "performed live",
+              "phrase": "performed live",
+              "zh": "现场表演"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/laɪv/",
+      "pronunciation_audio": "audio/word_adj_adv.mp3"
+    },
+    {
+      "sense_id": "live-08",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "Connected to a source of electrical power, or active and able to work.",
+      "definition_zh": "带电的；正在运行的；有效的",
+      "grammar_zh": "/laɪv/；live wire、live system；只作语言学习，带电设备不可随意触碰。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "电源警示图标旁的带电线示意，不展示操作。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Do not touch a live wire.",
+          "zh": "不要触摸带电导线。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live wire",
+              "phrase": "live wire",
+              "zh": "带电导线"
+            }
+          ]
+        },
+        {
+          "en": "The system is now live.",
+          "zh": "系统现在已上线运行。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "system is now live",
+              "phrase": "system is now live",
+              "zh": "系统已上线"
+            }
+          ]
+        },
+        {
+          "en": "The website will go live tomorrow.",
+          "zh": "网站明天将上线。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "go live",
+              "phrase": "go live",
+              "zh": "正式上线"
+            }
+          ]
+        },
+        {
+          "en": "The machine has a live connection.",
+          "zh": "机器有正在工作的连接。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live connection",
+              "phrase": "live connection",
+              "zh": "有效连接"
+            }
+          ]
+        },
+        {
+          "en": "That is a live power line.",
+          "zh": "那是一条带电线路。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live power line",
+              "phrase": "live power line",
+              "zh": "带电线路"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/laɪv/",
+      "pronunciation_audio": "audio/word_adj_adv.mp3"
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "live",
+      "lives",
+      "lived",
+      "living"
+    ],
+    "note_zh": "live1 动词读 /lɪv/；live2 形容词和副词读 /laɪv/；两种发音分别播放。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "life",
+      "meaning_zh": "生命"
+    },
+    {
+      "word": "alive",
+      "meaning_zh": "活着的"
+    },
+    {
+      "word": "stay",
+      "meaning_zh": "居住；停留"
+    }
+  ],
   "source_entries": [
     {
       "entry": "live1",
@@ -35,11 +682,963 @@
       "pos": "adj., adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L AY1 V / L IH1 V. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 162,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "be": [
+        "be"
+      ],
+      "alive": [
+        "alive"
+      ],
+      "rather": [
+        "rather"
+      ],
+      "than": [
+        "than"
+      ],
+      "dead": [
+        "dead"
+      ],
+      "Fish": [
+        "fish"
+      ],
+      "live": [
+        "live"
+      ],
+      "in": [
+        "in"
+      ],
+      "water": [
+        "water"
+      ],
+      "Plants": [
+        "plant"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "without": [
+        "without"
+      ],
+      "He": [
+        "he"
+      ],
+      "lived": [
+        "live"
+      ],
+      "to": [
+        "to"
+      ],
+      "ninety": [
+        "ninety"
+      ],
+      "Some": [
+        "some"
+      ],
+      "birds": [
+        "bird"
+      ],
+      "for": [
+        "for"
+      ],
+      "many": [
+        "many"
+      ],
+      "years": [
+        "year"
+      ],
+      "Every": [
+        "every"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "needs": [
+        "need"
+      ],
+      "food": [
+        "food"
+      ],
+      "have": [
+        "have"
+      ],
+      "your": [
+        "your"
+      ],
+      "home": [
+        "home"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "place": [
+        "place"
+      ],
+      "I": [
+        "i"
+      ],
+      "small": [
+        "small"
+      ],
+      "town": [
+        "town"
+      ],
+      "She": [
+        "she"
+      ],
+      "lives": [
+        "live"
+      ],
+      "with": [
+        "with"
+      ],
+      "her": [
+        "her"
+      ],
+      "parents": [
+        "parent"
+      ],
+      "near": [
+        "near"
+      ],
+      "the": [
+        "the"
+      ],
+      "school": [
+        "school"
+      ],
+      "Where": [
+        "where"
+      ],
+      "do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "where": [
+        "where"
+      ],
+      "They": [
+        "they"
+      ],
+      "on": [
+        "on"
+      ],
+      "second": [
+        "second"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "spend": [
+        "spend"
+      ],
+      "life": [
+        "life"
+      ],
+      "way": [
+        "way"
+      ],
+      "We": [
+        "we"
+      ],
+      "want": [
+        "want"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "quiet": [
+        "quiet"
+      ],
+      "well": [
+        "well"
+      ],
+      "his": [
+        "his"
+      ],
+      "old": [
+        "old"
+      ],
+      "age": [
+        "age"
+      ],
+      "through": [
+        "through"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "times": [
+        "time"
+      ],
+      "try": [
+        "try"
+      ],
+      "simply": [
+        "simply"
+      ],
+      "use": [
+        "use"
+      ],
+      "something": [
+        "something"
+      ],
+      "as": [
+        "as"
+      ],
+      "main": [
+        "main"
+      ],
+      "source": [
+        "source"
+      ],
+      "of": [
+        "of"
+      ],
+      "money": [
+        "money"
+      ],
+      "or": [
+        "or"
+      ],
+      "that": [
+        "that"
+      ],
+      "need": [
+        "need"
+      ],
+      "survive": [
+        "survive"
+      ],
+      "income": [
+        "income"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "very": [
+        "very"
+      ],
+      "little": [
+        "little"
+      ],
+      "year": [
+        "year"
+      ],
+      "Can": [
+        "can"
+      ],
+      "this": [
+        "this"
+      ],
+      "much": [
+        "much"
+      ],
+      "The": [
+        "the"
+      ],
+      "insects": [
+        "insect"
+      ],
+      "Alive": [
+        "alive"
+      ],
+      "and": [
+        "and"
+      ],
+      "not": [
+        "not"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "when": [
+        "when"
+      ],
+      "talking": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "market": [
+        "market"
+      ],
+      "sells": [
+        "sell"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "saw": [
+        "see"
+      ],
+      "farm": [
+        "farm"
+      ],
+      "box": [
+        "box"
+      ],
+      "contains": [
+        "contain"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "plant": [
+        "plant"
+      ],
+      "study": [
+        "study"
+      ],
+      "Happening": [
+        "happen"
+      ],
+      "now": [
+        "now"
+      ],
+      "front": [
+        "front"
+      ],
+      "an": [
+        "an"
+      ],
+      "audience": [
+        "audience"
+      ],
+      "being": [
+        "being"
+      ],
+      "sent": [
+        "send"
+      ],
+      "out": [
+        "out"
+      ],
+      "it": [
+        "it"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "watched": [
+        "watch"
+      ],
+      "show": [
+        "show"
+      ],
+      "cafe": [
+        "cafe"
+      ],
+      "has": [
+        "have"
+      ],
+      "music": [
+        "music"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "game": [
+        "game"
+      ],
+      "TV": [
+        "tv"
+      ],
+      "gave": [
+        "give"
+      ],
+      "talk": [
+        "talk"
+      ],
+      "online": [
+        "online"
+      ],
+      "performance": [
+        "performance"
+      ],
+      "While": [
+        "while"
+      ],
+      "event": [
+        "event"
+      ],
+      "happening": [
+        "happen"
+      ],
+      "after": [
+        "after"
+      ],
+      "been": [
+        "be"
+      ],
+      "recorded": [
+        "record"
+      ],
+      "was": [
+        "be"
+      ],
+      "shown": [
+        "show"
+      ],
+      "sang": [
+        "sing"
+      ],
+      "news": [
+        "news"
+      ],
+      "broadcast": [
+        "broadcast"
+      ],
+      "band": [
+        "band"
+      ],
+      "performed": [
+        "perform"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ],
+      "Connected": [
+        "connected"
+      ],
+      "electrical": [
+        "electrical"
+      ],
+      "power": [
+        "power"
+      ],
+      "active": [
+        "active"
+      ],
+      "able": [
+        "able"
+      ],
+      "work": [
+        "work"
+      ],
+      "Do": [
+        "do"
+      ],
+      "touch": [
+        "touch"
+      ],
+      "wire": [
+        "wire"
+      ],
+      "system": [
+        "system"
+      ],
+      "website": [
+        "website"
+      ],
+      "will": [
+        "will"
+      ],
+      "go": [
+        "go"
+      ],
+      "tomorrow": [
+        "tomorrow"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "connection": [
+        "connection"
+      ],
+      "That": [
+        "that"
+      ],
+      "line": [
+        "line"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 42,
+    "audio_present": 42,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"live\", \"sense_count\": 8, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played; adj/adv variant played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "live",
+        "phonemes": "lˈɪv",
+        "pronunciation_pos": "v.",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes lˈɪv",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "live",
+        "phonemes": "lˈaɪv",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -16.93,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes lˈaɪv",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word_adj_adv.mp3"
+      },
+      {
+        "text": "Fish live in water.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Plants cannot live without water.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -17.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He lived to be ninety.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Some birds live for many years.",
+        "phonemes": "sˌʌm bˈɜːdz lˈɪv fɔːɹ mˈɛni jˈɪɹz.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes sˌʌm bˈɜːdz lˈɪv fɔːɹ mˈɛni jˈɪɹz.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Every animal needs food to live.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I live in a small town.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -21.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She lives with her parents.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He lived near the school.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Where do you live?",
+        "duration_sec": 1.311,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "They live on the second floor.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We want to live a happy life.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She lives a quiet life.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "He lived well in his old age.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "They lived through hard times.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I try to live simply.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "They live on a small income.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -16.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Some animals live on plants.",
+        "phonemes": "sˌʌm ˈænɪməlz lˈɪv ˌɔn plˈænts.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -17.33,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes sˌʌm ˈænɪməlz lˈɪv ˌɔn plˈænts.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He lived on very little money for a year.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Can you live on this much money?",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The birds live on small insects.",
+        "phonemes": "ðə bˈɜːdz lˈɪv ˌɔn smˈɔːl ˈɪnsɛkts.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.23,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə bˈɜːdz lˈɪv ˌɔn smˈɔːl ˈɪnsɛkts.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The market sells live fish.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "We saw live animals on the farm.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.41,
+        "rms_dbfs": -17.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The box contains live insects.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "She bought a live plant.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "They study live birds.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "We watched a live show.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "The cafe has live music.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "There is a live game on TV.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "He gave a live talk online.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "We saw a live performance.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -17.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The game was shown live.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "She sang live on the show.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "We watched the event live.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The news was broadcast live.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "The band performed live last night.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "Do not touch a live wire.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "The system is now live.",
+        "phonemes": "ðə sˈɪstəm ɪz nˈaʊ lˈaɪv.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə sˈɪstəm ɪz nˈaʊ lˈaɪv.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "The website will go live tomorrow.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "The machine has a live connection.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -17.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "That is a live power line.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "pronunciations": [
+    {
+      "pos": "v.",
+      "ipa": "/lɪv/",
+      "audio": "audio/word.mp3"
+    },
+    {
+      "pos": "adj., adv.",
+      "ipa": "/laɪv/",
+      "audio": "audio/word_adj_adv.mp3"
+    }
+  ]
 }

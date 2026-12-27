@@ -2,26 +2,356 @@
   "word_id": "ox3000-lock",
   "word": "lock",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/lɑk/",
+  "syllables": [
+    "lock"
+  ],
+  "display_word": "lock",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "lock-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A device that prevents a door, box, or other object from being opened without a key or special information.",
+      "definition_zh": "锁",
+      "grammar_zh": "a lock on the door；a key for the lock。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一把挂锁和钥匙。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The door has a new lock.",
+          "zh": "门上有一把新锁。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "new lock",
+              "phrase": "new lock",
+              "zh": "新锁"
+            }
+          ]
+        },
+        {
+          "en": "I lost the key to the lock.",
+          "zh": "我丢了锁的钥匙。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "key to the lock",
+              "phrase": "key to the lock",
+              "zh": "锁的钥匙"
+            }
+          ]
+        },
+        {
+          "en": "The lock is broken.",
+          "zh": "锁坏了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lock is broken",
+              "phrase": "lock is broken",
+              "zh": "锁坏了"
+            }
+          ]
+        },
+        {
+          "en": "Put a lock on your bike.",
+          "zh": "给自行车加把锁。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lock on your bike",
+              "phrase": "lock on your bike",
+              "zh": "自行车锁"
+            }
+          ]
+        },
+        {
+          "en": "The box has a small lock.",
+          "zh": "箱子上有一把小锁。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "small lock",
+              "phrase": "small lock",
+              "zh": "小锁"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lock-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To close something with a lock so that it cannot be opened easily.",
+      "definition_zh": "锁上；锁住",
+      "grammar_zh": "lock the door；lock up；be locked。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人用钥匙锁门。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please lock the door.",
+          "zh": "请锁门。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lock the door",
+              "phrase": "lock the door",
+              "zh": "锁门"
+            }
+          ]
+        },
+        {
+          "en": "She locked the car.",
+          "zh": "她锁了车。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "locked the car",
+              "phrase": "locked the car",
+              "zh": "锁车"
+            }
+          ]
+        },
+        {
+          "en": "He forgot to lock the gate.",
+          "zh": "他忘了锁大门。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lock the gate",
+              "phrase": "lock the gate",
+              "zh": "锁大门"
+            }
+          ]
+        },
+        {
+          "en": "The shop is locked at night.",
+          "zh": "商店夜里锁着门。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "locked at night",
+              "phrase": "locked at night",
+              "zh": "夜间锁门"
+            }
+          ]
+        },
+        {
+          "en": "Lock up the house before leaving.",
+          "zh": "离开前锁好房门。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Lock up the house",
+              "phrase": "lock up the house",
+              "zh": "锁好房门"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lock-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To prevent a person or thing from entering or leaving a place by using a lock.",
+      "definition_zh": "锁在里面；锁在外面",
+      "grammar_zh": "lock someone in/out；lock oneself out。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人站在锁着的门外，看着门内的钥匙。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I locked myself out of the house.",
+          "zh": "我把自己锁在屋外了。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "locked myself out",
+              "phrase": "locked myself out",
+              "zh": "把自己锁在外面"
+            }
+          ]
+        },
+        {
+          "en": "She was locked in the room.",
+          "zh": "她被锁在房间里。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "locked in the room",
+              "phrase": "locked in the room",
+              "zh": "锁在房间里"
+            }
+          ]
+        },
+        {
+          "en": "Do not lock the cat in the garage.",
+          "zh": "不要把猫锁在车库里。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lock the cat in",
+              "phrase": "lock the cat in",
+              "zh": "把猫锁在里面"
+            }
+          ]
+        },
+        {
+          "en": "He locked the papers in the desk.",
+          "zh": "他把文件锁在书桌里。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "locked the papers in",
+              "phrase": "locked the papers in",
+              "zh": "把文件锁在里面"
+            }
+          ]
+        },
+        {
+          "en": "We were locked out for an hour.",
+          "zh": "我们被锁在外面一小时。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "locked out",
+              "phrase": "locked out",
+              "zh": "被锁在外面"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lock-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To make something stay in one position or prevent it from being changed or used.",
+      "definition_zh": "固定；锁定；锁屏",
+      "grammar_zh": "lock the screen；lock something in place；lock into position。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "手机屏幕上的锁定符号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Lock your phone before you put it away.",
+          "zh": "收起手机前先锁屏。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Lock your phone",
+              "phrase": "lock your phone",
+              "zh": "锁定手机"
+            }
+          ]
+        },
+        {
+          "en": "The wheels lock into place.",
+          "zh": "轮子固定到位。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lock into place",
+              "phrase": "lock into place",
+              "zh": "固定到位"
+            }
+          ]
+        },
+        {
+          "en": "The screen locks after a minute.",
+          "zh": "屏幕一分钟后自动锁定。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "screen locks",
+              "phrase": "screen locks",
+              "zh": "屏幕锁定"
+            }
+          ]
+        },
+        {
+          "en": "The two parts lock together.",
+          "zh": "两部分牢固扣合。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lock together",
+              "phrase": "lock together",
+              "zh": "扣合"
+            }
+          ]
+        },
+        {
+          "en": "The machine locks in this position.",
+          "zh": "机器锁定在这个位置。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "locks in this position",
+              "phrase": "locks in this position",
+              "zh": "锁定在此位置"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "lock",
+      "locks",
+      "locked",
+      "locking"
+    ],
+    "note_zh": "名词可数；动词 lock + 门／设备；lock up、lock in/out。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "key",
+      "meaning_zh": "钥匙"
+    },
+    {
+      "word": "door",
+      "meaning_zh": "门"
+    },
+    {
+      "word": "close",
+      "meaning_zh": "关闭"
+    }
+  ],
   "source_entries": [
     {
       "entry": "lock",
@@ -29,7 +359,546 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L AA1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 101,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "device": [
+        "device"
+      ],
+      "that": [
+        "that"
+      ],
+      "prevents": [
+        "prevent"
+      ],
+      "a": [
+        "a"
+      ],
+      "door": [
+        "door"
+      ],
+      "box": [
+        "box"
+      ],
+      "or": [
+        "or"
+      ],
+      "other": [
+        "other"
+      ],
+      "object": [
+        "object"
+      ],
+      "from": [
+        "from"
+      ],
+      "being": [
+        "being"
+      ],
+      "opened": [
+        "open"
+      ],
+      "without": [
+        "without"
+      ],
+      "key": [
+        "key"
+      ],
+      "special": [
+        "special"
+      ],
+      "information": [
+        "information"
+      ],
+      "The": [
+        "the"
+      ],
+      "has": [
+        "have"
+      ],
+      "new": [
+        "new"
+      ],
+      "lock": [
+        "lock"
+      ],
+      "I": [
+        "i"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "the": [
+        "the"
+      ],
+      "to": [
+        "to"
+      ],
+      "is": [
+        "be"
+      ],
+      "broken": [
+        "broken"
+      ],
+      "Put": [
+        "put"
+      ],
+      "on": [
+        "on"
+      ],
+      "your": [
+        "your"
+      ],
+      "bike": [
+        "bike"
+      ],
+      "small": [
+        "small"
+      ],
+      "To": [
+        "to"
+      ],
+      "close": [
+        "close"
+      ],
+      "something": [
+        "something"
+      ],
+      "with": [
+        "with"
+      ],
+      "so": [
+        "so"
+      ],
+      "it": [
+        "it"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "be": [
+        "be"
+      ],
+      "easily": [
+        "easily"
+      ],
+      "Please": [
+        "please"
+      ],
+      "She": [
+        "she"
+      ],
+      "locked": [
+        "lock"
+      ],
+      "car": [
+        "car"
+      ],
+      "He": [
+        "he"
+      ],
+      "forgot": [
+        "forget"
+      ],
+      "gate": [
+        "gate"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ],
+      "Lock": [
+        "lock"
+      ],
+      "up": [
+        "up"
+      ],
+      "house": [
+        "house"
+      ],
+      "before": [
+        "before"
+      ],
+      "leaving": [
+        "leave"
+      ],
+      "prevent": [
+        "prevent"
+      ],
+      "person": [
+        "person"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "entering": [
+        "enter"
+      ],
+      "place": [
+        "place"
+      ],
+      "by": [
+        "by"
+      ],
+      "using": [
+        "use"
+      ],
+      "myself": [
+        "myself"
+      ],
+      "out": [
+        "out"
+      ],
+      "of": [
+        "of"
+      ],
+      "was": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "room": [
+        "room"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "cat": [
+        "cat"
+      ],
+      "garage": [
+        "garage"
+      ],
+      "papers": [
+        "paper"
+      ],
+      "desk": [
+        "desk"
+      ],
+      "We": [
+        "we"
+      ],
+      "were": [
+        "be"
+      ],
+      "for": [
+        "for"
+      ],
+      "an": [
+        "an"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "make": [
+        "make"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "one": [
+        "one"
+      ],
+      "position": [
+        "position"
+      ],
+      "changed": [
+        "change"
+      ],
+      "used": [
+        "used"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "you": [
+        "you"
+      ],
+      "put": [
+        "put"
+      ],
+      "away": [
+        "away"
+      ],
+      "wheels": [
+        "wheel"
+      ],
+      "into": [
+        "into"
+      ],
+      "screen": [
+        "screen"
+      ],
+      "locks": [
+        "lock"
+      ],
+      "after": [
+        "after"
+      ],
+      "minute": [
+        "minute"
+      ],
+      "two": [
+        "two"
+      ],
+      "parts": [
+        "part"
+      ],
+      "together": [
+        "together"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "this": [
+        "this"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"lock\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "lock",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -16.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The door has a new lock.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I lost the key to the lock.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The lock is broken.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Put a lock on your bike.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The box has a small lock.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -21.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please lock the door.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She locked the car.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He forgot to lock the gate.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The shop is locked at night.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Lock up the house before leaving.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I locked myself out of the house.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She was locked in the room.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Do not lock the cat in the garage.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -16.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He locked the papers in the desk.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We were locked out for an hour.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -18.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Lock your phone before you put it away.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The wheels lock into place.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The screen locks after a minute.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The two parts lock together.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The machine locks in this position.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
