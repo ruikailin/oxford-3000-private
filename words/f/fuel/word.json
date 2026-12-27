@@ -2,27 +2,284 @@
   "word_id": "ox3000-fuel",
   "word": "fuel",
   "level": "B1",
+  "levels": [
+    "B1",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈfjuːəl/",
+  "syllables": [
+    "fu",
+    "el"
+  ],
+  "display_word": "fuel",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "fuel-01",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A material that is burned or used to produce heat or power.",
+      "definition_zh": "燃料",
+      "grammar_zh": "fuel for；use fuel；run out of fuel。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "汽车在加油站补充燃料。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The car needs more fuel.",
+          "zh": "汽车需要更多燃料。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "more fuel",
+              "phrase": "more fuel",
+              "zh": "更多燃料"
+            }
+          ]
+        },
+        {
+          "en": "Wood is a common fuel for fires.",
+          "zh": "木材是常见的生火燃料。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fuel for fires",
+              "phrase": "fuel for fires",
+              "zh": "生火燃料"
+            }
+          ]
+        },
+        {
+          "en": "The plane uses a lot of fuel.",
+          "zh": "飞机消耗大量燃料。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a lot of fuel",
+              "phrase": "a lot of fuel",
+              "zh": "大量燃料"
+            }
+          ]
+        },
+        {
+          "en": "We ran out of fuel on the road.",
+          "zh": "我们在路上耗尽了燃料。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ran out of fuel",
+              "phrase": "ran out of fuel",
+              "zh": "耗尽燃料"
+            }
+          ]
+        },
+        {
+          "en": "The machine works with different fuels.",
+          "zh": "这台机器可以使用不同燃料。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "different fuels",
+              "phrase": "different fuels",
+              "zh": "不同燃料"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fuel-02",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To provide something with the material or energy it needs to work.",
+      "definition_zh": "给……提供燃料或能量",
+      "grammar_zh": "fuel + 机器／身体等；be fueled by。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人员给一辆车补充燃料。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The workers fuel the plane before each trip.",
+          "zh": "工人们在每次飞行前给飞机加油。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fuel the plane",
+              "phrase": "fuel the plane",
+              "zh": "给飞机加油"
+            }
+          ]
+        },
+        {
+          "en": "We fueled the car before leaving.",
+          "zh": "我们出发前给汽车加了油。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fueled the car",
+              "phrase": "fueled the car",
+              "zh": "给汽车加油"
+            }
+          ]
+        },
+        {
+          "en": "Coal fueled the old train.",
+          "zh": "煤为那辆老火车提供燃料。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fueled the old train",
+              "phrase": "fueled the old train",
+              "zh": "为老火车提供燃料"
+            }
+          ]
+        },
+        {
+          "en": "Food fuels the body.",
+          "zh": "食物为身体提供能量。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fuels the body",
+              "phrase": "fuels the body",
+              "zh": "为身体提供能量"
+            }
+          ]
+        },
+        {
+          "en": "The engine is fueled by gas.",
+          "zh": "发动机使用汽油作为燃料。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fueled by gas",
+              "phrase": "fueled by gas",
+              "zh": "以汽油为燃料"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fuel-03",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To make an activity, feeling, or problem stronger or greater.",
+      "definition_zh": "助长；推动；加剧",
+      "grammar_zh": "fuel growth、fuel fear、fuel interest。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人不断学习，新出现的想法推动兴趣增长。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The news fueled public anger.",
+          "zh": "这条消息激起了公众的愤怒。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fueled public anger",
+              "phrase": "fueled public anger",
+              "zh": "激起公众愤怒"
+            }
+          ]
+        },
+        {
+          "en": "New ideas fuel growth.",
+          "zh": "新想法推动增长。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fuel growth",
+              "phrase": "fuel growth",
+              "zh": "推动增长"
+            }
+          ]
+        },
+        {
+          "en": "Fear can fuel many problems.",
+          "zh": "恐惧会加剧很多问题。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fuel many problems",
+              "phrase": "fuel many problems",
+              "zh": "加剧很多问题"
+            }
+          ]
+        },
+        {
+          "en": "Her success fueled my interest in science.",
+          "zh": "她的成功激发了我对科学的兴趣。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fueled my interest",
+              "phrase": "fueled my interest",
+              "zh": "激发我的兴趣"
+            }
+          ]
+        },
+        {
+          "en": "High prices fuel demand for cheaper goods.",
+          "zh": "高价推动了人们对较便宜商品的需求。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fuel demand",
+              "phrase": "fuel demand",
+              "zh": "推动需求"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "fuel",
+      "fuels",
+      "fueled",
+      "fueling"
+    ],
+    "note_zh": "名词通常不可数，也可指燃料种类；美式动词过去式 fueled。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "energy",
+      "meaning_zh": "能量"
+    },
+    {
+      "word": "gas",
+      "meaning_zh": "燃气；汽油"
+    },
+    {
+      "word": "power",
+      "meaning_zh": "动力"
+    }
+  ],
   "source_entries": [
     {
       "entry": "fuel",
@@ -35,7 +292,445 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F Y UW1 AH0 L / F Y UW1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 84,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "material": [
+        "material"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "burned": [
+        "burn"
+      ],
+      "or": [
+        "or"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "produce": [
+        "produce"
+      ],
+      "heat": [
+        "heat"
+      ],
+      "power": [
+        "power"
+      ],
+      "The": [
+        "the"
+      ],
+      "car": [
+        "car"
+      ],
+      "needs": [
+        "need"
+      ],
+      "more": [
+        "more"
+      ],
+      "fuel": [
+        "fuel"
+      ],
+      "Wood": [
+        "wood"
+      ],
+      "a": [
+        "a"
+      ],
+      "common": [
+        "common"
+      ],
+      "for": [
+        "for"
+      ],
+      "fires": [
+        "fire"
+      ],
+      "plane": [
+        "plane"
+      ],
+      "uses": [
+        "use"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ],
+      "We": [
+        "we"
+      ],
+      "ran": [
+        "run"
+      ],
+      "out": [
+        "out"
+      ],
+      "on": [
+        "on"
+      ],
+      "the": [
+        "the"
+      ],
+      "road": [
+        "road"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "works": [
+        "work"
+      ],
+      "with": [
+        "with"
+      ],
+      "different": [
+        "different"
+      ],
+      "fuels": [
+        "fuel"
+      ],
+      "To": [
+        "to"
+      ],
+      "provide": [
+        "provide"
+      ],
+      "something": [
+        "something"
+      ],
+      "energy": [
+        "energy"
+      ],
+      "it": [
+        "it"
+      ],
+      "work": [
+        "work"
+      ],
+      "workers": [
+        "worker"
+      ],
+      "before": [
+        "before"
+      ],
+      "each": [
+        "each"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "fueled": [
+        "fuel"
+      ],
+      "leaving": [
+        "leave"
+      ],
+      "Coal": [
+        "coal"
+      ],
+      "old": [
+        "old"
+      ],
+      "train": [
+        "train"
+      ],
+      "Food": [
+        "food"
+      ],
+      "body": [
+        "body"
+      ],
+      "engine": [
+        "engine"
+      ],
+      "by": [
+        "by"
+      ],
+      "gas": [
+        "gas"
+      ],
+      "make": [
+        "make"
+      ],
+      "an": [
+        "an"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "feeling": [
+        "feeling"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "stronger": [
+        "strong"
+      ],
+      "greater": [
+        "great"
+      ],
+      "news": [
+        "news"
+      ],
+      "public": [
+        "public"
+      ],
+      "anger": [
+        "anger"
+      ],
+      "New": [
+        "new"
+      ],
+      "ideas": [
+        "idea"
+      ],
+      "growth": [
+        "growth"
+      ],
+      "Fear": [
+        "fear"
+      ],
+      "can": [
+        "can"
+      ],
+      "many": [
+        "many"
+      ],
+      "problems": [
+        "problem"
+      ],
+      "Her": [
+        "her"
+      ],
+      "success": [
+        "success"
+      ],
+      "my": [
+        "my"
+      ],
+      "interest": [
+        "interest"
+      ],
+      "in": [
+        "in"
+      ],
+      "science": [
+        "science"
+      ],
+      "High": [
+        "high"
+      ],
+      "prices": [
+        "price"
+      ],
+      "demand": [
+        "demand"
+      ],
+      "cheaper": [
+        "cheap"
+      ],
+      "goods": [
+        "goods"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"fuel\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "fuel",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The car needs more fuel.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Wood is a common fuel for fires.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The plane uses a lot of fuel.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We ran out of fuel on the road.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The machine works with different fuels.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The workers fuel the plane before each trip.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "We fueled the car before leaving.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Coal fueled the old train.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Food fuels the body.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The engine is fueled by gas.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The news fueled public anger.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "New ideas fuel growth.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Fear can fuel many problems.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -16.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Her success fueled my interest in science.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "High prices fuel demand for cheaper goods.",
+        "duration_sec": 2.847,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
