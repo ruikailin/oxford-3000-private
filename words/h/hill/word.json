@@ -2,26 +2,129 @@
   "word_id": "ox3000-hill",
   "word": "hill",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/hɪl/",
+  "syllables": [
+    "hill"
+  ],
+  "display_word": "hill",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "hill-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "An area of land that rises above the land around it, usually lower than a mountain.",
+      "definition_zh": "山丘；小山",
+      "grammar_zh": "on a hill；at the top of the hill；常低于 mountain。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个圆缓的小山丘和山顶小树。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We walked up the hill.",
+          "zh": "我们走上了山丘。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "up the hill",
+              "phrase": "up the hill",
+              "zh": "上山"
+            }
+          ]
+        },
+        {
+          "en": "The house stands on a hill.",
+          "zh": "房子坐落在山丘上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on a hill",
+              "phrase": "on a hill",
+              "zh": "在山丘上"
+            }
+          ]
+        },
+        {
+          "en": "They ran down the hill.",
+          "zh": "他们跑下山坡。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "down the hill",
+              "phrase": "down the hill",
+              "zh": "下山"
+            }
+          ]
+        },
+        {
+          "en": "We rested at the top of the hill.",
+          "zh": "我们在山顶上休息。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "top of the hill",
+              "phrase": "top of the hill",
+              "zh": "山丘顶部"
+            }
+          ]
+        },
+        {
+          "en": "There are many green hills here.",
+          "zh": "这里有很多绿色山丘。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "green hills",
+              "phrase": "green hills",
+              "zh": "绿色山丘"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "hill",
+      "hills"
+    ],
+    "note_zh": "可数名词；up/down a hill 表示上坡或下坡。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "mountain",
+      "meaning_zh": "山"
+    },
+    {
+      "word": "slope",
+      "meaning_zh": "斜坡"
+    },
+    {
+      "word": "valley",
+      "meaning_zh": "山谷"
+    }
+  ],
   "source_entries": [
     {
       "entry": "hill",
@@ -29,7 +132,198 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH IH1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 35,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "An": [
+        "an"
+      ],
+      "area": [
+        "area"
+      ],
+      "of": [
+        "of"
+      ],
+      "land": [
+        "land"
+      ],
+      "that": [
+        "that"
+      ],
+      "rises": [
+        "rise"
+      ],
+      "above": [
+        "above"
+      ],
+      "the": [
+        "the"
+      ],
+      "around": [
+        "around"
+      ],
+      "it": [
+        "it"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "lower": [
+        "lower"
+      ],
+      "than": [
+        "than"
+      ],
+      "a": [
+        "a"
+      ],
+      "mountain": [
+        "mountain"
+      ],
+      "We": [
+        "we"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "up": [
+        "up"
+      ],
+      "hill": [
+        "hill"
+      ],
+      "The": [
+        "the"
+      ],
+      "house": [
+        "house"
+      ],
+      "stands": [
+        "stand"
+      ],
+      "on": [
+        "on"
+      ],
+      "They": [
+        "they"
+      ],
+      "ran": [
+        "run"
+      ],
+      "down": [
+        "down"
+      ],
+      "rested": [
+        "rest"
+      ],
+      "at": [
+        "at"
+      ],
+      "top": [
+        "top"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "many": [
+        "many"
+      ],
+      "green": [
+        "green"
+      ],
+      "hills": [
+        "hill"
+      ],
+      "here": [
+        "here"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"hill\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "hill",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -17.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We walked up the hill.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The house stands on a hill.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -18.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "They ran down the hill.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.31,
+        "rms_dbfs": -20.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We rested at the top of the hill.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There are many green hills here.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

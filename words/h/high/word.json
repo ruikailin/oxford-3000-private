@@ -2,28 +2,585 @@
   "word_id": "ox3000-high",
   "word": "high",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "adj.",
     "adv.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/haɪ/",
+  "syllables": [
+    "high"
+  ],
+  "display_word": "high",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "high-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "A long distance above the ground or another lower point.",
+      "definition_zh": "高的；高处的",
+      "grammar_zh": "high mountain、high shelf；how high；与 tall 的用法有区别。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一座高山，箭头标出高度。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The mountain is very high.",
+          "zh": "山很高。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "very high",
+              "phrase": "very high",
+              "zh": "很高"
+            }
+          ]
+        },
+        {
+          "en": "Put the box on a high shelf.",
+          "zh": "把箱子放在高架子上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high shelf",
+              "phrase": "high shelf",
+              "zh": "高处的架子"
+            }
+          ]
+        },
+        {
+          "en": "The plane was high above us.",
+          "zh": "飞机在我们上方高处。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high above us",
+              "phrase": "high above us",
+              "zh": "在我们上方高处"
+            }
+          ]
+        },
+        {
+          "en": "We climbed a high hill.",
+          "zh": "我们爬上了一座很高的山丘。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high hill",
+              "phrase": "high hill",
+              "zh": "高山丘"
+            }
+          ]
+        },
+        {
+          "en": "The wall is two meters high.",
+          "zh": "墙有两米高。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "two meters high",
+              "phrase": "two meters high",
+              "zh": "两米高"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "high-02",
+      "pos": "adv.",
+      "level": "A2",
+      "pos_zh": "副词",
+      "definition_en": "At or to a position a long way above the ground.",
+      "definition_zh": "高高地；在高处",
+      "grammar_zh": "fly high、jump high、hold something high。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "鸟在高空飞翔。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The birds fly high in the sky.",
+          "zh": "鸟儿在天空中高高飞翔。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fly high",
+              "phrase": "fly high",
+              "zh": "高飞"
+            }
+          ]
+        },
+        {
+          "en": "She jumped high to catch the ball.",
+          "zh": "她跳得很高去接球。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped high",
+              "phrase": "jumped high",
+              "zh": "跳得高"
+            }
+          ]
+        },
+        {
+          "en": "Hold the flag high.",
+          "zh": "把旗子举高。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Hold the flag high",
+              "phrase": "hold the flag high",
+              "zh": "高举旗帜"
+            }
+          ]
+        },
+        {
+          "en": "The plane flew high in the sky.",
+          "zh": "飞机在高空飞行。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high in the sky",
+              "phrase": "high in the sky",
+              "zh": "在高空"
+            }
+          ]
+        },
+        {
+          "en": "The ball went high into the air.",
+          "zh": "球高高飞入空中。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high into the air",
+              "phrase": "high into the air",
+              "zh": "高高飞入空中"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "high-03",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Greater than usual in amount, number, level, or value.",
+      "definition_zh": "（数量、价格、程度）高的",
+      "grammar_zh": "high price、high temperature、high level；反义词 low。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "温度计和高刻度，蓝色箭头指向高值。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The price is too high.",
+          "zh": "价格太高了。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "price is too high",
+              "phrase": "price is too high",
+              "zh": "价格太高"
+            }
+          ]
+        },
+        {
+          "en": "She has a high temperature.",
+          "zh": "她体温很高。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high temperature",
+              "phrase": "high temperature",
+              "zh": "高体温"
+            }
+          ]
+        },
+        {
+          "en": "The report shows a high level of interest.",
+          "zh": "报告显示兴趣程度很高。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high level of interest",
+              "phrase": "high level of interest",
+              "zh": "高度兴趣"
+            }
+          ]
+        },
+        {
+          "en": "The cost of living is high.",
+          "zh": "生活成本很高。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cost of living is high",
+              "phrase": "cost of living is high",
+              "zh": "生活成本高"
+            }
+          ]
+        },
+        {
+          "en": "The water is at a high level.",
+          "zh": "水位很高。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high level",
+              "phrase": "high level",
+              "zh": "高水位"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "high-04",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Great in quality, importance, or position.",
+      "definition_zh": "高质量的；地位高的；高度的",
+      "grammar_zh": "high quality、high position、high standards。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "优质产品获得蓝色星形评价。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The shop sells high quality goods.",
+          "zh": "这家店销售高质量商品。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high quality goods",
+              "phrase": "high quality goods",
+              "zh": "高质量商品"
+            }
+          ]
+        },
+        {
+          "en": "She holds a high position in the company.",
+          "zh": "她在公司担任高级职位。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high position",
+              "phrase": "high position",
+              "zh": "高级职位"
+            }
+          ]
+        },
+        {
+          "en": "We have high standards at this school.",
+          "zh": "我们学校有很高的标准。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high standards",
+              "phrase": "high standards",
+              "zh": "高标准"
+            }
+          ]
+        },
+        {
+          "en": "He has a high opinion of your work.",
+          "zh": "他对你的工作评价很高。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high opinion",
+              "phrase": "high opinion",
+              "zh": "高度评价"
+            }
+          ]
+        },
+        {
+          "en": "This task is of high importance.",
+          "zh": "这个任务非常重要。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high importance",
+              "phrase": "high importance",
+              "zh": "高度重要性"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "high-05",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Near the top of the range of sounds that people can hear.",
+      "definition_zh": "（声音）高音的；音调高的",
+      "grammar_zh": "high voice、high note；对应 low voice。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "歌手发出高音，音符位置较高。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She sang a high note.",
+          "zh": "她唱出一个高音。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high note",
+              "phrase": "high note",
+              "zh": "高音"
+            }
+          ]
+        },
+        {
+          "en": "The child has a high voice.",
+          "zh": "孩子的嗓音很尖。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high voice",
+              "phrase": "high voice",
+              "zh": "高音调的嗓音"
+            }
+          ]
+        },
+        {
+          "en": "That sound is too high for me to sing.",
+          "zh": "那个音太高了，我唱不上去。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too high",
+              "phrase": "too high",
+              "zh": "太高"
+            }
+          ]
+        },
+        {
+          "en": "The bird made a high sound.",
+          "zh": "鸟发出尖细的声音。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high sound",
+              "phrase": "high sound",
+              "zh": "高音"
+            }
+          ]
+        },
+        {
+          "en": "His voice grew higher.",
+          "zh": "他的声音音调变高了。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "grew higher",
+              "phrase": "grew higher",
+              "zh": "变高"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "high-06",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "The highest level or point reached by something such as a price or temperature.",
+      "definition_zh": "最高点；最高水平",
+      "grammar_zh": "reach a high；a new high；a high of + 数值。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "折线图到达最高点，蓝色标记峰值。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The price reached a new high.",
+          "zh": "价格达到新高。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "reached a new high",
+              "phrase": "reached a new high",
+              "zh": "达到新高"
+            }
+          ]
+        },
+        {
+          "en": "Sales hit a high last month.",
+          "zh": "上个月销售额达到高点。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hit a high",
+              "phrase": "hit a high",
+              "zh": "达到高点"
+            }
+          ]
+        },
+        {
+          "en": "Today's high is thirty degrees.",
+          "zh": "今天的最高温度是三十度。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Today's high",
+              "phrase": "today's high",
+              "zh": "今日最高温度"
+            }
+          ]
+        },
+        {
+          "en": "The number fell from its high.",
+          "zh": "这个数字从最高点下降。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "from its high",
+              "phrase": "from its high",
+              "zh": "从最高点"
+            }
+          ]
+        },
+        {
+          "en": "The market reached a record high.",
+          "zh": "市场达到历史新高。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "record high",
+              "phrase": "record high",
+              "zh": "历史新高"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "high-07",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A strong feeling of happiness or excitement.",
+      "definition_zh": "兴奋；愉快的高峰",
+      "grammar_zh": "an emotional high；on a high 常表示非常兴奋。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "获得成功后开心庆祝的人，蓝色小星。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Winning the game gave me a real high.",
+          "zh": "赢得比赛让我非常兴奋。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a real high",
+              "phrase": "a real high",
+              "zh": "非常兴奋的感受"
+            }
+          ]
+        },
+        {
+          "en": "She was on a high after the show.",
+          "zh": "演出后她一直很兴奋。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on a high",
+              "phrase": "on a high",
+              "zh": "非常兴奋"
+            }
+          ]
+        },
+        {
+          "en": "The trip was an emotional high for him.",
+          "zh": "这次旅行让他情绪高涨。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "emotional high",
+              "phrase": "emotional high",
+              "zh": "情绪高涨"
+            }
+          ]
+        },
+        {
+          "en": "The team ended the year on a high.",
+          "zh": "团队以愉快的心情结束这一年。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ended the year on a high",
+              "phrase": "ended the year on a high",
+              "zh": "兴高采烈地结束一年"
+            }
+          ]
+        },
+        {
+          "en": "He felt a high after reaching his goal.",
+          "zh": "达到目标后他感到非常兴奋。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "felt a high",
+              "phrase": "felt a high",
+              "zh": "感到兴奋"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "high",
+      "higher",
+      "highest",
+      "highs"
+    ],
+    "note_zh": "形容词、副词；high 指空间或程度高；highly 常用于高度评价；名词 high 可指高点。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "low",
+      "meaning_zh": "低的"
+    },
+    {
+      "word": "tall",
+      "meaning_zh": "高的"
+    },
+    {
+      "word": "level",
+      "meaning_zh": "水平"
+    }
+  ],
   "source_entries": [
     {
       "entry": "high",
@@ -41,7 +598,837 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH AY1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 148,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "long": [
+        "long"
+      ],
+      "distance": [
+        "distance"
+      ],
+      "above": [
+        "above"
+      ],
+      "the": [
+        "the"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "or": [
+        "or"
+      ],
+      "another": [
+        "another"
+      ],
+      "lower": [
+        "lower"
+      ],
+      "point": [
+        "point"
+      ],
+      "The": [
+        "the"
+      ],
+      "mountain": [
+        "mountain"
+      ],
+      "is": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "high": [
+        "high"
+      ],
+      "Put": [
+        "put"
+      ],
+      "box": [
+        "box"
+      ],
+      "on": [
+        "on"
+      ],
+      "a": [
+        "a"
+      ],
+      "shelf": [
+        "shelf"
+      ],
+      "plane": [
+        "plane"
+      ],
+      "was": [
+        "be"
+      ],
+      "us": [
+        "us"
+      ],
+      "We": [
+        "we"
+      ],
+      "climbed": [
+        "climb"
+      ],
+      "hill": [
+        "hill"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "two": [
+        "two"
+      ],
+      "meters": [
+        "meter"
+      ],
+      "At": [
+        "at"
+      ],
+      "to": [
+        "to"
+      ],
+      "position": [
+        "position"
+      ],
+      "way": [
+        "way"
+      ],
+      "birds": [
+        "bird"
+      ],
+      "fly": [
+        "fly"
+      ],
+      "in": [
+        "in"
+      ],
+      "sky": [
+        "sky"
+      ],
+      "She": [
+        "she"
+      ],
+      "jumped": [
+        "jump"
+      ],
+      "catch": [
+        "catch"
+      ],
+      "ball": [
+        "ball"
+      ],
+      "Hold": [
+        "hold"
+      ],
+      "flag": [
+        "flag"
+      ],
+      "hold": [
+        "hold"
+      ],
+      "flew": [
+        "fly"
+      ],
+      "went": [
+        "go"
+      ],
+      "into": [
+        "into"
+      ],
+      "air": [
+        "air"
+      ],
+      "Greater": [
+        "great"
+      ],
+      "than": [
+        "than"
+      ],
+      "usual": [
+        "usual"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "number": [
+        "number"
+      ],
+      "level": [
+        "level"
+      ],
+      "value": [
+        "value"
+      ],
+      "price": [
+        "price"
+      ],
+      "too": [
+        "too"
+      ],
+      "has": [
+        "have"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "report": [
+        "report"
+      ],
+      "shows": [
+        "show"
+      ],
+      "of": [
+        "of"
+      ],
+      "interest": [
+        "interest"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "living": [
+        "living"
+      ],
+      "water": [
+        "water"
+      ],
+      "at": [
+        "at"
+      ],
+      "Great": [
+        "great"
+      ],
+      "quality": [
+        "quality"
+      ],
+      "importance": [
+        "importance"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "sells": [
+        "sell"
+      ],
+      "goods": [
+        "goods"
+      ],
+      "holds": [
+        "hold"
+      ],
+      "company": [
+        "company"
+      ],
+      "have": [
+        "have"
+      ],
+      "standards": [
+        "standard"
+      ],
+      "this": [
+        "this"
+      ],
+      "school": [
+        "school"
+      ],
+      "He": [
+        "he"
+      ],
+      "opinion": [
+        "opinion"
+      ],
+      "your": [
+        "your"
+      ],
+      "work": [
+        "work"
+      ],
+      "This": [
+        "this"
+      ],
+      "task": [
+        "task"
+      ],
+      "Near": [
+        "near"
+      ],
+      "top": [
+        "top"
+      ],
+      "range": [
+        "range"
+      ],
+      "sounds": [
+        "sound"
+      ],
+      "that": [
+        "that"
+      ],
+      "people": [
+        "people"
+      ],
+      "can": [
+        "can"
+      ],
+      "hear": [
+        "hear"
+      ],
+      "sang": [
+        "sing"
+      ],
+      "note": [
+        "note"
+      ],
+      "child": [
+        "child"
+      ],
+      "voice": [
+        "voice"
+      ],
+      "That": [
+        "that"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "for": [
+        "for"
+      ],
+      "me": [
+        "me"
+      ],
+      "sing": [
+        "sing"
+      ],
+      "bird": [
+        "bird"
+      ],
+      "made": [
+        "make"
+      ],
+      "His": [
+        "his"
+      ],
+      "grew": [
+        "grow"
+      ],
+      "higher": [
+        "high"
+      ],
+      "highest": [
+        "high"
+      ],
+      "reached": [
+        "reach"
+      ],
+      "by": [
+        "by"
+      ],
+      "something": [
+        "something"
+      ],
+      "such": [
+        "such"
+      ],
+      "as": [
+        "as"
+      ],
+      "new": [
+        "new"
+      ],
+      "Sales": [
+        "sale"
+      ],
+      "hit": [
+        "hit"
+      ],
+      "last": [
+        "last"
+      ],
+      "month": [
+        "month"
+      ],
+      "Today's": [
+        "today"
+      ],
+      "thirty": [
+        "thirty"
+      ],
+      "degrees": [
+        "degree"
+      ],
+      "today's": [
+        "today"
+      ],
+      "fell": [
+        "fall"
+      ],
+      "from": [
+        "from"
+      ],
+      "its": [
+        "its"
+      ],
+      "market": [
+        "market"
+      ],
+      "record": [
+        "record"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "feeling": [
+        "feeling"
+      ],
+      "happiness": [
+        "happiness"
+      ],
+      "excitement": [
+        "excitement"
+      ],
+      "Winning": [
+        "win"
+      ],
+      "game": [
+        "game"
+      ],
+      "gave": [
+        "give"
+      ],
+      "real": [
+        "real"
+      ],
+      "after": [
+        "after"
+      ],
+      "show": [
+        "show"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "an": [
+        "an"
+      ],
+      "emotional": [
+        "emotional"
+      ],
+      "him": [
+        "him"
+      ],
+      "team": [
+        "team"
+      ],
+      "ended": [
+        "end"
+      ],
+      "year": [
+        "year"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "reaching": [
+        "reach"
+      ],
+      "his": [
+        "his"
+      ],
+      "goal": [
+        "goal"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"high\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "high",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -16.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The mountain is very high.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Put the box on a high shelf.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -21.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The plane was high above us.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -17.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We climbed a high hill.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The wall is two meters high.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The birds fly high in the sky.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -21.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She jumped high to catch the ball.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -21.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Hold the flag high.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The plane flew high in the sky.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -17.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The ball went high into the air.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The price is too high.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She has a high temperature.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The report shows a high level of interest.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The cost of living is high.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The water is at a high level.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -20.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The shop sells high quality goods.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She holds a high position in the company.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "We have high standards at this school.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "He has a high opinion of your work.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.45,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "This task is of high importance.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "She sang a high note.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The child has a high voice.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -20.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "That sound is too high for me to sing.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The bird made a high sound.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "His voice grew higher.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "The price reached a new high.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "Sales hit a high last month.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "Today's high is thirty degrees.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "The number fell from its high.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The market reached a record high.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "Winning the game gave me a real high.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "She was on a high after the show.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "The trip was an emotional high for him.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The team ended the year on a high.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "He felt a high after reaching his goal.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

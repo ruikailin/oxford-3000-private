@@ -2,26 +2,207 @@
   "word_id": "ox3000-hide",
   "word": "hide",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/haɪd/",
+  "syllables": [
+    "hide"
+  ],
+  "display_word": "hide",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "hide-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To put something or yourself where other people cannot see or find it.",
+      "definition_zh": "隐藏；藏起来；躲藏",
+      "grammar_zh": "hide something；hide behind/under；hide from someone。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个孩子躲在窗帘后面，只露出一点身影。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The child hid behind the door.",
+          "zh": "孩子躲在门后。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hid behind the door",
+              "phrase": "hid behind the door",
+              "zh": "躲在门后"
+            }
+          ]
+        },
+        {
+          "en": "Do not hide the keys.",
+          "zh": "不要把钥匙藏起来。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hide the keys",
+              "phrase": "hide the keys",
+              "zh": "藏钥匙"
+            }
+          ]
+        },
+        {
+          "en": "She hid the gift under the bed.",
+          "zh": "她把礼物藏在床下。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hid the gift",
+              "phrase": "hid the gift",
+              "zh": "藏礼物"
+            }
+          ]
+        },
+        {
+          "en": "The cat is hiding under the table.",
+          "zh": "猫躲在桌子下面。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hiding under the table",
+              "phrase": "hiding under the table",
+              "zh": "躲在桌下"
+            }
+          ]
+        },
+        {
+          "en": "He tried to hide from his friends.",
+          "zh": "他试图躲开朋友们。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hide from his friends",
+              "phrase": "hide from his friends",
+              "zh": "躲避朋友"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hide-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To prevent someone from knowing what you think, feel, or know.",
+      "definition_zh": "隐瞒；掩饰",
+      "grammar_zh": "hide the truth、hide your feelings；hide something from someone。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人面带微笑，背后藏着代表忧虑的情绪符号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She tried to hide her feelings.",
+          "zh": "她试图掩饰自己的感受。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hide her feelings",
+              "phrase": "hide her feelings",
+              "zh": "掩饰感受"
+            }
+          ]
+        },
+        {
+          "en": "He did not hide the truth from us.",
+          "zh": "他没有向我们隐瞒真相。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hide the truth",
+              "phrase": "hide the truth",
+              "zh": "隐瞒真相"
+            }
+          ]
+        },
+        {
+          "en": "I could not hide my excitement.",
+          "zh": "我无法掩饰自己的兴奋。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hide my excitement",
+              "phrase": "hide my excitement",
+              "zh": "掩饰兴奋"
+            }
+          ]
+        },
+        {
+          "en": "They hid the problem from their boss.",
+          "zh": "他们向老板隐瞒了问题。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hid the problem",
+              "phrase": "hid the problem",
+              "zh": "隐瞒问题"
+            }
+          ]
+        },
+        {
+          "en": "She smiled to hide her fear.",
+          "zh": "她微笑以掩饰恐惧。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hide her fear",
+              "phrase": "hide her fear",
+              "zh": "掩饰恐惧"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "hide",
+      "hides",
+      "hid",
+      "hidden",
+      "hiding"
+    ],
+    "note_zh": "不规则动词 hide–hid–hidden；及物与不及物均可；hide from 表示躲避。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "cover",
+      "meaning_zh": "覆盖"
+    },
+    {
+      "word": "secret",
+      "meaning_zh": "秘密"
+    },
+    {
+      "word": "find",
+      "meaning_zh": "找到"
+    }
+  ],
   "source_entries": [
     {
       "entry": "hide",
@@ -29,7 +210,320 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH AY1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 59,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "put": [
+        "put"
+      ],
+      "something": [
+        "something"
+      ],
+      "or": [
+        "or"
+      ],
+      "yourself": [
+        "yourself"
+      ],
+      "where": [
+        "where"
+      ],
+      "other": [
+        "other"
+      ],
+      "people": [
+        "people"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "see": [
+        "see"
+      ],
+      "find": [
+        "find"
+      ],
+      "it": [
+        "it"
+      ],
+      "The": [
+        "the"
+      ],
+      "child": [
+        "child"
+      ],
+      "hid": [
+        "hide"
+      ],
+      "behind": [
+        "behind"
+      ],
+      "the": [
+        "the"
+      ],
+      "door": [
+        "door"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "hide": [
+        "hide"
+      ],
+      "keys": [
+        "key"
+      ],
+      "She": [
+        "she"
+      ],
+      "gift": [
+        "gift"
+      ],
+      "under": [
+        "under"
+      ],
+      "bed": [
+        "bed"
+      ],
+      "cat": [
+        "cat"
+      ],
+      "is": [
+        "be"
+      ],
+      "hiding": [
+        "hide"
+      ],
+      "table": [
+        "table"
+      ],
+      "He": [
+        "he"
+      ],
+      "tried": [
+        "try"
+      ],
+      "to": [
+        "to"
+      ],
+      "from": [
+        "from"
+      ],
+      "his": [
+        "his"
+      ],
+      "friends": [
+        "friend"
+      ],
+      "prevent": [
+        "prevent"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "knowing": [
+        "know"
+      ],
+      "what": [
+        "what"
+      ],
+      "you": [
+        "you"
+      ],
+      "think": [
+        "think"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "know": [
+        "know"
+      ],
+      "her": [
+        "her"
+      ],
+      "feelings": [
+        "feeling"
+      ],
+      "did": [
+        "do"
+      ],
+      "truth": [
+        "truth"
+      ],
+      "us": [
+        "us"
+      ],
+      "I": [
+        "i"
+      ],
+      "could": [
+        "could"
+      ],
+      "my": [
+        "my"
+      ],
+      "excitement": [
+        "excitement"
+      ],
+      "They": [
+        "they"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "their": [
+        "their"
+      ],
+      "boss": [
+        "boss"
+      ],
+      "smiled": [
+        "smile"
+      ],
+      "fear": [
+        "fear"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"hide\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "hide",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The child hid behind the door.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Do not hide the keys.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She hid the gift under the bed.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The cat is hiding under the table.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He tried to hide from his friends.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "She tried to hide her feelings.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "He did not hide the truth from us.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "I could not hide my excitement.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "They hid the problem from their boss.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She smiled to hide her fear.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -16.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

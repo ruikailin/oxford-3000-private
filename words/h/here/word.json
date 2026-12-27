@@ -2,26 +2,278 @@
   "word_id": "ox3000-here",
   "word": "here",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/hɪr/",
+  "syllables": [
+    "here"
+  ],
+  "display_word": "here",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "here-01",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "In, at, or to the place where you are.",
+      "definition_zh": "这里；在这里；到这里",
+      "grammar_zh": "come here；stay here；from here。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物站在地图的当前位置蓝色圆点旁。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Come here, please.",
+          "zh": "请到这里来。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Come here",
+              "phrase": "come here",
+              "zh": "到这里来"
+            }
+          ]
+        },
+        {
+          "en": "I live here with my family.",
+          "zh": "我和家人住在这里。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live here",
+              "phrase": "live here",
+              "zh": "住在这里"
+            }
+          ]
+        },
+        {
+          "en": "You can sit here.",
+          "zh": "你可以坐这里。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sit here",
+              "phrase": "sit here",
+              "zh": "坐这里"
+            }
+          ]
+        },
+        {
+          "en": "How far is it from here?",
+          "zh": "从这里有多远？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "from here",
+              "phrase": "from here",
+              "zh": "从这里"
+            }
+          ]
+        },
+        {
+          "en": "We will wait here for you.",
+          "zh": "我们会在这里等你。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wait here",
+              "phrase": "wait here",
+              "zh": "在这里等待"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "here-02",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "Used to introduce or point to something that is being given, shown, or arriving.",
+      "definition_zh": "这就是；给你；就在眼前",
+      "grammar_zh": "here is/are；here you are；here comes + 名词。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人递给另一个人一张票。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Here is your ticket.",
+          "zh": "这是你的票。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Here is your ticket",
+              "phrase": "here is your ticket",
+              "zh": "这是你的票"
+            }
+          ]
+        },
+        {
+          "en": "Here are the keys.",
+          "zh": "钥匙在这里。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Here are the keys",
+              "phrase": "here are the keys",
+              "zh": "钥匙在这里"
+            }
+          ]
+        },
+        {
+          "en": "Here you are.",
+          "zh": "给你。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Here you are",
+              "phrase": "here you are",
+              "zh": "给你"
+            }
+          ]
+        },
+        {
+          "en": "Here comes the bus.",
+          "zh": "公共汽车来了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Here comes the bus",
+              "phrase": "here comes the bus",
+              "zh": "公交车来了"
+            }
+          ]
+        },
+        {
+          "en": "Here is a picture of my house.",
+          "zh": "这是我家的照片。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Here is a picture",
+              "phrase": "here is a picture",
+              "zh": "这是一张照片"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "here-03",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "At this point in a process, activity, or discussion.",
+      "definition_zh": "在这一点；在这个阶段",
+      "grammar_zh": "stop here；from here on；here 指当前进程位置。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "进度线上一个蓝色标记指向当前步骤。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We will stop here for today.",
+          "zh": "今天我们就到这里。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stop here",
+              "phrase": "stop here",
+              "zh": "到这里结束"
+            }
+          ]
+        },
+        {
+          "en": "Here we need to make a decision.",
+          "zh": "在这一步我们需要作决定。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Here we need",
+              "phrase": "here we need",
+              "zh": "在这一步需要"
+            }
+          ]
+        },
+        {
+          "en": "The story ends here.",
+          "zh": "故事到此结束。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ends here",
+              "phrase": "ends here",
+              "zh": "到此结束"
+            }
+          ]
+        },
+        {
+          "en": "From here on, things get easier.",
+          "zh": "从现在起，事情就更容易了。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "From here on",
+              "phrase": "from here on",
+              "zh": "从现在起"
+            }
+          ]
+        },
+        {
+          "en": "There is an important point here.",
+          "zh": "这里有一个重要的要点。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "important point here",
+              "phrase": "important point here",
+              "zh": "这里的重要要点"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "here"
+    ],
+    "note_zh": "副词；here 表示说话者所在处；here you are 用于递东西。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "there",
+      "meaning_zh": "那里"
+    },
+    {
+      "word": "now",
+      "meaning_zh": "现在"
+    },
+    {
+      "word": "place",
+      "meaning_zh": "地点"
+    }
+  ],
   "source_entries": [
     {
       "entry": "here",
@@ -29,7 +281,409 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH IY1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 72,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "In": [
+        "in"
+      ],
+      "at": [
+        "at"
+      ],
+      "or": [
+        "or"
+      ],
+      "to": [
+        "to"
+      ],
+      "the": [
+        "the"
+      ],
+      "place": [
+        "place"
+      ],
+      "where": [
+        "where"
+      ],
+      "you": [
+        "you"
+      ],
+      "are": [
+        "be"
+      ],
+      "Come": [
+        "come"
+      ],
+      "here": [
+        "here"
+      ],
+      "please": [
+        "please"
+      ],
+      "come": [
+        "come"
+      ],
+      "I": [
+        "i"
+      ],
+      "live": [
+        "live"
+      ],
+      "with": [
+        "with"
+      ],
+      "my": [
+        "my"
+      ],
+      "family": [
+        "family"
+      ],
+      "You": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "sit": [
+        "sit"
+      ],
+      "How": [
+        "how"
+      ],
+      "far": [
+        "far"
+      ],
+      "is": [
+        "be"
+      ],
+      "it": [
+        "it"
+      ],
+      "from": [
+        "from"
+      ],
+      "We": [
+        "we"
+      ],
+      "will": [
+        "will"
+      ],
+      "wait": [
+        "wait"
+      ],
+      "for": [
+        "for"
+      ],
+      "Used": [
+        "used"
+      ],
+      "introduce": [
+        "introduce"
+      ],
+      "point": [
+        "point"
+      ],
+      "something": [
+        "something"
+      ],
+      "that": [
+        "that"
+      ],
+      "being": [
+        "being"
+      ],
+      "given": [
+        "give"
+      ],
+      "shown": [
+        "show"
+      ],
+      "arriving": [
+        "arrive"
+      ],
+      "Here": [
+        "here"
+      ],
+      "your": [
+        "your"
+      ],
+      "ticket": [
+        "ticket"
+      ],
+      "keys": [
+        "key"
+      ],
+      "comes": [
+        "come"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "a": [
+        "a"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "of": [
+        "of"
+      ],
+      "house": [
+        "house"
+      ],
+      "At": [
+        "at"
+      ],
+      "this": [
+        "this"
+      ],
+      "in": [
+        "in"
+      ],
+      "process": [
+        "process"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "discussion": [
+        "discussion"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "today": [
+        "today"
+      ],
+      "we": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "make": [
+        "make"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "The": [
+        "the"
+      ],
+      "story": [
+        "story"
+      ],
+      "ends": [
+        "end"
+      ],
+      "From": [
+        "from"
+      ],
+      "on": [
+        "on"
+      ],
+      "things": [
+        "thing"
+      ],
+      "get": [
+        "get"
+      ],
+      "easier": [
+        "easy"
+      ],
+      "There": [
+        "there"
+      ],
+      "an": [
+        "an"
+      ],
+      "important": [
+        "important"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"here\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "here",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Come here, please.",
+        "duration_sec": 1.529,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I live here with my family.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "You can sit here.",
+        "duration_sec": 1.396,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "How far is it from here?",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We will wait here for you.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Here is your ticket.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -16.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Here are the keys.",
+        "duration_sec": 1.375,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Here you are.",
+        "duration_sec": 1.247,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -16.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Here comes the bus.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Here is a picture of my house.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We will stop here for today.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Here we need to make a decision.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -16.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The story ends here.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "From here on, things get easier.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "There is an important point here.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
