@@ -2,26 +2,435 @@
   "word_id": "ox3000-stop",
   "word": "stop",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/stɑːp/",
+  "syllables": [
+    "stop"
+  ],
+  "display_word": "stop",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "stop-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to no longer move, or to make something no longer move",
+      "definition_zh": "停下；停车；使停止移动",
+      "grammar_zh": "stop a car；stop at a place；stop moving。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "汽车停在路边，突出车轮旁停下标记。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The bus stopped at the station.",
+          "zh": "公交车在车站停下了。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bus stopped",
+              "phrase": "bus stopped",
+              "zh": "公交车停下了"
+            }
+          ]
+        },
+        {
+          "en": "Please stop the car here.",
+          "zh": "请把车停在这里。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stop the car",
+              "phrase": "stop the car",
+              "zh": "停车"
+            }
+          ]
+        },
+        {
+          "en": "He stopped at the door.",
+          "zh": "他在门口停了下来。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stopped at the door",
+              "phrase": "stopped at the door",
+              "zh": "在门口停下"
+            }
+          ]
+        },
+        {
+          "en": "The train stopped suddenly.",
+          "zh": "火车突然停了下来。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "train stopped",
+              "phrase": "train stopped",
+              "zh": "火车停下"
+            }
+          ]
+        },
+        {
+          "en": "Stop walking and look at me.",
+          "zh": "停下脚步看着我。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Stop walking",
+              "phrase": "Stop walking",
+              "zh": "停下脚步"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "stop-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "a place where a bus or other form of transport regularly stops",
+      "definition_zh": "站；停靠站",
+      "grammar_zh": "a bus stop；the next stop；get off at a stop。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "公交站牌旁有等待乘客，突出站牌。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Wait for me at the bus stop.",
+          "zh": "在公交车站等我。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bus stop",
+              "phrase": "bus stop",
+              "zh": "公交车站"
+            }
+          ]
+        },
+        {
+          "en": "This is our stop.",
+          "zh": "这里是我们下车的站。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "our stop",
+              "phrase": "our stop",
+              "zh": "我们下车的站"
+            }
+          ]
+        },
+        {
+          "en": "The next stop is near the school.",
+          "zh": "下一站在学校附近。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "next stop",
+              "phrase": "next stop",
+              "zh": "下一站"
+            }
+          ]
+        },
+        {
+          "en": "Get off at the third stop.",
+          "zh": "在第三站下车。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "third stop",
+              "phrase": "third stop",
+              "zh": "第三站"
+            }
+          ]
+        },
+        {
+          "en": "There is a stop outside the hospital.",
+          "zh": "医院外有一个停靠站。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a stop",
+              "phrase": "a stop",
+              "zh": "一个停靠站"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "stop-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to finish doing something or to make something end",
+      "definition_zh": "停止；终止",
+      "grammar_zh": "stop doing；stop a sound/activity；stop to do 表停下来去做别的事。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人停止手头工作，手放下笔，突出放下的笔。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please stop talking.",
+          "zh": "请停止讲话。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stop talking",
+              "phrase": "stop talking",
+              "zh": "停止讲话"
+            }
+          ]
+        },
+        {
+          "en": "It stopped raining at twelve.",
+          "zh": "十二点雨停了。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stopped raining",
+              "phrase": "stopped raining",
+              "zh": "雨停了"
+            }
+          ]
+        },
+        {
+          "en": "The machine stopped working.",
+          "zh": "机器停止运转了。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stopped working",
+              "phrase": "stopped working",
+              "zh": "停止运转"
+            }
+          ]
+        },
+        {
+          "en": "She stopped to drink some water.",
+          "zh": "她停下来喝了些水。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stopped to drink",
+              "phrase": "stopped to drink",
+              "zh": "停下来喝水"
+            }
+          ]
+        },
+        {
+          "en": "He stopped smoking last year.",
+          "zh": "他去年戒烟了。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stopped smoking",
+              "phrase": "stopped smoking",
+              "zh": "戒烟"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "stop-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "a short time when movement or an activity ends for a while",
+      "definition_zh": "停留；短暂停顿",
+      "grammar_zh": "make a stop；a short stop；without a stop。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "旅行者在途中停车休息，突出休息位置。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We made a short stop for lunch.",
+          "zh": "我们短暂停留吃了午饭。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a short stop",
+              "phrase": "a short stop",
+              "zh": "短暂停留"
+            }
+          ]
+        },
+        {
+          "en": "The train made a stop in the city.",
+          "zh": "火车在城里停靠了一次。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made a stop",
+              "phrase": "made a stop",
+              "zh": "停靠了一次"
+            }
+          ]
+        },
+        {
+          "en": "Our next stop was a small town.",
+          "zh": "我们下一站是一个小镇。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "next stop",
+              "phrase": "next stop",
+              "zh": "下一站停留地"
+            }
+          ]
+        },
+        {
+          "en": "We drove for three hours without a stop.",
+          "zh": "我们连续开了三个小时没停。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "without a stop",
+              "phrase": "without a stop",
+              "zh": "不停"
+            }
+          ]
+        },
+        {
+          "en": "After a quick stop, we went on.",
+          "zh": "短暂停留后，我们继续前进。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a quick stop",
+              "phrase": "a quick stop",
+              "zh": "短暂停留"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "stop-05",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to prevent someone or something from doing something or happening",
+      "definition_zh": "阻止；防止",
+      "grammar_zh": "stop someone from doing something；stop a problem。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "人伸手阻止小球滚向道路，突出被挡住的球。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The fence stops animals from entering the garden.",
+          "zh": "围栏阻止动物进入花园。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stops animals from entering",
+              "phrase": "stops animals from entering",
+              "zh": "阻止动物进入"
+            }
+          ]
+        },
+        {
+          "en": "We must stop the water from coming in.",
+          "zh": "我们必须阻止水流进来。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stop the water from coming in",
+              "phrase": "stop the water from coming in",
+              "zh": "阻止水进入"
+            }
+          ]
+        },
+        {
+          "en": "Nothing can stop her from trying.",
+          "zh": "没有什么能阻止她尝试。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stop her from trying",
+              "phrase": "stop her from trying",
+              "zh": "阻止她尝试"
+            }
+          ]
+        },
+        {
+          "en": "The police stopped him from going inside.",
+          "zh": "警察阻止他进入里面。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stopped him from going inside",
+              "phrase": "stopped him from going inside",
+              "zh": "阻止他进去"
+            }
+          ]
+        },
+        {
+          "en": "This rule helps stop accidents.",
+          "zh": "这条规定有助于防止事故。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stop accidents",
+              "phrase": "stop accidents",
+              "zh": "防止事故"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "stop",
+      "stops",
+      "stopped",
+      "stopping"
+    ],
+    "note_zh": "双写 p 加 -ed/-ing；stop doing 停止正在做的事；stop to do 停下手头事情去做另一件事。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "start",
+      "meaning_zh": "开始"
+    },
+    {
+      "word": "end",
+      "meaning_zh": "结束"
+    },
+    {
+      "word": "finish",
+      "meaning_zh": "完成"
+    },
+    {
+      "word": "pause",
+      "meaning_zh": "暂停"
+    }
+  ],
   "source_entries": [
     {
       "entry": "stop",
@@ -29,7 +438,629 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S T AA1 P. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 112,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "no": [
+        "no"
+      ],
+      "longer": [
+        "long"
+      ],
+      "move": [
+        "move"
+      ],
+      "or": [
+        "or"
+      ],
+      "make": [
+        "make"
+      ],
+      "something": [
+        "something"
+      ],
+      "The": [
+        "the"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "station": [
+        "station"
+      ],
+      "Please": [
+        "please"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "car": [
+        "car"
+      ],
+      "here": [
+        "here"
+      ],
+      "He": [
+        "he"
+      ],
+      "door": [
+        "door"
+      ],
+      "train": [
+        "train"
+      ],
+      "suddenly": [
+        "suddenly"
+      ],
+      "Stop": [
+        "stop"
+      ],
+      "walking": [
+        "walk"
+      ],
+      "and": [
+        "and"
+      ],
+      "look": [
+        "look"
+      ],
+      "me": [
+        "me"
+      ],
+      "a": [
+        "a"
+      ],
+      "place": [
+        "place"
+      ],
+      "where": [
+        "where"
+      ],
+      "other": [
+        "other"
+      ],
+      "form": [
+        "form"
+      ],
+      "of": [
+        "of"
+      ],
+      "transport": [
+        "transport"
+      ],
+      "regularly": [
+        "regularly"
+      ],
+      "stops": [
+        "stop"
+      ],
+      "Wait": [
+        "wait"
+      ],
+      "for": [
+        "for"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "our": [
+        "our"
+      ],
+      "next": [
+        "next"
+      ],
+      "near": [
+        "near"
+      ],
+      "school": [
+        "school"
+      ],
+      "Get": [
+        "get"
+      ],
+      "off": [
+        "off"
+      ],
+      "third": [
+        "third"
+      ],
+      "There": [
+        "there"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "hospital": [
+        "hospital"
+      ],
+      "finish": [
+        "finish"
+      ],
+      "doing": [
+        "do"
+      ],
+      "end": [
+        "end"
+      ],
+      "talking": [
+        "talk"
+      ],
+      "It": [
+        "it"
+      ],
+      "raining": [
+        "rain"
+      ],
+      "twelve": [
+        "twelve"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "working": [
+        "working"
+      ],
+      "She": [
+        "she"
+      ],
+      "drink": [
+        "drink"
+      ],
+      "some": [
+        "some"
+      ],
+      "water": [
+        "water"
+      ],
+      "smoking": [
+        "smoking"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "short": [
+        "short"
+      ],
+      "time": [
+        "time"
+      ],
+      "when": [
+        "when"
+      ],
+      "movement": [
+        "movement"
+      ],
+      "an": [
+        "an"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "ends": [
+        "end"
+      ],
+      "while": [
+        "while"
+      ],
+      "We": [
+        "we"
+      ],
+      "made": [
+        "make"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "in": [
+        "in"
+      ],
+      "city": [
+        "city"
+      ],
+      "Our": [
+        "our"
+      ],
+      "was": [
+        "be"
+      ],
+      "small": [
+        "small"
+      ],
+      "town": [
+        "town"
+      ],
+      "drove": [
+        "drive"
+      ],
+      "three": [
+        "three"
+      ],
+      "hours": [
+        "hour"
+      ],
+      "without": [
+        "without"
+      ],
+      "After": [
+        "after"
+      ],
+      "quick": [
+        "quick"
+      ],
+      "we": [
+        "we"
+      ],
+      "went": [
+        "go"
+      ],
+      "on": [
+        "on"
+      ],
+      "prevent": [
+        "prevent"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "from": [
+        "from"
+      ],
+      "happening": [
+        "happen"
+      ],
+      "fence": [
+        "fence"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "entering": [
+        "enter"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "must": [
+        "must"
+      ],
+      "coming": [
+        "come"
+      ],
+      "Nothing": [
+        "nothing"
+      ],
+      "can": [
+        "can"
+      ],
+      "her": [
+        "her"
+      ],
+      "trying": [
+        "try"
+      ],
+      "police": [
+        "police"
+      ],
+      "him": [
+        "him"
+      ],
+      "going": [
+        "go"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "rule": [
+        "rule"
+      ],
+      "helps": [
+        "help"
+      ],
+      "accidents": [
+        "accident"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"stop\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "stop",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The bus stopped at the station.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Please stop the car here.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He stopped at the door.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The train stopped suddenly.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Stop walking and look at me.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Wait for me at the bus stop.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "This is our stop.",
+        "duration_sec": 1.353,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The next stop is near the school.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Get off at the third stop.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "There is a stop outside the hospital.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -20.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Please stop talking.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "It stopped raining at twelve.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The machine stopped working.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She stopped to drink some water.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "He stopped smoking last year.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "We made a short stop for lunch.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The train made a stop in the city.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "Our next stop was a small town.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -20.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We drove for three hours without a stop.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "After a quick stop, we went on.",
+        "duration_sec": 2.063,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -21.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The fence stops animals from entering the garden.",
+        "duration_sec": 2.911,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "We must stop the water from coming in.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Nothing can stop her from trying.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The police stopped him from going inside.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -20.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "This rule helps stop accidents.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -23.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
