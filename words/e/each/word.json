@@ -2,26 +2,224 @@
   "word_id": "ox3000-each",
   "word": "each",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "det./pron./adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/iːtʃ/",
+  "syllables": [
+    "each"
+  ],
+  "display_word": "each",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "each-01",
+      "pos": "det.",
+      "level": "A1",
+      "pos_zh": "限定词",
+      "definition_en": "Used before a word for one person or thing to talk about every person or thing in a group, one by one.",
+      "definition_zh": "每个；各个",
+      "grammar_zh": "each + 单数名词；each person 每个人。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "三名学生分别获得一支蓝色铅笔。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Each student has a book.",
+          "zh": "每个学生都有一本书。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Each student",
+              "phrase": "Each student",
+              "zh": "每个学生"
+            }
+          ]
+        },
+        {
+          "en": "Each room has a bed.",
+          "zh": "每个房间都有一张床。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Give each child an apple.",
+          "zh": "给每个孩子一个苹果。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Each person needs a ticket.",
+          "zh": "每个人都需要一张票。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Each person",
+              "phrase": "Each person",
+              "zh": "每个人"
+            }
+          ]
+        },
+        {
+          "en": "I called each teacher.",
+          "zh": "我给每位老师打了电话。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "each-02",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "Every one of the people or things in a group, one by one.",
+      "definition_zh": "每一个；各自",
+      "grammar_zh": "each of us 我们每个人；each of them 他们各自。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一组人各自持有一张蓝色卡片。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Each of us has a key.",
+          "zh": "我们每个人都有一把钥匙。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Each of us",
+              "phrase": "Each of us",
+              "zh": "我们每个人"
+            }
+          ]
+        },
+        {
+          "en": "Each of the books costs ten dollars.",
+          "zh": "每本书都十美元。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She gave each of them a card.",
+          "zh": "她给了他们每个人一张卡片。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "each of them",
+              "phrase": "each of them",
+              "zh": "他们中的每个人"
+            }
+          ]
+        },
+        {
+          "en": "Each was different.",
+          "zh": "每一个都不同。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We each chose a seat.",
+          "zh": "我们各自选了座位。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "each-03",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "For every one, especially with a price or amount.",
+      "definition_zh": "每个；每人各（数量、价格）",
+      "grammar_zh": "five dollars each 每个五美元；one each 每人一个。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "三件商品分别标有相同的蓝色价格标记。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The tickets cost ten dollars each.",
+          "zh": "票每张十美元。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ten dollars each",
+              "phrase": "ten dollars each",
+              "zh": "每张十美元"
+            }
+          ]
+        },
+        {
+          "en": "They received one each.",
+          "zh": "他们每人收到了一个。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "one each",
+              "phrase": "one each",
+              "zh": "每人一个"
+            }
+          ]
+        },
+        {
+          "en": "The books are five dollars each.",
+          "zh": "这些书每本五美元。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Give them two each.",
+          "zh": "给他们每人两个。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children got three cards each.",
+          "zh": "孩子们每人得了三张卡片。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "each"
+    ],
+    "note_zh": "限定词、代词、副词；逐个考虑两个或更多对象，each + 单数名词。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "every",
+      "meaning_zh": "每个"
+    },
+    {
+      "word": "both",
+      "meaning_zh": "两个都"
+    },
+    {
+      "word": "all",
+      "meaning_zh": "全部"
+    }
+  ],
   "source_entries": [
     {
       "entry": "each",
@@ -29,7 +227,400 @@
       "pos": "det./pron./adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): IY1 CH. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 69,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "before": [
+        "before"
+      ],
+      "a": [
+        "a"
+      ],
+      "word": [
+        "word"
+      ],
+      "for": [
+        "for"
+      ],
+      "one": [
+        "one"
+      ],
+      "person": [
+        "person"
+      ],
+      "or": [
+        "or"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "to": [
+        "to"
+      ],
+      "talk": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "every": [
+        "every"
+      ],
+      "in": [
+        "in"
+      ],
+      "group": [
+        "group"
+      ],
+      "by": [
+        "by"
+      ],
+      "Each": [
+        "each"
+      ],
+      "student": [
+        "student"
+      ],
+      "has": [
+        "have"
+      ],
+      "book": [
+        "book"
+      ],
+      "room": [
+        "room"
+      ],
+      "bed": [
+        "bed"
+      ],
+      "Give": [
+        "give"
+      ],
+      "each": [
+        "each"
+      ],
+      "child": [
+        "child"
+      ],
+      "an": [
+        "an"
+      ],
+      "apple": [
+        "apple"
+      ],
+      "needs": [
+        "need"
+      ],
+      "ticket": [
+        "ticket"
+      ],
+      "I": [
+        "i"
+      ],
+      "called": [
+        "call"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "Every": [
+        "every"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "people": [
+        "people"
+      ],
+      "things": [
+        "thing"
+      ],
+      "us": [
+        "us"
+      ],
+      "key": [
+        "key"
+      ],
+      "books": [
+        "book"
+      ],
+      "costs": [
+        "cost"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "dollars": [
+        "dollar"
+      ],
+      "She": [
+        "she"
+      ],
+      "gave": [
+        "give"
+      ],
+      "them": [
+        "them"
+      ],
+      "card": [
+        "card"
+      ],
+      "was": [
+        "be"
+      ],
+      "different": [
+        "different"
+      ],
+      "We": [
+        "we"
+      ],
+      "chose": [
+        "choose"
+      ],
+      "seat": [
+        "seat"
+      ],
+      "For": [
+        "for"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "with": [
+        "with"
+      ],
+      "price": [
+        "price"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "The": [
+        "the"
+      ],
+      "tickets": [
+        "ticket"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "They": [
+        "they"
+      ],
+      "received": [
+        "receive"
+      ],
+      "are": [
+        "be"
+      ],
+      "five": [
+        "five"
+      ],
+      "two": [
+        "two"
+      ],
+      "children": [
+        "child"
+      ],
+      "got": [
+        "get"
+      ],
+      "three": [
+        "three"
+      ],
+      "cards": [
+        "card"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"each\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "each",
+        "duration_sec": 0.756,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Each student has a book.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Each room has a bed.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Give each child an apple.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Each person needs a ticket.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I called each teacher.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.41,
+        "rms_dbfs": -20.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Each of us has a key.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Each of the books costs ten dollars.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She gave each of them a card.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -17.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Each was different.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We each chose a seat.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -20.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The tickets cost ten dollars each.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "They received one each.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The books are five dollars each.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Give them two each.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The children got three cards each.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

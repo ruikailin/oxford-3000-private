@@ -2,26 +2,162 @@
   "word_id": "ox3000-drug",
   "word": "drug",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/drʌɡ/",
+  "syllables": [
+    "drug"
+  ],
+  "display_word": "drug",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "drug-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A substance used as a medicine to treat an illness or help a person's health.",
+      "definition_zh": "药物；药品",
+      "grammar_zh": "a new drug 新药；a drug for a disease 治疗某疾病的药物。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "医生手边有普通无标签药品和医疗记录，未显示剂量。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The doctor gave him a new drug.",
+          "zh": "医生给他开了一种新药。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The drug is used to treat an illness.",
+          "zh": "这种药用于治疗疾病。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Scientists are studying a new drug.",
+          "zh": "科学家正在研究一种新药。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The hospital has information about the drug.",
+          "zh": "医院有关于这种药物的信息。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Ask your doctor about the drug.",
+          "zh": "请向医生咨询这种药物。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drug-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A substance that changes how a person feels or acts and may be illegal or harmful when used in the wrong way.",
+      "definition_zh": "毒品；被滥用的致幻或成瘾性物质",
+      "grammar_zh": "illegal drugs 非法毒品；drug use 药物或毒品使用。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "简单禁毒教育警示画面，用蓝色禁止标志和象征性无标签瓶子，不展示使用方法。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The school teaches students about the dangers of drugs.",
+          "zh": "学校向学生讲解毒品的危害。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dangers of drugs",
+              "phrase": "dangers of drugs",
+              "zh": "毒品危害"
+            }
+          ]
+        },
+        {
+          "en": "He is getting help for a drug problem.",
+          "zh": "他正在为毒品问题寻求帮助。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The police are working to stop illegal drugs.",
+          "zh": "警方在努力阻止非法毒品流通。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "illegal drugs",
+              "phrase": "illegal drugs",
+              "zh": "非法毒品"
+            }
+          ]
+        },
+        {
+          "en": "Drug use can affect people's health.",
+          "zh": "毒品使用可能影响人的健康。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Drug use",
+              "phrase": "Drug use",
+              "zh": "毒品使用"
+            }
+          ]
+        },
+        {
+          "en": "She spoke about drug safety in class.",
+          "zh": "她在课堂上谈论药物安全。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "drug",
+      "drugs"
+    ],
+    "note_zh": "可数名词；可指医学药物或非医疗用途的毒品。此处只作英语词义教学。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "medicine",
+      "meaning_zh": "药"
+    },
+    {
+      "word": "treatment",
+      "meaning_zh": "治疗"
+    },
+    {
+      "word": "health",
+      "meaning_zh": "健康"
+    }
+  ],
   "source_entries": [
     {
       "entry": "drug",
@@ -29,7 +165,347 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D R AH1 G. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 68,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "substance": [
+        "substance"
+      ],
+      "used": [
+        "used"
+      ],
+      "as": [
+        "as"
+      ],
+      "a": [
+        "a"
+      ],
+      "medicine": [
+        "medicine"
+      ],
+      "to": [
+        "to"
+      ],
+      "treat": [
+        "treat"
+      ],
+      "an": [
+        "an"
+      ],
+      "illness": [
+        "illness"
+      ],
+      "or": [
+        "or"
+      ],
+      "help": [
+        "help"
+      ],
+      "person's": [
+        "person"
+      ],
+      "health": [
+        "health"
+      ],
+      "The": [
+        "the"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "gave": [
+        "give"
+      ],
+      "him": [
+        "him"
+      ],
+      "new": [
+        "new"
+      ],
+      "drug": [
+        "drug"
+      ],
+      "is": [
+        "be"
+      ],
+      "Scientists": [
+        "scientist"
+      ],
+      "are": [
+        "be"
+      ],
+      "studying": [
+        "study"
+      ],
+      "hospital": [
+        "hospital"
+      ],
+      "has": [
+        "have"
+      ],
+      "information": [
+        "information"
+      ],
+      "about": [
+        "about"
+      ],
+      "the": [
+        "the"
+      ],
+      "Ask": [
+        "ask"
+      ],
+      "your": [
+        "your"
+      ],
+      "that": [
+        "that"
+      ],
+      "changes": [
+        "change"
+      ],
+      "how": [
+        "how"
+      ],
+      "person": [
+        "person"
+      ],
+      "feels": [
+        "feel"
+      ],
+      "acts": [
+        "act"
+      ],
+      "and": [
+        "and"
+      ],
+      "may": [
+        "may"
+      ],
+      "be": [
+        "be"
+      ],
+      "illegal": [
+        "illegal"
+      ],
+      "harmful": [
+        "harmful"
+      ],
+      "when": [
+        "when"
+      ],
+      "in": [
+        "in"
+      ],
+      "wrong": [
+        "wrong"
+      ],
+      "way": [
+        "way"
+      ],
+      "school": [
+        "school"
+      ],
+      "teaches": [
+        "teach"
+      ],
+      "students": [
+        "student"
+      ],
+      "dangers": [
+        "danger"
+      ],
+      "of": [
+        "of"
+      ],
+      "drugs": [
+        "drug"
+      ],
+      "He": [
+        "he"
+      ],
+      "getting": [
+        "get"
+      ],
+      "for": [
+        "for"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "police": [
+        "police"
+      ],
+      "working": [
+        "working"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "Drug": [
+        "drug"
+      ],
+      "use": [
+        "use"
+      ],
+      "can": [
+        "can"
+      ],
+      "affect": [
+        "affect"
+      ],
+      "people's": [
+        "people"
+      ],
+      "She": [
+        "she"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "safety": [
+        "safety"
+      ],
+      "class": [
+        "class"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"drug\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "drug",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The doctor gave him a new drug.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The drug is used to treat an illness.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Scientists are studying a new drug.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -21.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The hospital has information about the drug.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Ask your doctor about the drug.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The school teaches students about the dangers of drugs.",
+        "duration_sec": 3.359,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "He is getting help for a drug problem.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The police are working to stop illegal drugs.",
+        "duration_sec": 2.825,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Drug use can affect people's health.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She spoke about drug safety in class.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
