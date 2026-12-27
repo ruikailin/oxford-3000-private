@@ -2,26 +2,360 @@
   "word_id": "ox3000-tell",
   "word": "tell",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/tɛl/",
+  "syllables": [
+    "tell"
+  ],
+  "display_word": "tell",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "tell-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to give information to someone in words",
+      "definition_zh": "告诉；告知",
+      "grammar_zh": "tell someone something；tell someone that + 从句；tell someone about。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人向另一人传达消息，突出对话气泡。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please tell me your name.",
+          "zh": "请告诉我你的名字。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tell me your name",
+              "phrase": "tell me your name",
+              "zh": "告诉我你的名字"
+            }
+          ]
+        },
+        {
+          "en": "She told us about the trip.",
+          "zh": "她告诉我们旅行的情况。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "told us about the trip",
+              "phrase": "told us about the trip",
+              "zh": "告诉我们旅行的情况"
+            }
+          ]
+        },
+        {
+          "en": "Can you tell me the time?",
+          "zh": "你能告诉我时间吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tell me the time",
+              "phrase": "tell me the time",
+              "zh": "告诉我时间"
+            }
+          ]
+        },
+        {
+          "en": "He told me that he was ready.",
+          "zh": "他告诉我他准备好了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "told me that",
+              "phrase": "told me that",
+              "zh": "告诉我……"
+            }
+          ]
+        },
+        {
+          "en": "I will tell you the truth.",
+          "zh": "我会告诉你真相。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tell you the truth",
+              "phrase": "tell you the truth",
+              "zh": "告诉你真相"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "tell-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to give someone an instruction or ask them to do something",
+      "definition_zh": "告诉某人做某事；吩咐",
+      "grammar_zh": "tell + 人 + to do；tell someone not to do。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "老师指着黑板向学生说明任务，突出指示手势。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The teacher told us to sit down.",
+          "zh": "老师叫我们坐下。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "told us to sit down",
+              "phrase": "told us to sit down",
+              "zh": "叫我们坐下"
+            }
+          ]
+        },
+        {
+          "en": "Please tell him to call me.",
+          "zh": "请叫他给我打电话。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tell him to call me",
+              "phrase": "tell him to call me",
+              "zh": "叫他给我打电话"
+            }
+          ]
+        },
+        {
+          "en": "She told the children not to run.",
+          "zh": "她叫孩子们不要跑。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "told the children not to run",
+              "phrase": "told the children not to run",
+              "zh": "叫孩子别跑"
+            }
+          ]
+        },
+        {
+          "en": "He told me to wait outside.",
+          "zh": "他叫我在外面等。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "told me to wait",
+              "phrase": "told me to wait",
+              "zh": "叫我等待"
+            }
+          ]
+        },
+        {
+          "en": "My parents told me to be careful.",
+          "zh": "父母叮嘱我要小心。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "told me to be careful",
+              "phrase": "told me to be careful",
+              "zh": "叮嘱我要小心"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "tell-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to give an account of events, often as a story or a joke",
+      "definition_zh": "讲述；讲（故事或笑话）",
+      "grammar_zh": "tell a story/joke/lie；tell someone a story。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "成人打开书向孩子讲故事，突出故事书。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She tells her daughter a story every night.",
+          "zh": "她每天晚上给女儿讲一个故事。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tells her daughter a story",
+              "phrase": "tells her daughter a story",
+              "zh": "给女儿讲故事"
+            }
+          ]
+        },
+        {
+          "en": "He told a funny joke.",
+          "zh": "他讲了一个有趣的笑话。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "told a funny joke",
+              "phrase": "told a funny joke",
+              "zh": "讲了笑话"
+            }
+          ]
+        },
+        {
+          "en": "Tell us what happened.",
+          "zh": "告诉我们发生了什么。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Tell us what happened",
+              "phrase": "Tell us what happened",
+              "zh": "讲述发生的事情"
+            }
+          ]
+        },
+        {
+          "en": "Please do not tell lies.",
+          "zh": "请不要说谎。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tell lies",
+              "phrase": "tell lies",
+              "zh": "说谎"
+            }
+          ]
+        },
+        {
+          "en": "The book tells the story of a young girl.",
+          "zh": "这本书讲述了一个年轻女孩的故事。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tells the story",
+              "phrase": "tells the story",
+              "zh": "讲述故事"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "tell-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to know or understand something from what you see, hear or experience",
+      "definition_zh": "看出；判断；辨别",
+      "grammar_zh": "tell that + 从句；can tell；tell A from B；tell the difference。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "人仔细观察两件相似物品后找出区别，突出不同处。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I can tell that she is tired.",
+          "zh": "我能看出她累了。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "can tell",
+              "phrase": "can tell",
+              "zh": "能够看出"
+            }
+          ]
+        },
+        {
+          "en": "Can you tell the difference?",
+          "zh": "你能分辨出区别吗？",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tell the difference",
+              "phrase": "tell the difference",
+              "zh": "分辨区别"
+            }
+          ]
+        },
+        {
+          "en": "It is hard to tell them apart.",
+          "zh": "很难把他们区分开。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tell them apart",
+              "phrase": "tell them apart",
+              "zh": "区分他们"
+            }
+          ]
+        },
+        {
+          "en": "He can tell right from wrong.",
+          "zh": "他能分辨对错。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tell right from wrong",
+              "phrase": "tell right from wrong",
+              "zh": "分辨对错"
+            }
+          ]
+        },
+        {
+          "en": "I could tell from his voice that he was happy.",
+          "zh": "从他的声音我能判断他很开心。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tell from his voice",
+              "phrase": "tell from his voice",
+              "zh": "从声音判断"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "tell",
+      "tells",
+      "told",
+      "telling"
+    ],
+    "note_zh": "不规则动词 tell–told–told；tell 人 + 内容；tell 人 to do；tell A from B 表区分。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "say",
+      "meaning_zh": "说"
+    },
+    {
+      "word": "speak",
+      "meaning_zh": "说话"
+    },
+    {
+      "word": "inform",
+      "meaning_zh": "告知"
+    },
+    {
+      "word": "explain",
+      "meaning_zh": "解释"
+    }
+  ],
   "source_entries": [
     {
       "entry": "tell",
@@ -29,7 +363,516 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): T EH1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 91,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "give": [
+        "give"
+      ],
+      "information": [
+        "information"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "in": [
+        "in"
+      ],
+      "words": [
+        "word"
+      ],
+      "Please": [
+        "please"
+      ],
+      "tell": [
+        "tell"
+      ],
+      "me": [
+        "me"
+      ],
+      "your": [
+        "your"
+      ],
+      "name": [
+        "name"
+      ],
+      "She": [
+        "she"
+      ],
+      "told": [
+        "tell"
+      ],
+      "us": [
+        "us"
+      ],
+      "about": [
+        "about"
+      ],
+      "the": [
+        "the"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "time": [
+        "time"
+      ],
+      "He": [
+        "he"
+      ],
+      "that": [
+        "that"
+      ],
+      "he": [
+        "he"
+      ],
+      "was": [
+        "be"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "I": [
+        "i"
+      ],
+      "will": [
+        "will"
+      ],
+      "truth": [
+        "truth"
+      ],
+      "an": [
+        "an"
+      ],
+      "instruction": [
+        "instruction"
+      ],
+      "or": [
+        "or"
+      ],
+      "ask": [
+        "ask"
+      ],
+      "them": [
+        "them"
+      ],
+      "do": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "The": [
+        "the"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "sit": [
+        "sit"
+      ],
+      "down": [
+        "down"
+      ],
+      "him": [
+        "him"
+      ],
+      "call": [
+        "call"
+      ],
+      "children": [
+        "child"
+      ],
+      "not": [
+        "not"
+      ],
+      "run": [
+        "run"
+      ],
+      "wait": [
+        "wait"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "My": [
+        "my"
+      ],
+      "parents": [
+        "parent"
+      ],
+      "be": [
+        "be"
+      ],
+      "careful": [
+        "careful"
+      ],
+      "account": [
+        "account"
+      ],
+      "of": [
+        "of"
+      ],
+      "events": [
+        "event"
+      ],
+      "often": [
+        "often"
+      ],
+      "as": [
+        "as"
+      ],
+      "a": [
+        "a"
+      ],
+      "story": [
+        "story"
+      ],
+      "joke": [
+        "joke"
+      ],
+      "tells": [
+        "tell"
+      ],
+      "her": [
+        "her"
+      ],
+      "daughter": [
+        "daughter"
+      ],
+      "every": [
+        "every"
+      ],
+      "night": [
+        "night"
+      ],
+      "funny": [
+        "funny"
+      ],
+      "Tell": [
+        "tell"
+      ],
+      "what": [
+        "what"
+      ],
+      "happened": [
+        "happen"
+      ],
+      "lies": [
+        "lie"
+      ],
+      "book": [
+        "book"
+      ],
+      "young": [
+        "young"
+      ],
+      "girl": [
+        "girl"
+      ],
+      "know": [
+        "know"
+      ],
+      "understand": [
+        "understand"
+      ],
+      "from": [
+        "from"
+      ],
+      "see": [
+        "see"
+      ],
+      "hear": [
+        "hear"
+      ],
+      "experience": [
+        "experience"
+      ],
+      "can": [
+        "can"
+      ],
+      "she": [
+        "she"
+      ],
+      "is": [
+        "be"
+      ],
+      "tired": [
+        "tired"
+      ],
+      "difference": [
+        "difference"
+      ],
+      "It": [
+        "it"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "apart": [
+        "apart"
+      ],
+      "right": [
+        "right"
+      ],
+      "wrong": [
+        "wrong"
+      ],
+      "could": [
+        "could"
+      ],
+      "his": [
+        "his"
+      ],
+      "voice": [
+        "voice"
+      ],
+      "happy": [
+        "happy"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"tell\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "tell",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -16.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Please tell me your name.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She told us about the trip.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Can you tell me the time?",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He told me that he was ready.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I will tell you the truth.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The teacher told us to sit down.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Please tell him to call me.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She told the children not to run.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He told me to wait outside.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "My parents told me to be careful.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -17.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "She tells her daughter a story every night.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He told a funny joke.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Tell us what happened.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Please do not tell lies.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -16.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The book tells the story of a young girl.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I can tell that she is tired.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Can you tell the difference?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "It is hard to tell them apart.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "He can tell right from wrong.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "I could tell from his voice that he was happy.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -20.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

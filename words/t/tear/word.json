@@ -2,27 +2,497 @@
   "word_id": "ox3000-tear",
   "word": "tear",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "v., n.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/tɛr/",
+  "syllables": [
+    "tear"
+  ],
+  "display_word": "tear",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "tear-01",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "to pull paper, cloth or another material into pieces or make a hole in it",
+      "definition_zh": "撕；扯破",
+      "grammar_zh": "tear something in two/into pieces；tear off；tore/torn。读 /tɛr/。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "双手将一张纸撕为两部分，突出撕裂线。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Do not tear the paper.",
+          "zh": "不要撕纸。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tear the paper",
+              "phrase": "tear the paper",
+              "zh": "撕纸"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        },
+        {
+          "en": "She tore the letter into pieces.",
+          "zh": "她把信撕成了碎片。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tore the letter into pieces",
+              "phrase": "tore the letter into pieces",
+              "zh": "把信撕成碎片"
+            }
+          ],
+          "tear_pronunciation": "/tɔr/",
+          "pronunciation_form": "/tɔr/"
+        },
+        {
+          "en": "I tore my shirt on the door.",
+          "zh": "我的衬衫被门扯破了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tore my shirt",
+              "phrase": "tore my shirt",
+              "zh": "扯破衬衫"
+            }
+          ],
+          "tear_pronunciation": "/tɔr/",
+          "pronunciation_form": "/tɔr/"
+        },
+        {
+          "en": "Please tear off a piece of paper.",
+          "zh": "请撕下一张纸。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tear off a piece of paper",
+              "phrase": "tear off a piece of paper",
+              "zh": "撕下一张纸"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        },
+        {
+          "en": "The child tried to tear the bag open.",
+          "zh": "孩子试着把袋子撕开。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tear the bag open",
+              "phrase": "tear the bag open",
+              "zh": "把袋子撕开"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/tɛr/",
+      "source_entry": "tear1"
+    },
+    {
+      "sense_id": "tear-02",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "a hole or a break in paper, cloth or other material caused by pulling",
+      "definition_zh": "裂口；撕裂处",
+      "grammar_zh": "a tear in + 材料；a small/large tear。读 /tɛr/。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "衬衫有一个清晰撕裂的口子，突出裂口。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There is a tear in my shirt.",
+          "zh": "我的衬衫上有一道裂口。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a tear in my shirt",
+              "phrase": "a tear in my shirt",
+              "zh": "衬衫上的裂口"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        },
+        {
+          "en": "I found a small tear in the bag.",
+          "zh": "我发现包上有个小裂口。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "small tear",
+              "phrase": "small tear",
+              "zh": "小裂口"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        },
+        {
+          "en": "Can you see the tear in the paper?",
+          "zh": "你能看到纸上的裂口吗？",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tear in the paper",
+              "phrase": "tear in the paper",
+              "zh": "纸上的裂口"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        },
+        {
+          "en": "The old coat has a long tear.",
+          "zh": "这件旧外套有一道长裂口。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long tear",
+              "phrase": "long tear",
+              "zh": "长裂口"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        },
+        {
+          "en": "She tried to fix the tear.",
+          "zh": "她试着修补裂口。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fix the tear",
+              "phrase": "fix the tear",
+              "zh": "修补裂口"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/tɛr/",
+      "source_entry": "tear1"
+    },
+    {
+      "sense_id": "tear-03",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "to move very quickly and with a lot of force",
+      "definition_zh": "飞奔；猛冲",
+      "grammar_zh": "tear along/down/across + 地点；tear out of。读 /tɛr/。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人快速冲过空旷草地，突出速度线。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The children tore across the field.",
+          "zh": "孩子们飞奔过田野。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tore across the field",
+              "phrase": "tore across the field",
+              "zh": "飞奔过田野"
+            }
+          ],
+          "tear_pronunciation": "/tɔr/",
+          "pronunciation_form": "/tɔr/"
+        },
+        {
+          "en": "He tore down the street.",
+          "zh": "他沿街飞奔。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tore down the street",
+              "phrase": "tore down the street",
+              "zh": "沿街飞奔"
+            }
+          ],
+          "tear_pronunciation": "/tɔr/",
+          "pronunciation_form": "/tɔr/"
+        },
+        {
+          "en": "The dog tore out of the house.",
+          "zh": "狗从屋里猛冲了出来。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tore out of the house",
+              "phrase": "tore out of the house",
+              "zh": "从屋里猛冲出"
+            }
+          ],
+          "tear_pronunciation": "/tɔr/",
+          "pronunciation_form": "/tɔr/"
+        },
+        {
+          "en": "They tear through the park every morning.",
+          "zh": "他们每天早上飞奔穿过公园。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tear through the park",
+              "phrase": "tear through the park",
+              "zh": "飞奔穿过公园"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        },
+        {
+          "en": "She tore across the room to get her bag.",
+          "zh": "她飞快地穿过房间去拿包。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tore across the room",
+              "phrase": "tore across the room",
+              "zh": "飞快地穿过房间"
+            }
+          ],
+          "tear_pronunciation": "/tɔr/",
+          "pronunciation_form": "/tɔr/"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/tɛr/",
+      "source_entry": "tear1"
+    },
+    {
+      "sense_id": "tear-04",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "to cause strong pain, conflict or damage to a relationship",
+      "definition_zh": "使分裂；使心碎",
+      "grammar_zh": "tear apart 表使关系破裂；be torn between 表难以抉择。读 /tɛr/ 原动词。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "代表关系的两半心形被分开，突出裂缝。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The argument could tear the family apart.",
+          "zh": "这场争论可能使家庭分裂。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tear the family apart",
+              "phrase": "tear the family apart",
+              "zh": "使家庭分裂"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        },
+        {
+          "en": "The news tore him apart.",
+          "zh": "这个消息让他心碎。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tore him apart",
+              "phrase": "tore him apart",
+              "zh": "让他心碎"
+            }
+          ],
+          "tear_pronunciation": "/tɔr/",
+          "pronunciation_form": "/tɔr/"
+        },
+        {
+          "en": "They were torn between two choices.",
+          "zh": "他们在两个选择之间难以抉择。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "torn between two choices",
+              "phrase": "torn between two choices",
+              "zh": "两个选择之间难以抉择"
+            }
+          ],
+          "tear_pronunciation": "/tɔrn/",
+          "pronunciation_form": "/tɔrn/"
+        },
+        {
+          "en": "The problem may tear the group apart.",
+          "zh": "这个问题可能使小组分裂。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tear the group apart",
+              "phrase": "tear the group apart",
+              "zh": "使小组分裂"
+            }
+          ],
+          "tear_pronunciation": "/tɛr/",
+          "pronunciation_form": "/tɛr/"
+        },
+        {
+          "en": "She was torn between work and family.",
+          "zh": "她在工作和家庭之间左右为难。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "torn between work and family",
+              "phrase": "torn between work and family",
+              "zh": "在工作与家庭间左右为难"
+            }
+          ],
+          "tear_pronunciation": "/tɔrn/",
+          "pronunciation_form": "/tɔrn/"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/tɛr/",
+      "source_entry": "tear1"
+    },
+    {
+      "sense_id": "tear-05",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "a drop of liquid that comes from your eye, especially when you cry",
+      "definition_zh": "眼泪；泪水",
+      "grammar_zh": "tear2 读 /tɪr/，与 tear1 撕裂同形异音，不将二者解释为同一个词义的发展。in tears；tears of joy。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "面部流下一滴眼泪，突出泪滴。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "A tear ran down her face.",
+          "zh": "一滴眼泪从她脸上滑落。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "A tear",
+              "phrase": "A tear",
+              "zh": "一滴眼泪"
+            }
+          ],
+          "tear_pronunciation": "/tɪr/",
+          "pronunciation_form": "/tɪr/"
+        },
+        {
+          "en": "He was in tears when he heard the news.",
+          "zh": "他听到消息时泪流满面。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in tears",
+              "phrase": "in tears",
+              "zh": "泪流满面"
+            }
+          ],
+          "tear_pronunciation": "/tɪrz/",
+          "pronunciation_form": "/tɪrz/"
+        },
+        {
+          "en": "She had tears in her eyes.",
+          "zh": "她眼里含着泪水。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tears in her eyes",
+              "phrase": "tears in her eyes",
+              "zh": "眼里的泪水"
+            }
+          ],
+          "tear_pronunciation": "/tɪrz/",
+          "pronunciation_form": "/tɪrz/"
+        },
+        {
+          "en": "The child cried tears of joy.",
+          "zh": "孩子喜极而泣。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tears of joy",
+              "phrase": "tears of joy",
+              "zh": "喜悦的泪水"
+            }
+          ],
+          "tear_pronunciation": "/tɪrz/",
+          "pronunciation_form": "/tɪrz/"
+        },
+        {
+          "en": "I saw a tear on his face.",
+          "zh": "我看见他脸上有一滴眼泪。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a tear on his face",
+              "phrase": "a tear on his face",
+              "zh": "脸上的一滴泪"
+            }
+          ],
+          "tear_pronunciation": "/tɪr/",
+          "pronunciation_form": "/tɪr/"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/tɪr/",
+      "source_entry": "tear2"
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "tear",
+      "tears",
+      "tore",
+      "torn",
+      "tearing"
+    ],
+    "note_zh": "同形异音：tear1 /tɛr/（撕裂，v./n.）；tear2 /tɪr/（眼泪，n.）。动词 tear–tore–torn；词义编号与发音按钮对应。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "rip",
+      "meaning_zh": "撕破"
+    },
+    {
+      "word": "break",
+      "meaning_zh": "弄破"
+    },
+    {
+      "word": "cry",
+      "meaning_zh": "哭"
+    },
+    {
+      "word": "eye",
+      "meaning_zh": "眼睛"
+    }
+  ],
   "source_entries": [
     {
       "entry": "tear1",
@@ -35,11 +505,760 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): T EH1 R / T IH1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 120,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "pull": [
+        "pull"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "cloth": [
+        "cloth"
+      ],
+      "or": [
+        "or"
+      ],
+      "another": [
+        "another"
+      ],
+      "material": [
+        "material"
+      ],
+      "into": [
+        "into"
+      ],
+      "pieces": [
+        "piece"
+      ],
+      "make": [
+        "make"
+      ],
+      "a": [
+        "a"
+      ],
+      "hole": [
+        "hole"
+      ],
+      "in": [
+        "in"
+      ],
+      "it": [
+        "it"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "tear": [
+        "tear"
+      ],
+      "the": [
+        "the"
+      ],
+      "She": [
+        "she"
+      ],
+      "tore": [
+        "tear"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "I": [
+        "i"
+      ],
+      "my": [
+        "my"
+      ],
+      "shirt": [
+        "shirt"
+      ],
+      "on": [
+        "on"
+      ],
+      "door": [
+        "door"
+      ],
+      "Please": [
+        "please"
+      ],
+      "off": [
+        "off"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "The": [
+        "the"
+      ],
+      "child": [
+        "child"
+      ],
+      "tried": [
+        "try"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "open": [
+        "open"
+      ],
+      "break": [
+        "break"
+      ],
+      "other": [
+        "other"
+      ],
+      "caused": [
+        "cause"
+      ],
+      "by": [
+        "by"
+      ],
+      "pulling": [
+        "pull"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "found": [
+        "found"
+      ],
+      "small": [
+        "small"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "see": [
+        "see"
+      ],
+      "old": [
+        "old"
+      ],
+      "coat": [
+        "coat"
+      ],
+      "has": [
+        "have"
+      ],
+      "long": [
+        "long"
+      ],
+      "fix": [
+        "fix"
+      ],
+      "move": [
+        "move"
+      ],
+      "very": [
+        "very"
+      ],
+      "quickly": [
+        "quickly"
+      ],
+      "and": [
+        "and"
+      ],
+      "with": [
+        "with"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "force": [
+        "force"
+      ],
+      "children": [
+        "child"
+      ],
+      "across": [
+        "across"
+      ],
+      "field": [
+        "field"
+      ],
+      "He": [
+        "he"
+      ],
+      "down": [
+        "down"
+      ],
+      "street": [
+        "street"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "out": [
+        "out"
+      ],
+      "house": [
+        "house"
+      ],
+      "They": [
+        "they"
+      ],
+      "through": [
+        "through"
+      ],
+      "park": [
+        "park"
+      ],
+      "every": [
+        "every"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "room": [
+        "room"
+      ],
+      "get": [
+        "get"
+      ],
+      "her": [
+        "her"
+      ],
+      "cause": [
+        "cause"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "pain": [
+        "pain"
+      ],
+      "conflict": [
+        "conflict"
+      ],
+      "damage": [
+        "damage"
+      ],
+      "relationship": [
+        "relationship"
+      ],
+      "argument": [
+        "argument"
+      ],
+      "could": [
+        "could"
+      ],
+      "family": [
+        "family"
+      ],
+      "apart": [
+        "apart"
+      ],
+      "news": [
+        "news"
+      ],
+      "him": [
+        "him"
+      ],
+      "were": [
+        "be"
+      ],
+      "torn": [
+        "tear"
+      ],
+      "between": [
+        "between"
+      ],
+      "two": [
+        "two"
+      ],
+      "choices": [
+        "choice"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "may": [
+        "may"
+      ],
+      "group": [
+        "group"
+      ],
+      "was": [
+        "be"
+      ],
+      "work": [
+        "work"
+      ],
+      "drop": [
+        "drop"
+      ],
+      "liquid": [
+        "liquid"
+      ],
+      "that": [
+        "that"
+      ],
+      "comes": [
+        "come"
+      ],
+      "from": [
+        "from"
+      ],
+      "your": [
+        "your"
+      ],
+      "eye": [
+        "eye"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "when": [
+        "when"
+      ],
+      "cry": [
+        "cry"
+      ],
+      "A": [
+        "a"
+      ],
+      "ran": [
+        "run"
+      ],
+      "face": [
+        "face"
+      ],
+      "tears": [
+        "tear"
+      ],
+      "he": [
+        "he"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "had": [
+        "have"
+      ],
+      "eyes": [
+        "eye"
+      ],
+      "cried": [
+        "cry"
+      ],
+      "joy": [
+        "joy"
+      ],
+      "saw": [
+        "see"
+      ],
+      "his": [
+        "his"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 27,
+    "audio_present": 27,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"tear\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played; noun variant played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "tear",
+        "phonemes": "tˈɛɹ",
+        "pronunciation_pos": "tear1 v., n.",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.51,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes tˈɛɹ",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "tear",
+        "phonemes": "tˈɪɹ",
+        "pronunciation_pos": "tear2 n.",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -17.75,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes tˈɪɹ",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word_tear_eye.mp3"
+      },
+      {
+        "text": "Do not tear the paper.",
+        "phonemes": "duːnˌɑːt tˈɛɹ ðə pˈeɪpɚ.",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -16.98,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes duːnˌɑːt tˈɛɹ ðə pˈeɪpɚ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She tore the letter into pieces.",
+        "phonemes": "ʃiː tˈɔːɹ ðə lˈɛɾɚɹ ˌɪntʊ pˈiːsᵻz.",
+        "pronunciation_form": "/tɔr/",
+        "expected_tear_phonemes": "tˈɔːɹ",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.39,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː tˈɔːɹ ðə lˈɛɾɚɹ ˌɪntʊ pˈiːsᵻz.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I tore my shirt on the door.",
+        "phonemes": "aɪ tˈɔːɹ maɪ ʃˈɜːt ɔnðə dˈɔːɹ.",
+        "pronunciation_form": "/tɔr/",
+        "expected_tear_phonemes": "tˈɔːɹ",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -20.21,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪ tˈɔːɹ maɪ ʃˈɜːt ɔnðə dˈɔːɹ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Please tear off a piece of paper.",
+        "phonemes": "plˈiːz tˈɛɹ ˈɑːf ɐ pˈiːs ʌv pˈeɪpɚ.",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes plˈiːz tˈɛɹ ˈɑːf ɐ pˈiːs ʌv pˈeɪpɚ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The child tried to tear the bag open.",
+        "phonemes": "ðə tʃˈaɪld tɹˈaɪd tə tˈɛɹ ðə bˈæɡ ˈoʊpən.",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə tʃˈaɪld tɹˈaɪd tə tˈɛɹ ðə bˈæɡ ˈoʊpən.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "There is a tear in my shirt.",
+        "phonemes": "ðɛɹ ɪz ɐ tˈɛɹ ɪn maɪ ʃˈɜːt.",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -17.33,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðɛɹ ɪz ɐ tˈɛɹ ɪn maɪ ʃˈɜːt.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "I found a small tear in the bag.",
+        "phonemes": "aɪ fˈaʊnd ɐ smˈɔːl tˈɛɹ ɪnðə bˈæɡ.",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -21.4,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪ fˈaʊnd ɐ smˈɔːl tˈɛɹ ɪnðə bˈæɡ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Can you see the tear in the paper?",
+        "phonemes": "kæn juː sˈiː ðə tˈɛɹ ɪnðə pˈeɪpɚ?",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.14,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes kæn juː sˈiː ðə tˈɛɹ ɪnðə pˈeɪpɚ?",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The old coat has a long tear.",
+        "phonemes": "ðɪ ˈoʊld kˈoʊt hɐz ɐ lˈɔŋ tˈɛɹ.",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðɪ ˈoʊld kˈoʊt hɐz ɐ lˈɔŋ tˈɛɹ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She tried to fix the tear.",
+        "phonemes": "ʃiː tɹˈaɪd tə fˈɪks ðə tˈɛɹ.",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː tɹˈaɪd tə fˈɪks ðə tˈɛɹ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The children tore across the field.",
+        "phonemes": "ðə tʃˈɪldɹən tˈɔːɹ əkɹˌɑːs ðə fˈiːld.",
+        "pronunciation_form": "/tɔr/",
+        "expected_tear_phonemes": "tˈɔːɹ",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə tʃˈɪldɹən tˈɔːɹ əkɹˌɑːs ðə fˈiːld.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He tore down the street.",
+        "phonemes": "hiː tˈɔːɹ dˌaʊn ðə stɹˈiːt.",
+        "pronunciation_form": "/tɔr/",
+        "expected_tear_phonemes": "tˈɔːɹ",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː tˈɔːɹ dˌaʊn ðə stɹˈiːt.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The dog tore out of the house.",
+        "phonemes": "ðə dˈɑːɡ tˈɔːɹ ˌaʊɾəv ðə hˈaʊs.",
+        "pronunciation_form": "/tɔr/",
+        "expected_tear_phonemes": "tˈɔːɹ",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.9,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə dˈɑːɡ tˈɔːɹ ˌaʊɾəv ðə hˈaʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "They tear through the park every morning.",
+        "phonemes": "ðeɪ tˈɛɹ θɹuː ðə pˈɑːɹk ˈɛvɹi mˈɔːɹnɪŋ.",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðeɪ tˈɛɹ θɹuː ðə pˈɑːɹk ˈɛvɹi mˈɔːɹnɪŋ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "She tore across the room to get her bag.",
+        "phonemes": "ʃiː tˈɔːɹ əkɹˌɑːs ðə ɹˈuːm tə ɡɛt hɜː bˈæɡ.",
+        "pronunciation_form": "/tɔr/",
+        "expected_tear_phonemes": "tˈɔːɹ",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.22,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː tˈɔːɹ əkɹˌɑːs ðə ɹˈuːm tə ɡɛt hɜː bˈæɡ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The argument could tear the family apart.",
+        "phonemes": "ðɪ ˈɑːɹɡjuːmənt kʊd tˈɛɹ ðə fˈæmɪli ɐpˈɑːɹt.",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 2.505,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.68,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðɪ ˈɑːɹɡjuːmənt kʊd tˈɛɹ ðə fˈæmɪli ɐpˈɑːɹt.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The news tore him apart.",
+        "phonemes": "ðə nˈuːz tˈɔːɹ hˌɪm ɐpˈɑːɹt.",
+        "pronunciation_form": "/tɔr/",
+        "expected_tear_phonemes": "tˈɔːɹ",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.1,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə nˈuːz tˈɔːɹ hˌɪm ɐpˈɑːɹt.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "They were torn between two choices.",
+        "phonemes": "ðeɪ wɜː tˈɔːɹn bᵻtwˌiːn tˈuː tʃˈɔɪsᵻz.",
+        "pronunciation_form": "/tɔrn/",
+        "expected_tear_phonemes": "tˈɔːɹn",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðeɪ wɜː tˈɔːɹn bᵻtwˌiːn tˈuː tʃˈɔɪsᵻz.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The problem may tear the group apart.",
+        "phonemes": "ðə pɹˈɑːbləm mˈeɪ tˈɛɹ ðə ɡɹˈuːp ɐpˈɑːɹt.",
+        "pronunciation_form": "/tɛr/",
+        "expected_tear_phonemes": "tˈɛɹ",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə pɹˈɑːbləm mˈeɪ tˈɛɹ ðə ɡɹˈuːp ɐpˈɑːɹt.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "She was torn between work and family.",
+        "phonemes": "ʃiː wʌz tˈɔːɹn bᵻtwˌiːn wˈɜːk ænd fˈæmɪli.",
+        "pronunciation_form": "/tɔrn/",
+        "expected_tear_phonemes": "tˈɔːɹn",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː wʌz tˈɔːɹn bᵻtwˌiːn wˈɜːk ænd fˈæmɪli.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "A tear ran down her face.",
+        "phonemes": "ɐ tˈɪɹ ɹˈæn dˌaʊn hɜː fˈeɪs.",
+        "pronunciation_form": "/tɪr/",
+        "expected_tear_phonemes": "tˈɪɹ",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ɐ tˈɪɹ ɹˈæn dˌaʊn hɜː fˈeɪs.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "He was in tears when he heard the news.",
+        "phonemes": "hiː wʌz ɪn tˈɪɹz wɛn hiː hˈɜːd ðə nˈuːz.",
+        "pronunciation_form": "/tɪrz/",
+        "expected_tear_phonemes": "tˈɪɹz",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː wʌz ɪn tˈɪɹz wɛn hiː hˈɜːd ðə nˈuːz.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "She had tears in her eyes.",
+        "phonemes": "ʃiː hæd tˈɪɹz ɪn hɜːɹ ˈaɪz.",
+        "pronunciation_form": "/tɪrz/",
+        "expected_tear_phonemes": "tˈɪɹz",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.25,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː hæd tˈɪɹz ɪn hɜːɹ ˈaɪz.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The child cried tears of joy.",
+        "phonemes": "ðə tʃˈaɪld kɹˈaɪd tˈɪɹz ʌv dʒˈɔɪ.",
+        "pronunciation_form": "/tɪrz/",
+        "expected_tear_phonemes": "tˈɪɹz",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.27,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə tʃˈaɪld kɹˈaɪd tˈɪɹz ʌv dʒˈɔɪ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "I saw a tear on his face.",
+        "phonemes": "aɪ sˈɔː ɐ tˈɪɹ ˌɔn hɪz fˈeɪs.",
+        "pronunciation_form": "/tɪr/",
+        "expected_tear_phonemes": "tˈɪɹ",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.75,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪ sˈɔː ɐ tˈɪɹ ˌɔn hɪz fˈeɪs.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "pronunciations": [
+    {
+      "pos": "v., n. (撕裂／裂口)",
+      "ipa": "/tɛr/",
+      "audio": "audio/word.mp3",
+      "source_entry": "tear1"
+    },
+    {
+      "pos": "n. (眼泪)",
+      "ipa": "/tɪr/",
+      "audio": "audio/word_tear_eye.mp3",
+      "source_entry": "tear2"
+    }
+  ]
 }

@@ -2,27 +2,587 @@
   "word_id": "ox3000-term",
   "word": "term",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/tɝːm/",
+  "syllables": [
+    "term"
+  ],
+  "display_word": "term",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "term-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a word or phrase used for a particular idea or subject",
+      "definition_zh": "术语；用语；名称",
+      "grammar_zh": "a medical/technical term；the term for + 概念。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "学习者翻看书上一个被标记的术语，突出词条。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "What does this term mean?",
+          "zh": "这个术语是什么意思？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this term",
+              "phrase": "this term",
+              "zh": "这个术语"
+            }
+          ]
+        },
+        {
+          "en": "We learned a new medical term.",
+          "zh": "我们学了一个新的医学术语。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "medical term",
+              "phrase": "medical term",
+              "zh": "医学术语"
+            }
+          ]
+        },
+        {
+          "en": "The teacher explained the term.",
+          "zh": "老师解释了这个术语。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "explained the term",
+              "phrase": "explained the term",
+              "zh": "解释术语"
+            }
+          ]
+        },
+        {
+          "en": "It is a common term in science.",
+          "zh": "它是科学中常用的术语。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "common term",
+              "phrase": "common term",
+              "zh": "常用术语"
+            }
+          ]
+        },
+        {
+          "en": "Use the correct term for the object.",
+          "zh": "用正确的术语来称呼这个物体。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "correct term",
+              "phrase": "correct term",
+              "zh": "正确术语"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "term-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "one of the parts of an expression in math, such as the parts joined by a plus sign",
+      "definition_zh": "（数学表达式中的）项",
+      "grammar_zh": "在多项式中，每一项可为常数或变量乘积；例如 3x + 2 有两项 3x、2，减号作为后一项符号。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "清晰数学式 3x + 2，括号或下方两条线分别标示两项，其中一项蓝色。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The first term is three times a number.",
+          "zh": "第一项是三乘以一个数。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "first term",
+              "phrase": "first term",
+              "zh": "第一项"
+            }
+          ]
+        },
+        {
+          "en": "How many terms are in this expression?",
+          "zh": "这个表达式中有多少项？",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "How many terms",
+              "phrase": "How many terms",
+              "zh": "有多少项"
+            }
+          ]
+        },
+        {
+          "en": "This expression has two terms.",
+          "zh": "这个表达式有两项。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "two terms",
+              "phrase": "two terms",
+              "zh": "两项"
+            }
+          ]
+        },
+        {
+          "en": "The last term is a number.",
+          "zh": "最后一项是一个数。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last term",
+              "phrase": "last term",
+              "zh": "最后一项"
+            }
+          ]
+        },
+        {
+          "en": "Add the two terms together.",
+          "zh": "把这两项相加。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Add the two terms",
+              "phrase": "Add the two terms",
+              "zh": "把两项相加"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "term-03",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "to give a particular name or description to something",
+      "definition_zh": "把……称为；把……描述为",
+      "grammar_zh": "term X Y；常用被动 be termed，正式表达。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "科学教师给一个概念标记名称，突出名称牌。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The result was termed a failure.",
+          "zh": "这个结果被称作一次失败。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "termed a failure",
+              "phrase": "termed a failure",
+              "zh": "被称作失败"
+            }
+          ]
+        },
+        {
+          "en": "The change was termed a success.",
+          "zh": "这一变化被称为成功。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "was termed a success",
+              "phrase": "was termed a success",
+              "zh": "被称为成功"
+            }
+          ]
+        },
+        {
+          "en": "They termed the plan a new start.",
+          "zh": "他们把该计划称作新的开始。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "termed the plan a new start",
+              "phrase": "termed the plan a new start",
+              "zh": "把计划称作新的开始"
+            }
+          ]
+        },
+        {
+          "en": "The teacher termed this a simple error.",
+          "zh": "老师称这是一个简单的错误。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "termed this a simple error",
+              "phrase": "termed this a simple error",
+              "zh": "称这是个简单错误"
+            }
+          ]
+        },
+        {
+          "en": "The event was termed a turning point.",
+          "zh": "这次事件被认为是一个转折点。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "termed a turning point",
+              "phrase": "termed a turning point",
+              "zh": "称作转折点"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "term-04",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a period of time in a school year",
+      "definition_zh": "学期",
+      "grammar_zh": "the first/new term；at the end of term；美式 school term 或 semester。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "学校日历分成两个连续学期，突出其中一个时期。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The new term starts on Monday.",
+          "zh": "新学期星期一开始。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "new term",
+              "phrase": "new term",
+              "zh": "新学期"
+            }
+          ]
+        },
+        {
+          "en": "We have a test at the end of the term.",
+          "zh": "我们在学期末有考试。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "end of the term",
+              "phrase": "end of the term",
+              "zh": "学期末"
+            }
+          ]
+        },
+        {
+          "en": "She joined our class this term.",
+          "zh": "她这学期加入了我们班。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this term",
+              "phrase": "this term",
+              "zh": "这学期"
+            }
+          ]
+        },
+        {
+          "en": "The first term was very busy.",
+          "zh": "第一学期非常忙。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "first term",
+              "phrase": "first term",
+              "zh": "第一学期"
+            }
+          ]
+        },
+        {
+          "en": "What classes will you take next term?",
+          "zh": "你下学期要修哪些课？",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "next term",
+              "phrase": "next term",
+              "zh": "下学期"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "term-05",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a fixed period of time for a job, agreement or other purpose",
+      "definition_zh": "期限；任期；时期",
+      "grammar_zh": "a term of office；a four-year term；in the short/long term。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一排日历页显示明确的一段时间，突出起止日期范围。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He served a four-year term.",
+          "zh": "他任职四年。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "four-year term",
+              "phrase": "four-year term",
+              "zh": "四年任期"
+            }
+          ]
+        },
+        {
+          "en": "The president completed his term.",
+          "zh": "总统完成了他的任期。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "completed his term",
+              "phrase": "completed his term",
+              "zh": "完成任期"
+            }
+          ]
+        },
+        {
+          "en": "The agreement has a term of two years.",
+          "zh": "协议的有效期为两年。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "term of two years",
+              "phrase": "term of two years",
+              "zh": "两年期限"
+            }
+          ]
+        },
+        {
+          "en": "In the long term, this will save money.",
+          "zh": "长期来看，这会省钱。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "In the long term",
+              "phrase": "In the long term",
+              "zh": "长期来看"
+            }
+          ]
+        },
+        {
+          "en": "We need a plan for the short term.",
+          "zh": "我们需要一个短期计划。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "short term",
+              "phrase": "short term",
+              "zh": "短期"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "term-06",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "the conditions that people accept as part of an agreement",
+      "definition_zh": "条款；条件",
+      "grammar_zh": "通常复数 terms；terms of a contract；agree to the terms。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "桌上的合同和两人检查条款，突出合同纸。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Read the terms before you sign.",
+          "zh": "签字前阅读条款。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Read the terms",
+              "phrase": "Read the terms",
+              "zh": "阅读条款"
+            }
+          ]
+        },
+        {
+          "en": "We agreed to the terms of the contract.",
+          "zh": "我们同意了合同条款。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "terms of the contract",
+              "phrase": "terms of the contract",
+              "zh": "合同条款"
+            }
+          ]
+        },
+        {
+          "en": "The terms are clear.",
+          "zh": "条款很清楚。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "The terms",
+              "phrase": "The terms",
+              "zh": "条款"
+            }
+          ]
+        },
+        {
+          "en": "They offered better terms.",
+          "zh": "他们提出了更好的条件。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "better terms",
+              "phrase": "better terms",
+              "zh": "更好的条件"
+            }
+          ]
+        },
+        {
+          "en": "She did not accept their terms.",
+          "zh": "她没有接受他们的条件。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "accept their terms",
+              "phrase": "accept their terms",
+              "zh": "接受他们的条件"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "term-07",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "the kind of relationship that people have with each other",
+      "definition_zh": "关系；交情",
+      "grammar_zh": "复数 terms；be on good/bad terms with someone。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "两位邻居友好握手，突出握手。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We are on good terms with our neighbors.",
+          "zh": "我们与邻居关系很好。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on good terms",
+              "phrase": "on good terms",
+              "zh": "关系好"
+            }
+          ]
+        },
+        {
+          "en": "He is on friendly terms with his boss.",
+          "zh": "他与老板关系友好。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on friendly terms",
+              "phrase": "on friendly terms",
+              "zh": "关系友好"
+            }
+          ]
+        },
+        {
+          "en": "They are not on good terms now.",
+          "zh": "他们现在关系不好。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "not on good terms",
+              "phrase": "not on good terms",
+              "zh": "关系不好"
+            }
+          ]
+        },
+        {
+          "en": "She left the company on good terms.",
+          "zh": "她与公司友好地结束了工作关系。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on good terms",
+              "phrase": "on good terms",
+              "zh": "关系和睦"
+            }
+          ]
+        },
+        {
+          "en": "The two brothers are on bad terms.",
+          "zh": "两兄弟关系不好。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on bad terms",
+              "phrase": "on bad terms",
+              "zh": "关系不好"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "term",
+      "terms",
+      "termed",
+      "terming"
+    ],
+    "note_zh": "名词可数，terms 也指条款或关系；动词 term something 表称为；数学 term 有项的专门含义。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "word",
+      "meaning_zh": "词"
+    },
+    {
+      "word": "period",
+      "meaning_zh": "时期"
+    },
+    {
+      "word": "condition",
+      "meaning_zh": "条件"
+    },
+    {
+      "word": "expression",
+      "meaning_zh": "表达式"
+    }
+  ],
   "source_entries": [
     {
       "entry": "term",
@@ -35,7 +595,819 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): T ER1 M. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 142,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "word": [
+        "word"
+      ],
+      "or": [
+        "or"
+      ],
+      "phrase": [
+        "phrase"
+      ],
+      "used": [
+        "used"
+      ],
+      "for": [
+        "for"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "subject": [
+        "subject"
+      ],
+      "What": [
+        "what"
+      ],
+      "does": [
+        "do"
+      ],
+      "this": [
+        "this"
+      ],
+      "term": [
+        "term"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "We": [
+        "we"
+      ],
+      "learned": [
+        "learn"
+      ],
+      "new": [
+        "new"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "The": [
+        "the"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "explained": [
+        "explain"
+      ],
+      "the": [
+        "the"
+      ],
+      "It": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "common": [
+        "common"
+      ],
+      "in": [
+        "in"
+      ],
+      "science": [
+        "science"
+      ],
+      "Use": [
+        "use"
+      ],
+      "correct": [
+        "correct"
+      ],
+      "object": [
+        "object"
+      ],
+      "one": [
+        "one"
+      ],
+      "of": [
+        "of"
+      ],
+      "parts": [
+        "part"
+      ],
+      "an": [
+        "an"
+      ],
+      "expression": [
+        "expression"
+      ],
+      "math": [
+        "math"
+      ],
+      "such": [
+        "such"
+      ],
+      "as": [
+        "as"
+      ],
+      "joined": [
+        "join"
+      ],
+      "by": [
+        "by"
+      ],
+      "plus": [
+        "plus"
+      ],
+      "sign": [
+        "sign"
+      ],
+      "first": [
+        "first"
+      ],
+      "three": [
+        "three"
+      ],
+      "times": [
+        "time"
+      ],
+      "number": [
+        "number"
+      ],
+      "How": [
+        "how"
+      ],
+      "many": [
+        "many"
+      ],
+      "terms": [
+        "term"
+      ],
+      "are": [
+        "be"
+      ],
+      "This": [
+        "this"
+      ],
+      "has": [
+        "have"
+      ],
+      "two": [
+        "two"
+      ],
+      "last": [
+        "last"
+      ],
+      "Add": [
+        "add"
+      ],
+      "together": [
+        "together"
+      ],
+      "to": [
+        "to"
+      ],
+      "give": [
+        "give"
+      ],
+      "name": [
+        "name"
+      ],
+      "description": [
+        "description"
+      ],
+      "something": [
+        "something"
+      ],
+      "result": [
+        "result"
+      ],
+      "was": [
+        "be"
+      ],
+      "termed": [
+        "term"
+      ],
+      "failure": [
+        "failure"
+      ],
+      "change": [
+        "change"
+      ],
+      "success": [
+        "success"
+      ],
+      "They": [
+        "they"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "start": [
+        "start"
+      ],
+      "simple": [
+        "simple"
+      ],
+      "error": [
+        "error"
+      ],
+      "event": [
+        "event"
+      ],
+      "turning": [
+        "turn"
+      ],
+      "point": [
+        "point"
+      ],
+      "period": [
+        "period"
+      ],
+      "time": [
+        "time"
+      ],
+      "school": [
+        "school"
+      ],
+      "year": [
+        "year"
+      ],
+      "starts": [
+        "start"
+      ],
+      "on": [
+        "on"
+      ],
+      "Monday": [
+        "monday"
+      ],
+      "have": [
+        "have"
+      ],
+      "test": [
+        "test"
+      ],
+      "at": [
+        "at"
+      ],
+      "end": [
+        "end"
+      ],
+      "She": [
+        "she"
+      ],
+      "our": [
+        "our"
+      ],
+      "class": [
+        "class"
+      ],
+      "very": [
+        "very"
+      ],
+      "busy": [
+        "busy"
+      ],
+      "classes": [
+        "class"
+      ],
+      "will": [
+        "will"
+      ],
+      "you": [
+        "you"
+      ],
+      "take": [
+        "take"
+      ],
+      "next": [
+        "next"
+      ],
+      "fixed": [
+        "fixed"
+      ],
+      "job": [
+        "job"
+      ],
+      "agreement": [
+        "agreement"
+      ],
+      "other": [
+        "other"
+      ],
+      "purpose": [
+        "purpose"
+      ],
+      "He": [
+        "he"
+      ],
+      "served": [
+        "serve"
+      ],
+      "four": [
+        "four"
+      ],
+      "president": [
+        "president"
+      ],
+      "completed": [
+        "complete"
+      ],
+      "his": [
+        "his"
+      ],
+      "years": [
+        "year"
+      ],
+      "In": [
+        "in"
+      ],
+      "long": [
+        "long"
+      ],
+      "save": [
+        "save"
+      ],
+      "money": [
+        "money"
+      ],
+      "need": [
+        "need"
+      ],
+      "short": [
+        "short"
+      ],
+      "conditions": [
+        "condition"
+      ],
+      "that": [
+        "that"
+      ],
+      "people": [
+        "people"
+      ],
+      "accept": [
+        "accept"
+      ],
+      "part": [
+        "part"
+      ],
+      "Read": [
+        "read"
+      ],
+      "before": [
+        "before"
+      ],
+      "agreed": [
+        "agree"
+      ],
+      "contract": [
+        "contract"
+      ],
+      "clear": [
+        "clear"
+      ],
+      "offered": [
+        "offer"
+      ],
+      "better": [
+        "better"
+      ],
+      "did": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "their": [
+        "their"
+      ],
+      "kind": [
+        "kind"
+      ],
+      "relationship": [
+        "relationship"
+      ],
+      "with": [
+        "with"
+      ],
+      "each": [
+        "each"
+      ],
+      "good": [
+        "good"
+      ],
+      "neighbors": [
+        "neighbor"
+      ],
+      "friendly": [
+        "friendly"
+      ],
+      "boss": [
+        "boss"
+      ],
+      "now": [
+        "now"
+      ],
+      "left": [
+        "left"
+      ],
+      "company": [
+        "company"
+      ],
+      "brothers": [
+        "brother"
+      ],
+      "bad": [
+        "bad"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"term\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "term",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -16.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "What does this term mean?",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -21.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We learned a new medical term.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -17.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The teacher explained the term.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "It is a common term in science.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Use the correct term for the object.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The first term is three times a number.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "How many terms are in this expression?",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "This expression has two terms.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The last term is a number.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Add the two terms together.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The result was termed a failure.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The change was termed a success.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "They termed the plan a new start.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The teacher termed this a simple error.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The event was termed a turning point.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The new term starts on Monday.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "We have a test at the end of the term.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She joined our class this term.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The first term was very busy.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "What classes will you take next term?",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "He served a four-year term.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The president completed his term.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The agreement has a term of two years.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "In the long term, this will save money.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "We need a plan for the short term.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "Read the terms before you sign.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "We agreed to the terms of the contract.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The terms are clear.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "They offered better terms.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "She did not accept their terms.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "We are on good terms with our neighbors.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "He is on friendly terms with his boss.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "They are not on good terms now.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -16.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "She left the company on good terms.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "The two brothers are on bad terms.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
