@@ -2,26 +2,281 @@
   "word_id": "ox3000-kill",
   "word": "kill",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kɪl/",
+  "syllables": [
+    "kill"
+  ],
+  "display_word": "kill",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "kill-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To cause a person, animal, or plant to die.",
+      "definition_zh": "杀死；使死亡",
+      "grammar_zh": "kill + 人／动物／植物；be killed 也用于被动描述。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一株枯萎的植物与寒冷天气符号，无暴力。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The cold killed the flowers.",
+          "zh": "寒冷使花枯死了。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "killed the flowers",
+              "phrase": "killed the flowers",
+              "zh": "使花枯死"
+            }
+          ]
+        },
+        {
+          "en": "The disease killed many trees.",
+          "zh": "疾病导致许多树木死亡。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "killed many trees",
+              "phrase": "killed many trees",
+              "zh": "使许多树死亡"
+            }
+          ]
+        },
+        {
+          "en": "Too little water can kill a plant.",
+          "zh": "水太少可能使植物死亡。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "kill a plant",
+              "phrase": "kill a plant",
+              "zh": "使植物死亡"
+            }
+          ]
+        },
+        {
+          "en": "The accident could have killed him.",
+          "zh": "那场事故可能让他丧命。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "could have killed him",
+              "phrase": "could have killed him",
+              "zh": "可能导致他死亡"
+            }
+          ]
+        },
+        {
+          "en": "Many plants were killed by the storm.",
+          "zh": "许多植物在暴风雨中死亡。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "killed by the storm",
+              "phrase": "killed by the storm",
+              "zh": "因暴风雨死亡"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "kill-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To end or destroy a plan, feeling, process, or activity.",
+      "definition_zh": "终止；毁掉；破坏",
+      "grammar_zh": "kill a plan、kill interest；是比喻义。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个项目计划上出现表示取消的蓝色叉号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The cost killed the plan.",
+          "zh": "成本问题使计划取消了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "killed the plan",
+              "phrase": "killed the plan",
+              "zh": "使计划失败"
+            }
+          ]
+        },
+        {
+          "en": "The bad news killed our hope.",
+          "zh": "坏消息使我们的希望破灭了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "killed our hope",
+              "phrase": "killed our hope",
+              "zh": "使希望破灭"
+            }
+          ]
+        },
+        {
+          "en": "The noise killed my interest in the movie.",
+          "zh": "噪音破坏了我看电影的兴趣。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "killed my interest",
+              "phrase": "killed my interest",
+              "zh": "破坏我的兴趣"
+            }
+          ]
+        },
+        {
+          "en": "The change could kill the business.",
+          "zh": "这项改变可能使企业倒闭。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "kill the business",
+              "phrase": "kill the business",
+              "zh": "使企业倒闭"
+            }
+          ]
+        },
+        {
+          "en": "That mistake killed our chances of winning.",
+          "zh": "那个错误使我们失去了获胜的机会。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "killed our chances",
+              "phrase": "killed our chances",
+              "zh": "断送机会"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "kill-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To spend time doing something while you wait for something else.",
+      "definition_zh": "消磨（时间）",
+      "grammar_zh": "kill time 为固定短语，与真实伤害无关。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "等车的人看书打发时间。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We read books to kill time.",
+          "zh": "我们读书来消磨时间。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "kill time",
+              "phrase": "kill time",
+              "zh": "消磨时间"
+            }
+          ]
+        },
+        {
+          "en": "I had an hour to kill before the flight.",
+          "zh": "航班起飞前我有一小时要打发。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "an hour to kill",
+              "phrase": "an hour to kill",
+              "zh": "一个小时要打发"
+            }
+          ]
+        },
+        {
+          "en": "She played a game to kill time.",
+          "zh": "她玩游戏打发时间。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "to kill time",
+              "phrase": "to kill time",
+              "zh": "为了消磨时间"
+            }
+          ]
+        },
+        {
+          "en": "He killed time by walking around.",
+          "zh": "他到处走走打发时间。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "killed time",
+              "phrase": "killed time",
+              "zh": "消磨时间"
+            }
+          ]
+        },
+        {
+          "en": "We killed a few minutes at the cafe.",
+          "zh": "我们在咖啡馆消磨了几分钟。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "killed a few minutes",
+              "phrase": "killed a few minutes",
+              "zh": "打发几分钟"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "kill",
+      "kills",
+      "killed",
+      "killing"
+    ],
+    "note_zh": "及物动词，基本义使死亡；引申义表示终止或破坏。例句只作语言学习，不涉及伤害方法。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "die",
+      "meaning_zh": "死亡"
+    },
+    {
+      "word": "death",
+      "meaning_zh": "死亡"
+    },
+    {
+      "word": "stop",
+      "meaning_zh": "停止"
+    }
+  ],
   "source_entries": [
     {
       "entry": "kill",
@@ -29,7 +284,439 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K IH1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 82,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "cause": [
+        "cause"
+      ],
+      "a": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "or": [
+        "or"
+      ],
+      "plant": [
+        "plant"
+      ],
+      "to": [
+        "to"
+      ],
+      "die": [
+        "die"
+      ],
+      "The": [
+        "the"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "killed": [
+        "kill"
+      ],
+      "the": [
+        "the"
+      ],
+      "flowers": [
+        "flower"
+      ],
+      "disease": [
+        "disease"
+      ],
+      "many": [
+        "many"
+      ],
+      "trees": [
+        "tree"
+      ],
+      "Too": [
+        "too"
+      ],
+      "little": [
+        "little"
+      ],
+      "water": [
+        "water"
+      ],
+      "can": [
+        "can"
+      ],
+      "kill": [
+        "kill"
+      ],
+      "accident": [
+        "accident"
+      ],
+      "could": [
+        "could"
+      ],
+      "have": [
+        "have"
+      ],
+      "him": [
+        "him"
+      ],
+      "Many": [
+        "many"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "were": [
+        "be"
+      ],
+      "by": [
+        "by"
+      ],
+      "storm": [
+        "storm"
+      ],
+      "end": [
+        "end"
+      ],
+      "destroy": [
+        "destroy"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "feeling": [
+        "feeling"
+      ],
+      "process": [
+        "process"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "news": [
+        "news"
+      ],
+      "our": [
+        "our"
+      ],
+      "hope": [
+        "hope"
+      ],
+      "noise": [
+        "noise"
+      ],
+      "my": [
+        "my"
+      ],
+      "interest": [
+        "interest"
+      ],
+      "in": [
+        "in"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "change": [
+        "change"
+      ],
+      "business": [
+        "business"
+      ],
+      "That": [
+        "that"
+      ],
+      "mistake": [
+        "mistake"
+      ],
+      "chances": [
+        "chance"
+      ],
+      "of": [
+        "of"
+      ],
+      "winning": [
+        "win"
+      ],
+      "spend": [
+        "spend"
+      ],
+      "time": [
+        "time"
+      ],
+      "doing": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "while": [
+        "while"
+      ],
+      "you": [
+        "you"
+      ],
+      "wait": [
+        "wait"
+      ],
+      "for": [
+        "for"
+      ],
+      "else": [
+        "else"
+      ],
+      "We": [
+        "we"
+      ],
+      "read": [
+        "read"
+      ],
+      "books": [
+        "book"
+      ],
+      "I": [
+        "i"
+      ],
+      "had": [
+        "have"
+      ],
+      "an": [
+        "an"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "before": [
+        "before"
+      ],
+      "flight": [
+        "flight"
+      ],
+      "She": [
+        "she"
+      ],
+      "played": [
+        "play"
+      ],
+      "game": [
+        "game"
+      ],
+      "He": [
+        "he"
+      ],
+      "walking": [
+        "walk"
+      ],
+      "around": [
+        "around"
+      ],
+      "few": [
+        "few"
+      ],
+      "minutes": [
+        "minute"
+      ],
+      "at": [
+        "at"
+      ],
+      "cafe": [
+        "cafe"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"kill\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "kill",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The cold killed the flowers.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The disease killed many trees.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Too little water can kill a plant.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The accident could have killed him.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -23.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Many plants were killed by the storm.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The cost killed the plan.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The bad news killed our hope.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The noise killed my interest in the movie.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The change could kill the business.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "That mistake killed our chances of winning.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We read books to kill time.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "I had an hour to kill before the flight.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She played a game to kill time.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He killed time by walking around.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We killed a few minutes at the cafe.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -17.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
