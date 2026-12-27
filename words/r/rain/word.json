@@ -2,26 +2,206 @@
   "word_id": "ox3000-rain",
   "word": "rain",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/reɪn/",
+  "syllables": [
+    "rain"
+  ],
+  "display_word": "rain",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "rain-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "water that falls from clouds in small drops",
+      "definition_zh": "雨；雨水",
+      "grammar_zh": "heavy rain；in the rain；a little rain。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "云朵中落下雨滴",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We had heavy rain yesterday.",
+          "zh": "昨天我们这里下了大雨。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heavy rain",
+              "phrase": "heavy rain",
+              "zh": "大雨"
+            }
+          ]
+        },
+        {
+          "en": "I left my bag in the rain.",
+          "zh": "我把包留在雨中了。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the rain",
+              "phrase": "in the rain",
+              "zh": "在雨中"
+            }
+          ]
+        },
+        {
+          "en": "The rain stopped at twelve.",
+          "zh": "雨在十二点停了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rain stopped",
+              "phrase": "rain stopped",
+              "zh": "雨停了"
+            }
+          ]
+        },
+        {
+          "en": "We need some rain for the garden.",
+          "zh": "我们花园需要一些雨水。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "some rain",
+              "phrase": "some rain",
+              "zh": "一些雨水"
+            }
+          ]
+        },
+        {
+          "en": "There was light rain this morning.",
+          "zh": "今天早上下了小雨。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "light rain",
+              "phrase": "light rain",
+              "zh": "小雨"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "rain-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to fall from the sky as rain",
+      "definition_zh": "下雨",
+      "grammar_zh": "it rains；it is raining；天气主语 it。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "窗外正在下雨，雨滴打在窗上",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "It is raining now.",
+          "zh": "现在正在下雨。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "is raining",
+              "phrase": "is raining",
+              "zh": "正在下雨"
+            }
+          ]
+        },
+        {
+          "en": "It rained all night.",
+          "zh": "雨下了一整夜。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rained all night",
+              "phrase": "rained all night",
+              "zh": "下了一整夜雨"
+            }
+          ]
+        },
+        {
+          "en": "Does it rain a lot here?",
+          "zh": "这里经常下雨吗？",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rain a lot",
+              "phrase": "rain a lot",
+              "zh": "经常下雨"
+            }
+          ]
+        },
+        {
+          "en": "It may rain tomorrow.",
+          "zh": "明天可能下雨。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "may rain",
+              "phrase": "may rain",
+              "zh": "可能下雨"
+            }
+          ]
+        },
+        {
+          "en": "It often rains in spring.",
+          "zh": "春季经常下雨。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rains in spring",
+              "phrase": "rains in spring",
+              "zh": "春天经常下雨"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "rain",
+      "rains",
+      "rained",
+      "raining"
+    ],
+    "note_zh": "名词通常不可数；动词常用 it 作天气主语。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "water",
+      "meaning_zh": "水"
+    },
+    {
+      "word": "cloud",
+      "meaning_zh": "云"
+    },
+    {
+      "word": "wet",
+      "meaning_zh": "湿的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "rain",
@@ -29,7 +209,299 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): R EY1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 52,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "water": [
+        "water"
+      ],
+      "that": [
+        "that"
+      ],
+      "falls": [
+        "fall"
+      ],
+      "from": [
+        "from"
+      ],
+      "clouds": [
+        "cloud"
+      ],
+      "in": [
+        "in"
+      ],
+      "small": [
+        "small"
+      ],
+      "drops": [
+        "drop"
+      ],
+      "We": [
+        "we"
+      ],
+      "had": [
+        "have"
+      ],
+      "heavy": [
+        "heavy"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "I": [
+        "i"
+      ],
+      "left": [
+        "left"
+      ],
+      "my": [
+        "my"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "the": [
+        "the"
+      ],
+      "The": [
+        "the"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "at": [
+        "at"
+      ],
+      "twelve": [
+        "twelve"
+      ],
+      "need": [
+        "need"
+      ],
+      "some": [
+        "some"
+      ],
+      "for": [
+        "for"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "There": [
+        "there"
+      ],
+      "was": [
+        "be"
+      ],
+      "light": [
+        "light"
+      ],
+      "this": [
+        "this"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "to": [
+        "to"
+      ],
+      "fall": [
+        "fall"
+      ],
+      "sky": [
+        "sky"
+      ],
+      "as": [
+        "as"
+      ],
+      "It": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "raining": [
+        "rain"
+      ],
+      "now": [
+        "now"
+      ],
+      "rained": [
+        "rain"
+      ],
+      "all": [
+        "all"
+      ],
+      "night": [
+        "night"
+      ],
+      "Does": [
+        "do"
+      ],
+      "it": [
+        "it"
+      ],
+      "a": [
+        "a"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "here": [
+        "here"
+      ],
+      "may": [
+        "may"
+      ],
+      "tomorrow": [
+        "tomorrow"
+      ],
+      "often": [
+        "often"
+      ],
+      "rains": [
+        "rain"
+      ],
+      "spring": [
+        "spring"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"rain\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "rain",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We had heavy rain yesterday.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I left my bag in the rain.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -16.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The rain stopped at twelve.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We need some rain for the garden.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -16.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There was light rain this morning.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "It is raining now.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -16.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "It rained all night.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Does it rain a lot here?",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -17.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "It may rain tomorrow.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.27,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "It often rains in spring.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,27 +2,433 @@
   "word_id": "ox3000-push",
   "word": "push",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/pʊʃ/",
+  "syllables": [
+    "push"
+  ],
+  "display_word": "push",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "push-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to use force to move something away from yourself or in a particular direction",
+      "definition_zh": "推；推动",
+      "grammar_zh": "push a door；push something forward。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人向前推装箱小车",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Push the door open.",
+          "zh": "把门推开。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Push the door open",
+              "phrase": "push the door open",
+              "zh": "推开门"
+            }
+          ]
+        },
+        {
+          "en": "He pushed the bike along the street.",
+          "zh": "他沿街推着自行车。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pushed the bike",
+              "phrase": "pushed the bike",
+              "zh": "推自行车"
+            }
+          ]
+        },
+        {
+          "en": "She pushed the chair back.",
+          "zh": "她把椅子推后。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pushed the chair back",
+              "phrase": "pushed the chair back",
+              "zh": "把椅子往后推"
+            }
+          ]
+        },
+        {
+          "en": "Do not push other people.",
+          "zh": "不要推别人。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "push other people",
+              "phrase": "push other people",
+              "zh": "推别人"
+            }
+          ]
+        },
+        {
+          "en": "We pushed the car to the side of the road.",
+          "zh": "我们把汽车推到了路边。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pushed the car",
+              "phrase": "pushed the car",
+              "zh": "推汽车"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "push-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "an act of using force to move something away",
+      "definition_zh": "推（动作）；推力",
+      "grammar_zh": "give something a push；a strong push。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "手给购物车一推",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Give the door a push.",
+          "zh": "推一下这扇门。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Give the door a push",
+              "phrase": "give the door a push",
+              "zh": "推一下门"
+            }
+          ]
+        },
+        {
+          "en": "The car needs a push.",
+          "zh": "这辆车需要推一下。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "needs a push",
+              "phrase": "needs a push",
+              "zh": "需要推一下"
+            }
+          ]
+        },
+        {
+          "en": "A small push moved the box.",
+          "zh": "轻轻一推就移动了盒子。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "small push",
+              "phrase": "small push",
+              "zh": "轻轻一推"
+            }
+          ]
+        },
+        {
+          "en": "He gave the chair a hard push.",
+          "zh": "他用力推了一下椅子。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hard push",
+              "phrase": "hard push",
+              "zh": "用力推"
+            }
+          ]
+        },
+        {
+          "en": "One strong push opened the gate.",
+          "zh": "用力一推就打开了大门。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "strong push",
+              "phrase": "strong push",
+              "zh": "用力一推"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "push-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to press a button or other control",
+      "definition_zh": "按；按下",
+      "grammar_zh": "push a button；常与 press 同义。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "手指按下一个蓝色按钮",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Push the red button.",
+          "zh": "按下红色按钮。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Push the red button",
+              "phrase": "push the red button",
+              "zh": "按下红色按钮"
+            }
+          ]
+        },
+        {
+          "en": "She pushed the button to start the machine.",
+          "zh": "她按下按钮启动机器。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pushed the button",
+              "phrase": "pushed the button",
+              "zh": "按下按钮"
+            }
+          ]
+        },
+        {
+          "en": "Do not push that button.",
+          "zh": "不要按那个按钮。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "push that button",
+              "phrase": "push that button",
+              "zh": "按那个按钮"
+            }
+          ]
+        },
+        {
+          "en": "He pushed the switch down.",
+          "zh": "他把开关按下。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pushed the switch down",
+              "phrase": "pushed the switch down",
+              "zh": "按下开关"
+            }
+          ]
+        },
+        {
+          "en": "Push here to open the box.",
+          "zh": "按这里打开盒子。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Push here",
+              "phrase": "push here",
+              "zh": "按这里"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "push-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to try hard to make someone do something or make something happen",
+      "definition_zh": "催促；督促；努力推动",
+      "grammar_zh": "push someone to do；push for something。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "教练鼓励运动员继续向前努力",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The teacher pushed us to do better.",
+          "zh": "老师督促我们做得更好。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pushed us to do better",
+              "phrase": "pushed us to do better",
+              "zh": "督促我们做得更好"
+            }
+          ]
+        },
+        {
+          "en": "Do not push him too hard.",
+          "zh": "不要给他太大压力。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "push him too hard",
+              "phrase": "push him too hard",
+              "zh": "过度催促他"
+            }
+          ]
+        },
+        {
+          "en": "They push for better rules.",
+          "zh": "他们努力推动更好的规则。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "push for",
+              "phrase": "push for",
+              "zh": "努力推动"
+            }
+          ]
+        },
+        {
+          "en": "She pushes herself to learn more.",
+          "zh": "她督促自己多学习。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pushes herself",
+              "phrase": "pushes herself",
+              "zh": "督促自己"
+            }
+          ]
+        },
+        {
+          "en": "The team pushed for change.",
+          "zh": "团队努力推动改变。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pushed for change",
+              "phrase": "pushed for change",
+              "zh": "推动改变"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "push-05",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "a strong effort to achieve something",
+      "definition_zh": "推动；努力；促进",
+      "grammar_zh": "a push for change；a final push。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "团队合力完成最后一步计划",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We need a final push to finish the work.",
+          "zh": "我们需要最后再努力一下来完成工作。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "final push",
+              "phrase": "final push",
+              "zh": "最后的努力"
+            }
+          ]
+        },
+        {
+          "en": "There is a push for better health care.",
+          "zh": "人们正推动改善医疗服务。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "push for better health care",
+              "phrase": "push for better health care",
+              "zh": "推动改善医疗"
+            }
+          ]
+        },
+        {
+          "en": "The team made a big push this week.",
+          "zh": "团队本周作出了很大的努力。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made a big push",
+              "phrase": "made a big push",
+              "zh": "付出很大努力"
+            }
+          ]
+        },
+        {
+          "en": "The school began a push to improve reading.",
+          "zh": "学校开始推动提高阅读能力。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "push to improve",
+              "phrase": "push to improve",
+              "zh": "推动改善"
+            }
+          ]
+        },
+        {
+          "en": "One last push will get us there.",
+          "zh": "最后再努力一下，我们就能达到目标。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "One last push",
+              "phrase": "one last push",
+              "zh": "最后一次努力"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "push",
+      "pushes",
+      "pushed",
+      "pushing"
+    ],
+    "note_zh": "规则动词，第三人称 pushes；名词可数。push 与 pull 相反。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "pull",
+      "meaning_zh": "拉"
+    },
+    {
+      "word": "press",
+      "meaning_zh": "按"
+    },
+    {
+      "word": "force",
+      "meaning_zh": "力"
+    }
+  ],
   "source_entries": [
     {
       "entry": "push",
@@ -35,7 +441,605 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P UH1 SH. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 104,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "use": [
+        "use"
+      ],
+      "force": [
+        "force"
+      ],
+      "move": [
+        "move"
+      ],
+      "something": [
+        "something"
+      ],
+      "away": [
+        "away"
+      ],
+      "from": [
+        "from"
+      ],
+      "yourself": [
+        "yourself"
+      ],
+      "or": [
+        "or"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "direction": [
+        "direction"
+      ],
+      "Push": [
+        "push"
+      ],
+      "the": [
+        "the"
+      ],
+      "door": [
+        "door"
+      ],
+      "open": [
+        "open"
+      ],
+      "push": [
+        "push"
+      ],
+      "He": [
+        "he"
+      ],
+      "pushed": [
+        "push"
+      ],
+      "bike": [
+        "bike"
+      ],
+      "along": [
+        "along"
+      ],
+      "street": [
+        "street"
+      ],
+      "She": [
+        "she"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "back": [
+        "back"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "other": [
+        "other"
+      ],
+      "people": [
+        "people"
+      ],
+      "We": [
+        "we"
+      ],
+      "car": [
+        "car"
+      ],
+      "side": [
+        "side"
+      ],
+      "of": [
+        "of"
+      ],
+      "road": [
+        "road"
+      ],
+      "an": [
+        "an"
+      ],
+      "act": [
+        "act"
+      ],
+      "using": [
+        "use"
+      ],
+      "Give": [
+        "give"
+      ],
+      "give": [
+        "give"
+      ],
+      "The": [
+        "the"
+      ],
+      "needs": [
+        "need"
+      ],
+      "A": [
+        "a"
+      ],
+      "small": [
+        "small"
+      ],
+      "moved": [
+        "move"
+      ],
+      "box": [
+        "box"
+      ],
+      "gave": [
+        "give"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "One": [
+        "one"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "opened": [
+        "open"
+      ],
+      "gate": [
+        "gate"
+      ],
+      "press": [
+        "press"
+      ],
+      "button": [
+        "button"
+      ],
+      "control": [
+        "control"
+      ],
+      "red": [
+        "red"
+      ],
+      "start": [
+        "start"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "that": [
+        "that"
+      ],
+      "switch": [
+        "switch"
+      ],
+      "down": [
+        "down"
+      ],
+      "here": [
+        "here"
+      ],
+      "try": [
+        "try"
+      ],
+      "make": [
+        "make"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "do": [
+        "do"
+      ],
+      "happen": [
+        "happen"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "us": [
+        "us"
+      ],
+      "better": [
+        "better"
+      ],
+      "him": [
+        "him"
+      ],
+      "too": [
+        "too"
+      ],
+      "They": [
+        "they"
+      ],
+      "for": [
+        "for"
+      ],
+      "rules": [
+        "rule"
+      ],
+      "pushes": [
+        "push"
+      ],
+      "herself": [
+        "herself"
+      ],
+      "learn": [
+        "learn"
+      ],
+      "more": [
+        "more"
+      ],
+      "team": [
+        "team"
+      ],
+      "change": [
+        "change"
+      ],
+      "effort": [
+        "effort"
+      ],
+      "achieve": [
+        "achieve"
+      ],
+      "need": [
+        "need"
+      ],
+      "final": [
+        "final"
+      ],
+      "finish": [
+        "finish"
+      ],
+      "work": [
+        "work"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "health": [
+        "health"
+      ],
+      "care": [
+        "care"
+      ],
+      "made": [
+        "make"
+      ],
+      "big": [
+        "big"
+      ],
+      "this": [
+        "this"
+      ],
+      "week": [
+        "week"
+      ],
+      "school": [
+        "school"
+      ],
+      "began": [
+        "begin"
+      ],
+      "improve": [
+        "improve"
+      ],
+      "reading": [
+        "reading"
+      ],
+      "last": [
+        "last"
+      ],
+      "will": [
+        "will"
+      ],
+      "get": [
+        "get"
+      ],
+      "there": [
+        "there"
+      ],
+      "one": [
+        "one"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"push\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "push",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Push the door open.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "He pushed the bike along the street.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She pushed the chair back.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Do not push other people.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We pushed the car to the side of the road.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Give the door a push.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The car needs a push.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "A small push moved the box.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.32,
+        "rms_dbfs": -19.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He gave the chair a hard push.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "One strong push opened the gate.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Push the red button.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She pushed the button to start the machine.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -20.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Do not push that button.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He pushed the switch down.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Push here to open the box.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The teacher pushed us to do better.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Do not push him too hard.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -16.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "They push for better rules.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.36,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "She pushes herself to learn more.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The team pushed for change.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "We need a final push to finish the work.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "There is a push for better health care.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The team made a big push this week.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The school began a push to improve reading.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "One last push will get us there.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
