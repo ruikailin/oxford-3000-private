@@ -2,26 +2,128 @@
   "word_id": "ox3000-salt",
   "word": "salt",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/sɔlt/",
+  "syllables": [
+    "salt"
+  ],
+  "display_word": "salt",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "salt-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "a white natural substance used to give food a particular taste",
+      "definition_zh": "盐；食盐",
+      "grammar_zh": "add salt；a little salt；salt and pepper。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "盐瓶和少量白色盐粒",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please pass me the salt.",
+          "zh": "请把盐递给我。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pass me the salt",
+              "phrase": "pass me the salt",
+              "zh": "递盐给我"
+            }
+          ]
+        },
+        {
+          "en": "Do not put too much salt in the soup.",
+          "zh": "不要在汤里放太多盐。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too much salt",
+              "phrase": "too much salt",
+              "zh": "太多盐"
+            }
+          ]
+        },
+        {
+          "en": "She added a little salt.",
+          "zh": "她加了一点盐。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "added a little salt",
+              "phrase": "added a little salt",
+              "zh": "加了一点盐"
+            }
+          ]
+        },
+        {
+          "en": "The food needs more salt.",
+          "zh": "食物还需要加点盐。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "more salt",
+              "phrase": "more salt",
+              "zh": "更多盐"
+            }
+          ]
+        },
+        {
+          "en": "I eat less salt now.",
+          "zh": "我现在少吃盐。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "eat less salt",
+              "phrase": "eat less salt",
+              "zh": "少吃盐"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "salt"
+    ],
+    "note_zh": "食盐通常不可数；a little salt；salt 也指化学盐类，但日常核心义为调味用盐。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "pepper",
+      "meaning_zh": "胡椒"
+    },
+    {
+      "word": "sugar",
+      "meaning_zh": "糖"
+    },
+    {
+      "word": "taste",
+      "meaning_zh": "味道"
+    }
+  ],
   "source_entries": [
     {
       "entry": "salt",
@@ -29,7 +131,189 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S AO1 L T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 32,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "white": [
+        "white"
+      ],
+      "natural": [
+        "natural"
+      ],
+      "substance": [
+        "substance"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "give": [
+        "give"
+      ],
+      "food": [
+        "food"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "taste": [
+        "taste"
+      ],
+      "Please": [
+        "please"
+      ],
+      "pass": [
+        "pass"
+      ],
+      "me": [
+        "me"
+      ],
+      "the": [
+        "the"
+      ],
+      "salt": [
+        "salt"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "put": [
+        "put"
+      ],
+      "too": [
+        "too"
+      ],
+      "much": [
+        "much"
+      ],
+      "in": [
+        "in"
+      ],
+      "soup": [
+        "soup"
+      ],
+      "She": [
+        "she"
+      ],
+      "added": [
+        "add"
+      ],
+      "little": [
+        "little"
+      ],
+      "The": [
+        "the"
+      ],
+      "needs": [
+        "need"
+      ],
+      "more": [
+        "more"
+      ],
+      "I": [
+        "i"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "less": [
+        "less"
+      ],
+      "now": [
+        "now"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"salt\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "salt",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -18.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Please pass me the salt.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Do not put too much salt in the soup.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She added a little salt.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The food needs more salt.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I eat less salt now.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

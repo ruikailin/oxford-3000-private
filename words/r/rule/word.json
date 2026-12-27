@@ -2,27 +2,358 @@
   "word_id": "ox3000-rule",
   "word": "rule",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B1"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ruːl/",
+  "syllables": [
+    "rule"
+  ],
+  "display_word": "rule",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "rule-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "an instruction that tells people what they must or must not do",
+      "definition_zh": "规则；规定",
+      "grammar_zh": "follow/obey/break a rule；school rules。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一张带规则图标和对勾的告示牌",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We must follow the rules.",
+          "zh": "我们必须遵守规则。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "follow the rules",
+              "phrase": "follow the rules",
+              "zh": "遵守规则"
+            }
+          ]
+        },
+        {
+          "en": "Do you know the rules of the game?",
+          "zh": "你知道比赛规则吗？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rules of the game",
+              "phrase": "rules of the game",
+              "zh": "游戏规则"
+            }
+          ]
+        },
+        {
+          "en": "She broke a school rule.",
+          "zh": "她违反了一条校规。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "broke a school rule",
+              "phrase": "broke a school rule",
+              "zh": "违反校规"
+            }
+          ]
+        },
+        {
+          "en": "The new rule starts next week.",
+          "zh": "新规定下周开始实施。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "new rule",
+              "phrase": "new rule",
+              "zh": "新规定"
+            }
+          ]
+        },
+        {
+          "en": "There is a rule against smoking here.",
+          "zh": "这里有禁止吸烟的规定。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rule against smoking",
+              "phrase": "rule against smoking",
+              "zh": "禁止吸烟的规定"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "rule-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "a statement that explains how something usually works or should be done",
+      "definition_zh": "规律；原理；法则",
+      "grammar_zh": "grammar rule；a general rule；math rule。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "黑板展示正确的简单数学交换律 2+3=3+2",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Learn the rule for using this word.",
+          "zh": "先学习这个单词的用法规则。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rule for using this word",
+              "phrase": "rule for using this word",
+              "zh": "单词用法规则"
+            }
+          ]
+        },
+        {
+          "en": "This rule helps us solve the problem.",
+          "zh": "这条法则帮助我们解决问题。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rule helps us",
+              "phrase": "rule helps us",
+              "zh": "法则帮助我们"
+            }
+          ]
+        },
+        {
+          "en": "Use the same rule for the next question.",
+          "zh": "下一题使用同一条法则。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "same rule",
+              "phrase": "same rule",
+              "zh": "相同法则"
+            }
+          ]
+        },
+        {
+          "en": "There is a simple rule for this type of problem.",
+          "zh": "这类问题有一个简单法则。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "simple rule",
+              "phrase": "simple rule",
+              "zh": "简单法则"
+            }
+          ]
+        },
+        {
+          "en": "As a general rule, children need enough sleep.",
+          "zh": "一般来说，孩子需要充足的睡眠。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "As a general rule",
+              "phrase": "as a general rule",
+              "zh": "一般来说"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "rule-03",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "to have power and control over a country, group or area",
+      "definition_zh": "统治；管理",
+      "grammar_zh": "rule a country；rule for many years。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "王国领导者在王座旁管理事务",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The king ruled the country for many years.",
+          "zh": "国王统治这个国家多年。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ruled the country",
+              "phrase": "ruled the country",
+              "zh": "统治国家"
+            }
+          ]
+        },
+        {
+          "en": "She ruled the country after her father.",
+          "zh": "她在父亲之后统治这个国家。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ruled the country",
+              "phrase": "ruled the country",
+              "zh": "统治国家"
+            }
+          ]
+        },
+        {
+          "en": "The family ruled the island.",
+          "zh": "这个家族统治了岛屿。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ruled the island",
+              "phrase": "ruled the island",
+              "zh": "统治岛屿"
+            }
+          ]
+        },
+        {
+          "en": "Who ruled the city at that time?",
+          "zh": "当时是谁统治这座城市？",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ruled the city",
+              "phrase": "ruled the city",
+              "zh": "统治城市"
+            }
+          ]
+        },
+        {
+          "en": "He ruled for twenty years.",
+          "zh": "他统治了二十年。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ruled for twenty years",
+              "phrase": "ruled for twenty years",
+              "zh": "统治二十年"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "rule-04",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "to make an official decision about a question or situation",
+      "definition_zh": "裁定；判决",
+      "grammar_zh": "rule that + 从句；rule in favor of。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "法官在法庭上作出裁决",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The judge ruled in her favor.",
+          "zh": "法官作出了对她有利的裁决。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ruled in her favor",
+              "phrase": "ruled in her favor",
+              "zh": "作出对她有利的裁决"
+            }
+          ]
+        },
+        {
+          "en": "The court ruled that the law was fair.",
+          "zh": "法院裁定这项法律是公平的。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "court ruled",
+              "phrase": "court ruled",
+              "zh": "法院裁定"
+            }
+          ]
+        },
+        {
+          "en": "The judge ruled against the company.",
+          "zh": "法官作出了对该公司不利的裁决。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ruled against",
+              "phrase": "ruled against",
+              "zh": "裁决不利于……"
+            }
+          ]
+        },
+        {
+          "en": "The court will rule next week.",
+          "zh": "法院将于下周作出裁决。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "will rule",
+              "phrase": "will rule",
+              "zh": "将作出裁决"
+            }
+          ]
+        },
+        {
+          "en": "The judge ruled that the decision was wrong.",
+          "zh": "法官裁定该决定有误。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ruled that",
+              "phrase": "ruled that",
+              "zh": "裁定……"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "rule",
+      "rules",
+      "ruled",
+      "ruling"
+    ],
+    "note_zh": "名词可数，动词规则变化；rule 表规则或统治。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "law",
+      "meaning_zh": "法律"
+    },
+    {
+      "word": "guide",
+      "meaning_zh": "指导"
+    },
+    {
+      "word": "govern",
+      "meaning_zh": "治理"
+    }
+  ],
   "source_entries": [
     {
       "entry": "rule",
@@ -35,7 +366,558 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): R UW1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 105,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "an": [
+        "an"
+      ],
+      "instruction": [
+        "instruction"
+      ],
+      "that": [
+        "that"
+      ],
+      "tells": [
+        "tell"
+      ],
+      "people": [
+        "people"
+      ],
+      "what": [
+        "what"
+      ],
+      "they": [
+        "they"
+      ],
+      "must": [
+        "must"
+      ],
+      "or": [
+        "or"
+      ],
+      "not": [
+        "not"
+      ],
+      "do": [
+        "do"
+      ],
+      "We": [
+        "we"
+      ],
+      "follow": [
+        "follow"
+      ],
+      "the": [
+        "the"
+      ],
+      "rules": [
+        "rule"
+      ],
+      "Do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "know": [
+        "know"
+      ],
+      "of": [
+        "of"
+      ],
+      "game": [
+        "game"
+      ],
+      "She": [
+        "she"
+      ],
+      "broke": [
+        "break"
+      ],
+      "a": [
+        "a"
+      ],
+      "school": [
+        "school"
+      ],
+      "rule": [
+        "rule"
+      ],
+      "The": [
+        "the"
+      ],
+      "new": [
+        "new"
+      ],
+      "starts": [
+        "start"
+      ],
+      "next": [
+        "next"
+      ],
+      "week": [
+        "week"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "against": [
+        "against"
+      ],
+      "smoking": [
+        "smoking"
+      ],
+      "here": [
+        "here"
+      ],
+      "statement": [
+        "statement"
+      ],
+      "explains": [
+        "explain"
+      ],
+      "how": [
+        "how"
+      ],
+      "something": [
+        "something"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "works": [
+        "work"
+      ],
+      "should": [
+        "should"
+      ],
+      "be": [
+        "be"
+      ],
+      "done": [
+        "do"
+      ],
+      "Learn": [
+        "learn"
+      ],
+      "for": [
+        "for"
+      ],
+      "using": [
+        "use"
+      ],
+      "this": [
+        "this"
+      ],
+      "word": [
+        "word"
+      ],
+      "This": [
+        "this"
+      ],
+      "helps": [
+        "help"
+      ],
+      "us": [
+        "us"
+      ],
+      "solve": [
+        "solve"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "Use": [
+        "use"
+      ],
+      "same": [
+        "same"
+      ],
+      "question": [
+        "question"
+      ],
+      "simple": [
+        "simple"
+      ],
+      "type": [
+        "type"
+      ],
+      "As": [
+        "as"
+      ],
+      "general": [
+        "general"
+      ],
+      "children": [
+        "child"
+      ],
+      "need": [
+        "need"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "as": [
+        "as"
+      ],
+      "to": [
+        "to"
+      ],
+      "have": [
+        "have"
+      ],
+      "power": [
+        "power"
+      ],
+      "and": [
+        "and"
+      ],
+      "control": [
+        "control"
+      ],
+      "over": [
+        "over"
+      ],
+      "country": [
+        "country"
+      ],
+      "group": [
+        "group"
+      ],
+      "area": [
+        "area"
+      ],
+      "king": [
+        "king"
+      ],
+      "ruled": [
+        "rule"
+      ],
+      "many": [
+        "many"
+      ],
+      "years": [
+        "year"
+      ],
+      "after": [
+        "after"
+      ],
+      "her": [
+        "her"
+      ],
+      "father": [
+        "father"
+      ],
+      "family": [
+        "family"
+      ],
+      "island": [
+        "island"
+      ],
+      "Who": [
+        "who"
+      ],
+      "city": [
+        "city"
+      ],
+      "at": [
+        "at"
+      ],
+      "time": [
+        "time"
+      ],
+      "He": [
+        "he"
+      ],
+      "twenty": [
+        "twenty"
+      ],
+      "make": [
+        "make"
+      ],
+      "official": [
+        "official"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "about": [
+        "about"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "judge": [
+        "judge"
+      ],
+      "in": [
+        "in"
+      ],
+      "favor": [
+        "favor"
+      ],
+      "court": [
+        "court"
+      ],
+      "law": [
+        "law"
+      ],
+      "was": [
+        "be"
+      ],
+      "fair": [
+        "fair"
+      ],
+      "company": [
+        "company"
+      ],
+      "will": [
+        "will"
+      ],
+      "wrong": [
+        "wrong"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"rule\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "rule",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We must follow the rules.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Do you know the rules of the game?",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She broke a school rule.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The new rule starts next week.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There is a rule against smoking here.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.38,
+        "rms_dbfs": -16.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Learn the rule for using this word.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "This rule helps us solve the problem.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -19.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Use the same rule for the next question.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "There is a simple rule for this type of problem.",
+        "duration_sec": 2.804,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "As a general rule, children need enough sleep.",
+        "duration_sec": 2.868,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -20.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The king ruled the country for many years.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She ruled the country after her father.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -21.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The family ruled the island.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Who ruled the city at that time?",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "He ruled for twenty years.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The judge ruled in her favor.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The court ruled that the law was fair.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The judge ruled against the company.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The court will rule next week.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The judge ruled that the decision was wrong.",
+        "duration_sec": 2.868,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
