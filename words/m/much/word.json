@@ -2,26 +2,280 @@
   "word_id": "ox3000-much",
   "word": "much",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "det./pron., adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/mʌtʃ/",
+  "syllables": [
+    "much"
+  ],
+  "display_word": "much",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "much-01",
+      "pos": "det.",
+      "level": "A1",
+      "pos_zh": "限定词",
+      "definition_en": "a large amount of something",
+      "definition_zh": "许多；大量的",
+      "grammar_zh": "much + 不可数名词；how much；too much。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "大量水装在一个大水壶里",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We do not have much time.",
+          "zh": "我们没有多少时间。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "much time",
+              "phrase": "much time",
+              "zh": "很多时间"
+            }
+          ]
+        },
+        {
+          "en": "How much water do you need?",
+          "zh": "你需要多少水？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "How much water",
+              "phrase": "how much water",
+              "zh": "多少水"
+            }
+          ]
+        },
+        {
+          "en": "There is too much sugar in the tea.",
+          "zh": "茶里有太多糖。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too much sugar",
+              "phrase": "too much sugar",
+              "zh": "太多糖"
+            }
+          ]
+        },
+        {
+          "en": "She has so much work to do.",
+          "zh": "她有很多工作要做。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "so much work",
+              "phrase": "so much work",
+              "zh": "那么多工作"
+            }
+          ]
+        },
+        {
+          "en": "I do not spend much money.",
+          "zh": "我花的钱不多。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "much money",
+              "phrase": "much money",
+              "zh": "很多钱"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "much-02",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "a large amount of something already known",
+      "definition_zh": "大量（某物）；许多",
+      "grammar_zh": "much 可单独作代词；much of + 特定对象。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个大蛋糕大部分已被吃掉",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There is not much left.",
+          "zh": "剩下的不多了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "not much left",
+              "phrase": "not much left",
+              "zh": "剩下不多"
+            }
+          ]
+        },
+        {
+          "en": "Much of the work is done.",
+          "zh": "大部分工作已经完成。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Much of the work",
+              "phrase": "much of the work",
+              "zh": "大部分工作"
+            }
+          ]
+        },
+        {
+          "en": "I did not eat much today.",
+          "zh": "我今天没吃多少。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "did not eat much",
+              "phrase": "did not eat much",
+              "zh": "没吃多少"
+            }
+          ]
+        },
+        {
+          "en": "How much do we need?",
+          "zh": "我们需要多少？",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "How much",
+              "phrase": "how much",
+              "zh": "多少"
+            }
+          ]
+        },
+        {
+          "en": "Much of it was lost.",
+          "zh": "其中的大部分丢失了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Much of it",
+              "phrase": "much of it",
+              "zh": "其中的大部分"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "much-03",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "to a large degree or by a large amount",
+      "definition_zh": "很；非常；……得多",
+      "grammar_zh": "very much；much + 比较级，如 much better。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "两人身高明显差距，其中较高的人用蓝色高度标记",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Thank you very much.",
+          "zh": "非常感谢你。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "very much",
+              "phrase": "very much",
+              "zh": "非常"
+            }
+          ]
+        },
+        {
+          "en": "She feels much better today.",
+          "zh": "她今天感觉好多了。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "much better",
+              "phrase": "much better",
+              "zh": "好多了"
+            }
+          ]
+        },
+        {
+          "en": "I like this book very much.",
+          "zh": "我非常喜欢这本书。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "very much",
+              "phrase": "very much",
+              "zh": "非常"
+            }
+          ]
+        },
+        {
+          "en": "He is much taller than me.",
+          "zh": "他比我高得多。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "much taller",
+              "phrase": "much taller",
+              "zh": "高得多"
+            }
+          ]
+        },
+        {
+          "en": "We do not go out much.",
+          "zh": "我们不太经常出门。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "go out much",
+              "phrase": "go out much",
+              "zh": "经常出门"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "much",
+      "more",
+      "most"
+    ],
+    "note_zh": "much 修饰不可数名词，常见于疑问和否定；more、most 为比较形式。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "many",
+      "meaning_zh": "许多"
+    },
+    {
+      "word": "more",
+      "meaning_zh": "更多"
+    },
+    {
+      "word": "little",
+      "meaning_zh": "少量"
+    }
+  ],
   "source_entries": [
     {
       "entry": "much",
@@ -29,7 +283,370 @@
       "pos": "det./pron., adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M AH1 CH. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 59,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "large": [
+        "large"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "of": [
+        "of"
+      ],
+      "something": [
+        "something"
+      ],
+      "We": [
+        "we"
+      ],
+      "do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "have": [
+        "have"
+      ],
+      "much": [
+        "much"
+      ],
+      "time": [
+        "time"
+      ],
+      "How": [
+        "how"
+      ],
+      "water": [
+        "water"
+      ],
+      "you": [
+        "you"
+      ],
+      "need": [
+        "need"
+      ],
+      "how": [
+        "how"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "too": [
+        "too"
+      ],
+      "sugar": [
+        "sugar"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "tea": [
+        "tea"
+      ],
+      "She": [
+        "she"
+      ],
+      "has": [
+        "have"
+      ],
+      "so": [
+        "so"
+      ],
+      "work": [
+        "work"
+      ],
+      "to": [
+        "to"
+      ],
+      "I": [
+        "i"
+      ],
+      "spend": [
+        "spend"
+      ],
+      "money": [
+        "money"
+      ],
+      "already": [
+        "already"
+      ],
+      "known": [
+        "know"
+      ],
+      "left": [
+        "left"
+      ],
+      "Much": [
+        "much"
+      ],
+      "done": [
+        "do"
+      ],
+      "did": [
+        "do"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "today": [
+        "today"
+      ],
+      "we": [
+        "we"
+      ],
+      "it": [
+        "it"
+      ],
+      "was": [
+        "be"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "degree": [
+        "degree"
+      ],
+      "or": [
+        "or"
+      ],
+      "by": [
+        "by"
+      ],
+      "Thank": [
+        "thank"
+      ],
+      "very": [
+        "very"
+      ],
+      "feels": [
+        "feel"
+      ],
+      "better": [
+        "better"
+      ],
+      "like": [
+        "like"
+      ],
+      "this": [
+        "this"
+      ],
+      "book": [
+        "book"
+      ],
+      "He": [
+        "he"
+      ],
+      "taller": [
+        "tall"
+      ],
+      "than": [
+        "than"
+      ],
+      "me": [
+        "me"
+      ],
+      "go": [
+        "go"
+      ],
+      "out": [
+        "out"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"much\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "much",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -16.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We do not have much time.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "How much water do you need?",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "There is too much sugar in the tea.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She has so much work to do.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I do not spend much money.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "There is not much left.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -16.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Much of the work is done.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "I did not eat much today.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "How much do we need?",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Much of it was lost.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Thank you very much.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She feels much better today.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "I like this book very much.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He is much taller than me.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We do not go out much.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
