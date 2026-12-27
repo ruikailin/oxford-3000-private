@@ -2,27 +2,433 @@
   "word_id": "ox3000-pack",
   "word": "pack",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/pæk/",
+  "syllables": [
+    "pack"
+  ],
+  "display_word": "pack",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "pack-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to put things into a bag, box or case",
+      "definition_zh": "收拾；打包；装入",
+      "grammar_zh": "pack a bag；pack things into a box。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "将衣物装进行李箱",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I need to pack my bag.",
+          "zh": "我需要收拾行李。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pack my bag",
+              "phrase": "pack my bag",
+              "zh": "收拾我的包"
+            }
+          ]
+        },
+        {
+          "en": "She packed her clothes into a case.",
+          "zh": "她把衣服装到箱子里。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "packed her clothes",
+              "phrase": "packed her clothes",
+              "zh": "收拾衣服"
+            }
+          ]
+        },
+        {
+          "en": "We packed our lunch before leaving.",
+          "zh": "我们出发前打包了午餐。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "packed our lunch",
+              "phrase": "packed our lunch",
+              "zh": "打包午餐"
+            }
+          ]
+        },
+        {
+          "en": "He is packing for the trip.",
+          "zh": "他正在为旅行收拾行李。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "packing for the trip",
+              "phrase": "packing for the trip",
+              "zh": "为旅行收拾行李"
+            }
+          ]
+        },
+        {
+          "en": "Please pack the books in this box.",
+          "zh": "请把书装进这个箱子。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pack the books",
+              "phrase": "pack the books",
+              "zh": "把书打包"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pack-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "a small container or group of things sold or kept together",
+      "definition_zh": "一包；一盒；一组",
+      "grammar_zh": "a pack of cards；a pack of ...。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一包独立包装的纸巾",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I bought a pack of cards.",
+          "zh": "我买了一副纸牌。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pack of cards",
+              "phrase": "pack of cards",
+              "zh": "一副纸牌"
+            }
+          ]
+        },
+        {
+          "en": "She opened a pack of cookies.",
+          "zh": "她打开了一包饼干。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pack of cookies",
+              "phrase": "pack of cookies",
+              "zh": "一包饼干"
+            }
+          ]
+        },
+        {
+          "en": "There are six cans in this pack.",
+          "zh": "这一包有六罐。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in this pack",
+              "phrase": "in this pack",
+              "zh": "在这一包里"
+            }
+          ]
+        },
+        {
+          "en": "We need a pack of paper.",
+          "zh": "我们需要一包纸。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pack of paper",
+              "phrase": "pack of paper",
+              "zh": "一包纸"
+            }
+          ]
+        },
+        {
+          "en": "He put the pack in his bag.",
+          "zh": "他把这一包东西放进他的包里。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "put the pack",
+              "phrase": "put the pack",
+              "zh": "放入这一包东西"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pack-03",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "a bag that people carry, especially on their back",
+      "definition_zh": "背包；行囊",
+      "grammar_zh": "carry a pack；a heavy pack。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "旅行者背着一个旅行背包",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He carried a heavy pack.",
+          "zh": "他背着一个很重的背包。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heavy pack",
+              "phrase": "heavy pack",
+              "zh": "沉重的背包"
+            }
+          ]
+        },
+        {
+          "en": "She put on her pack.",
+          "zh": "她背上了背包。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "put on her pack",
+              "phrase": "put on her pack",
+              "zh": "背上背包"
+            }
+          ]
+        },
+        {
+          "en": "There was food in my pack.",
+          "zh": "我的背包里有食物。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in my pack",
+              "phrase": "in my pack",
+              "zh": "在我的背包里"
+            }
+          ]
+        },
+        {
+          "en": "I took a small pack on the trip.",
+          "zh": "我旅行时带了个小背包。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "small pack",
+              "phrase": "small pack",
+              "zh": "小背包"
+            }
+          ]
+        },
+        {
+          "en": "His pack was full of clothes.",
+          "zh": "他的背包里装满了衣服。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pack was full",
+              "phrase": "pack was full",
+              "zh": "背包满了"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pack-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to fill a place or thing with a large number of people or things",
+      "definition_zh": "挤满；塞满",
+      "grammar_zh": "pack a room；be packed with。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "人群挤满了一个小房间",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The room was packed with people.",
+          "zh": "房间里挤满了人。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "packed with people",
+              "phrase": "packed with people",
+              "zh": "挤满了人"
+            }
+          ]
+        },
+        {
+          "en": "Fans packed the hall.",
+          "zh": "粉丝挤满了大厅。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "packed the hall",
+              "phrase": "packed the hall",
+              "zh": "挤满大厅"
+            }
+          ]
+        },
+        {
+          "en": "She packed the box with books.",
+          "zh": "她把箱子塞满了书。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "packed the box with",
+              "phrase": "packed the box with",
+              "zh": "把箱子塞满"
+            }
+          ]
+        },
+        {
+          "en": "The buses were packed.",
+          "zh": "公交车挤满了人。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "buses were packed",
+              "phrase": "buses were packed",
+              "zh": "公交车挤满人"
+            }
+          ]
+        },
+        {
+          "en": "People packed into the train.",
+          "zh": "人们挤进了火车。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "packed into the train",
+              "phrase": "packed into the train",
+              "zh": "挤进火车"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pack-05",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "a group of animals that live or move together",
+      "definition_zh": "（动物的）一群",
+      "grammar_zh": "a pack of dogs；a pack of wolves。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一群狗一起向同一方向奔跑",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "A pack of dogs ran down the street.",
+          "zh": "一群狗沿着街道跑。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pack of dogs",
+              "phrase": "pack of dogs",
+              "zh": "一群狗"
+            }
+          ]
+        },
+        {
+          "en": "The animals moved in a pack.",
+          "zh": "这些动物成群移动。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in a pack",
+              "phrase": "in a pack",
+              "zh": "成群"
+            }
+          ]
+        },
+        {
+          "en": "We saw a pack of wild dogs.",
+          "zh": "我们看见一群野狗。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pack of wild dogs",
+              "phrase": "pack of wild dogs",
+              "zh": "一群野狗"
+            }
+          ]
+        },
+        {
+          "en": "The dog followed the pack.",
+          "zh": "那只狗跟着狗群。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "followed the pack",
+              "phrase": "followed the pack",
+              "zh": "跟随狗群"
+            }
+          ]
+        },
+        {
+          "en": "The pack stayed together.",
+          "zh": "这一群动物待在一起。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pack stayed together",
+              "phrase": "pack stayed together",
+              "zh": "群体待在一起"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "pack",
+      "packs",
+      "packed",
+      "packing"
+    ],
+    "note_zh": "规则动词；名词可数。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "bag",
+      "meaning_zh": "包"
+    },
+    {
+      "word": "package",
+      "meaning_zh": "包裹"
+    },
+    {
+      "word": "fill",
+      "meaning_zh": "装满"
+    }
+  ],
   "source_entries": [
     {
       "entry": "pack",
@@ -35,7 +441,566 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P AE1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 91,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "put": [
+        "put"
+      ],
+      "things": [
+        "thing"
+      ],
+      "into": [
+        "into"
+      ],
+      "a": [
+        "a"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "box": [
+        "box"
+      ],
+      "or": [
+        "or"
+      ],
+      "case": [
+        "case"
+      ],
+      "I": [
+        "i"
+      ],
+      "need": [
+        "need"
+      ],
+      "pack": [
+        "pack"
+      ],
+      "my": [
+        "my"
+      ],
+      "She": [
+        "she"
+      ],
+      "packed": [
+        "pack"
+      ],
+      "her": [
+        "her"
+      ],
+      "clothes": [
+        "clothes"
+      ],
+      "We": [
+        "we"
+      ],
+      "our": [
+        "our"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "before": [
+        "before"
+      ],
+      "leaving": [
+        "leave"
+      ],
+      "He": [
+        "he"
+      ],
+      "is": [
+        "be"
+      ],
+      "packing": [
+        "pack"
+      ],
+      "for": [
+        "for"
+      ],
+      "the": [
+        "the"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "Please": [
+        "please"
+      ],
+      "books": [
+        "book"
+      ],
+      "in": [
+        "in"
+      ],
+      "this": [
+        "this"
+      ],
+      "small": [
+        "small"
+      ],
+      "container": [
+        "container"
+      ],
+      "group": [
+        "group"
+      ],
+      "of": [
+        "of"
+      ],
+      "sold": [
+        "sell"
+      ],
+      "kept": [
+        "keep"
+      ],
+      "together": [
+        "together"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "cards": [
+        "card"
+      ],
+      "opened": [
+        "open"
+      ],
+      "cookies": [
+        "cookie"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "six": [
+        "six"
+      ],
+      "cans": [
+        "can"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "his": [
+        "his"
+      ],
+      "that": [
+        "that"
+      ],
+      "people": [
+        "people"
+      ],
+      "carry": [
+        "carry"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "on": [
+        "on"
+      ],
+      "their": [
+        "their"
+      ],
+      "back": [
+        "back"
+      ],
+      "carried": [
+        "carry"
+      ],
+      "heavy": [
+        "heavy"
+      ],
+      "was": [
+        "be"
+      ],
+      "food": [
+        "food"
+      ],
+      "took": [
+        "take"
+      ],
+      "His": [
+        "his"
+      ],
+      "full": [
+        "full"
+      ],
+      "fill": [
+        "fill"
+      ],
+      "place": [
+        "place"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "with": [
+        "with"
+      ],
+      "large": [
+        "large"
+      ],
+      "number": [
+        "number"
+      ],
+      "The": [
+        "the"
+      ],
+      "room": [
+        "room"
+      ],
+      "Fans": [
+        "fan"
+      ],
+      "hall": [
+        "hall"
+      ],
+      "buses": [
+        "bus"
+      ],
+      "were": [
+        "be"
+      ],
+      "People": [
+        "people"
+      ],
+      "train": [
+        "train"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "live": [
+        "live"
+      ],
+      "move": [
+        "move"
+      ],
+      "A": [
+        "a"
+      ],
+      "dogs": [
+        "dog"
+      ],
+      "ran": [
+        "run"
+      ],
+      "down": [
+        "down"
+      ],
+      "street": [
+        "street"
+      ],
+      "moved": [
+        "move"
+      ],
+      "saw": [
+        "see"
+      ],
+      "wild": [
+        "wild"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "followed": [
+        "follow"
+      ],
+      "stayed": [
+        "stay"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"pack\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "pack",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -16.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I need to pack my bag.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -17.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She packed her clothes into a case.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We packed our lunch before leaving.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He is packing for the trip.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.33,
+        "rms_dbfs": -17.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Please pack the books in this box.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I bought a pack of cards.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She opened a pack of cookies.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "There are six cans in this pack.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We need a pack of paper.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He put the pack in his bag.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "He carried a heavy pack.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She put on her pack.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "There was food in my pack.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "I took a small pack on the trip.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "His pack was full of clothes.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The room was packed with people.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Fans packed the hall.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -18.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She packed the box with books.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The buses were packed.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "People packed into the train.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "A pack of dogs ran down the street.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The animals moved in a pack.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "We saw a pack of wild dogs.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The dog followed the pack.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The pack stayed together.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

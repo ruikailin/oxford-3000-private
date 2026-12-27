@@ -2,26 +2,204 @@
   "word_id": "ox3000-pain",
   "word": "pain",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/peɪn/",
+  "syllables": [
+    "pain"
+  ],
+  "display_word": "pain",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "pain-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "the unpleasant feeling you have when part of your body is hurt or ill",
+      "definition_zh": "疼痛",
+      "grammar_zh": "feel pain；in pain；a pain in one's back。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人捂住膝盖，疼痛处蓝色闪光线",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I have a pain in my back.",
+          "zh": "我的背部疼。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pain in my back",
+              "phrase": "pain in my back",
+              "zh": "背部疼痛"
+            }
+          ]
+        },
+        {
+          "en": "She felt pain in her arm.",
+          "zh": "她感到手臂疼痛。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "felt pain",
+              "phrase": "felt pain",
+              "zh": "感到疼痛"
+            }
+          ]
+        },
+        {
+          "en": "The medicine helped reduce the pain.",
+          "zh": "药物有助于减轻疼痛。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "reduce the pain",
+              "phrase": "reduce the pain",
+              "zh": "减轻疼痛"
+            }
+          ]
+        },
+        {
+          "en": "He was in a lot of pain.",
+          "zh": "他疼得很厉害。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in a lot of pain",
+              "phrase": "in a lot of pain",
+              "zh": "非常疼痛"
+            }
+          ]
+        },
+        {
+          "en": "The pain went away after a while.",
+          "zh": "过了一会儿疼痛消失了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pain went away",
+              "phrase": "pain went away",
+              "zh": "疼痛消失"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pain-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a strong feeling of being very sad or hurt inside",
+      "definition_zh": "痛苦；悲伤",
+      "grammar_zh": "emotional pain；pain of losing someone；由身体痛感引申。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人坐着流泪，身边有离别照片",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He felt the pain of losing a friend.",
+          "zh": "他感受到失去朋友的痛苦。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pain of losing a friend",
+              "phrase": "pain of losing a friend",
+              "zh": "失去朋友的痛苦"
+            }
+          ]
+        },
+        {
+          "en": "Her words caused him great pain.",
+          "zh": "她的话让他非常痛苦。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "caused him great pain",
+              "phrase": "caused him great pain",
+              "zh": "给他带来巨大痛苦"
+            }
+          ]
+        },
+        {
+          "en": "She tried to hide her pain.",
+          "zh": "她试图隐藏内心的痛苦。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hide her pain",
+              "phrase": "hide her pain",
+              "zh": "隐藏痛苦"
+            }
+          ]
+        },
+        {
+          "en": "The memory brought back the pain.",
+          "zh": "这段回忆让痛苦再次涌现。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "brought back the pain",
+              "phrase": "brought back the pain",
+              "zh": "重新唤起痛苦"
+            }
+          ]
+        },
+        {
+          "en": "They shared the pain of that loss.",
+          "zh": "他们共同承担那次失去的痛苦。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pain of that loss",
+              "phrase": "pain of that loss",
+              "zh": "失去的痛苦"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "pain",
+      "pains"
+    ],
+    "note_zh": "通常不可数；a pain in + 身体部位表示某处疼痛。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "hurt",
+      "meaning_zh": "疼痛"
+    },
+    {
+      "word": "ache",
+      "meaning_zh": "隐痛"
+    },
+    {
+      "word": "suffer",
+      "meaning_zh": "遭受"
+    }
+  ],
   "source_entries": [
     {
       "entry": "pain",
@@ -29,7 +207,311 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P EY1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 56,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "the": [
+        "the"
+      ],
+      "unpleasant": [
+        "unpleasant"
+      ],
+      "feeling": [
+        "feeling"
+      ],
+      "you": [
+        "you"
+      ],
+      "have": [
+        "have"
+      ],
+      "when": [
+        "when"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "your": [
+        "your"
+      ],
+      "body": [
+        "body"
+      ],
+      "is": [
+        "be"
+      ],
+      "hurt": [
+        "hurt"
+      ],
+      "or": [
+        "or"
+      ],
+      "ill": [
+        "ill"
+      ],
+      "I": [
+        "i"
+      ],
+      "a": [
+        "a"
+      ],
+      "pain": [
+        "pain"
+      ],
+      "in": [
+        "in"
+      ],
+      "my": [
+        "my"
+      ],
+      "back": [
+        "back"
+      ],
+      "She": [
+        "she"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "her": [
+        "her"
+      ],
+      "arm": [
+        "arm"
+      ],
+      "The": [
+        "the"
+      ],
+      "medicine": [
+        "medicine"
+      ],
+      "helped": [
+        "help"
+      ],
+      "reduce": [
+        "reduce"
+      ],
+      "He": [
+        "he"
+      ],
+      "was": [
+        "be"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "went": [
+        "go"
+      ],
+      "away": [
+        "away"
+      ],
+      "after": [
+        "after"
+      ],
+      "while": [
+        "while"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "being": [
+        "being"
+      ],
+      "very": [
+        "very"
+      ],
+      "sad": [
+        "sad"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "losing": [
+        "lose"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "Her": [
+        "her"
+      ],
+      "words": [
+        "word"
+      ],
+      "caused": [
+        "cause"
+      ],
+      "him": [
+        "him"
+      ],
+      "great": [
+        "great"
+      ],
+      "tried": [
+        "try"
+      ],
+      "to": [
+        "to"
+      ],
+      "hide": [
+        "hide"
+      ],
+      "memory": [
+        "memory"
+      ],
+      "brought": [
+        "bring"
+      ],
+      "They": [
+        "they"
+      ],
+      "shared": [
+        "share"
+      ],
+      "that": [
+        "that"
+      ],
+      "loss": [
+        "loss"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"pain\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "pain",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -15.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I have a pain in my back.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She felt pain in her arm.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The medicine helped reduce the pain.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He was in a lot of pain.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The pain went away after a while.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -20.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "He felt the pain of losing a friend.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Her words caused him great pain.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She tried to hide her pain.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The memory brought back the pain.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "They shared the pain of that loss.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.36,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
