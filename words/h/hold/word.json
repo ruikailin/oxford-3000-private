@@ -2,27 +2,583 @@
   "word_id": "ox3000-hold",
   "word": "hold",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/hoʊld/",
+  "syllables": [
+    "hold"
+  ],
+  "display_word": "hold",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "hold-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To have something in your hand, arms, or another part of your body.",
+      "definition_zh": "拿着；握住；抱着",
+      "grammar_zh": "hold + 宾语；hold hands；hold something in your hand。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人双手捧着杯子。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Hold my hand as we cross the road.",
+          "zh": "过马路时握住我的手。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Hold my hand",
+              "phrase": "hold my hand",
+              "zh": "握住我的手"
+            }
+          ]
+        },
+        {
+          "en": "She held the baby in her arms.",
+          "zh": "她把婴儿抱在怀里。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "held the baby",
+              "phrase": "held the baby",
+              "zh": "抱婴儿"
+            }
+          ]
+        },
+        {
+          "en": "He was holding a book.",
+          "zh": "他正拿着一本书。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "holding a book",
+              "phrase": "holding a book",
+              "zh": "拿着书"
+            }
+          ]
+        },
+        {
+          "en": "Can you hold this bag for me?",
+          "zh": "你能帮我拿一下这个包吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hold this bag",
+              "phrase": "hold this bag",
+              "zh": "拿这个包"
+            }
+          ]
+        },
+        {
+          "en": "The boy held the ball with both hands.",
+          "zh": "男孩用双手拿着球。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "held the ball",
+              "phrase": "held the ball",
+              "zh": "拿着球"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hold-02",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "The act of holding someone or something with strength.",
+      "definition_zh": "握住；抓握",
+      "grammar_zh": "take/get hold of；keep hold of；let go of your hold。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一只手牢牢握住扶手。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Take hold of my hand.",
+          "zh": "抓住我的手。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Take hold of",
+              "phrase": "take hold of",
+              "zh": "抓住"
+            }
+          ]
+        },
+        {
+          "en": "Keep hold of the rope.",
+          "zh": "握紧绳子。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Keep hold of",
+              "phrase": "keep hold of",
+              "zh": "握紧"
+            }
+          ]
+        },
+        {
+          "en": "He got hold of the rope.",
+          "zh": "他抓住了绳子。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "got hold of",
+              "phrase": "got hold of",
+              "zh": "抓住"
+            }
+          ]
+        },
+        {
+          "en": "She lost her hold on the bag.",
+          "zh": "她没能抓紧包。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lost her hold",
+              "phrase": "lost her hold",
+              "zh": "没抓住"
+            }
+          ]
+        },
+        {
+          "en": "His hold on the door was strong.",
+          "zh": "他把门抓得很紧。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hold on the door",
+              "phrase": "hold on the door",
+              "zh": "对门的抓握"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hold-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To keep a person or thing in a particular place or position.",
+      "definition_zh": "固定；保持；支撑",
+      "grammar_zh": "hold something open/steady；hold a position。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人用手将门保持打开状态。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Hold the door open for me.",
+          "zh": "请为我把门保持开着。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Hold the door open",
+              "phrase": "hold the door open",
+              "zh": "扶住开着的门"
+            }
+          ]
+        },
+        {
+          "en": "The wall holds the roof in place.",
+          "zh": "墙支撑着屋顶。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "holds the roof in place",
+              "phrase": "holds the roof in place",
+              "zh": "固定屋顶"
+            }
+          ]
+        },
+        {
+          "en": "Hold your head still.",
+          "zh": "保持头部不动。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Hold your head still",
+              "phrase": "hold your head still",
+              "zh": "保持头部不动"
+            }
+          ]
+        },
+        {
+          "en": "The two pieces of wood held the box up.",
+          "zh": "两块木头支撑着箱子。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "held the box up",
+              "phrase": "held the box up",
+              "zh": "支撑箱子"
+            }
+          ]
+        },
+        {
+          "en": "She held the window open.",
+          "zh": "她扶着窗户让它开着。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "held the window open",
+              "phrase": "held the window open",
+              "zh": "保持窗户打开"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hold-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To have enough space for an amount of something or a number of people.",
+      "definition_zh": "容纳；装得下",
+      "grammar_zh": "hold + 数量；用于容器、场所等容量。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一只装水的瓶子和容量刻度示意。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The bottle holds two cups of water.",
+          "zh": "这个瓶子能装两杯水。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "holds two cups",
+              "phrase": "holds two cups",
+              "zh": "能装两杯"
+            }
+          ]
+        },
+        {
+          "en": "The hall can hold two hundred people.",
+          "zh": "礼堂能容纳两百人。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hold two hundred people",
+              "phrase": "hold two hundred people",
+              "zh": "容纳两百人"
+            }
+          ]
+        },
+        {
+          "en": "This bag holds a lot of books.",
+          "zh": "这个包能装很多书。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "holds a lot of books",
+              "phrase": "holds a lot of books",
+              "zh": "能装很多书"
+            }
+          ]
+        },
+        {
+          "en": "The bus holds forty students.",
+          "zh": "公交车能容纳四十名学生。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "holds forty students",
+              "phrase": "holds forty students",
+              "zh": "容纳四十名学生"
+            }
+          ]
+        },
+        {
+          "en": "This cup holds more than that one.",
+          "zh": "这个杯子比那个能装得多。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "holds more",
+              "phrase": "holds more",
+              "zh": "容量更大"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hold-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To organize and carry out an event or activity.",
+      "definition_zh": "举办；举行",
+      "grammar_zh": "hold a meeting、hold an election；be held + 地点／时间。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一群人参加组织好的会议。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We will hold a meeting tomorrow.",
+          "zh": "我们明天召开会议。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hold a meeting",
+              "phrase": "hold a meeting",
+              "zh": "召开会议"
+            }
+          ]
+        },
+        {
+          "en": "The school held a sports event.",
+          "zh": "学校举办了体育活动。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "held a sports event",
+              "phrase": "held a sports event",
+              "zh": "举办体育活动"
+            }
+          ]
+        },
+        {
+          "en": "The party will be held at my house.",
+          "zh": "聚会将在我家举行。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "be held at",
+              "phrase": "be held at",
+              "zh": "在……举行"
+            }
+          ]
+        },
+        {
+          "en": "They hold a class every Friday.",
+          "zh": "他们每周五开一节课。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hold a class",
+              "phrase": "hold a class",
+              "zh": "开课"
+            }
+          ]
+        },
+        {
+          "en": "The city held an election last year.",
+          "zh": "该市去年举行了选举。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "held an election",
+              "phrase": "held an election",
+              "zh": "举行选举"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hold-06",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To have or keep a position, record, right, or opinion.",
+      "definition_zh": "拥有；保持（职位、纪录、观点等）",
+      "grammar_zh": "hold a record；hold a position；hold a view。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "领奖台上的人物保持纪录，旁边有奖杯。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She holds the world record.",
+          "zh": "她保持着世界纪录。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "holds the world record",
+              "phrase": "holds the world record",
+              "zh": "保持世界纪录"
+            }
+          ]
+        },
+        {
+          "en": "He held a senior position for years.",
+          "zh": "他多年来担任高级职位。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "held a senior position",
+              "phrase": "held a senior position",
+              "zh": "担任高级职位"
+            }
+          ]
+        },
+        {
+          "en": "They hold different views on the issue.",
+          "zh": "他们对这个问题持不同看法。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hold different views",
+              "phrase": "hold different views",
+              "zh": "持不同观点"
+            }
+          ]
+        },
+        {
+          "en": "The company holds the rights to the book.",
+          "zh": "公司拥有该书的权利。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "holds the rights",
+              "phrase": "holds the rights",
+              "zh": "拥有权利"
+            }
+          ]
+        },
+        {
+          "en": "I still hold the same opinion.",
+          "zh": "我仍持相同意见。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hold the same opinion",
+              "phrase": "hold the same opinion",
+              "zh": "持相同意见"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hold-07",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "Used to ask someone to wait or remain connected on the phone.",
+      "definition_zh": "等待；别挂电话",
+      "grammar_zh": "hold on；please hold；hold the line。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "打电话的人举手示意等一下。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please hold for a moment.",
+          "zh": "请稍等片刻。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Please hold",
+              "phrase": "please hold",
+              "zh": "请稍等"
+            }
+          ]
+        },
+        {
+          "en": "Can you hold the line?",
+          "zh": "你能别挂电话吗？",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hold the line",
+              "phrase": "hold the line",
+              "zh": "别挂电话"
+            }
+          ]
+        },
+        {
+          "en": "Hold on, I need to check.",
+          "zh": "稍等，我需要查一下。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Hold on",
+              "phrase": "hold on",
+              "zh": "稍等"
+            }
+          ]
+        },
+        {
+          "en": "She asked me to hold.",
+          "zh": "她请我稍等。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "asked me to hold",
+              "phrase": "asked me to hold",
+              "zh": "请我等候"
+            }
+          ]
+        },
+        {
+          "en": "Please hold while I find the number.",
+          "zh": "我找号码时请别挂电话。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Please hold",
+              "phrase": "please hold",
+              "zh": "请别挂电话"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "hold",
+      "holds",
+      "held",
+      "holding"
+    ],
+    "note_zh": "不规则动词 hold–held–held；名词 hold 常用于 get/take hold of。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "keep",
+      "meaning_zh": "保持"
+    },
+    {
+      "word": "carry",
+      "meaning_zh": "拿着"
+    },
+    {
+      "word": "support",
+      "meaning_zh": "支撑"
+    }
+  ],
   "source_entries": [
     {
       "entry": "hold",
@@ -35,7 +591,837 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH OW1 L D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 148,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "have": [
+        "have"
+      ],
+      "something": [
+        "something"
+      ],
+      "in": [
+        "in"
+      ],
+      "your": [
+        "your"
+      ],
+      "hand": [
+        "hand"
+      ],
+      "arms": [
+        "arms"
+      ],
+      "or": [
+        "or"
+      ],
+      "another": [
+        "another"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "body": [
+        "body"
+      ],
+      "Hold": [
+        "hold"
+      ],
+      "my": [
+        "my"
+      ],
+      "as": [
+        "as"
+      ],
+      "we": [
+        "we"
+      ],
+      "cross": [
+        "cross"
+      ],
+      "the": [
+        "the"
+      ],
+      "road": [
+        "road"
+      ],
+      "hold": [
+        "hold"
+      ],
+      "She": [
+        "she"
+      ],
+      "held": [
+        "hold"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "her": [
+        "her"
+      ],
+      "He": [
+        "he"
+      ],
+      "was": [
+        "be"
+      ],
+      "holding": [
+        "hold"
+      ],
+      "a": [
+        "a"
+      ],
+      "book": [
+        "book"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "this": [
+        "this"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "for": [
+        "for"
+      ],
+      "me": [
+        "me"
+      ],
+      "The": [
+        "the"
+      ],
+      "boy": [
+        "boy"
+      ],
+      "ball": [
+        "ball"
+      ],
+      "with": [
+        "with"
+      ],
+      "both": [
+        "both"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "act": [
+        "act"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "strength": [
+        "strength"
+      ],
+      "Take": [
+        "take"
+      ],
+      "take": [
+        "take"
+      ],
+      "Keep": [
+        "keep"
+      ],
+      "rope": [
+        "rope"
+      ],
+      "keep": [
+        "keep"
+      ],
+      "got": [
+        "get"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "on": [
+        "on"
+      ],
+      "His": [
+        "his"
+      ],
+      "door": [
+        "door"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "person": [
+        "person"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "place": [
+        "place"
+      ],
+      "position": [
+        "position"
+      ],
+      "open": [
+        "open"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "holds": [
+        "hold"
+      ],
+      "roof": [
+        "roof"
+      ],
+      "head": [
+        "head"
+      ],
+      "still": [
+        "still"
+      ],
+      "two": [
+        "two"
+      ],
+      "pieces": [
+        "piece"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "box": [
+        "box"
+      ],
+      "up": [
+        "up"
+      ],
+      "window": [
+        "window"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "space": [
+        "space"
+      ],
+      "an": [
+        "an"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "number": [
+        "number"
+      ],
+      "people": [
+        "people"
+      ],
+      "bottle": [
+        "bottle"
+      ],
+      "cups": [
+        "cup"
+      ],
+      "water": [
+        "water"
+      ],
+      "hall": [
+        "hall"
+      ],
+      "can": [
+        "can"
+      ],
+      "hundred": [
+        "hundred"
+      ],
+      "This": [
+        "this"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "books": [
+        "book"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "forty": [
+        "forty"
+      ],
+      "students": [
+        "student"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "more": [
+        "more"
+      ],
+      "than": [
+        "than"
+      ],
+      "that": [
+        "that"
+      ],
+      "one": [
+        "one"
+      ],
+      "organize": [
+        "organize"
+      ],
+      "and": [
+        "and"
+      ],
+      "carry": [
+        "carry"
+      ],
+      "out": [
+        "out"
+      ],
+      "event": [
+        "event"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "We": [
+        "we"
+      ],
+      "will": [
+        "will"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "tomorrow": [
+        "tomorrow"
+      ],
+      "school": [
+        "school"
+      ],
+      "sports": [
+        "sport"
+      ],
+      "party": [
+        "party"
+      ],
+      "be": [
+        "be"
+      ],
+      "at": [
+        "at"
+      ],
+      "house": [
+        "house"
+      ],
+      "They": [
+        "they"
+      ],
+      "class": [
+        "class"
+      ],
+      "every": [
+        "every"
+      ],
+      "Friday": [
+        "friday"
+      ],
+      "city": [
+        "city"
+      ],
+      "election": [
+        "election"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "record": [
+        "record"
+      ],
+      "right": [
+        "right"
+      ],
+      "opinion": [
+        "opinion"
+      ],
+      "world": [
+        "world"
+      ],
+      "senior": [
+        "senior"
+      ],
+      "years": [
+        "year"
+      ],
+      "different": [
+        "different"
+      ],
+      "views": [
+        "view"
+      ],
+      "issue": [
+        "issue"
+      ],
+      "company": [
+        "company"
+      ],
+      "rights": [
+        "right"
+      ],
+      "to": [
+        "to"
+      ],
+      "I": [
+        "i"
+      ],
+      "same": [
+        "same"
+      ],
+      "Used": [
+        "used"
+      ],
+      "ask": [
+        "ask"
+      ],
+      "wait": [
+        "wait"
+      ],
+      "remain": [
+        "remain"
+      ],
+      "connected": [
+        "connected"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "Please": [
+        "please"
+      ],
+      "moment": [
+        "moment"
+      ],
+      "please": [
+        "please"
+      ],
+      "line": [
+        "line"
+      ],
+      "need": [
+        "need"
+      ],
+      "check": [
+        "check"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "while": [
+        "while"
+      ],
+      "find": [
+        "find"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"hold\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "hold",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Hold my hand as we cross the road.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She held the baby in her arms.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He was holding a book.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -17.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Can you hold this bag for me?",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The boy held the ball with both hands.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Take hold of my hand.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Keep hold of the rope.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -18.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He got hold of the rope.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She lost her hold on the bag.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "His hold on the door was strong.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Hold the door open for me.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The wall holds the roof in place.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Hold your head still.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The two pieces of wood held the box up.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "She held the window open.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The bottle holds two cups of water.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -20.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The hall can hold two hundred people.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "This bag holds a lot of books.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The bus holds forty students.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "This cup holds more than that one.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "We will hold a meeting tomorrow.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The school held a sports event.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The party will be held at my house.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "They hold a class every Friday.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The city held an election last year.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "She holds the world record.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "He held a senior position for years.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "They hold different views on the issue.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "The company holds the rights to the book.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "I still hold the same opinion.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -22.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "Please hold for a moment.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "Can you hold the line?",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "Hold on, I need to check.",
+        "duration_sec": 1.893,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "She asked me to hold.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -20.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "Please hold while I find the number.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

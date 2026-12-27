@@ -2,27 +2,358 @@
   "word_id": "ox3000-hunt",
   "word": "hunt",
   "level": "B1",
+  "levels": [
+    "B1",
+    "B2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/hʌnt/",
+  "syllables": [
+    "hunt"
+  ],
+  "display_word": "hunt",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "hunt-01",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To look for and catch or kill wild animals for food or sport.",
+      "definition_zh": "打猎；捕猎",
+      "grammar_zh": "hunt animals；go hunting；也指动物捕食。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "林地中的野生动物和远处人物观察剪影，不画武器。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Some animals hunt at night.",
+          "zh": "有些动物在夜间捕食。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunt at night",
+              "phrase": "hunt at night",
+              "zh": "夜间捕食"
+            }
+          ]
+        },
+        {
+          "en": "The cat hunts small birds.",
+          "zh": "猫捕食小鸟。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunts small birds",
+              "phrase": "hunts small birds",
+              "zh": "捕食小鸟"
+            }
+          ]
+        },
+        {
+          "en": "People used to hunt for food.",
+          "zh": "过去人们通过打猎获取食物。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunt for food",
+              "phrase": "hunt for food",
+              "zh": "打猎获取食物"
+            }
+          ]
+        },
+        {
+          "en": "It is against the law to hunt here.",
+          "zh": "在这里打猎是违法的。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunt here",
+              "phrase": "hunt here",
+              "zh": "在这里打猎"
+            }
+          ]
+        },
+        {
+          "en": "The lion hunts wild animals.",
+          "zh": "狮子捕食野生动物。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunts wild animals",
+              "phrase": "hunts wild animals",
+              "zh": "捕食野生动物"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hunt-02",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "An occasion or activity of hunting wild animals.",
+      "definition_zh": "狩猎；捕猎活动",
+      "grammar_zh": "a hunt；on a hunt；用于描述活动而非方法。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "野外的一只鹿与树木，表示狩猎活动场地。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The hunt ended before dark.",
+          "zh": "狩猎活动在天黑前结束。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunt ended",
+              "phrase": "hunt ended",
+              "zh": "狩猎结束"
+            }
+          ]
+        },
+        {
+          "en": "The story describes a hunt.",
+          "zh": "故事描述了一次狩猎。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "describes a hunt",
+              "phrase": "describes a hunt",
+              "zh": "描述狩猎"
+            }
+          ]
+        },
+        {
+          "en": "The hunt took place in the forest.",
+          "zh": "狩猎活动在森林中进行。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunt took place",
+              "phrase": "hunt took place",
+              "zh": "狩猎举行"
+            }
+          ]
+        },
+        {
+          "en": "They returned from the hunt.",
+          "zh": "他们狩猎归来。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "from the hunt",
+              "phrase": "from the hunt",
+              "zh": "狩猎归来"
+            }
+          ]
+        },
+        {
+          "en": "The law did not allow the hunt.",
+          "zh": "法律不允许这次狩猎活动。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "allow the hunt",
+              "phrase": "allow the hunt",
+              "zh": "允许狩猎"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hunt-03",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To search for someone or something that is difficult to find.",
+      "definition_zh": "搜寻；寻找",
+      "grammar_zh": "hunt for + 目标；常指费力寻找。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人物拿着放大镜找丢失的钥匙。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I am hunting for my keys.",
+          "zh": "我正在找我的钥匙。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunting for my keys",
+              "phrase": "hunting for my keys",
+              "zh": "找钥匙"
+            }
+          ]
+        },
+        {
+          "en": "She is hunting for a new job.",
+          "zh": "她正在寻找新工作。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunting for a new job",
+              "phrase": "hunting for a new job",
+              "zh": "寻找新工作"
+            }
+          ]
+        },
+        {
+          "en": "We hunted for a cheap hotel.",
+          "zh": "我们费力寻找便宜的酒店。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunted for a cheap hotel",
+              "phrase": "hunted for a cheap hotel",
+              "zh": "寻找便宜酒店"
+            }
+          ]
+        },
+        {
+          "en": "He hunted through his bag.",
+          "zh": "他在包里仔细翻找。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunted through his bag",
+              "phrase": "hunted through his bag",
+              "zh": "在包里翻找"
+            }
+          ]
+        },
+        {
+          "en": "They hunt for old books online.",
+          "zh": "他们在网上寻找旧书。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunt for old books",
+              "phrase": "hunt for old books",
+              "zh": "寻找旧书"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hunt-04",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A search for someone or something.",
+      "definition_zh": "搜寻；寻找活动",
+      "grammar_zh": "a job hunt；a hunt for + 目标；treasure hunt。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人查看多个招聘信息，寻找工作。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The job hunt took two months.",
+          "zh": "找工作花了两个月。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "job hunt",
+              "phrase": "job hunt",
+              "zh": "求职"
+            }
+          ]
+        },
+        {
+          "en": "The hunt for a missing dog continues.",
+          "zh": "寻找走失狗的行动仍在继续。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunt for a missing dog",
+              "phrase": "hunt for a missing dog",
+              "zh": "寻找走失的狗"
+            }
+          ]
+        },
+        {
+          "en": "We joined the hunt for the lost bag.",
+          "zh": "我们加入了寻找丢失包的行动。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunt for the lost bag",
+              "phrase": "hunt for the lost bag",
+              "zh": "寻找丢失的包"
+            }
+          ]
+        },
+        {
+          "en": "The children enjoyed the hunt for hidden gifts.",
+          "zh": "孩子们喜欢寻找隐藏礼物的活动。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunt for hidden gifts",
+              "phrase": "hunt for hidden gifts",
+              "zh": "寻找隐藏的礼物"
+            }
+          ]
+        },
+        {
+          "en": "The hunt for a new home was long.",
+          "zh": "寻找新住所花了很长时间。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hunt for a new home",
+              "phrase": "hunt for a new home",
+              "zh": "寻找新住所"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "hunt",
+      "hunts",
+      "hunted",
+      "hunting"
+    ],
+    "note_zh": "动词 hunt for 表示寻找；名词 a hunt for；捕猎义仅作普通词义学习。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "search",
+      "meaning_zh": "寻找"
+    },
+    {
+      "word": "look",
+      "meaning_zh": "看；寻找"
+    },
+    {
+      "word": "wild",
+      "meaning_zh": "野生的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "hunt",
@@ -35,7 +366,513 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH AH1 N T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 90,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "look": [
+        "look"
+      ],
+      "for": [
+        "for"
+      ],
+      "and": [
+        "and"
+      ],
+      "catch": [
+        "catch"
+      ],
+      "or": [
+        "or"
+      ],
+      "kill": [
+        "kill"
+      ],
+      "wild": [
+        "wild"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "food": [
+        "food"
+      ],
+      "sport": [
+        "sport"
+      ],
+      "Some": [
+        "some"
+      ],
+      "hunt": [
+        "hunt"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ],
+      "The": [
+        "the"
+      ],
+      "cat": [
+        "cat"
+      ],
+      "hunts": [
+        "hunt"
+      ],
+      "small": [
+        "small"
+      ],
+      "birds": [
+        "bird"
+      ],
+      "People": [
+        "people"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "It": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "against": [
+        "against"
+      ],
+      "the": [
+        "the"
+      ],
+      "law": [
+        "law"
+      ],
+      "here": [
+        "here"
+      ],
+      "lion": [
+        "lion"
+      ],
+      "An": [
+        "an"
+      ],
+      "occasion": [
+        "occasion"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "of": [
+        "of"
+      ],
+      "hunting": [
+        "hunting"
+      ],
+      "ended": [
+        "end"
+      ],
+      "before": [
+        "before"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "story": [
+        "story"
+      ],
+      "describes": [
+        "describe"
+      ],
+      "a": [
+        "a"
+      ],
+      "took": [
+        "take"
+      ],
+      "place": [
+        "place"
+      ],
+      "in": [
+        "in"
+      ],
+      "forest": [
+        "forest"
+      ],
+      "They": [
+        "they"
+      ],
+      "returned": [
+        "return"
+      ],
+      "from": [
+        "from"
+      ],
+      "did": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "allow": [
+        "allow"
+      ],
+      "search": [
+        "search"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "something": [
+        "something"
+      ],
+      "that": [
+        "that"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "find": [
+        "find"
+      ],
+      "I": [
+        "i"
+      ],
+      "am": [
+        "be"
+      ],
+      "my": [
+        "my"
+      ],
+      "keys": [
+        "key"
+      ],
+      "She": [
+        "she"
+      ],
+      "new": [
+        "new"
+      ],
+      "job": [
+        "job"
+      ],
+      "We": [
+        "we"
+      ],
+      "hunted": [
+        "hunt"
+      ],
+      "cheap": [
+        "cheap"
+      ],
+      "hotel": [
+        "hotel"
+      ],
+      "He": [
+        "he"
+      ],
+      "through": [
+        "through"
+      ],
+      "his": [
+        "his"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "old": [
+        "old"
+      ],
+      "books": [
+        "book"
+      ],
+      "online": [
+        "online"
+      ],
+      "A": [
+        "a"
+      ],
+      "two": [
+        "two"
+      ],
+      "months": [
+        "month"
+      ],
+      "missing": [
+        "missing"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "continues": [
+        "continue"
+      ],
+      "joined": [
+        "join"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "children": [
+        "child"
+      ],
+      "enjoyed": [
+        "enjoy"
+      ],
+      "hidden": [
+        "hide"
+      ],
+      "gifts": [
+        "gift"
+      ],
+      "home": [
+        "home"
+      ],
+      "was": [
+        "be"
+      ],
+      "long": [
+        "long"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"hunt\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "hunt",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Some animals hunt at night.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The cat hunts small birds.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "People used to hunt for food.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "It is against the law to hunt here.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The lion hunts wild animals.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The hunt ended before dark.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The story describes a hunt.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The hunt took place in the forest.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "They returned from the hunt.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The law did not allow the hunt.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I am hunting for my keys.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She is hunting for a new job.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "We hunted for a cheap hotel.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He hunted through his bag.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "They hunt for old books online.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.35,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The job hunt took two months.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The hunt for a missing dog continues.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "We joined the hunt for the lost bag.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The children enjoyed the hunt for hidden gifts.",
+        "duration_sec": 2.719,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The hunt for a new home was long.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

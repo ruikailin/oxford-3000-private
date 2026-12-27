@@ -2,27 +2,432 @@
   "word_id": "ox3000-hurt",
   "word": "hurt",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "v., adj.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/hɜrt/",
+  "syllables": [
+    "hurt"
+  ],
+  "display_word": "hurt",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "hurt-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To cause physical pain or injury to yourself or another person.",
+      "definition_zh": "使受伤；弄疼",
+      "grammar_zh": "hurt + 身体部位／人；过去式同原形。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人不小心碰到桌角，捂住膝盖，非血腥。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I hurt my knee yesterday.",
+          "zh": "我昨天伤了膝盖。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt my knee",
+              "phrase": "hurt my knee",
+              "zh": "伤到膝盖"
+            }
+          ]
+        },
+        {
+          "en": "Be careful not to hurt yourself.",
+          "zh": "小心别弄伤自己。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt yourself",
+              "phrase": "hurt yourself",
+              "zh": "弄伤自己"
+            }
+          ]
+        },
+        {
+          "en": "He hurt his hand at work.",
+          "zh": "他工作时伤了手。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt his hand",
+              "phrase": "hurt his hand",
+              "zh": "伤到手"
+            }
+          ]
+        },
+        {
+          "en": "The fall hurt her back.",
+          "zh": "跌倒伤到了她的背。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt her back",
+              "phrase": "hurt her back",
+              "zh": "伤到背"
+            }
+          ]
+        },
+        {
+          "en": "That shoe hurts my foot.",
+          "zh": "那只鞋磨得我脚疼。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurts my foot",
+              "phrase": "hurts my foot",
+              "zh": "使脚疼"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hurt-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To feel physical pain in a part of your body.",
+      "definition_zh": "疼痛；感到疼",
+      "grammar_zh": "身体部位作主语；My head hurts.",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人捂着疼痛的头，蓝色疼痛符号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My head hurts.",
+          "zh": "我的头疼。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "head hurts",
+              "phrase": "head hurts",
+              "zh": "头疼"
+            }
+          ]
+        },
+        {
+          "en": "Does your arm hurt?",
+          "zh": "你的手臂疼吗？",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "arm hurt",
+              "phrase": "arm hurt",
+              "zh": "手臂疼"
+            }
+          ]
+        },
+        {
+          "en": "Her feet hurt after the walk.",
+          "zh": "她走路后脚痛。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "feet hurt",
+              "phrase": "feet hurt",
+              "zh": "脚疼"
+            }
+          ]
+        },
+        {
+          "en": "My back has been hurting all day.",
+          "zh": "我的背一整天都在疼。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "been hurting",
+              "phrase": "been hurting",
+              "zh": "一直疼"
+            }
+          ]
+        },
+        {
+          "en": "It hurts when I move.",
+          "zh": "我一动就疼。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurts when I move",
+              "phrase": "hurts when I move",
+              "zh": "一动就疼"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hurt-03",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Having a physical injury or feeling emotional pain.",
+      "definition_zh": "受伤的；伤心的",
+      "grammar_zh": "be/get hurt；feel hurt；可描述身体或心理。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "轻微受伤的人坐着，膝上有简单绷带。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "No one was hurt in the event.",
+          "zh": "事件中没有人受伤。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "No one was hurt",
+              "phrase": "no one was hurt",
+              "zh": "无人受伤"
+            }
+          ]
+        },
+        {
+          "en": "He was badly hurt after the fall.",
+          "zh": "他跌倒后受了重伤。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "badly hurt",
+              "phrase": "badly hurt",
+              "zh": "受伤严重"
+            }
+          ]
+        },
+        {
+          "en": "She felt hurt by his words.",
+          "zh": "他的话让她感到伤心。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "felt hurt",
+              "phrase": "felt hurt",
+              "zh": "感到伤心"
+            }
+          ]
+        },
+        {
+          "en": "Are you hurt?",
+          "zh": "你受伤了吗？",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Are you hurt",
+              "phrase": "are you hurt",
+              "zh": "你受伤了吗"
+            }
+          ]
+        },
+        {
+          "en": "She got hurt during the game.",
+          "zh": "她在比赛中受伤了。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "got hurt",
+              "phrase": "got hurt",
+              "zh": "受伤"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hurt-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To cause someone to feel upset or unhappy, or cause damage to something.",
+      "definition_zh": "使伤心；损害（感情或利益）",
+      "grammar_zh": "hurt someone's feelings；hurt a business。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "伤心的人听了不友善的话，表情难过。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "His words hurt my feelings.",
+          "zh": "他的话伤害了我的感情。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt my feelings",
+              "phrase": "hurt my feelings",
+              "zh": "伤害我的感情"
+            }
+          ]
+        },
+        {
+          "en": "I did not mean to hurt you.",
+          "zh": "我不是有意伤害你。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mean to hurt you",
+              "phrase": "mean to hurt you",
+              "zh": "有意伤害你"
+            }
+          ]
+        },
+        {
+          "en": "The bad news hurt the company.",
+          "zh": "坏消息对公司造成了损害。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt the company",
+              "phrase": "hurt the company",
+              "zh": "损害公司"
+            }
+          ]
+        },
+        {
+          "en": "Her decision hurt their friendship.",
+          "zh": "她的决定伤害了他们的友谊。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt their friendship",
+              "phrase": "hurt their friendship",
+              "zh": "伤害友谊"
+            }
+          ]
+        },
+        {
+          "en": "Losing the game hurt his confidence.",
+          "zh": "输掉比赛打击了他的信心。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt his confidence",
+              "phrase": "hurt his confidence",
+              "zh": "打击信心"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hurt-05",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A feeling of pain caused by what someone does or says, especially when you feel unhappy.",
+      "definition_zh": "伤痛；心灵创伤",
+      "grammar_zh": "cause hurt；feel the hurt；通常不可数。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "人物低头抚胸，蓝色破裂心形代表心痛。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She could not hide her hurt.",
+          "zh": "她无法掩饰自己的伤痛。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hide her hurt",
+              "phrase": "hide her hurt",
+              "zh": "掩饰伤痛"
+            }
+          ]
+        },
+        {
+          "en": "His words caused a lot of hurt.",
+          "zh": "他的话造成很多伤痛。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "caused a lot of hurt",
+              "phrase": "caused a lot of hurt",
+              "zh": "造成很多伤痛"
+            }
+          ]
+        },
+        {
+          "en": "Time helped him get over the hurt.",
+          "zh": "时间帮助他走出伤痛。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get over the hurt",
+              "phrase": "get over the hurt",
+              "zh": "走出伤痛"
+            }
+          ]
+        },
+        {
+          "en": "The hurt was clear in her voice.",
+          "zh": "她声音中明显带着伤痛。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt was clear",
+              "phrase": "hurt was clear",
+              "zh": "伤痛明显"
+            }
+          ]
+        },
+        {
+          "en": "They talked about their hurt and anger.",
+          "zh": "他们谈论了自己的伤痛和愤怒。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt and anger",
+              "phrase": "hurt and anger",
+              "zh": "伤痛和愤怒"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "hurt",
+      "hurts",
+      "hurting"
+    ],
+    "note_zh": "不规则动词 hurt–hurt–hurt；形容词 hurt 表示受伤或伤心；名词 hurt 表示伤害和痛苦。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "pain",
+      "meaning_zh": "疼痛"
+    },
+    {
+      "word": "injury",
+      "meaning_zh": "伤害"
+    },
+    {
+      "word": "harm",
+      "meaning_zh": "损害"
+    }
+  ],
   "source_entries": [
     {
       "entry": "hurt",
@@ -35,7 +440,629 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH ER1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 112,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "cause": [
+        "cause"
+      ],
+      "physical": [
+        "physical"
+      ],
+      "pain": [
+        "pain"
+      ],
+      "or": [
+        "or"
+      ],
+      "injury": [
+        "injury"
+      ],
+      "to": [
+        "to"
+      ],
+      "yourself": [
+        "yourself"
+      ],
+      "another": [
+        "another"
+      ],
+      "person": [
+        "person"
+      ],
+      "I": [
+        "i"
+      ],
+      "hurt": [
+        "hurt"
+      ],
+      "my": [
+        "my"
+      ],
+      "knee": [
+        "knee"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "Be": [
+        "be"
+      ],
+      "careful": [
+        "careful"
+      ],
+      "not": [
+        "not"
+      ],
+      "He": [
+        "he"
+      ],
+      "his": [
+        "his"
+      ],
+      "hand": [
+        "hand"
+      ],
+      "at": [
+        "at"
+      ],
+      "work": [
+        "work"
+      ],
+      "The": [
+        "the"
+      ],
+      "fall": [
+        "fall"
+      ],
+      "her": [
+        "her"
+      ],
+      "back": [
+        "back"
+      ],
+      "That": [
+        "that"
+      ],
+      "shoe": [
+        "shoe"
+      ],
+      "hurts": [
+        "hurt"
+      ],
+      "foot": [
+        "foot"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "your": [
+        "your"
+      ],
+      "body": [
+        "body"
+      ],
+      "My": [
+        "my"
+      ],
+      "head": [
+        "head"
+      ],
+      "Does": [
+        "do"
+      ],
+      "arm": [
+        "arm"
+      ],
+      "Her": [
+        "her"
+      ],
+      "feet": [
+        "foot"
+      ],
+      "after": [
+        "after"
+      ],
+      "the": [
+        "the"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "has": [
+        "have"
+      ],
+      "been": [
+        "be"
+      ],
+      "hurting": [
+        "hurt"
+      ],
+      "all": [
+        "all"
+      ],
+      "day": [
+        "day"
+      ],
+      "It": [
+        "it"
+      ],
+      "when": [
+        "when"
+      ],
+      "move": [
+        "move"
+      ],
+      "Having": [
+        "have"
+      ],
+      "feeling": [
+        "feeling"
+      ],
+      "emotional": [
+        "emotional"
+      ],
+      "No": [
+        "no"
+      ],
+      "one": [
+        "one"
+      ],
+      "was": [
+        "be"
+      ],
+      "event": [
+        "event"
+      ],
+      "no": [
+        "no"
+      ],
+      "badly": [
+        "badly"
+      ],
+      "She": [
+        "she"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "by": [
+        "by"
+      ],
+      "words": [
+        "word"
+      ],
+      "Are": [
+        "be"
+      ],
+      "you": [
+        "you"
+      ],
+      "are": [
+        "be"
+      ],
+      "got": [
+        "get"
+      ],
+      "during": [
+        "during"
+      ],
+      "game": [
+        "game"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "upset": [
+        "upset"
+      ],
+      "unhappy": [
+        "unhappy"
+      ],
+      "damage": [
+        "damage"
+      ],
+      "something": [
+        "something"
+      ],
+      "His": [
+        "his"
+      ],
+      "feelings": [
+        "feeling"
+      ],
+      "did": [
+        "do"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "news": [
+        "news"
+      ],
+      "company": [
+        "company"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "their": [
+        "their"
+      ],
+      "friendship": [
+        "friendship"
+      ],
+      "Losing": [
+        "lose"
+      ],
+      "confidence": [
+        "confidence"
+      ],
+      "A": [
+        "a"
+      ],
+      "caused": [
+        "cause"
+      ],
+      "what": [
+        "what"
+      ],
+      "does": [
+        "do"
+      ],
+      "says": [
+        "say"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "could": [
+        "could"
+      ],
+      "hide": [
+        "hide"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "Time": [
+        "time"
+      ],
+      "helped": [
+        "help"
+      ],
+      "him": [
+        "him"
+      ],
+      "get": [
+        "get"
+      ],
+      "over": [
+        "over"
+      ],
+      "clear": [
+        "clear"
+      ],
+      "voice": [
+        "voice"
+      ],
+      "They": [
+        "they"
+      ],
+      "talked": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "and": [
+        "and"
+      ],
+      "anger": [
+        "anger"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"hurt\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "hurt",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I hurt my knee yesterday.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -20.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Be careful not to hurt yourself.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He hurt his hand at work.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The fall hurt her back.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -21.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "That shoe hurts my foot.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "My head hurts.",
+        "duration_sec": 1.375,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Does your arm hurt?",
+        "duration_sec": 1.418,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Her feet hurt after the walk.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "My back has been hurting all day.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -16.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "It hurts when I move.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "No one was hurt in the event.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He was badly hurt after the fall.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She felt hurt by his words.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Are you hurt?",
+        "duration_sec": 1.247,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "She got hurt during the game.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "His words hurt my feelings.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "I did not mean to hurt you.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.16,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The bad news hurt the company.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Her decision hurt their friendship.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Losing the game hurt his confidence.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "She could not hide her hurt.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "His words caused a lot of hurt.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Time helped him get over the hurt.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The hurt was clear in her voice.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "They talked about their hurt and anger.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
