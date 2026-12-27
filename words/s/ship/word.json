@@ -2,27 +2,212 @@
   "word_id": "ox3000-ship",
   "word": "ship",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ʃɪp/",
+  "syllables": [
+    "ship"
+  ],
+  "display_word": "ship",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "ship-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a large boat that carries people or goods on water",
+      "definition_zh": "大船；轮船",
+      "grammar_zh": "a passenger/cargo ship；on a ship；ship 与小型 boat 区分。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "海面上的大型客轮，突出船体。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The ship is at the port.",
+          "zh": "轮船停在港口。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ship is at the port",
+              "phrase": "ship is at the port",
+              "zh": "轮船停在港口"
+            }
+          ]
+        },
+        {
+          "en": "We traveled by ship.",
+          "zh": "我们乘船旅行。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "by ship",
+              "phrase": "by ship",
+              "zh": "乘船"
+            }
+          ]
+        },
+        {
+          "en": "The ship carries food and cars.",
+          "zh": "这艘轮船运载食物和汽车。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ship carries",
+              "phrase": "ship carries",
+              "zh": "轮船运载"
+            }
+          ]
+        },
+        {
+          "en": "She works on a large ship.",
+          "zh": "她在一艘大船上工作。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on a large ship",
+              "phrase": "on a large ship",
+              "zh": "在一艘大船上"
+            }
+          ]
+        },
+        {
+          "en": "The ship left for another country.",
+          "zh": "轮船出发前往另一个国家。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ship left for",
+              "phrase": "ship left for",
+              "zh": "轮船出发前往"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "ship-02",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "to send goods from one place to another, especially to a customer",
+      "definition_zh": "运输；发货",
+      "grammar_zh": "ship goods/orders/products to + 目的地；可经船、车、飞机。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "仓库工人将包裹装进送货车辆，突出包裹。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We ship our products by truck.",
+          "zh": "我们用卡车运输产品。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ship our products",
+              "phrase": "ship our products",
+              "zh": "运输我们的产品"
+            }
+          ]
+        },
+        {
+          "en": "The company ships goods around the world.",
+          "zh": "这家公司向世界各地运送商品。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ships goods",
+              "phrase": "ships goods",
+              "zh": "运输商品"
+            }
+          ]
+        },
+        {
+          "en": "They shipped the order yesterday.",
+          "zh": "他们昨天发出了订单上的商品。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "shipped the order",
+              "phrase": "shipped the order",
+              "zh": "发出了订单商品"
+            }
+          ]
+        },
+        {
+          "en": "When will you ship my new phone?",
+          "zh": "你们什么时候发出我的新手机？",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ship my new phone",
+              "phrase": "ship my new phone",
+              "zh": "发出我的新手机"
+            }
+          ]
+        },
+        {
+          "en": "The books will be shipped to your home.",
+          "zh": "这些书将被运送到你家。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "shipped to your home",
+              "phrase": "shipped to your home",
+              "zh": "运送到你家"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "ship",
+      "ships",
+      "shipped",
+      "shipping"
+    ],
+    "note_zh": "可数名词；动词双写 p 加 -ed/-ing；现代 ship 商品可指任何运输方式，不限于海运。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "boat",
+      "meaning_zh": "小船"
+    },
+    {
+      "word": "transport",
+      "meaning_zh": "运输"
+    },
+    {
+      "word": "deliver",
+      "meaning_zh": "递送"
+    },
+    {
+      "word": "sea",
+      "meaning_zh": "海洋"
+    }
+  ],
   "source_entries": [
     {
       "entry": "ship",
@@ -35,7 +220,311 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): SH IH1 P. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 56,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "large": [
+        "large"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "that": [
+        "that"
+      ],
+      "carries": [
+        "carry"
+      ],
+      "people": [
+        "people"
+      ],
+      "or": [
+        "or"
+      ],
+      "goods": [
+        "goods"
+      ],
+      "on": [
+        "on"
+      ],
+      "water": [
+        "water"
+      ],
+      "The": [
+        "the"
+      ],
+      "ship": [
+        "ship"
+      ],
+      "is": [
+        "be"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "port": [
+        "port"
+      ],
+      "We": [
+        "we"
+      ],
+      "traveled": [
+        "travel"
+      ],
+      "by": [
+        "by"
+      ],
+      "food": [
+        "food"
+      ],
+      "and": [
+        "and"
+      ],
+      "cars": [
+        "car"
+      ],
+      "She": [
+        "she"
+      ],
+      "works": [
+        "work"
+      ],
+      "left": [
+        "left"
+      ],
+      "for": [
+        "for"
+      ],
+      "another": [
+        "another"
+      ],
+      "country": [
+        "country"
+      ],
+      "to": [
+        "to"
+      ],
+      "send": [
+        "send"
+      ],
+      "from": [
+        "from"
+      ],
+      "one": [
+        "one"
+      ],
+      "place": [
+        "place"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "customer": [
+        "customer"
+      ],
+      "our": [
+        "our"
+      ],
+      "products": [
+        "product"
+      ],
+      "truck": [
+        "truck"
+      ],
+      "company": [
+        "company"
+      ],
+      "ships": [
+        "ship"
+      ],
+      "around": [
+        "around"
+      ],
+      "world": [
+        "world"
+      ],
+      "They": [
+        "they"
+      ],
+      "shipped": [
+        "ship"
+      ],
+      "order": [
+        "order"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "When": [
+        "when"
+      ],
+      "will": [
+        "will"
+      ],
+      "you": [
+        "you"
+      ],
+      "my": [
+        "my"
+      ],
+      "new": [
+        "new"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "books": [
+        "book"
+      ],
+      "be": [
+        "be"
+      ],
+      "your": [
+        "your"
+      ],
+      "home": [
+        "home"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"ship\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "ship",
+        "duration_sec": 0.884,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The ship is at the port.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We traveled by ship.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The ship carries food and cars.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She works on a large ship.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The ship left for another country.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We ship our products by truck.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The company ships goods around the world.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "They shipped the order yesterday.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "When will you ship my new phone?",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The books will be shipped to your home.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
