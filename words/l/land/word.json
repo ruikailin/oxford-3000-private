@@ -2,27 +2,433 @@
   "word_id": "ox3000-land",
   "word": "land",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/lænd/",
+  "syllables": [
+    "land"
+  ],
+  "display_word": "land",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "land-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The solid surface of the earth, rather than the sea or water.",
+      "definition_zh": "陆地；地面",
+      "grammar_zh": "on land；by land；the land and sea。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "海岸线，陆地与海水清晰分隔。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The boat is moving toward land.",
+          "zh": "船正在驶向陆地。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "toward land",
+              "phrase": "toward land",
+              "zh": "驶向陆地"
+            }
+          ]
+        },
+        {
+          "en": "Some animals live on land.",
+          "zh": "有些动物生活在陆地上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on land",
+              "phrase": "on land",
+              "zh": "在陆地上"
+            }
+          ]
+        },
+        {
+          "en": "We traveled by land.",
+          "zh": "我们从陆路旅行。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "by land",
+              "phrase": "by land",
+              "zh": "经陆路"
+            }
+          ]
+        },
+        {
+          "en": "They could see land from the boat.",
+          "zh": "他们从船上能看到陆地。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "see land",
+              "phrase": "see land",
+              "zh": "看到陆地"
+            }
+          ]
+        },
+        {
+          "en": "The bird returned to land.",
+          "zh": "鸟飞回陆地。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "returned to land",
+              "phrase": "returned to land",
+              "zh": "返回陆地"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "land-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "An area of ground used for farming, building, or owned by someone.",
+      "definition_zh": "土地；地块",
+      "grammar_zh": "a piece of land；farm land；own land。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一块用边界划分的耕种土地。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They bought a piece of land.",
+          "zh": "他们买了一块土地。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a piece of land",
+              "phrase": "a piece of land",
+              "zh": "一块土地"
+            }
+          ]
+        },
+        {
+          "en": "The farmer owns this land.",
+          "zh": "农民拥有这块土地。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "owns this land",
+              "phrase": "owns this land",
+              "zh": "拥有这块土地"
+            }
+          ]
+        },
+        {
+          "en": "The land is good for growing rice.",
+          "zh": "这块土地适合种水稻。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good for growing rice",
+              "phrase": "good for growing rice",
+              "zh": "适合种水稻"
+            }
+          ]
+        },
+        {
+          "en": "We need more land for houses.",
+          "zh": "我们需要更多建房用地。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "more land",
+              "phrase": "more land",
+              "zh": "更多土地"
+            }
+          ]
+        },
+        {
+          "en": "This land belongs to the city.",
+          "zh": "这块土地属于市政府。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "land belongs to",
+              "phrase": "land belongs to",
+              "zh": "土地属于"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "land-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To come down to the ground from the air, or bring something down to the ground.",
+      "definition_zh": "降落；着陆",
+      "grammar_zh": "land at/in + 地点；land on + 表面。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "飞机降落在跑道上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The plane landed without any problems.",
+          "zh": "飞机顺利着陆。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "landed without any problems",
+              "phrase": "landed without any problems",
+              "zh": "顺利着陆"
+            }
+          ]
+        },
+        {
+          "en": "We will land at six.",
+          "zh": "我们将在六点降落。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "land at six",
+              "phrase": "land at six",
+              "zh": "六点降落"
+            }
+          ]
+        },
+        {
+          "en": "The bird landed on the roof.",
+          "zh": "鸟落在屋顶上。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "landed on the roof",
+              "phrase": "landed on the roof",
+              "zh": "落在屋顶"
+            }
+          ]
+        },
+        {
+          "en": "The ball landed in the garden.",
+          "zh": "球落在了花园里。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "landed in the garden",
+              "phrase": "landed in the garden",
+              "zh": "落进花园"
+            }
+          ]
+        },
+        {
+          "en": "The pilot landed the plane in a field.",
+          "zh": "驾驶员让飞机降落在田野里。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "landed the plane",
+              "phrase": "landed the plane",
+              "zh": "使飞机着陆"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "land-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A country or region, especially when described in a particular way.",
+      "definition_zh": "国土；国度；地区",
+      "grammar_zh": "a distant land、the land of + 特征；较文学化。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "地图上一个地区用蓝色边界突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The story takes place in a land far from home.",
+          "zh": "故事发生在一个远离家乡的国度。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "land far from home",
+              "phrase": "land far from home",
+              "zh": "遥远国度"
+            }
+          ]
+        },
+        {
+          "en": "They traveled to a foreign land.",
+          "zh": "他们去了异国旅行。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "foreign land",
+              "phrase": "foreign land",
+              "zh": "外国"
+            }
+          ]
+        },
+        {
+          "en": "He returned to his own land.",
+          "zh": "他回到了自己的国土。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "his own land",
+              "phrase": "his own land",
+              "zh": "自己的国土"
+            }
+          ]
+        },
+        {
+          "en": "It is a land of mountains and rivers.",
+          "zh": "那是一个山川众多的国家。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "land of mountains and rivers",
+              "phrase": "land of mountains and rivers",
+              "zh": "山川众多的国度"
+            }
+          ]
+        },
+        {
+          "en": "She dreamed of lands across the sea.",
+          "zh": "她梦想着海洋另一边的国度。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lands across the sea",
+              "phrase": "lands across the sea",
+              "zh": "海外国度"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "land-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To succeed in getting something wanted, such as a job or an opportunity.",
+      "definition_zh": "成功获得；得到（工作或机会）",
+      "grammar_zh": "land a job、land a role；口语常用。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "求职者与雇主握手获得工作机会。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She landed a new job.",
+          "zh": "她成功找到了一份新工作。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "landed a new job",
+              "phrase": "landed a new job",
+              "zh": "成功找到新工作"
+            }
+          ]
+        },
+        {
+          "en": "He hopes to land a better position.",
+          "zh": "他希望获得更好的职位。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "land a better position",
+              "phrase": "land a better position",
+              "zh": "获得更好的职位"
+            }
+          ]
+        },
+        {
+          "en": "The team landed a big contract.",
+          "zh": "团队获得了一份大合同。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "landed a big contract",
+              "phrase": "landed a big contract",
+              "zh": "拿到大合同"
+            }
+          ]
+        },
+        {
+          "en": "She landed a role in the movie.",
+          "zh": "她成功获得电影中的一个角色。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "landed a role",
+              "phrase": "landed a role",
+              "zh": "获得角色"
+            }
+          ]
+        },
+        {
+          "en": "They landed a great opportunity.",
+          "zh": "他们成功获得了很好的机会。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "landed a great opportunity",
+              "phrase": "landed a great opportunity",
+              "zh": "获得好机会"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "land",
+      "lands",
+      "landed",
+      "landing"
+    ],
+    "note_zh": "名词 land 指陆地、土地时常不可数；动词 land 可及物或不及物；land on/in/at。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "ground",
+      "meaning_zh": "地面"
+    },
+    {
+      "word": "earth",
+      "meaning_zh": "土地"
+    },
+    {
+      "word": "country",
+      "meaning_zh": "国家"
+    }
+  ],
   "source_entries": [
     {
       "entry": "land",
@@ -35,7 +441,644 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L AE1 N D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 117,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "solid": [
+        "solid"
+      ],
+      "surface": [
+        "surface"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "earth": [
+        "earth"
+      ],
+      "rather": [
+        "rather"
+      ],
+      "than": [
+        "than"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "or": [
+        "or"
+      ],
+      "water": [
+        "water"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "is": [
+        "be"
+      ],
+      "moving": [
+        "move"
+      ],
+      "toward": [
+        "toward"
+      ],
+      "land": [
+        "land"
+      ],
+      "Some": [
+        "some"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "live": [
+        "live"
+      ],
+      "on": [
+        "on"
+      ],
+      "We": [
+        "we"
+      ],
+      "traveled": [
+        "travel"
+      ],
+      "by": [
+        "by"
+      ],
+      "They": [
+        "they"
+      ],
+      "could": [
+        "could"
+      ],
+      "see": [
+        "see"
+      ],
+      "from": [
+        "from"
+      ],
+      "bird": [
+        "bird"
+      ],
+      "returned": [
+        "return"
+      ],
+      "to": [
+        "to"
+      ],
+      "An": [
+        "an"
+      ],
+      "area": [
+        "area"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "used": [
+        "used"
+      ],
+      "for": [
+        "for"
+      ],
+      "farming": [
+        "farming"
+      ],
+      "building": [
+        "building"
+      ],
+      "owned": [
+        "own"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "a": [
+        "a"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "farmer": [
+        "farmer"
+      ],
+      "owns": [
+        "own"
+      ],
+      "this": [
+        "this"
+      ],
+      "good": [
+        "good"
+      ],
+      "growing": [
+        "grow"
+      ],
+      "rice": [
+        "rice"
+      ],
+      "need": [
+        "need"
+      ],
+      "more": [
+        "more"
+      ],
+      "houses": [
+        "house"
+      ],
+      "This": [
+        "this"
+      ],
+      "belongs": [
+        "belong"
+      ],
+      "city": [
+        "city"
+      ],
+      "To": [
+        "to"
+      ],
+      "come": [
+        "come"
+      ],
+      "down": [
+        "down"
+      ],
+      "air": [
+        "air"
+      ],
+      "bring": [
+        "bring"
+      ],
+      "something": [
+        "something"
+      ],
+      "plane": [
+        "plane"
+      ],
+      "landed": [
+        "land"
+      ],
+      "without": [
+        "without"
+      ],
+      "any": [
+        "any"
+      ],
+      "problems": [
+        "problem"
+      ],
+      "will": [
+        "will"
+      ],
+      "at": [
+        "at"
+      ],
+      "six": [
+        "six"
+      ],
+      "roof": [
+        "roof"
+      ],
+      "ball": [
+        "ball"
+      ],
+      "in": [
+        "in"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "pilot": [
+        "pilot"
+      ],
+      "field": [
+        "field"
+      ],
+      "A": [
+        "a"
+      ],
+      "country": [
+        "country"
+      ],
+      "region": [
+        "region"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "when": [
+        "when"
+      ],
+      "described": [
+        "describe"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "way": [
+        "way"
+      ],
+      "story": [
+        "story"
+      ],
+      "takes": [
+        "take"
+      ],
+      "place": [
+        "place"
+      ],
+      "far": [
+        "far"
+      ],
+      "home": [
+        "home"
+      ],
+      "foreign": [
+        "foreign"
+      ],
+      "He": [
+        "he"
+      ],
+      "his": [
+        "his"
+      ],
+      "own": [
+        "own"
+      ],
+      "It": [
+        "it"
+      ],
+      "mountains": [
+        "mountain"
+      ],
+      "and": [
+        "and"
+      ],
+      "rivers": [
+        "river"
+      ],
+      "She": [
+        "she"
+      ],
+      "dreamed": [
+        "dream"
+      ],
+      "lands": [
+        "land"
+      ],
+      "across": [
+        "across"
+      ],
+      "succeed": [
+        "succeed"
+      ],
+      "getting": [
+        "get"
+      ],
+      "wanted": [
+        "want"
+      ],
+      "such": [
+        "such"
+      ],
+      "as": [
+        "as"
+      ],
+      "job": [
+        "job"
+      ],
+      "an": [
+        "an"
+      ],
+      "opportunity": [
+        "opportunity"
+      ],
+      "new": [
+        "new"
+      ],
+      "hopes": [
+        "hope"
+      ],
+      "better": [
+        "better"
+      ],
+      "position": [
+        "position"
+      ],
+      "team": [
+        "team"
+      ],
+      "big": [
+        "big"
+      ],
+      "contract": [
+        "contract"
+      ],
+      "role": [
+        "role"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "great": [
+        "great"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"land\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "land",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -16.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The boat is moving toward land.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Some animals live on land.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -16.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We traveled by land.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "They could see land from the boat.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The bird returned to land.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -20.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "They bought a piece of land.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The farmer owns this land.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The land is good for growing rice.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We need more land for houses.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -16.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "This land belongs to the city.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The plane landed without any problems.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "We will land at six.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -17.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The bird landed on the roof.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -21.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The ball landed in the garden.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.4,
+        "rms_dbfs": -20.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The pilot landed the plane in a field.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The story takes place in a land far from home.",
+        "duration_sec": 2.954,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "They traveled to a foreign land.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He returned to his own land.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "It is a land of mountains and rivers.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "She dreamed of lands across the sea.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "She landed a new job.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "He hopes to land a better position.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The team landed a big contract.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "She landed a role in the movie.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "They landed a great opportunity.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

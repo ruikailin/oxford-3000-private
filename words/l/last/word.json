@@ -2,28 +2,509 @@
   "word_id": "ox3000-last",
   "word": "last",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "det.",
     "adv., n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/læst/",
+  "syllables": [
+    "last"
+  ],
+  "display_word": "last",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "last-01",
+      "pos": "det.",
+      "level": "A1",
+      "pos_zh": "限定词",
+      "definition_en": "Coming after all the others in a series, order, or period.",
+      "definition_zh": "最后的；末尾的",
+      "grammar_zh": "the last + 名词；last question、last day。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一排物体的最后一个用蓝色突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This is the last question.",
+          "zh": "这是最后一道题。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last question",
+              "phrase": "last question",
+              "zh": "最后一道题"
+            }
+          ]
+        },
+        {
+          "en": "We missed the last bus.",
+          "zh": "我们错过了末班公交车。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last bus",
+              "phrase": "last bus",
+              "zh": "末班公交车"
+            }
+          ]
+        },
+        {
+          "en": "She ate the last piece of cake.",
+          "zh": "她吃了最后一块蛋糕。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last piece of cake",
+              "phrase": "last piece of cake",
+              "zh": "最后一块蛋糕"
+            }
+          ]
+        },
+        {
+          "en": "It is the last day of school.",
+          "zh": "这是学校最后一天。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last day of school",
+              "phrase": "last day of school",
+              "zh": "学校最后一天"
+            }
+          ]
+        },
+        {
+          "en": "Read the last page of the book.",
+          "zh": "阅读这本书的最后一页。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last page",
+              "phrase": "last page",
+              "zh": "最后一页"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "last-02",
+      "pos": "det.",
+      "level": "A1",
+      "pos_zh": "限定词",
+      "definition_en": "The most recent one before the present time.",
+      "definition_zh": "上一个；最近过去的",
+      "grammar_zh": "last week/month/year 不加 in 或 the；last time。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "时间线上当前日期与前一个日期标出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I saw her last week.",
+          "zh": "我上周见过她。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last week",
+              "phrase": "last week",
+              "zh": "上周"
+            }
+          ]
+        },
+        {
+          "en": "We moved here last year.",
+          "zh": "我们去年搬来这里。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last year",
+              "phrase": "last year",
+              "zh": "去年"
+            }
+          ]
+        },
+        {
+          "en": "He called me last night.",
+          "zh": "他昨晚给我打了电话。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last night",
+              "phrase": "last night",
+              "zh": "昨晚"
+            }
+          ]
+        },
+        {
+          "en": "The last time we met was in May.",
+          "zh": "我们上次见面是在五月。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "The last time",
+              "phrase": "the last time",
+              "zh": "上次"
+            }
+          ]
+        },
+        {
+          "en": "She went abroad last month.",
+          "zh": "她上个月去了国外。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last month",
+              "phrase": "last month",
+              "zh": "上个月"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "last-03",
+      "pos": "adv.",
+      "level": "A2",
+      "pos_zh": "副词",
+      "definition_en": "After everyone or everything else, or most recently.",
+      "definition_zh": "最后地；上次；最近一次",
+      "grammar_zh": "come last；finish last；last saw/met。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "跑步比赛中的最后一位完成者，非贬低场景。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He arrived last.",
+          "zh": "他最后到达。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "arrived last",
+              "phrase": "arrived last",
+              "zh": "最后到达"
+            }
+          ]
+        },
+        {
+          "en": "Our team came last in the race.",
+          "zh": "我们队在比赛中排名最后。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "came last",
+              "phrase": "came last",
+              "zh": "排名最后"
+            }
+          ]
+        },
+        {
+          "en": "When did you last see her?",
+          "zh": "你上次见她是什么时候？",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last see her",
+              "phrase": "last see her",
+              "zh": "上次见她"
+            }
+          ]
+        },
+        {
+          "en": "She spoke last at the meeting.",
+          "zh": "她在会议上最后发言。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "spoke last",
+              "phrase": "spoke last",
+              "zh": "最后发言"
+            }
+          ]
+        },
+        {
+          "en": "I last visited the city in June.",
+          "zh": "我上一次去那座城市是六月。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last visited",
+              "phrase": "last visited",
+              "zh": "上次访问"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "last-04",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The final person or thing in a group or series, used with the.",
+      "definition_zh": "最后一个；最后的人或物",
+      "grammar_zh": "the last of + 名词；the last to do。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一盒物品中仅剩最后一件。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This is the last of the bread.",
+          "zh": "这是最后一点面包。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the last of the bread",
+              "phrase": "the last of the bread",
+              "zh": "最后一点面包"
+            }
+          ]
+        },
+        {
+          "en": "He was the last to leave.",
+          "zh": "他是最后一个离开的人。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the last to leave",
+              "phrase": "the last to leave",
+              "zh": "最后离开的人"
+            }
+          ]
+        },
+        {
+          "en": "She took the last of the apples.",
+          "zh": "她拿走了最后几个苹果。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last of the apples",
+              "phrase": "last of the apples",
+              "zh": "最后的苹果"
+            }
+          ]
+        },
+        {
+          "en": "You are the last of the group.",
+          "zh": "你是这组中最后一位。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the last of the group",
+              "phrase": "the last of the group",
+              "zh": "组中最后一位"
+            }
+          ]
+        },
+        {
+          "en": "We have heard the last of the stories.",
+          "zh": "我们听完了最后几个故事。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the last of the stories",
+              "phrase": "the last of the stories",
+              "zh": "最后的故事"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "last-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To continue for a particular period of time.",
+      "definition_zh": "持续；延续",
+      "grammar_zh": "last + 时间；last for + 时长；不规则变化无。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "时间线延伸一段时间，旁边有时钟。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The meeting lasted two hours.",
+          "zh": "会议持续了两小时。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lasted two hours",
+              "phrase": "lasted two hours",
+              "zh": "持续两小时"
+            }
+          ]
+        },
+        {
+          "en": "The course lasts for six weeks.",
+          "zh": "课程持续六周。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lasts for six weeks",
+              "phrase": "lasts for six weeks",
+              "zh": "持续六周"
+            }
+          ]
+        },
+        {
+          "en": "The rain did not last long.",
+          "zh": "雨没有下很久。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last long",
+              "phrase": "last long",
+              "zh": "持续很久"
+            }
+          ]
+        },
+        {
+          "en": "How long will the game last?",
+          "zh": "比赛会持续多久？",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "How long will the game last",
+              "phrase": "how long will the game last",
+              "zh": "比赛持续多久"
+            }
+          ]
+        },
+        {
+          "en": "The show lasted all evening.",
+          "zh": "演出持续了整个晚上。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lasted all evening",
+              "phrase": "lasted all evening",
+              "zh": "持续整个晚上"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "last-06",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To remain useful or be enough for a period of time.",
+      "definition_zh": "耐用；够用",
+      "grammar_zh": "last for years；last until Friday；多用于可使用期限或供应。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "一双耐用鞋与长时间线，表示能用很久。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "These shoes will last for years.",
+          "zh": "这双鞋能穿很多年。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last for years",
+              "phrase": "last for years",
+              "zh": "耐用多年"
+            }
+          ]
+        },
+        {
+          "en": "The food should last until Friday.",
+          "zh": "食物应该够吃到星期五。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last until Friday",
+              "phrase": "last until Friday",
+              "zh": "够用到周五"
+            }
+          ]
+        },
+        {
+          "en": "This battery lasts all day.",
+          "zh": "这块电池可以用一整天。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lasts all day",
+              "phrase": "lasts all day",
+              "zh": "可用一整天"
+            }
+          ]
+        },
+        {
+          "en": "The money lasted a month.",
+          "zh": "这些钱够用一个月。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lasted a month",
+              "phrase": "lasted a month",
+              "zh": "够用一个月"
+            }
+          ]
+        },
+        {
+          "en": "A good coat can last a long time.",
+          "zh": "一件好外套能穿很长时间。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last a long time",
+              "phrase": "last a long time",
+              "zh": "耐用很久"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "last",
+      "lasts",
+      "lasted",
+      "lasting"
+    ],
+    "note_zh": "限定词、副词和名词表示最后或最近；动词表示持续。原词条为 last1，不含其他罕见词义。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "final",
+      "meaning_zh": "最后的"
+    },
+    {
+      "word": "previous",
+      "meaning_zh": "之前的"
+    },
+    {
+      "word": "continue",
+      "meaning_zh": "继续"
+    }
+  ],
   "source_entries": [
     {
       "entry": "last1 (final)",
@@ -41,7 +522,724 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L AE1 S T / L AE1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 127,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Coming": [
+        "come"
+      ],
+      "after": [
+        "after"
+      ],
+      "all": [
+        "all"
+      ],
+      "the": [
+        "the"
+      ],
+      "others": [
+        "other"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "series": [
+        "series"
+      ],
+      "order": [
+        "order"
+      ],
+      "or": [
+        "or"
+      ],
+      "period": [
+        "period"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "last": [
+        "last"
+      ],
+      "question": [
+        "question"
+      ],
+      "We": [
+        "we"
+      ],
+      "missed": [
+        "miss"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "She": [
+        "she"
+      ],
+      "ate": [
+        "eat"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "It": [
+        "it"
+      ],
+      "day": [
+        "day"
+      ],
+      "school": [
+        "school"
+      ],
+      "Read": [
+        "read"
+      ],
+      "page": [
+        "page"
+      ],
+      "book": [
+        "book"
+      ],
+      "The": [
+        "the"
+      ],
+      "most": [
+        "most"
+      ],
+      "recent": [
+        "recent"
+      ],
+      "one": [
+        "one"
+      ],
+      "before": [
+        "before"
+      ],
+      "present": [
+        "present"
+      ],
+      "time": [
+        "time"
+      ],
+      "I": [
+        "i"
+      ],
+      "saw": [
+        "see"
+      ],
+      "her": [
+        "her"
+      ],
+      "week": [
+        "week"
+      ],
+      "moved": [
+        "move"
+      ],
+      "here": [
+        "here"
+      ],
+      "year": [
+        "year"
+      ],
+      "He": [
+        "he"
+      ],
+      "called": [
+        "call"
+      ],
+      "me": [
+        "me"
+      ],
+      "night": [
+        "night"
+      ],
+      "we": [
+        "we"
+      ],
+      "met": [
+        "meet"
+      ],
+      "was": [
+        "be"
+      ],
+      "May": [
+        "may"
+      ],
+      "went": [
+        "go"
+      ],
+      "abroad": [
+        "abroad"
+      ],
+      "month": [
+        "month"
+      ],
+      "After": [
+        "after"
+      ],
+      "everyone": [
+        "everyone"
+      ],
+      "everything": [
+        "everything"
+      ],
+      "else": [
+        "else"
+      ],
+      "recently": [
+        "recently"
+      ],
+      "arrived": [
+        "arrive"
+      ],
+      "Our": [
+        "our"
+      ],
+      "team": [
+        "team"
+      ],
+      "came": [
+        "come"
+      ],
+      "race": [
+        "race"
+      ],
+      "When": [
+        "when"
+      ],
+      "did": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "see": [
+        "see"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "at": [
+        "at"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "visited": [
+        "visit"
+      ],
+      "city": [
+        "city"
+      ],
+      "June": [
+        "june"
+      ],
+      "final": [
+        "final"
+      ],
+      "person": [
+        "person"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "group": [
+        "group"
+      ],
+      "used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "bread": [
+        "bread"
+      ],
+      "to": [
+        "to"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "took": [
+        "take"
+      ],
+      "apples": [
+        "apple"
+      ],
+      "You": [
+        "you"
+      ],
+      "are": [
+        "be"
+      ],
+      "have": [
+        "have"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "stories": [
+        "story"
+      ],
+      "To": [
+        "to"
+      ],
+      "continue": [
+        "continue"
+      ],
+      "for": [
+        "for"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "lasted": [
+        "last"
+      ],
+      "two": [
+        "two"
+      ],
+      "hours": [
+        "hour"
+      ],
+      "course": [
+        "course"
+      ],
+      "lasts": [
+        "last"
+      ],
+      "six": [
+        "six"
+      ],
+      "weeks": [
+        "week"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "not": [
+        "not"
+      ],
+      "long": [
+        "long"
+      ],
+      "How": [
+        "how"
+      ],
+      "will": [
+        "will"
+      ],
+      "game": [
+        "game"
+      ],
+      "how": [
+        "how"
+      ],
+      "show": [
+        "show"
+      ],
+      "evening": [
+        "evening"
+      ],
+      "remain": [
+        "remain"
+      ],
+      "useful": [
+        "useful"
+      ],
+      "be": [
+        "be"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "These": [
+        "this"
+      ],
+      "shoes": [
+        "shoe"
+      ],
+      "years": [
+        "year"
+      ],
+      "food": [
+        "food"
+      ],
+      "should": [
+        "should"
+      ],
+      "until": [
+        "until"
+      ],
+      "Friday": [
+        "friday"
+      ],
+      "battery": [
+        "battery"
+      ],
+      "money": [
+        "money"
+      ],
+      "A": [
+        "a"
+      ],
+      "good": [
+        "good"
+      ],
+      "coat": [
+        "coat"
+      ],
+      "can": [
+        "can"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"last\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "last",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "This is the last question.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We missed the last bus.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She ate the last piece of cake.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "It is the last day of school.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Read the last page of the book.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I saw her last week.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -20.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "We moved here last year.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He called me last night.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The last time we met was in May.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She went abroad last month.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "He arrived last.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Our team came last in the race.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -21.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "When did you last see her?",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She spoke last at the meeting.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I last visited the city in June.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "This is the last of the bread.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "He was the last to leave.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She took the last of the apples.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "You are the last of the group.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "We have heard the last of the stories.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The meeting lasted two hours.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The course lasts for six weeks.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The rain did not last long.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "How long will the game last?",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -17.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The show lasted all evening.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "These shoes will last for years.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "The food should last until Friday.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "This battery lasts all day.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "The money lasted a month.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "A good coat can last a long time.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

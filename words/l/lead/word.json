@@ -2,27 +2,658 @@
   "word_id": "ox3000-lead",
   "word": "lead",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/liːd/",
+  "syllables": [
+    "lead"
+  ],
+  "display_word": "lead",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "lead-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To show someone the way by going in front or taking them with you.",
+      "definition_zh": "带领；引导",
+      "grammar_zh": "lead someone to + 地点；lead the way。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人走在前面带领别人走向目的地。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please lead the way.",
+          "zh": "请带路。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead the way",
+              "phrase": "lead the way",
+              "zh": "带路"
+            }
+          ]
+        },
+        {
+          "en": "She led us to the room.",
+          "zh": "她带我们去了房间。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led us to the room",
+              "phrase": "led us to the room",
+              "zh": "带我们到房间"
+            }
+          ]
+        },
+        {
+          "en": "He led the group through the park.",
+          "zh": "他带领小组穿过公园。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led the group",
+              "phrase": "led the group",
+              "zh": "带领小组"
+            }
+          ]
+        },
+        {
+          "en": "The teacher led the children inside.",
+          "zh": "老师带孩子们进屋。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led the children",
+              "phrase": "led the children",
+              "zh": "带领孩子"
+            }
+          ]
+        },
+        {
+          "en": "A guide will lead you to the lake.",
+          "zh": "向导将带你去湖边。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead you to the lake",
+              "phrase": "lead you to the lake",
+              "zh": "带你去湖边"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lead-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To go in a particular direction or connect one place to another.",
+      "definition_zh": "通往；通向",
+      "grammar_zh": "road/path/door + lead to + 地点。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一条小路通向远处房屋。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This road leads to the city.",
+          "zh": "这条路通向城市。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "leads to the city",
+              "phrase": "leads to the city",
+              "zh": "通向城市"
+            }
+          ]
+        },
+        {
+          "en": "The path leads to the lake.",
+          "zh": "小路通往湖边。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "leads to the lake",
+              "phrase": "leads to the lake",
+              "zh": "通往湖边"
+            }
+          ]
+        },
+        {
+          "en": "The stairs lead to the second floor.",
+          "zh": "楼梯通向二楼。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead to the second floor",
+              "phrase": "lead to the second floor",
+              "zh": "通向二楼"
+            }
+          ]
+        },
+        {
+          "en": "The door leads into the garden.",
+          "zh": "这扇门通往花园。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "leads into the garden",
+              "phrase": "leads into the garden",
+              "zh": "通向花园"
+            }
+          ]
+        },
+        {
+          "en": "Which road leads to the station?",
+          "zh": "哪条路通向车站？",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "leads to the station",
+              "phrase": "leads to the station",
+              "zh": "通往车站"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lead-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To be ahead of other people in a race, game, or competition.",
+      "definition_zh": "领先",
+      "grammar_zh": "lead the race、lead by + 分数。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "赛跑中一位跑者明显处于最前面。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She leads the race.",
+          "zh": "她在比赛中领先。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "leads the race",
+              "phrase": "leads the race",
+              "zh": "在比赛中领先"
+            }
+          ]
+        },
+        {
+          "en": "Our team led by two points.",
+          "zh": "我们队领先两分。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led by two points",
+              "phrase": "led by two points",
+              "zh": "领先两分"
+            }
+          ]
+        },
+        {
+          "en": "He was leading the game.",
+          "zh": "他在比赛中领先。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "leading the game",
+              "phrase": "leading the game",
+              "zh": "比赛领先"
+            }
+          ]
+        },
+        {
+          "en": "They led for most of the match.",
+          "zh": "他们在比赛的大部分时间领先。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led for most of the match",
+              "phrase": "led for most of the match",
+              "zh": "大部分时间领先"
+            }
+          ]
+        },
+        {
+          "en": "Who is leading now?",
+          "zh": "谁现在领先？",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "leading now",
+              "phrase": "leading now",
+              "zh": "现在领先"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lead-04",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A position ahead of other people in a competition, or the amount by which someone is ahead.",
+      "definition_zh": "领先地位；领先优势",
+      "grammar_zh": "take the lead、in the lead；a two-point lead。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "赛跑最领先者与其他跑者之间的蓝色距离标记。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Our team took the lead.",
+          "zh": "我们队取得领先。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "took the lead",
+              "phrase": "took the lead",
+              "zh": "取得领先"
+            }
+          ]
+        },
+        {
+          "en": "She is still in the lead.",
+          "zh": "她仍然领先。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the lead",
+              "phrase": "in the lead",
+              "zh": "处于领先"
+            }
+          ]
+        },
+        {
+          "en": "They have a lead of five points.",
+          "zh": "他们领先五分。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead of five points",
+              "phrase": "lead of five points",
+              "zh": "五分优势"
+            }
+          ]
+        },
+        {
+          "en": "The runner lost his lead.",
+          "zh": "跑步选手失去了领先优势。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lost his lead",
+              "phrase": "lost his lead",
+              "zh": "失去领先优势"
+            }
+          ]
+        },
+        {
+          "en": "He held the lead until the end.",
+          "zh": "他一直保持领先到最后。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "held the lead",
+              "phrase": "held the lead",
+              "zh": "保持领先"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lead-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To be in charge of a group, activity, or organization.",
+      "definition_zh": "领导；主管",
+      "grammar_zh": "lead a team、lead a discussion。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "团队负责人在会议桌前指导成员。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She leads a team of teachers.",
+          "zh": "她领导一个教师团队。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "leads a team",
+              "phrase": "leads a team",
+              "zh": "领导团队"
+            }
+          ]
+        },
+        {
+          "en": "He led the meeting yesterday.",
+          "zh": "他昨天主持会议。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led the meeting",
+              "phrase": "led the meeting",
+              "zh": "主持会议"
+            }
+          ]
+        },
+        {
+          "en": "The manager will lead the new project.",
+          "zh": "经理将领导新项目。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead the new project",
+              "phrase": "lead the new project",
+              "zh": "领导新项目"
+            }
+          ]
+        },
+        {
+          "en": "Who will lead the group?",
+          "zh": "谁将领导这个小组？",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead the group",
+              "phrase": "lead the group",
+              "zh": "带领小组"
+            }
+          ]
+        },
+        {
+          "en": "The coach led the team for years.",
+          "zh": "教练领导球队多年。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led the team",
+              "phrase": "led the team",
+              "zh": "领导球队"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lead-06",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To cause a result or make someone do or believe something.",
+      "definition_zh": "导致；引起；使（某人做某事）",
+      "grammar_zh": "lead to + 结果；lead somebody to do。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "一系列多米诺骨牌，前一个倒下引起后一个倒下。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The mistake led to a problem.",
+          "zh": "错误导致了问题。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led to a problem",
+              "phrase": "led to a problem",
+              "zh": "导致问题"
+            }
+          ]
+        },
+        {
+          "en": "Hard work can lead to success.",
+          "zh": "努力可以带来成功。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead to success",
+              "phrase": "lead to success",
+              "zh": "导致成功"
+            }
+          ]
+        },
+        {
+          "en": "The story led me to think again.",
+          "zh": "这个故事让我重新思考。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led me to think",
+              "phrase": "led me to think",
+              "zh": "促使我思考"
+            }
+          ]
+        },
+        {
+          "en": "Too little sleep can lead to poor health.",
+          "zh": "睡眠不足可能导致健康问题。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead to poor health",
+              "phrase": "lead to poor health",
+              "zh": "导致健康不佳"
+            }
+          ]
+        },
+        {
+          "en": "The change led to better results.",
+          "zh": "这项改变带来了更好的结果。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led to better results",
+              "phrase": "led to better results",
+              "zh": "带来更好的结果"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lead-07",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To live in a particular way.",
+      "definition_zh": "过（某种生活）",
+      "grammar_zh": "lead a happy life、lead a busy life。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "一个人过着健康生活，步行、休息与家庭的简图。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They lead a quiet life.",
+          "zh": "他们过着平静的生活。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead a quiet life",
+              "phrase": "lead a quiet life",
+              "zh": "过平静的生活"
+            }
+          ]
+        },
+        {
+          "en": "She leads a busy life.",
+          "zh": "她过着忙碌的生活。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "leads a busy life",
+              "phrase": "leads a busy life",
+              "zh": "过忙碌的生活"
+            }
+          ]
+        },
+        {
+          "en": "He led a happy life.",
+          "zh": "他过着幸福的生活。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "led a happy life",
+              "phrase": "led a happy life",
+              "zh": "过幸福的生活"
+            }
+          ]
+        },
+        {
+          "en": "We try to lead a healthy life.",
+          "zh": "我们努力过健康的生活。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead a healthy life",
+              "phrase": "lead a healthy life",
+              "zh": "过健康的生活"
+            }
+          ]
+        },
+        {
+          "en": "Many people lead simple lives.",
+          "zh": "许多人过着简单的生活。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lead simple lives",
+              "phrase": "lead simple lives",
+              "zh": "过简单生活"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lead-08",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "Information that may help someone find a person, thing, or answer.",
+      "definition_zh": "线索；有用信息",
+      "grammar_zh": "a new lead、follow a lead；调查或商务语境。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "一个人在资料中发现一条线索，蓝色放大镜强调重点。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The police found a new lead.",
+          "zh": "警方找到了一条新线索。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "new lead",
+              "phrase": "new lead",
+              "zh": "新线索"
+            }
+          ]
+        },
+        {
+          "en": "We followed a lead to the missing bag.",
+          "zh": "我们沿着一条线索寻找丢失的包。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "followed a lead",
+              "phrase": "followed a lead",
+              "zh": "跟踪线索"
+            }
+          ]
+        },
+        {
+          "en": "The report gave us a useful lead.",
+          "zh": "报告给了我们一条有用线索。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "useful lead",
+              "phrase": "useful lead",
+              "zh": "有用线索"
+            }
+          ]
+        },
+        {
+          "en": "The team has several leads.",
+          "zh": "团队有几条线索。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "several leads",
+              "phrase": "several leads",
+              "zh": "几条线索"
+            }
+          ]
+        },
+        {
+          "en": "He hopes this information will be a good lead.",
+          "zh": "他希望这些信息能成为一条好线索。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good lead",
+              "phrase": "good lead",
+              "zh": "好线索"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "lead",
+      "leads",
+      "led",
+      "leading"
+    ],
+    "note_zh": "lead1 读 /liːd/；不规则 lead–led–led；本词条不含读 /led/ 的金属义。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "guide",
+      "meaning_zh": "引导"
+    },
+    {
+      "word": "follow",
+      "meaning_zh": "跟随"
+    },
+    {
+      "word": "leader",
+      "meaning_zh": "领袖"
+    }
+  ],
   "source_entries": [
     {
       "entry": "lead1",
@@ -35,7 +666,911 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L EH1 D / L IY1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 156,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "show": [
+        "show"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "the": [
+        "the"
+      ],
+      "way": [
+        "way"
+      ],
+      "by": [
+        "by"
+      ],
+      "going": [
+        "go"
+      ],
+      "in": [
+        "in"
+      ],
+      "front": [
+        "front"
+      ],
+      "or": [
+        "or"
+      ],
+      "taking": [
+        "take"
+      ],
+      "them": [
+        "them"
+      ],
+      "with": [
+        "with"
+      ],
+      "you": [
+        "you"
+      ],
+      "Please": [
+        "please"
+      ],
+      "lead": [
+        "lead"
+      ],
+      "She": [
+        "she"
+      ],
+      "led": [
+        "lead"
+      ],
+      "us": [
+        "us"
+      ],
+      "to": [
+        "to"
+      ],
+      "room": [
+        "room"
+      ],
+      "He": [
+        "he"
+      ],
+      "group": [
+        "group"
+      ],
+      "through": [
+        "through"
+      ],
+      "park": [
+        "park"
+      ],
+      "The": [
+        "the"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "children": [
+        "child"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "A": [
+        "a"
+      ],
+      "guide": [
+        "guide"
+      ],
+      "will": [
+        "will"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "go": [
+        "go"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "direction": [
+        "direction"
+      ],
+      "connect": [
+        "connect"
+      ],
+      "one": [
+        "one"
+      ],
+      "place": [
+        "place"
+      ],
+      "another": [
+        "another"
+      ],
+      "This": [
+        "this"
+      ],
+      "road": [
+        "road"
+      ],
+      "leads": [
+        "lead"
+      ],
+      "city": [
+        "city"
+      ],
+      "path": [
+        "path"
+      ],
+      "stairs": [
+        "stair"
+      ],
+      "second": [
+        "second"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "door": [
+        "door"
+      ],
+      "into": [
+        "into"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "Which": [
+        "which"
+      ],
+      "station": [
+        "station"
+      ],
+      "be": [
+        "be"
+      ],
+      "ahead": [
+        "ahead"
+      ],
+      "of": [
+        "of"
+      ],
+      "other": [
+        "other"
+      ],
+      "people": [
+        "people"
+      ],
+      "race": [
+        "race"
+      ],
+      "game": [
+        "game"
+      ],
+      "competition": [
+        "competition"
+      ],
+      "Our": [
+        "our"
+      ],
+      "team": [
+        "team"
+      ],
+      "two": [
+        "two"
+      ],
+      "points": [
+        "point"
+      ],
+      "was": [
+        "be"
+      ],
+      "leading": [
+        "leading"
+      ],
+      "They": [
+        "they"
+      ],
+      "for": [
+        "for"
+      ],
+      "most": [
+        "most"
+      ],
+      "match": [
+        "match"
+      ],
+      "Who": [
+        "who"
+      ],
+      "is": [
+        "be"
+      ],
+      "now": [
+        "now"
+      ],
+      "position": [
+        "position"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "which": [
+        "which"
+      ],
+      "took": [
+        "take"
+      ],
+      "still": [
+        "still"
+      ],
+      "have": [
+        "have"
+      ],
+      "five": [
+        "five"
+      ],
+      "runner": [
+        "runner"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "his": [
+        "his"
+      ],
+      "held": [
+        "hold"
+      ],
+      "until": [
+        "until"
+      ],
+      "end": [
+        "end"
+      ],
+      "charge": [
+        "charge"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "organization": [
+        "organization"
+      ],
+      "teachers": [
+        "teacher"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "manager": [
+        "manager"
+      ],
+      "new": [
+        "new"
+      ],
+      "project": [
+        "project"
+      ],
+      "coach": [
+        "coach"
+      ],
+      "years": [
+        "year"
+      ],
+      "cause": [
+        "cause"
+      ],
+      "result": [
+        "result"
+      ],
+      "make": [
+        "make"
+      ],
+      "do": [
+        "do"
+      ],
+      "believe": [
+        "believe"
+      ],
+      "something": [
+        "something"
+      ],
+      "mistake": [
+        "mistake"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "Hard": [
+        "hard"
+      ],
+      "work": [
+        "work"
+      ],
+      "can": [
+        "can"
+      ],
+      "success": [
+        "success"
+      ],
+      "story": [
+        "story"
+      ],
+      "me": [
+        "me"
+      ],
+      "think": [
+        "think"
+      ],
+      "again": [
+        "again"
+      ],
+      "Too": [
+        "too"
+      ],
+      "little": [
+        "little"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "poor": [
+        "poor"
+      ],
+      "health": [
+        "health"
+      ],
+      "change": [
+        "change"
+      ],
+      "better": [
+        "better"
+      ],
+      "results": [
+        "result"
+      ],
+      "live": [
+        "live"
+      ],
+      "quiet": [
+        "quiet"
+      ],
+      "life": [
+        "life"
+      ],
+      "busy": [
+        "busy"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "We": [
+        "we"
+      ],
+      "try": [
+        "try"
+      ],
+      "healthy": [
+        "healthy"
+      ],
+      "Many": [
+        "many"
+      ],
+      "simple": [
+        "simple"
+      ],
+      "lives": [
+        "live"
+      ],
+      "Information": [
+        "information"
+      ],
+      "that": [
+        "that"
+      ],
+      "may": [
+        "may"
+      ],
+      "help": [
+        "help"
+      ],
+      "find": [
+        "find"
+      ],
+      "person": [
+        "person"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "police": [
+        "police"
+      ],
+      "found": [
+        "found"
+      ],
+      "followed": [
+        "follow"
+      ],
+      "missing": [
+        "missing"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "report": [
+        "report"
+      ],
+      "gave": [
+        "give"
+      ],
+      "useful": [
+        "useful"
+      ],
+      "has": [
+        "have"
+      ],
+      "several": [
+        "several"
+      ],
+      "hopes": [
+        "hope"
+      ],
+      "this": [
+        "this"
+      ],
+      "information": [
+        "information"
+      ],
+      "good": [
+        "good"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 41,
+    "audio_present": 41,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"lead\", \"sense_count\": 8, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "lead",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Please lead the way.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -20.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She led us to the room.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He led the group through the park.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.4,
+        "rms_dbfs": -17.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The teacher led the children inside.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "A guide will lead you to the lake.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "This road leads to the city.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The path leads to the lake.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.39,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The stairs lead to the second floor.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The door leads into the garden.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -20.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Which road leads to the station?",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "She leads the race.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -21.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Our team led by two points.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -21.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "He was leading the game.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -17.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "They led for most of the match.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -17.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Who is leading now?",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -17.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Our team took the lead.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -21.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She is still in the lead.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -17.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "They have a lead of five points.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The runner lost his lead.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He held the lead until the end.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "She leads a team of teachers.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -17.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "He led the meeting yesterday.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The manager will lead the new project.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -16.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "Who will lead the group?",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The coach led the team for years.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "The mistake led to a problem.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "Hard work can lead to success.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The story led me to think again.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "Too little sleep can lead to poor health.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The change led to better results.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "They lead a quiet life.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "She leads a busy life.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "He led a happy life.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "We try to lead a healthy life.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "Many people lead simple lives.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "The police found a new lead.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -22.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "We followed a lead to the missing bag.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "The report gave us a useful lead.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "The team has several leads.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "He hopes this information will be a good lead.",
+        "duration_sec": 2.847,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
