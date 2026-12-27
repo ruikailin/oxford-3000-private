@@ -2,28 +2,733 @@
   "word_id": "ox3000-back",
   "word": "back",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "n., adv.",
     "adj.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/bæk/",
+  "syllables": [
+    "back"
+  ],
+  "display_word": "back",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "back-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The part of your body from your neck to the bottom of your body, behind your chest.",
+      "definition_zh": "背；背部；身体后面从颈部往下的部分。",
+      "grammar_zh": "back pain；on your back；hurt your back。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人体背面轮廓，背部用蓝色突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My back hurts today.",
+          "zh": "我今天背疼。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She lay on her back.",
+          "zh": "她仰卧着。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on her back",
+              "phrase": "on her back",
+              "zh": "仰卧"
+            }
+          ]
+        },
+        {
+          "en": "He carried the bag on his back.",
+          "zh": "他把包背在背上。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I hurt my back last week.",
+          "zh": "我上周弄伤了背。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt my back",
+              "phrase": "hurt my back",
+              "zh": "弄伤了背"
+            }
+          ]
+        },
+        {
+          "en": "The doctor asked about my back pain.",
+          "zh": "医生询问了我的背痛。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back pain",
+              "phrase": "back pain",
+              "zh": "背痛"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "back-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The part of something farthest from the front.",
+      "definition_zh": "后部；背面；物体离前端最远的一部分。",
+      "grammar_zh": "the back of；at the back；on the back。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "汽车最后部用蓝色标示。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The bags are in the back of the car.",
+          "zh": "包在汽车后部。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back of the car",
+              "phrase": "back of the car",
+              "zh": "汽车后部"
+            }
+          ]
+        },
+        {
+          "en": "I sat at the back of the room.",
+          "zh": "我坐在房间后面。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "at the back",
+              "phrase": "at the back",
+              "zh": "在后部"
+            }
+          ]
+        },
+        {
+          "en": "There is a picture on the back of the card.",
+          "zh": "卡片背面有一幅画。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the back",
+              "phrase": "on the back",
+              "zh": "在背面"
+            }
+          ]
+        },
+        {
+          "en": "The garden is at the back of the house.",
+          "zh": "花园在房子后面。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She wrote her name on the back of the paper.",
+          "zh": "她把名字写在纸的背面。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "back-03",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "To or at the place where someone or something was before.",
+      "definition_zh": "回来；回去；回到原来的地点。",
+      "grammar_zh": "go back；come back；get back。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人沿蓝色回程箭头回到家门口。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I will be back at six.",
+          "zh": "我六点会回来。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "be back",
+              "phrase": "be back",
+              "zh": "回来"
+            }
+          ]
+        },
+        {
+          "en": "She went back to school.",
+          "zh": "她回学校去了。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went back",
+              "phrase": "went back",
+              "zh": "回去"
+            }
+          ]
+        },
+        {
+          "en": "When will you get back home?",
+          "zh": "你什么时候回到家？",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He came back after lunch.",
+          "zh": "他午饭后回来了。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "came back",
+              "phrase": "came back",
+              "zh": "回来"
+            }
+          ]
+        },
+        {
+          "en": "Please put the book back on the shelf.",
+          "zh": "请把书放回书架。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "back-04",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "In the opposite direction from the front, or away from something.",
+      "definition_zh": "向后；退后；远离前方。",
+      "grammar_zh": "step back；move back；sit back。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人从蓝色前线往后退一步，箭头向后。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please step back.",
+          "zh": "请向后退一步。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "step back",
+              "phrase": "step back",
+              "zh": "后退"
+            }
+          ]
+        },
+        {
+          "en": "He moved back from the door.",
+          "zh": "他从门口向后退了。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She sat back in her chair.",
+          "zh": "她向后靠在椅子上。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sat back",
+              "phrase": "sat back",
+              "zh": "向后靠坐"
+            }
+          ]
+        },
+        {
+          "en": "We stood back to see the whole picture.",
+          "zh": "我们后退一点看整幅图。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Go back a little, please.",
+          "zh": "请稍微向后一点。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "back-05",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "To give, send, or return something in response to someone.",
+      "definition_zh": "回交；回送；回复；作为回应把东西送回给对方。",
+      "grammar_zh": "give back；send back；call back。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一个人把蓝色书还给原来的主人。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please give my pen back.",
+          "zh": "请把我的笔还给我。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "give my pen back",
+              "phrase": "give my pen back",
+              "zh": "归还我的笔"
+            }
+          ]
+        },
+        {
+          "en": "I will call you back later.",
+          "zh": "我稍后回电话给你。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "call you back",
+              "phrase": "call you back",
+              "zh": "给你回电话"
+            }
+          ]
+        },
+        {
+          "en": "She sent the dress back to the store.",
+          "zh": "她把裙子退回商店了。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He paid the money back.",
+          "zh": "他把钱还了。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can you write back to me?",
+          "zh": "你能给我回信吗？",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "write back",
+              "phrase": "write back",
+              "zh": "回信"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "back-06",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "To an earlier time or to a condition that existed before.",
+      "definition_zh": "回到从前；恢复到以前的状态；也可表示过去某一时间。",
+      "grammar_zh": "back then；years back；back to normal。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "时间线上蓝色箭头指向过去，另有恢复到原状态的图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I lived here ten years back.",
+          "zh": "十年前我住在这里。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ten years back",
+              "phrase": "ten years back",
+              "zh": "十年前"
+            }
+          ]
+        },
+        {
+          "en": "Things were different back then.",
+          "zh": "那时候情况不一样。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back then",
+              "phrase": "back then",
+              "zh": "那时候"
+            }
+          ]
+        },
+        {
+          "en": "The room is back to normal now.",
+          "zh": "房间现在恢复正常了。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back to normal",
+              "phrase": "back to normal",
+              "zh": "恢复正常"
+            }
+          ]
+        },
+        {
+          "en": "We went back to our old plan.",
+          "zh": "我们回到了原来的计划。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The story takes us back to the past.",
+          "zh": "故事把我们带回过去。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "back-07",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "At or near the back of something or away from the front.",
+      "definition_zh": "后面的；后部的；偏离正面的。",
+      "grammar_zh": "back door；back seat；back garden。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "房屋后门和汽车后座用蓝色突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please use the back door.",
+          "zh": "请走后门。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back door",
+              "phrase": "back door",
+              "zh": "后门"
+            }
+          ]
+        },
+        {
+          "en": "The children sat in the back seat.",
+          "zh": "孩子们坐在后座。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back seat",
+              "phrase": "back seat",
+              "zh": "后座"
+            }
+          ]
+        },
+        {
+          "en": "There is a tree in the back garden.",
+          "zh": "后花园里有一棵树。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He stood near the back wall.",
+          "zh": "他站在后墙附近。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The back room is small.",
+          "zh": "后面的房间很小。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "back-08",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To support a person, plan, or idea, especially by saying you agree or giving help.",
+      "definition_zh": "支持；赞成；为人、计划或观点提供帮助。",
+      "grammar_zh": "back a plan；back someone；be backed by。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "一群人用蓝色对勾支持一个人的方案。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We back the new plan.",
+          "zh": "我们支持新计划。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back the new plan",
+              "phrase": "back the new plan",
+              "zh": "支持新计划"
+            }
+          ]
+        },
+        {
+          "en": "She backed her friend in the meeting.",
+          "zh": "她在会议上支持她的朋友。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The idea is backed by many people.",
+          "zh": "这个想法得到许多人的支持。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "backed by",
+              "phrase": "backed by",
+              "zh": "得到……支持"
+            }
+          ]
+        },
+        {
+          "en": "He backed the team all year.",
+          "zh": "他全年都支持这支队伍。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Will you back our project?",
+          "zh": "你会支持我们的项目吗？",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "back-09",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To move backward, or to make something move backward.",
+      "definition_zh": "向后移动；使倒退。",
+      "grammar_zh": "back away；back up；back a car。",
+      "illustration": "illustrations/sense_09.png",
+      "illustration_alt_zh": "蓝色汽车缓慢向后移动，后方箭头，不显示操作方法。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The car backed out of the yard.",
+          "zh": "汽车倒出了院子。",
+          "audio": "audio/examples/sense_09_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "backed out",
+              "phrase": "backed out",
+              "zh": "倒出"
+            }
+          ]
+        },
+        {
+          "en": "She backed away from the dog.",
+          "zh": "她向后退，离开那只狗。",
+          "audio": "audio/examples/sense_09_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "backed away",
+              "phrase": "backed away",
+              "zh": "后退离开"
+            }
+          ]
+        },
+        {
+          "en": "He backed the car into the space.",
+          "zh": "他把汽车倒进了车位。",
+          "audio": "audio/examples/sense_09_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please back up a little.",
+          "zh": "请向后退一点。",
+          "audio": "audio/examples/sense_09_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back up",
+              "phrase": "back up",
+              "zh": "向后退"
+            }
+          ]
+        },
+        {
+          "en": "The truck slowly backed up.",
+          "zh": "卡车慢慢向后倒。",
+          "audio": "audio/examples/sense_09_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "back-10",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "Used with up to mean to make an extra copy of computer files or information.",
+      "definition_zh": "back up：备份；建立文件或信息的额外副本。",
+      "grammar_zh": "back up a file；back up your data。",
+      "illustration": "illustrations/sense_10.png",
+      "illustration_alt_zh": "蓝色电脑文件复制到一个独立存储图标，蓝色双文件。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Back up your files before you update the computer.",
+          "zh": "更新电脑前备份你的文件。",
+          "audio": "audio/examples/sense_10_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Back up your files",
+              "phrase": "Back up your files",
+              "zh": "备份文件"
+            }
+          ]
+        },
+        {
+          "en": "She backed up her photos.",
+          "zh": "她备份了照片。",
+          "audio": "audio/examples/sense_10_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to back up the data.",
+          "zh": "我们需要备份数据。",
+          "audio": "audio/examples/sense_10_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back up the data",
+              "phrase": "back up the data",
+              "zh": "备份数据"
+            }
+          ]
+        },
+        {
+          "en": "He backed up the report on his computer.",
+          "zh": "他备份了电脑里的报告。",
+          "audio": "audio/examples/sense_10_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The office backs up its files every day.",
+          "zh": "办公室每天备份文件。",
+          "audio": "audio/examples/sense_10_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "back-11",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "Used with up to mean to provide evidence or support for a statement or another person.",
+      "definition_zh": "back up：用证据支持；为他人或某种说法提供支持。",
+      "grammar_zh": "back up a claim；back someone up。",
+      "illustration": "illustrations/sense_11.png",
+      "illustration_alt_zh": "文件与蓝色对勾支持一个人的观点。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you back up your story?",
+          "zh": "你能提供证据支持自己的说法吗？",
+          "audio": "audio/examples/sense_11_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back up your story",
+              "phrase": "back up your story",
+              "zh": "支持自己的说法"
+            }
+          ]
+        },
+        {
+          "en": "She backed up her friend.",
+          "zh": "她支持了朋友。",
+          "audio": "audio/examples/sense_11_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The report backs up his idea.",
+          "zh": "这份报告支持他的观点。",
+          "audio": "audio/examples/sense_11_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need facts to back up our answer.",
+          "zh": "我们需要事实来支持答案。",
+          "audio": "audio/examples/sense_11_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back up our answer",
+              "phrase": "back up our answer",
+              "zh": "支持我们的答案"
+            }
+          ]
+        },
+        {
+          "en": "He asked me to back him up.",
+          "zh": "他请我支持他。",
+          "audio": "audio/examples/sense_11_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "back him up",
+              "phrase": "back him up",
+              "zh": "支持他"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "back",
+      "backs",
+      "backed",
+      "backing"
+    ],
+    "note_zh": "名词表示背部或后部；副词表示返回、向后或回到之前状态；形容词表示后面的；动词表示支持或向后移动等。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "front",
+      "meaning_zh": "前面"
+    },
+    {
+      "word": "behind",
+      "meaning_zh": "在后面"
+    },
+    {
+      "word": "return",
+      "meaning_zh": "返回"
+    },
+    {
+      "word": "support",
+      "meaning_zh": "支持"
+    }
+  ],
   "source_entries": [
     {
       "entry": "back",
@@ -41,7 +746,1178 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B AE1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 195,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "your": [
+        "your"
+      ],
+      "body": [
+        "body"
+      ],
+      "from": [
+        "from"
+      ],
+      "neck": [
+        "neck"
+      ],
+      "to": [
+        "to"
+      ],
+      "the": [
+        "the"
+      ],
+      "bottom": [
+        "bottom"
+      ],
+      "behind": [
+        "behind"
+      ],
+      "chest": [
+        "chest"
+      ],
+      "My": [
+        "my"
+      ],
+      "back": [
+        "back"
+      ],
+      "hurts": [
+        "hurt"
+      ],
+      "today": [
+        "today"
+      ],
+      "She": [
+        "she"
+      ],
+      "lay": [
+        "lay"
+      ],
+      "on": [
+        "on"
+      ],
+      "her": [
+        "her"
+      ],
+      "He": [
+        "he"
+      ],
+      "carried": [
+        "carry"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "his": [
+        "his"
+      ],
+      "I": [
+        "i"
+      ],
+      "hurt": [
+        "hurt"
+      ],
+      "my": [
+        "my"
+      ],
+      "last": [
+        "last"
+      ],
+      "week": [
+        "week"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "about": [
+        "about"
+      ],
+      "pain": [
+        "pain"
+      ],
+      "something": [
+        "something"
+      ],
+      "farthest": [
+        "far"
+      ],
+      "front": [
+        "front"
+      ],
+      "bags": [
+        "bag"
+      ],
+      "are": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "car": [
+        "car"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "at": [
+        "at"
+      ],
+      "room": [
+        "room"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "card": [
+        "card"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "house": [
+        "house"
+      ],
+      "wrote": [
+        "write"
+      ],
+      "name": [
+        "name"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "To": [
+        "to"
+      ],
+      "or": [
+        "or"
+      ],
+      "place": [
+        "place"
+      ],
+      "where": [
+        "where"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "was": [
+        "be"
+      ],
+      "before": [
+        "before"
+      ],
+      "will": [
+        "will"
+      ],
+      "be": [
+        "be"
+      ],
+      "six": [
+        "six"
+      ],
+      "went": [
+        "go"
+      ],
+      "school": [
+        "school"
+      ],
+      "When": [
+        "when"
+      ],
+      "you": [
+        "you"
+      ],
+      "get": [
+        "get"
+      ],
+      "home": [
+        "home"
+      ],
+      "came": [
+        "come"
+      ],
+      "after": [
+        "after"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "Please": [
+        "please"
+      ],
+      "put": [
+        "put"
+      ],
+      "book": [
+        "book"
+      ],
+      "shelf": [
+        "shelf"
+      ],
+      "In": [
+        "in"
+      ],
+      "opposite": [
+        "opposite"
+      ],
+      "direction": [
+        "direction"
+      ],
+      "away": [
+        "away"
+      ],
+      "step": [
+        "step"
+      ],
+      "moved": [
+        "move"
+      ],
+      "door": [
+        "door"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "We": [
+        "we"
+      ],
+      "stood": [
+        "stand"
+      ],
+      "see": [
+        "see"
+      ],
+      "whole": [
+        "whole"
+      ],
+      "Go": [
+        "go"
+      ],
+      "little": [
+        "little"
+      ],
+      "please": [
+        "please"
+      ],
+      "give": [
+        "give"
+      ],
+      "send": [
+        "send"
+      ],
+      "return": [
+        "return"
+      ],
+      "response": [
+        "response"
+      ],
+      "pen": [
+        "pen"
+      ],
+      "call": [
+        "call"
+      ],
+      "later": [
+        "later"
+      ],
+      "sent": [
+        "send"
+      ],
+      "dress": [
+        "dress"
+      ],
+      "store": [
+        "store"
+      ],
+      "paid": [
+        "pay"
+      ],
+      "money": [
+        "money"
+      ],
+      "Can": [
+        "can"
+      ],
+      "write": [
+        "write"
+      ],
+      "me": [
+        "me"
+      ],
+      "an": [
+        "an"
+      ],
+      "earlier": [
+        "early"
+      ],
+      "time": [
+        "time"
+      ],
+      "condition": [
+        "condition"
+      ],
+      "that": [
+        "that"
+      ],
+      "existed": [
+        "exist"
+      ],
+      "lived": [
+        "live"
+      ],
+      "here": [
+        "here"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "years": [
+        "year"
+      ],
+      "Things": [
+        "thing"
+      ],
+      "were": [
+        "be"
+      ],
+      "different": [
+        "different"
+      ],
+      "then": [
+        "then"
+      ],
+      "normal": [
+        "normal"
+      ],
+      "now": [
+        "now"
+      ],
+      "our": [
+        "our"
+      ],
+      "old": [
+        "old"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "story": [
+        "story"
+      ],
+      "takes": [
+        "take"
+      ],
+      "us": [
+        "us"
+      ],
+      "past": [
+        "past"
+      ],
+      "At": [
+        "at"
+      ],
+      "near": [
+        "near"
+      ],
+      "use": [
+        "use"
+      ],
+      "children": [
+        "child"
+      ],
+      "seat": [
+        "seat"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "small": [
+        "small"
+      ],
+      "support": [
+        "support"
+      ],
+      "person": [
+        "person"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "by": [
+        "by"
+      ],
+      "saying": [
+        "say"
+      ],
+      "agree": [
+        "agree"
+      ],
+      "giving": [
+        "give"
+      ],
+      "help": [
+        "help"
+      ],
+      "new": [
+        "new"
+      ],
+      "backed": [
+        "back"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "many": [
+        "many"
+      ],
+      "people": [
+        "people"
+      ],
+      "team": [
+        "team"
+      ],
+      "all": [
+        "all"
+      ],
+      "year": [
+        "year"
+      ],
+      "Will": [
+        "will"
+      ],
+      "project": [
+        "project"
+      ],
+      "move": [
+        "move"
+      ],
+      "backward": [
+        "backward"
+      ],
+      "make": [
+        "make"
+      ],
+      "out": [
+        "out"
+      ],
+      "yard": [
+        "yard"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "into": [
+        "into"
+      ],
+      "space": [
+        "space"
+      ],
+      "up": [
+        "up"
+      ],
+      "truck": [
+        "truck"
+      ],
+      "slowly": [
+        "slowly"
+      ],
+      "Used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "extra": [
+        "extra"
+      ],
+      "copy": [
+        "copy"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "files": [
+        "file"
+      ],
+      "information": [
+        "information"
+      ],
+      "Back": [
+        "back"
+      ],
+      "update": [
+        "update"
+      ],
+      "photos": [
+        "photo"
+      ],
+      "need": [
+        "need"
+      ],
+      "data": [
+        "data"
+      ],
+      "report": [
+        "report"
+      ],
+      "office": [
+        "office"
+      ],
+      "backs": [
+        "back"
+      ],
+      "its": [
+        "its"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "provide": [
+        "provide"
+      ],
+      "evidence": [
+        "evidence"
+      ],
+      "for": [
+        "for"
+      ],
+      "statement": [
+        "statement"
+      ],
+      "another": [
+        "another"
+      ],
+      "facts": [
+        "fact"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "him": [
+        "him"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 11,
+    "illustrations_present": 11,
+    "audio_expected": 56,
+    "audio_present": 56,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"back\", \"sense_count\": 11, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "back",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -20.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "My back hurts today.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She lay on her back.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He carried the bag on his back.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I hurt my back last week.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The doctor asked about my back pain.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -21.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The bags are in the back of the car.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "I sat at the back of the room.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "There is a picture on the back of the card.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The garden is at the back of the house.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She wrote her name on the back of the paper.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I will be back at six.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She went back to school.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "When will you get back home?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He came back after lunch.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Please put the book back on the shelf.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Please step back.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "He moved back from the door.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She sat back in her chair.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.3,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We stood back to see the whole picture.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Go back a little, please.",
+        "duration_sec": 1.732,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Please give my pen back.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "I will call you back later.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.38,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "She sent the dress back to the store.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "He paid the money back.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "Can you write back to me?",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I lived here ten years back.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "Things were different back then.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The room is back to normal now.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "We went back to our old plan.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The story takes us back to the past.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -19.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "Please use the back door.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "The children sat in the back seat.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "There is a tree in the back garden.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -17.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "He stood near the back wall.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -17.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "The back room is small.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "We back the new plan.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "She backed her friend in the meeting.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "The idea is backed by many people.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "He backed the team all year.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "Will you back our project?",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      },
+      {
+        "text": "The car backed out of the yard.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_01.mp3"
+      },
+      {
+        "text": "She backed away from the dog.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_02.mp3"
+      },
+      {
+        "text": "He backed the car into the space.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_03.mp3"
+      },
+      {
+        "text": "Please back up a little.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_04.mp3"
+      },
+      {
+        "text": "The truck slowly backed up.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_05.mp3"
+      },
+      {
+        "text": "Back up your files before you update the computer.",
+        "duration_sec": 2.954,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_01.mp3"
+      },
+      {
+        "text": "She backed up her photos.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_02.mp3"
+      },
+      {
+        "text": "We need to back up the data.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_03.mp3"
+      },
+      {
+        "text": "He backed up the report on his computer.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_04.mp3"
+      },
+      {
+        "text": "The office backs up its files every day.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_05.mp3"
+      },
+      {
+        "text": "Can you back up your story?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_01.mp3"
+      },
+      {
+        "text": "She backed up her friend.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_02.mp3"
+      },
+      {
+        "text": "The report backs up his idea.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_03.mp3"
+      },
+      {
+        "text": "We need facts to back up our answer.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -16.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_04.mp3"
+      },
+      {
+        "text": "He asked me to back him up.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

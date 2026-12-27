@@ -2,26 +2,129 @@
   "word_id": "ox3000-arms",
   "word": "arms",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ɑrmz/",
+  "syllables": [
+    "arms"
+  ],
+  "display_word": "arms",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "regular_plural",
+    "parts": [
+      {
+        "part": "arm",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "weapon (this sense)",
+        "meaning_zh": "武器（此义）"
+      },
+      {
+        "part": "-s",
+        "type_en": "Inflectional suffix",
+        "type_zh": "屈折词缀",
+        "meaning_en": "more than one",
+        "meaning_zh": "复数标记"
+      }
+    ],
+    "combined_meaning_zh": "武器（复数形式）",
+    "note_zh": "arm（武器）＋ -s（复数）＝ arms（武器、军备）。此处是 arm 的特定义项，不是人体手臂的普通复数。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "arms-01",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "Weapons, especially those connected with wars or countries.",
+      "definition_zh": "武器；军备；与战争或国家相关的武器总称。",
+      "grammar_zh": "arms trade；arms control；arms agreement；学习语境以和平和公共讨论为主。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两国抽象旗帜与蓝色和平标识、协议文件，纯概念，无武器样式或细节。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The countries discussed arms control.",
+          "zh": "各国讨论了军备控制。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "arms control",
+              "phrase": "arms control",
+              "zh": "军备控制"
+            }
+          ]
+        },
+        {
+          "en": "The report is about the arms trade.",
+          "zh": "报告是关于武器贸易的。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "arms trade",
+              "phrase": "arms trade",
+              "zh": "武器贸易"
+            }
+          ]
+        },
+        {
+          "en": "They reached an agreement on arms.",
+          "zh": "他们就军备问题达成了协议。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We studied the history of arms in class.",
+          "zh": "我们在课堂上学习了军备的历史。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The countries want to reduce the number of arms.",
+          "zh": "各国希望减少武器数量。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "arms"
+    ],
+    "note_zh": "本词条按 Oxford B2 专门的复数名词 arms（武器）处理，不是人体手臂 arm 的普通复数义项。常见于历史、国际关系和和平讨论中。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "weapon",
+      "meaning_zh": "武器"
+    },
+    {
+      "word": "war",
+      "meaning_zh": "战争"
+    },
+    {
+      "word": "peace",
+      "meaning_zh": "和平"
+    },
+    {
+      "word": "trade",
+      "meaning_zh": "贸易"
+    }
+  ],
   "source_entries": [
     {
       "entry": "arms",
@@ -29,7 +132,189 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AA1 R M Z. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 32,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Weapons": [
+        "weapon"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "those": [
+        "that"
+      ],
+      "connected": [
+        "connected"
+      ],
+      "with": [
+        "with"
+      ],
+      "wars": [
+        "war"
+      ],
+      "or": [
+        "or"
+      ],
+      "countries": [
+        "country"
+      ],
+      "The": [
+        "the"
+      ],
+      "discussed": [
+        "discuss"
+      ],
+      "arms": [
+        "arms"
+      ],
+      "control": [
+        "control"
+      ],
+      "report": [
+        "report"
+      ],
+      "is": [
+        "be"
+      ],
+      "about": [
+        "about"
+      ],
+      "the": [
+        "the"
+      ],
+      "trade": [
+        "trade"
+      ],
+      "They": [
+        "they"
+      ],
+      "reached": [
+        "reach"
+      ],
+      "an": [
+        "an"
+      ],
+      "agreement": [
+        "agreement"
+      ],
+      "on": [
+        "on"
+      ],
+      "We": [
+        "we"
+      ],
+      "studied": [
+        "study"
+      ],
+      "history": [
+        "history"
+      ],
+      "of": [
+        "of"
+      ],
+      "in": [
+        "in"
+      ],
+      "class": [
+        "class"
+      ],
+      "want": [
+        "want"
+      ],
+      "to": [
+        "to"
+      ],
+      "reduce": [
+        "reduce"
+      ],
+      "number": [
+        "number"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"arms\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "arms",
+        "duration_sec": 1.161,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The countries discussed arms control.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The report is about the arms trade.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "They reached an agreement on arms.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We studied the history of arms in class.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The countries want to reduce the number of arms.",
+        "duration_sec": 2.954,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
