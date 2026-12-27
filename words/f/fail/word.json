@@ -2,26 +2,356 @@
   "word_id": "ox3000-fail",
   "word": "fail",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/feɪl/",
+  "syllables": [
+    "fail"
+  ],
+  "display_word": "fail",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "fail-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To not succeed in doing something that you try to do.",
+      "definition_zh": "失败；未成功",
+      "grammar_zh": "fail in an attempt 尝试失败；try and fail 尝试但失败。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人尝试叠高积木，但积木倒下。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Our first plan failed.",
+          "zh": "我们的第一个计划失败了。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He tried hard but failed.",
+          "zh": "他努力尝试了，但失败了。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The project failed because of poor planning.",
+          "zh": "项目因为规划不好而失败了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "If you fail, try again.",
+          "zh": "如果失败，就再试一次。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They failed in their attempt to win.",
+          "zh": "他们获胜的尝试失败了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "failed in",
+              "phrase": "failed in",
+              "zh": "在……中失败"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fail-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To not pass a test, exam, or course.",
+      "definition_zh": "考试不及格；未通过",
+      "grammar_zh": "fail an exam 考试不及格；fail a test 未通过测试。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "学生看着打了叉号的试卷，表情失望。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He failed the math exam.",
+          "zh": "他数学考试没及格。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "failed the math exam",
+              "phrase": "failed the math exam",
+              "zh": "数学考试不及格"
+            }
+          ]
+        },
+        {
+          "en": "She failed her driving test.",
+          "zh": "她驾驶考试没通过。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I do not want to fail the course.",
+          "zh": "我不想这门课不及格。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Two students failed the test.",
+          "zh": "两个学生没有通过测试。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "If you fail, you can take the exam again.",
+          "zh": "如果你没及格，可以再参加考试。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fail-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To not do something that you should do or were expected to do.",
+      "definition_zh": "未能；没有做成",
+      "grammar_zh": "fail to do something 未能做某事。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一人没完成约定事项，空白任务框蓝色突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He failed to arrive on time.",
+          "zh": "他没能准时到达。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "failed to arrive",
+              "phrase": "failed to arrive",
+              "zh": "未能到达"
+            }
+          ]
+        },
+        {
+          "en": "She failed to answer my question.",
+          "zh": "她没能回答我的问题。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They failed to keep their promise.",
+          "zh": "他们没有遵守承诺。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "failed to keep",
+              "phrase": "failed to keep",
+              "zh": "未能履行"
+            }
+          ]
+        },
+        {
+          "en": "The doctor failed to call back.",
+          "zh": "医生没有回电话。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do not fail to tell us about the change.",
+          "zh": "别忘了告诉我们这个变化。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fail-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To stop working correctly or lose the ability to work.",
+      "definition_zh": "失灵；失效；停止工作",
+      "grammar_zh": "a machine fails 机器失灵；power fails 电力中断。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一台停止运作的电脑显示蓝色故障图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The computer failed during the meeting.",
+          "zh": "电脑在会议期间出了故障。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The lights went out when the power failed.",
+          "zh": "停电时灯熄灭了。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "power failed",
+              "phrase": "power failed",
+              "zh": "电力中断"
+            }
+          ]
+        },
+        {
+          "en": "The old machine finally failed.",
+          "zh": "旧机器终于发生故障了。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His health began to fail.",
+          "zh": "他的健康开始恶化。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The phone failed and I could not make a call.",
+          "zh": "手机出了故障，我无法打电话。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fail-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To stop being successful as a business, usually because it cannot continue to pay its costs.",
+      "definition_zh": "（企业）经营失败；倒闭",
+      "grammar_zh": "a business fails 企业经营失败。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "小店关闭，门上简单闭店标志，店主失望。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The business failed last year.",
+          "zh": "那家企业去年经营失败。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Many small shops failed during the difficult period.",
+          "zh": "在困难时期许多小店倒闭了。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The company may fail if sales stay low.",
+          "zh": "如果销售额持续低迷，公司可能倒闭。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His first restaurant failed.",
+          "zh": "他的第一家餐厅经营失败了。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bank failed and was closed.",
+          "zh": "那家银行倒闭并关闭了。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fail-06",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To not give someone the help or support that they need.",
+      "definition_zh": "辜负；使失望；未能支持",
+      "grammar_zh": "fail someone 辜负某人、未能给予帮助。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "一人等待承诺的帮助，另一人没有到场。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I feel that I failed my friend.",
+          "zh": "我觉得自己辜负了朋友。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He promised to help but failed me.",
+          "zh": "他答应帮忙，却让我失望。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The system failed the people who needed help.",
+          "zh": "这套系统未能帮助需要帮助的人。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She felt that her team had failed her.",
+          "zh": "她觉得团队辜负了她。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We must not fail the children who depend on us.",
+          "zh": "我们不能辜负依靠我们的孩子。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "fail",
+      "fails",
+      "failing",
+      "failed"
+    ],
+    "note_zh": "不及物或及物动词；fail to do 未能做某事；fail an exam 考试不及格。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "success",
+      "meaning_zh": "成功"
+    },
+    {
+      "word": "pass",
+      "meaning_zh": "通过"
+    },
+    {
+      "word": "failure",
+      "meaning_zh": "失败"
+    }
+  ],
   "source_entries": [
     {
       "entry": "fail",
@@ -29,7 +359,766 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F EY1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 141,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "not": [
+        "not"
+      ],
+      "succeed": [
+        "succeed"
+      ],
+      "in": [
+        "in"
+      ],
+      "doing": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "that": [
+        "that"
+      ],
+      "you": [
+        "you"
+      ],
+      "try": [
+        "try"
+      ],
+      "to": [
+        "to"
+      ],
+      "do": [
+        "do"
+      ],
+      "Our": [
+        "our"
+      ],
+      "first": [
+        "first"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "failed": [
+        "fail"
+      ],
+      "He": [
+        "he"
+      ],
+      "tried": [
+        "try"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "but": [
+        "but"
+      ],
+      "The": [
+        "the"
+      ],
+      "project": [
+        "project"
+      ],
+      "because": [
+        "because"
+      ],
+      "of": [
+        "of"
+      ],
+      "poor": [
+        "poor"
+      ],
+      "planning": [
+        "planning"
+      ],
+      "If": [
+        "if"
+      ],
+      "fail": [
+        "fail"
+      ],
+      "again": [
+        "again"
+      ],
+      "They": [
+        "they"
+      ],
+      "their": [
+        "their"
+      ],
+      "attempt": [
+        "attempt"
+      ],
+      "win": [
+        "win"
+      ],
+      "pass": [
+        "pass"
+      ],
+      "a": [
+        "a"
+      ],
+      "test": [
+        "test"
+      ],
+      "exam": [
+        "exam"
+      ],
+      "or": [
+        "or"
+      ],
+      "course": [
+        "course"
+      ],
+      "the": [
+        "the"
+      ],
+      "math": [
+        "math"
+      ],
+      "She": [
+        "she"
+      ],
+      "her": [
+        "her"
+      ],
+      "driving": [
+        "driving"
+      ],
+      "I": [
+        "i"
+      ],
+      "want": [
+        "want"
+      ],
+      "Two": [
+        "two"
+      ],
+      "students": [
+        "student"
+      ],
+      "can": [
+        "can"
+      ],
+      "take": [
+        "take"
+      ],
+      "should": [
+        "should"
+      ],
+      "were": [
+        "be"
+      ],
+      "expected": [
+        "expected"
+      ],
+      "arrive": [
+        "arrive"
+      ],
+      "on": [
+        "on"
+      ],
+      "time": [
+        "time"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "my": [
+        "my"
+      ],
+      "question": [
+        "question"
+      ],
+      "keep": [
+        "keep"
+      ],
+      "promise": [
+        "promise"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "call": [
+        "call"
+      ],
+      "back": [
+        "back"
+      ],
+      "Do": [
+        "do"
+      ],
+      "tell": [
+        "tell"
+      ],
+      "us": [
+        "us"
+      ],
+      "about": [
+        "about"
+      ],
+      "change": [
+        "change"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "working": [
+        "working"
+      ],
+      "correctly": [
+        "correctly"
+      ],
+      "lose": [
+        "lose"
+      ],
+      "ability": [
+        "ability"
+      ],
+      "work": [
+        "work"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "during": [
+        "during"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "lights": [
+        "light"
+      ],
+      "went": [
+        "go"
+      ],
+      "out": [
+        "out"
+      ],
+      "when": [
+        "when"
+      ],
+      "power": [
+        "power"
+      ],
+      "old": [
+        "old"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "finally": [
+        "finally"
+      ],
+      "His": [
+        "his"
+      ],
+      "health": [
+        "health"
+      ],
+      "began": [
+        "begin"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "and": [
+        "and"
+      ],
+      "could": [
+        "could"
+      ],
+      "make": [
+        "make"
+      ],
+      "being": [
+        "being"
+      ],
+      "successful": [
+        "successful"
+      ],
+      "as": [
+        "as"
+      ],
+      "business": [
+        "business"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "it": [
+        "it"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "continue": [
+        "continue"
+      ],
+      "pay": [
+        "pay"
+      ],
+      "its": [
+        "its"
+      ],
+      "costs": [
+        "cost"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "Many": [
+        "many"
+      ],
+      "small": [
+        "small"
+      ],
+      "shops": [
+        "shop"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "period": [
+        "period"
+      ],
+      "company": [
+        "company"
+      ],
+      "may": [
+        "may"
+      ],
+      "if": [
+        "if"
+      ],
+      "sales": [
+        "sale"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "low": [
+        "low"
+      ],
+      "restaurant": [
+        "restaurant"
+      ],
+      "bank": [
+        "bank"
+      ],
+      "was": [
+        "be"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "give": [
+        "give"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "help": [
+        "help"
+      ],
+      "support": [
+        "support"
+      ],
+      "they": [
+        "they"
+      ],
+      "need": [
+        "need"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "promised": [
+        "promise"
+      ],
+      "me": [
+        "me"
+      ],
+      "system": [
+        "system"
+      ],
+      "people": [
+        "people"
+      ],
+      "who": [
+        "who"
+      ],
+      "needed": [
+        "need"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "team": [
+        "team"
+      ],
+      "had": [
+        "have"
+      ],
+      "We": [
+        "we"
+      ],
+      "must": [
+        "must"
+      ],
+      "children": [
+        "child"
+      ],
+      "depend": [
+        "depend"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"fail\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "fail",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Our first plan failed.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "He tried hard but failed.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The project failed because of poor planning.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "If you fail, try again.",
+        "duration_sec": 1.84,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "They failed in their attempt to win.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "He failed the math exam.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She failed her driving test.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "I do not want to fail the course.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Two students failed the test.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "If you fail, you can take the exam again.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "He failed to arrive on time.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She failed to answer my question.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "They failed to keep their promise.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The doctor failed to call back.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Do not fail to tell us about the change.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -17.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The computer failed during the meeting.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The lights went out when the power failed.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The old machine finally failed.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "His health began to fail.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The phone failed and I could not make a call.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The business failed last year.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "Many small shops failed during the difficult period.",
+        "duration_sec": 3.273,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -17.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The company may fail if sales stay low.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "His first restaurant failed.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The bank failed and was closed.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -20.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I feel that I failed my friend.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "He promised to help but failed me.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The system failed the people who needed help.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "She felt that her team had failed her.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "We must not fail the children who depend on us.",
+        "duration_sec": 2.762,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -16.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

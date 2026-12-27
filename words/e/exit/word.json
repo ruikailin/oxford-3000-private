@@ -2,27 +2,332 @@
   "word_id": "ox3000-exit",
   "word": "exit",
   "level": "B1",
+  "levels": [
+    "B1",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈeɡzɪt/",
+  "syllables": [
+    "ex",
+    "it"
+  ],
+  "display_word": "exit",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "exit-01",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A way out of a building, room, or other place.",
+      "definition_zh": "出口",
+      "grammar_zh": "emergency exit 紧急出口；find the exit 找到出口。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一扇蓝色出口门和指向门外的箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Where is the exit?",
+          "zh": "出口在哪里？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Follow the signs to the exit.",
+          "zh": "顺着标志走到出口。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The emergency exit is at the back.",
+          "zh": "紧急出口在后面。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "emergency exit",
+              "phrase": "emergency exit",
+              "zh": "紧急出口"
+            }
+          ]
+        },
+        {
+          "en": "Do not stand in front of the exit.",
+          "zh": "不要站在出口前。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We found the exit near the stairs.",
+          "zh": "我们在楼梯附近找到了出口。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "found the exit",
+              "phrase": "found the exit",
+              "zh": "找到了出口"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "exit-02",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To leave a building, room, vehicle, or other place.",
+      "definition_zh": "离开；退出（场所）",
+      "grammar_zh": "exit the building 离开建筑。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人沿蓝色箭头从敞开的门走出建筑。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please exit the building.",
+          "zh": "请离开大楼。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "exit the building",
+              "phrase": "exit the building",
+              "zh": "离开建筑"
+            }
+          ]
+        },
+        {
+          "en": "She exited the room quietly.",
+          "zh": "她静静地离开了房间。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We exited through the front door.",
+          "zh": "我们从前门出去了。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The people exited the train.",
+          "zh": "人们离开了火车。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He exited the store after paying.",
+          "zh": "他付款后离开了商店。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "exit-03",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A road that lets vehicles leave a main road or highway.",
+      "definition_zh": "（公路）出口；驶出匝道",
+      "grammar_zh": "take the next exit 从下一个出口驶出。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一辆车沿蓝色支路离开主道路。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Take the next exit.",
+          "zh": "从下一个出口驶出。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "next exit",
+              "phrase": "next exit",
+              "zh": "下一个出口"
+            }
+          ]
+        },
+        {
+          "en": "We missed our exit.",
+          "zh": "我们错过了应下的出口。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The exit is on the right.",
+          "zh": "出口在右侧。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She got off the highway at the first exit.",
+          "zh": "她在第一个出口驶离高速公路。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The gas station is near the exit.",
+          "zh": "加油站在出口附近。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "exit-04",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "The act of leaving a place, group, or situation.",
+      "definition_zh": "离开；退场；退出",
+      "grammar_zh": "make an exit 退场；exit from 从……退出。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "演员结束演出后向观众挥手，从舞台侧边退场。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The actor made his exit.",
+          "zh": "演员退场了。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made his exit",
+              "phrase": "made his exit",
+              "zh": "退场"
+            }
+          ]
+        },
+        {
+          "en": "Her exit from the company surprised us.",
+          "zh": "她离开公司的事让我们很惊讶。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "exit from the company",
+              "phrase": "exit from the company",
+              "zh": "离开公司"
+            }
+          ]
+        },
+        {
+          "en": "They planned their exit from the project.",
+          "zh": "他们计划退出项目。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He made a quiet exit after the meeting.",
+          "zh": "他会后悄悄离开了。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The player made an early exit from the game.",
+          "zh": "球员提前退出比赛。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "exit-05",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To close a computer program or stop using an online system.",
+      "definition_zh": "退出（程序、系统）",
+      "grammar_zh": "exit a program 退出程序；exit the app 退出应用。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "电脑窗口右上角蓝色关闭按钮，手指点击。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Click here to exit the program.",
+          "zh": "点击这里退出程序。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "exit the program",
+              "phrase": "exit the program",
+              "zh": "退出程序"
+            }
+          ]
+        },
+        {
+          "en": "Save your work before you exit.",
+          "zh": "退出前保存工作。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She exited the app.",
+          "zh": "她退出了应用程序。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Press this button to exit the game.",
+          "zh": "按这个按钮退出游戏。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "exit the game",
+              "phrase": "exit the game",
+              "zh": "退出游戏"
+            }
+          ]
+        },
+        {
+          "en": "He exited the system and turned off the computer.",
+          "zh": "他退出系统并关掉电脑。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "exit",
+      "exits",
+      "exiting",
+      "exited"
+    ],
+    "note_zh": "名词 B1 指出口或离开；动词 B2 指退出，/ˈeksɪt/ 也常见。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "entrance",
+      "meaning_zh": "入口"
+    },
+    {
+      "word": "leave",
+      "meaning_zh": "离开"
+    },
+    {
+      "word": "door",
+      "meaning_zh": "门"
+    }
+  ],
   "source_entries": [
     {
       "entry": "exit",
@@ -35,7 +340,605 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): EH1 G Z IH0 T / EH1 K S AH0 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 104,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "way": [
+        "way"
+      ],
+      "out": [
+        "out"
+      ],
+      "of": [
+        "of"
+      ],
+      "a": [
+        "a"
+      ],
+      "building": [
+        "building"
+      ],
+      "room": [
+        "room"
+      ],
+      "or": [
+        "or"
+      ],
+      "other": [
+        "other"
+      ],
+      "place": [
+        "place"
+      ],
+      "Where": [
+        "where"
+      ],
+      "is": [
+        "be"
+      ],
+      "the": [
+        "the"
+      ],
+      "exit": [
+        "exit"
+      ],
+      "Follow": [
+        "follow"
+      ],
+      "signs": [
+        "sign"
+      ],
+      "to": [
+        "to"
+      ],
+      "The": [
+        "the"
+      ],
+      "emergency": [
+        "emergency"
+      ],
+      "at": [
+        "at"
+      ],
+      "back": [
+        "back"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "stand": [
+        "stand"
+      ],
+      "in": [
+        "in"
+      ],
+      "front": [
+        "front"
+      ],
+      "We": [
+        "we"
+      ],
+      "found": [
+        "found"
+      ],
+      "near": [
+        "near"
+      ],
+      "stairs": [
+        "stair"
+      ],
+      "To": [
+        "to"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "vehicle": [
+        "vehicle"
+      ],
+      "Please": [
+        "please"
+      ],
+      "She": [
+        "she"
+      ],
+      "exited": [
+        "exit"
+      ],
+      "quietly": [
+        "quietly"
+      ],
+      "through": [
+        "through"
+      ],
+      "door": [
+        "door"
+      ],
+      "people": [
+        "people"
+      ],
+      "train": [
+        "train"
+      ],
+      "He": [
+        "he"
+      ],
+      "store": [
+        "store"
+      ],
+      "after": [
+        "after"
+      ],
+      "paying": [
+        "pay"
+      ],
+      "road": [
+        "road"
+      ],
+      "that": [
+        "that"
+      ],
+      "lets": [
+        "let"
+      ],
+      "vehicles": [
+        "vehicle"
+      ],
+      "main": [
+        "main"
+      ],
+      "highway": [
+        "highway"
+      ],
+      "Take": [
+        "take"
+      ],
+      "next": [
+        "next"
+      ],
+      "missed": [
+        "miss"
+      ],
+      "our": [
+        "our"
+      ],
+      "on": [
+        "on"
+      ],
+      "right": [
+        "right"
+      ],
+      "got": [
+        "get"
+      ],
+      "off": [
+        "off"
+      ],
+      "first": [
+        "first"
+      ],
+      "gas": [
+        "gas"
+      ],
+      "station": [
+        "station"
+      ],
+      "act": [
+        "act"
+      ],
+      "leaving": [
+        "leave"
+      ],
+      "group": [
+        "group"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "actor": [
+        "actor"
+      ],
+      "made": [
+        "make"
+      ],
+      "his": [
+        "his"
+      ],
+      "Her": [
+        "her"
+      ],
+      "from": [
+        "from"
+      ],
+      "company": [
+        "company"
+      ],
+      "surprised": [
+        "surprised"
+      ],
+      "us": [
+        "us"
+      ],
+      "They": [
+        "they"
+      ],
+      "planned": [
+        "plan"
+      ],
+      "their": [
+        "their"
+      ],
+      "project": [
+        "project"
+      ],
+      "quiet": [
+        "quiet"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "player": [
+        "player"
+      ],
+      "an": [
+        "an"
+      ],
+      "early": [
+        "early"
+      ],
+      "game": [
+        "game"
+      ],
+      "close": [
+        "close"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "program": [
+        "program"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "using": [
+        "use"
+      ],
+      "online": [
+        "online"
+      ],
+      "system": [
+        "system"
+      ],
+      "Click": [
+        "click"
+      ],
+      "here": [
+        "here"
+      ],
+      "Save": [
+        "save"
+      ],
+      "your": [
+        "your"
+      ],
+      "work": [
+        "work"
+      ],
+      "before": [
+        "before"
+      ],
+      "you": [
+        "you"
+      ],
+      "app": [
+        "app"
+      ],
+      "Press": [
+        "press"
+      ],
+      "this": [
+        "this"
+      ],
+      "button": [
+        "button"
+      ],
+      "and": [
+        "and"
+      ],
+      "turned": [
+        "turn"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"exit\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "exit",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Where is the exit?",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Follow the signs to the exit.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -21.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The emergency exit is at the back.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -16.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Do not stand in front of the exit.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We found the exit near the stairs.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please exit the building.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -20.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She exited the room quietly.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.29,
+        "rms_dbfs": -21.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We exited through the front door.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -21.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The people exited the train.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -21.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He exited the store after paying.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -22.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Take the next exit.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "We missed our exit.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The exit is on the right.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -20.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She got off the highway at the first exit.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The gas station is near the exit.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The actor made his exit.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -22.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Her exit from the company surprised us.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.35,
+        "rms_dbfs": -22.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "They planned their exit from the project.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "He made a quiet exit after the meeting.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The player made an early exit from the game.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -22.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Click here to exit the program.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "Save your work before you exit.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "She exited the app.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -20.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "Press this button to exit the game.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -20.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "He exited the system and turned off the computer.",
+        "duration_sec": 3.124,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -22.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
