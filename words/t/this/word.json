@@ -2,27 +2,281 @@
   "word_id": "ox3000-this",
   "word": "this",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B1"
+  ],
   "part_of_speech": [
     "det./pron.",
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ðɪs/",
+  "syllables": [
+    "this"
+  ],
+  "display_word": "this",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "this-01",
+      "pos": "det.",
+      "level": "A1",
+      "pos_zh": "限定词",
+      "definition_en": "Used before the name of a person or thing to point to someone or something near you, or one you are talking about now.",
+      "definition_zh": "这个；这（限定词）",
+      "grammar_zh": "this + 单数名词或不可数名词；复数用 these；this week 等表示当前时段。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "手拿蓝色近处杯子，远处有另一只白杯子。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This cup is mine.",
+          "zh": "这个杯子是我的。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "This cup",
+              "phrase": "this cup",
+              "zh": "这个杯子"
+            }
+          ]
+        },
+        {
+          "en": "I like this song.",
+          "zh": "我喜欢这首歌。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this song",
+              "phrase": "this song",
+              "zh": "这首歌"
+            }
+          ]
+        },
+        {
+          "en": "Can you read this text?",
+          "zh": "你能读这篇课文吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this text",
+              "phrase": "this text",
+              "zh": "这篇课文"
+            }
+          ]
+        },
+        {
+          "en": "We have a test this week.",
+          "zh": "我们这周有测验。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this week",
+              "phrase": "this week",
+              "zh": "这周"
+            }
+          ]
+        },
+        {
+          "en": "This water is cold.",
+          "zh": "这水是凉的。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "This water",
+              "phrase": "this water",
+              "zh": "这水"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "this-02",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "Used to point to a person, thing, or idea that is near you or that you are talking about.",
+      "definition_zh": "这个；这件事（代词）",
+      "grammar_zh": "单独使用；This is... 可用于介绍或指认。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人物手持蓝色小盒，向另一人展示。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "What is this?",
+          "zh": "这是什么？",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "is this",
+              "phrase": "is this",
+              "zh": "这是"
+            }
+          ]
+        },
+        {
+          "en": "This is for you.",
+          "zh": "这是给你的。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "This is for you",
+              "phrase": "this is for you",
+              "zh": "这是给你的"
+            }
+          ]
+        },
+        {
+          "en": "I want to buy this.",
+          "zh": "我想买这个。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "buy this",
+              "phrase": "buy this",
+              "zh": "买这个"
+            }
+          ]
+        },
+        {
+          "en": "This is my sister.",
+          "zh": "这是我姐姐。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "This is",
+              "phrase": "this is",
+              "zh": "这是"
+            }
+          ]
+        },
+        {
+          "en": "Listen to this.",
+          "zh": "听听这个。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Listen to this",
+              "phrase": "listen to this",
+              "zh": "听听这个"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "this-03",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "To the degree or amount shown or talked about now.",
+      "definition_zh": "这么；达到这样的程度",
+      "grammar_zh": "this + 形容词/副词；说话者常通过动作或语境指明程度。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人物双手比出鱼的大小，蓝色双头箭头标明距离。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The fish was this big.",
+          "zh": "那条鱼有这么大。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this big",
+              "phrase": "this big",
+              "zh": "这么大"
+            }
+          ]
+        },
+        {
+          "en": "I never thought it would be this cold.",
+          "zh": "我从没想到会这么冷。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this cold",
+              "phrase": "this cold",
+              "zh": "这么冷"
+            }
+          ]
+        },
+        {
+          "en": "Make the line this long.",
+          "zh": "把线画到这么长。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this long",
+              "phrase": "this long",
+              "zh": "这么长"
+            }
+          ]
+        },
+        {
+          "en": "I cannot believe we came this far.",
+          "zh": "我不敢相信我们走了这么远。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this far",
+              "phrase": "this far",
+              "zh": "这么远"
+            }
+          ]
+        },
+        {
+          "en": "Do you need this much sugar?",
+          "zh": "你需要这么多糖吗？",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this much sugar",
+              "phrase": "this much sugar",
+              "zh": "这么多糖"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "this",
+      "these"
+    ],
+    "note_zh": "近指；复数指示形式 these；程度副词可搭配形容词、副词。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "that",
+      "meaning_zh": "那"
+    },
+    {
+      "word": "these",
+      "meaning_zh": "这些"
+    },
+    {
+      "word": "here",
+      "meaning_zh": "这里"
+    }
+  ],
   "source_entries": [
     {
       "entry": "this",
@@ -35,7 +289,412 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): DH IH1 S / DH IH0 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 73,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "before": [
+        "before"
+      ],
+      "the": [
+        "the"
+      ],
+      "name": [
+        "name"
+      ],
+      "of": [
+        "of"
+      ],
+      "a": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "or": [
+        "or"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "to": [
+        "to"
+      ],
+      "point": [
+        "point"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "something": [
+        "something"
+      ],
+      "near": [
+        "near"
+      ],
+      "you": [
+        "you"
+      ],
+      "one": [
+        "one"
+      ],
+      "are": [
+        "be"
+      ],
+      "talking": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "now": [
+        "now"
+      ],
+      "This": [
+        "this"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "is": [
+        "be"
+      ],
+      "mine": [
+        "mine"
+      ],
+      "this": [
+        "this"
+      ],
+      "I": [
+        "i"
+      ],
+      "like": [
+        "like"
+      ],
+      "song": [
+        "song"
+      ],
+      "Can": [
+        "can"
+      ],
+      "read": [
+        "read"
+      ],
+      "text": [
+        "text"
+      ],
+      "We": [
+        "we"
+      ],
+      "have": [
+        "have"
+      ],
+      "test": [
+        "test"
+      ],
+      "week": [
+        "week"
+      ],
+      "water": [
+        "water"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "that": [
+        "that"
+      ],
+      "What": [
+        "what"
+      ],
+      "for": [
+        "for"
+      ],
+      "want": [
+        "want"
+      ],
+      "buy": [
+        "buy"
+      ],
+      "my": [
+        "my"
+      ],
+      "sister": [
+        "sister"
+      ],
+      "Listen": [
+        "listen"
+      ],
+      "listen": [
+        "listen"
+      ],
+      "To": [
+        "to"
+      ],
+      "degree": [
+        "degree"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "shown": [
+        "show"
+      ],
+      "talked": [
+        "talk"
+      ],
+      "The": [
+        "the"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "was": [
+        "be"
+      ],
+      "big": [
+        "big"
+      ],
+      "never": [
+        "never"
+      ],
+      "thought": [
+        "thought"
+      ],
+      "it": [
+        "it"
+      ],
+      "would": [
+        "would"
+      ],
+      "be": [
+        "be"
+      ],
+      "Make": [
+        "make"
+      ],
+      "line": [
+        "line"
+      ],
+      "long": [
+        "long"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "believe": [
+        "believe"
+      ],
+      "we": [
+        "we"
+      ],
+      "came": [
+        "come"
+      ],
+      "far": [
+        "far"
+      ],
+      "Do": [
+        "do"
+      ],
+      "need": [
+        "need"
+      ],
+      "much": [
+        "much"
+      ],
+      "sugar": [
+        "sugar"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"this\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "this",
+        "duration_sec": 0.884,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "This cup is mine.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I like this song.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -21.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Can you read this text?",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We have a test this week.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "This water is cold.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "What is this?",
+        "duration_sec": 1.289,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "This is for you.",
+        "duration_sec": 1.311,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "I want to buy this.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "This is my sister.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Listen to this.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The fish was this big.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "I never thought it would be this cold.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Make the line this long.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -16.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "I cannot believe we came this far.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -21.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Do you need this much sugar?",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,431 @@
   "word_id": "ox3000-test",
   "word": "test",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/tɛst/",
+  "syllables": [
+    "test"
+  ],
+  "display_word": "test",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "test-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A set of questions to find out what someone knows or can do.",
+      "definition_zh": "测验；考试",
+      "grammar_zh": "take a test 参加考试；pass a test 通过考试。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "学生在课桌上答卷，蓝色试卷突出测验。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We have a math test today.",
+          "zh": "我们今天有数学测验。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "math test",
+              "phrase": "math test",
+              "zh": "数学测验"
+            }
+          ]
+        },
+        {
+          "en": "She passed the test.",
+          "zh": "她通过了考试。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "passed the test",
+              "phrase": "passed the test",
+              "zh": "通过了考试"
+            }
+          ]
+        },
+        {
+          "en": "I need to study for the test.",
+          "zh": "我需要为考试复习。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "study for the test",
+              "phrase": "study for the test",
+              "zh": "为考试复习"
+            }
+          ]
+        },
+        {
+          "en": "The reading test starts at nine.",
+          "zh": "阅读考试九点开始。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "reading test",
+              "phrase": "reading test",
+              "zh": "阅读考试"
+            }
+          ]
+        },
+        {
+          "en": "He took a driving test.",
+          "zh": "他参加了驾驶考试。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "driving test",
+              "phrase": "driving test",
+              "zh": "驾驶考试"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "test-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A way to check how well something works or to find out about someone's health.",
+      "definition_zh": "检查；检测；试验",
+      "grammar_zh": "a blood test 验血；a test of something 对某物的测试。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "医务人员把蓝色采血管放入检测设备。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The doctor asked for a blood test.",
+          "zh": "医生要求验血。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "blood test",
+              "phrase": "blood test",
+              "zh": "验血"
+            }
+          ]
+        },
+        {
+          "en": "The car passed its safety test.",
+          "zh": "这辆车通过了安全测试。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "safety test",
+              "phrase": "safety test",
+              "zh": "安全测试"
+            }
+          ]
+        },
+        {
+          "en": "I need an eye test.",
+          "zh": "我需要做视力检查。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "eye test",
+              "phrase": "eye test",
+              "zh": "视力检查"
+            }
+          ]
+        },
+        {
+          "en": "The team ran a test on the new phone.",
+          "zh": "团队测试了新手机。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ran a test",
+              "phrase": "ran a test",
+              "zh": "进行测试"
+            }
+          ]
+        },
+        {
+          "en": "The test results came back today.",
+          "zh": "检测结果今天出来了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "test results",
+              "phrase": "test results",
+              "zh": "检测结果"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "test-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To find out how much someone knows or how well they can do something.",
+      "definition_zh": "考查；测验",
+      "grammar_zh": "test someone on something 考查某人某方面的知识。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "老师拿着蓝色问题卡口头考查学生。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The teacher will test us on these words.",
+          "zh": "老师会考查我们这些单词。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "test us on",
+              "phrase": "test us on",
+              "zh": "考查我们"
+            }
+          ]
+        },
+        {
+          "en": "Can you test my reading skills?",
+          "zh": "你能测试我的阅读能力吗？",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "test my reading skills",
+              "phrase": "test my reading skills",
+              "zh": "测试我的阅读能力"
+            }
+          ]
+        },
+        {
+          "en": "They test new drivers before they can drive alone.",
+          "zh": "新驾驶员独自驾驶前要接受考试。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "test new drivers",
+              "phrase": "test new drivers",
+              "zh": "考查新驾驶员"
+            }
+          ]
+        },
+        {
+          "en": "This game tests your memory.",
+          "zh": "这个游戏考查你的记忆力。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tests your memory",
+              "phrase": "tests your memory",
+              "zh": "考查记忆力"
+            }
+          ]
+        },
+        {
+          "en": "The questions test my reading skills.",
+          "zh": "这些问题考查我的阅读能力。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "reading skills",
+              "phrase": "reading skills",
+              "zh": "阅读能力"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "test-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To check whether something works or is safe, or to look for a health problem.",
+      "definition_zh": "检验；测试；检测",
+      "grammar_zh": "test something；test for something。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "技术人员按下蓝色按钮检测机器运行。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please test the lights before we leave.",
+          "zh": "我们离开前请测试一下灯。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "test the lights",
+              "phrase": "test the lights",
+              "zh": "测试灯"
+            }
+          ]
+        },
+        {
+          "en": "They tested the water to see if it was safe.",
+          "zh": "他们检测水是否安全。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tested the water",
+              "phrase": "tested the water",
+              "zh": "检测了水"
+            }
+          ]
+        },
+        {
+          "en": "The doctor will test my eyes.",
+          "zh": "医生会检查我的眼睛。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "test my eyes",
+              "phrase": "test my eyes",
+              "zh": "检查我的眼睛"
+            }
+          ]
+        },
+        {
+          "en": "We need to test the new system.",
+          "zh": "我们需要测试新系统。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "test the new system",
+              "phrase": "test the new system",
+              "zh": "测试新系统"
+            }
+          ]
+        },
+        {
+          "en": "He tested the machine twice.",
+          "zh": "他测试了机器两次。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tested the machine",
+              "phrase": "tested the machine",
+              "zh": "测试了机器"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "test-05",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A difficult experience that shows how strong or good someone or something is.",
+      "definition_zh": "考验",
+      "grammar_zh": "a test of patience/strength 等。由检查能力引申至现实挑战。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "徒步者克服陡坡，蓝色山顶旗代表考验目标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The long trip was a test of our ability to stay calm.",
+          "zh": "这次漫长的旅行考验了我们保持冷静的能力。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "test of our ability",
+              "phrase": "test of our ability",
+              "zh": "对我们能力的考验"
+            }
+          ]
+        },
+        {
+          "en": "The storm was a real test for the small boat.",
+          "zh": "暴风雨对小船是一次真正的考验。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "real test",
+              "phrase": "real test",
+              "zh": "真正的考验"
+            }
+          ]
+        },
+        {
+          "en": "The final game will be our biggest test.",
+          "zh": "最后一场比赛将是我们最大的考验。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "biggest test",
+              "phrase": "biggest test",
+              "zh": "最大的考验"
+            }
+          ]
+        },
+        {
+          "en": "It was a test of their friendship.",
+          "zh": "那是对他们友谊的一次考验。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "test of",
+              "phrase": "test of",
+              "zh": "对……的考验"
+            }
+          ]
+        },
+        {
+          "en": "This hard job is a test of my strength.",
+          "zh": "这份艰苦的工作是对我体力的考验。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "test of my strength",
+              "phrase": "test of my strength",
+              "zh": "对我体力的考验"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "test",
+      "tests",
+      "tested",
+      "testing"
+    ],
+    "note_zh": "名词可数；动词后接受测对象，也可用 test for 表示检测某项。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "exam",
+      "meaning_zh": "考试"
+    },
+    {
+      "word": "check",
+      "meaning_zh": "检查"
+    },
+    {
+      "word": "result",
+      "meaning_zh": "结果"
+    }
+  ],
   "source_entries": [
     {
       "entry": "test",
@@ -29,7 +434,668 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): T EH1 S T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 125,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "set": [
+        "set"
+      ],
+      "of": [
+        "of"
+      ],
+      "questions": [
+        "question"
+      ],
+      "to": [
+        "to"
+      ],
+      "find": [
+        "find"
+      ],
+      "out": [
+        "out"
+      ],
+      "what": [
+        "what"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "knows": [
+        "know"
+      ],
+      "or": [
+        "or"
+      ],
+      "can": [
+        "can"
+      ],
+      "do": [
+        "do"
+      ],
+      "We": [
+        "we"
+      ],
+      "have": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "math": [
+        "math"
+      ],
+      "test": [
+        "test"
+      ],
+      "today": [
+        "today"
+      ],
+      "She": [
+        "she"
+      ],
+      "passed": [
+        "pass"
+      ],
+      "the": [
+        "the"
+      ],
+      "I": [
+        "i"
+      ],
+      "need": [
+        "need"
+      ],
+      "study": [
+        "study"
+      ],
+      "for": [
+        "for"
+      ],
+      "The": [
+        "the"
+      ],
+      "reading": [
+        "reading"
+      ],
+      "starts": [
+        "start"
+      ],
+      "at": [
+        "at"
+      ],
+      "nine": [
+        "nine"
+      ],
+      "He": [
+        "he"
+      ],
+      "took": [
+        "take"
+      ],
+      "driving": [
+        "driving"
+      ],
+      "way": [
+        "way"
+      ],
+      "check": [
+        "check"
+      ],
+      "how": [
+        "how"
+      ],
+      "well": [
+        "well"
+      ],
+      "something": [
+        "something"
+      ],
+      "works": [
+        "work"
+      ],
+      "about": [
+        "about"
+      ],
+      "someone's": [
+        "someone"
+      ],
+      "health": [
+        "health"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "blood": [
+        "blood"
+      ],
+      "car": [
+        "car"
+      ],
+      "its": [
+        "its"
+      ],
+      "safety": [
+        "safety"
+      ],
+      "an": [
+        "an"
+      ],
+      "eye": [
+        "eye"
+      ],
+      "team": [
+        "team"
+      ],
+      "ran": [
+        "run"
+      ],
+      "on": [
+        "on"
+      ],
+      "new": [
+        "new"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "results": [
+        "result"
+      ],
+      "came": [
+        "come"
+      ],
+      "back": [
+        "back"
+      ],
+      "To": [
+        "to"
+      ],
+      "much": [
+        "much"
+      ],
+      "they": [
+        "they"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "will": [
+        "will"
+      ],
+      "us": [
+        "us"
+      ],
+      "these": [
+        "this"
+      ],
+      "words": [
+        "word"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "my": [
+        "my"
+      ],
+      "skills": [
+        "skill"
+      ],
+      "They": [
+        "they"
+      ],
+      "drivers": [
+        "driver"
+      ],
+      "before": [
+        "before"
+      ],
+      "drive": [
+        "drive"
+      ],
+      "alone": [
+        "alone"
+      ],
+      "This": [
+        "this"
+      ],
+      "game": [
+        "game"
+      ],
+      "tests": [
+        "test"
+      ],
+      "your": [
+        "your"
+      ],
+      "memory": [
+        "memory"
+      ],
+      "whether": [
+        "whether"
+      ],
+      "is": [
+        "be"
+      ],
+      "safe": [
+        "safe"
+      ],
+      "look": [
+        "look"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "Please": [
+        "please"
+      ],
+      "lights": [
+        "light"
+      ],
+      "we": [
+        "we"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "tested": [
+        "test"
+      ],
+      "water": [
+        "water"
+      ],
+      "see": [
+        "see"
+      ],
+      "if": [
+        "if"
+      ],
+      "it": [
+        "it"
+      ],
+      "was": [
+        "be"
+      ],
+      "eyes": [
+        "eye"
+      ],
+      "system": [
+        "system"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "twice": [
+        "twice"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "experience": [
+        "experience"
+      ],
+      "that": [
+        "that"
+      ],
+      "shows": [
+        "show"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "good": [
+        "good"
+      ],
+      "long": [
+        "long"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "our": [
+        "our"
+      ],
+      "ability": [
+        "ability"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "calm": [
+        "calm"
+      ],
+      "storm": [
+        "storm"
+      ],
+      "real": [
+        "real"
+      ],
+      "small": [
+        "small"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "final": [
+        "final"
+      ],
+      "be": [
+        "be"
+      ],
+      "biggest": [
+        "big"
+      ],
+      "It": [
+        "it"
+      ],
+      "their": [
+        "their"
+      ],
+      "friendship": [
+        "friendship"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "job": [
+        "job"
+      ],
+      "strength": [
+        "strength"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"test\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "test",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We have a math test today.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She passed the test.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I need to study for the test.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -21.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The reading test starts at nine.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He took a driving test.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The doctor asked for a blood test.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The car passed its safety test.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "I need an eye test.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -21.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The team ran a test on the new phone.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The test results came back today.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The teacher will test us on these words.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Can you test my reading skills?",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "They test new drivers before they can drive alone.",
+        "duration_sec": 3.252,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "This game tests your memory.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The questions test my reading skills.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -20.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Please test the lights before we leave.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "They tested the water to see if it was safe.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The doctor will test my eyes.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -21.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We need to test the new system.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He tested the machine twice.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The long trip was a test of our ability to stay calm.",
+        "duration_sec": 3.508,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The storm was a real test for the small boat.",
+        "duration_sec": 2.889,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The final game will be our biggest test.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "It was a test of their friendship.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "This hard job is a test of my strength.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -20.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
