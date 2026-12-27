@@ -2,26 +2,208 @@
   "word_id": "ox3000-site",
   "word": "site",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/saɪt/",
+  "syllables": [
+    "site"
+  ],
+  "display_word": "site",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "site-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a place where something is built, has happened or is found",
+      "definition_zh": "地点；场所；遗址",
+      "grammar_zh": "a building site；the site of an event；on site 表在现场。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "建筑工地有房屋框架，突出工地围栏。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They are looking for a site for the new school.",
+          "zh": "他们正在寻找建新学校的地点。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a site for the new school",
+              "phrase": "a site for the new school",
+              "zh": "新学校的选址"
+            }
+          ]
+        },
+        {
+          "en": "We visited the building site.",
+          "zh": "我们参观了建筑工地。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "building site",
+              "phrase": "building site",
+              "zh": "建筑工地"
+            }
+          ]
+        },
+        {
+          "en": "This is the site of the old church.",
+          "zh": "这里是旧教堂的遗址。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "site of the old church",
+              "phrase": "site of the old church",
+              "zh": "旧教堂的遗址"
+            }
+          ]
+        },
+        {
+          "en": "The workers are on site today.",
+          "zh": "工人今天在现场。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on site",
+              "phrase": "on site",
+              "zh": "在现场"
+            }
+          ]
+        },
+        {
+          "en": "The police arrived at the site of the accident.",
+          "zh": "警察到达了事故现场。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "site of the accident",
+              "phrase": "site of the accident",
+              "zh": "事故现场"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "site-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a place on the internet where you can find information or use a service",
+      "definition_zh": "网站",
+      "grammar_zh": "a news/shopping site；visit a site；site 可指 website。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "笔记本屏幕上显示一个网站首页，突出浏览器窗口。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I use this site to learn new words.",
+          "zh": "我用这个网站学习新单词。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "use this site",
+              "phrase": "use this site",
+              "zh": "使用这个网站"
+            }
+          ]
+        },
+        {
+          "en": "She visited a news site this morning.",
+          "zh": "她今天早上访问了一个新闻网站。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "news site",
+              "phrase": "news site",
+              "zh": "新闻网站"
+            }
+          ]
+        },
+        {
+          "en": "The site is easy to use.",
+          "zh": "这个网站很容易使用。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "site is easy to use",
+              "phrase": "site is easy to use",
+              "zh": "网站易于使用"
+            }
+          ]
+        },
+        {
+          "en": "You can buy books on that site.",
+          "zh": "你可以在那个网站买书。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on that site",
+              "phrase": "on that site",
+              "zh": "在那个网站上"
+            }
+          ]
+        },
+        {
+          "en": "Is this the official site?",
+          "zh": "这是官方网站吗？",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "official site",
+              "phrase": "official site",
+              "zh": "官方网站"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "site",
+      "sites"
+    ],
+    "note_zh": "可数名词；a site for/on/of；website 可简称 site。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "place",
+      "meaning_zh": "地点"
+    },
+    {
+      "word": "location",
+      "meaning_zh": "位置"
+    },
+    {
+      "word": "area",
+      "meaning_zh": "区域"
+    },
+    {
+      "word": "website",
+      "meaning_zh": "网站"
+    }
+  ],
   "source_entries": [
     {
       "entry": "site",
@@ -29,7 +211,308 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S AY1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 55,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "place": [
+        "place"
+      ],
+      "where": [
+        "where"
+      ],
+      "something": [
+        "something"
+      ],
+      "is": [
+        "be"
+      ],
+      "built": [
+        "build"
+      ],
+      "has": [
+        "have"
+      ],
+      "happened": [
+        "happen"
+      ],
+      "or": [
+        "or"
+      ],
+      "found": [
+        "found"
+      ],
+      "They": [
+        "they"
+      ],
+      "are": [
+        "be"
+      ],
+      "looking": [
+        "look"
+      ],
+      "for": [
+        "for"
+      ],
+      "site": [
+        "site"
+      ],
+      "the": [
+        "the"
+      ],
+      "new": [
+        "new"
+      ],
+      "school": [
+        "school"
+      ],
+      "We": [
+        "we"
+      ],
+      "visited": [
+        "visit"
+      ],
+      "building": [
+        "building"
+      ],
+      "This": [
+        "this"
+      ],
+      "of": [
+        "of"
+      ],
+      "old": [
+        "old"
+      ],
+      "church": [
+        "church"
+      ],
+      "The": [
+        "the"
+      ],
+      "workers": [
+        "worker"
+      ],
+      "on": [
+        "on"
+      ],
+      "today": [
+        "today"
+      ],
+      "police": [
+        "police"
+      ],
+      "arrived": [
+        "arrive"
+      ],
+      "at": [
+        "at"
+      ],
+      "accident": [
+        "accident"
+      ],
+      "internet": [
+        "internet"
+      ],
+      "you": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "find": [
+        "find"
+      ],
+      "information": [
+        "information"
+      ],
+      "use": [
+        "use"
+      ],
+      "service": [
+        "service"
+      ],
+      "I": [
+        "i"
+      ],
+      "this": [
+        "this"
+      ],
+      "to": [
+        "to"
+      ],
+      "learn": [
+        "learn"
+      ],
+      "words": [
+        "word"
+      ],
+      "She": [
+        "she"
+      ],
+      "news": [
+        "news"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "easy": [
+        "easy"
+      ],
+      "You": [
+        "you"
+      ],
+      "buy": [
+        "buy"
+      ],
+      "books": [
+        "book"
+      ],
+      "that": [
+        "that"
+      ],
+      "Is": [
+        "be"
+      ],
+      "official": [
+        "official"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"site\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "site",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "They are looking for a site for the new school.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We visited the building site.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "This is the site of the old church.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The workers are on site today.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The police arrived at the site of the accident.",
+        "duration_sec": 2.719,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I use this site to learn new words.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She visited a news site this morning.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The site is easy to use.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -20.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "You can buy books on that site.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Is this the official site?",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

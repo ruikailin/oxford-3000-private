@@ -2,27 +2,439 @@
   "word_id": "ox3000-slow",
   "word": "slow",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B1"
+  ],
   "part_of_speech": [
     "adj.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/sloʊ/",
+  "syllables": [
+    "slow"
+  ],
+  "display_word": "slow",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "slow-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "moving, happening or being done without much speed",
+      "definition_zh": "慢的；缓慢的",
+      "grammar_zh": "a slow walk/train；slow progress；be slow。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "乌龟沿路缓慢前行，突出移动的短轨迹。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This is a slow train.",
+          "zh": "这是一列行驶缓慢的火车。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow train",
+              "phrase": "slow train",
+              "zh": "慢车"
+            }
+          ]
+        },
+        {
+          "en": "We went for a slow walk.",
+          "zh": "我们慢慢地散了一会儿步。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow walk",
+              "phrase": "slow walk",
+              "zh": "慢慢散步"
+            }
+          ]
+        },
+        {
+          "en": "My computer is very slow today.",
+          "zh": "我的电脑今天很慢。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "very slow",
+              "phrase": "very slow",
+              "zh": "非常慢"
+            }
+          ]
+        },
+        {
+          "en": "The work is slow but steady.",
+          "zh": "工作进展缓慢但稳定。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow but steady",
+              "phrase": "slow but steady",
+              "zh": "缓慢但稳定"
+            }
+          ]
+        },
+        {
+          "en": "The bus was slow in the rain.",
+          "zh": "公交车在雨中开得很慢。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bus was slow",
+              "phrase": "bus was slow",
+              "zh": "公交车行驶缓慢"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "slow-02",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "showing a time that is earlier than the correct time",
+      "definition_zh": "（钟表）慢的",
+      "grammar_zh": "a clock/watch is slow；数字 + minutes slow。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两只钟表分别准确显示 3:00 和 2:55，后一只蓝色表圈。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My clock is five minutes slow.",
+          "zh": "我的钟慢了五分钟。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "five minutes slow",
+              "phrase": "five minutes slow",
+              "zh": "慢五分钟"
+            }
+          ]
+        },
+        {
+          "en": "Your watch is slow.",
+          "zh": "你的手表慢了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "watch is slow",
+              "phrase": "watch is slow",
+              "zh": "手表慢了"
+            }
+          ]
+        },
+        {
+          "en": "The kitchen clock is a little slow.",
+          "zh": "厨房里的钟有点慢。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a little slow",
+              "phrase": "a little slow",
+              "zh": "有点慢"
+            }
+          ]
+        },
+        {
+          "en": "This clock is ten minutes slow.",
+          "zh": "这只钟慢了十分钟。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ten minutes slow",
+              "phrase": "ten minutes slow",
+              "zh": "慢十分钟"
+            }
+          ]
+        },
+        {
+          "en": "I was late because my watch was slow.",
+          "zh": "因为手表慢了，我迟到了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "watch was slow",
+              "phrase": "watch was slow",
+              "zh": "手表慢了"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "slow-03",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "to move or make something move at a lower speed",
+      "definition_zh": "放慢；减速",
+      "grammar_zh": "slow down 可不及物或及物；slow a vehicle/process。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "汽车临近人行横道减速，突出短速度线。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please slow down near the school.",
+          "zh": "请在学校附近减速。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow down",
+              "phrase": "slow down",
+              "zh": "减速"
+            }
+          ]
+        },
+        {
+          "en": "He slowed the car before the turn.",
+          "zh": "他转弯前放慢了车速。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slowed the car",
+              "phrase": "slowed the car",
+              "zh": "放慢车速"
+            }
+          ]
+        },
+        {
+          "en": "The train slowed as it reached the station.",
+          "zh": "火车进站时减速了。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "train slowed",
+              "phrase": "train slowed",
+              "zh": "火车减速"
+            }
+          ]
+        },
+        {
+          "en": "Rain can slow traffic.",
+          "zh": "雨水会使交通变慢。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow traffic",
+              "phrase": "slow traffic",
+              "zh": "使交通变慢"
+            }
+          ]
+        },
+        {
+          "en": "She slowed down to let me catch up.",
+          "zh": "她放慢速度让我跟上。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slowed down",
+              "phrase": "slowed down",
+              "zh": "放慢速度"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "slow-04",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "having little activity or business during a period",
+      "definition_zh": "清淡的；不忙的",
+      "grammar_zh": "a slow day/month；business is slow。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "商店没有顾客，店员安静等候，突出空闲的柜台。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Business is slow this week.",
+          "zh": "这周生意清淡。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Business is slow",
+              "phrase": "Business is slow",
+              "zh": "生意清淡"
+            }
+          ]
+        },
+        {
+          "en": "It was a slow day at the shop.",
+          "zh": "商店那天很清闲。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow day",
+              "phrase": "slow day",
+              "zh": "清闲的一天"
+            }
+          ]
+        },
+        {
+          "en": "The restaurant has been slow today.",
+          "zh": "餐厅今天客人不多。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "restaurant has been slow",
+              "phrase": "restaurant has been slow",
+              "zh": "餐厅客人不多"
+            }
+          ]
+        },
+        {
+          "en": "January is usually a slow month here.",
+          "zh": "这里的生意通常在一月份比较清淡。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow month",
+              "phrase": "slow month",
+              "zh": "生意清淡的月份"
+            }
+          ]
+        },
+        {
+          "en": "We cleaned the store on a slow afternoon.",
+          "zh": "我们在清闲的下午打扫了店铺。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow afternoon",
+              "phrase": "slow afternoon",
+              "zh": "清闲的下午"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "slow-05",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "taking a long time to understand, learn or react",
+      "definition_zh": "理解慢的；反应迟缓的",
+      "grammar_zh": "be slow to do；be slow at + 活动；用来评价他人时注意礼貌。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "学习者仔细思考一道题，比同伴稍晚举手，突出思考灯泡。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I am slow to learn new games.",
+          "zh": "我学新游戏比较慢。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow to learn",
+              "phrase": "slow to learn",
+              "zh": "学得慢"
+            }
+          ]
+        },
+        {
+          "en": "He was slow to answer the question.",
+          "zh": "他回答那个问题比较慢。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow to answer",
+              "phrase": "slow to answer",
+              "zh": "回答得慢"
+            }
+          ]
+        },
+        {
+          "en": "She is slow at reading long texts.",
+          "zh": "她阅读长篇文章比较慢。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow at reading",
+              "phrase": "slow at reading",
+              "zh": "阅读较慢"
+            }
+          ]
+        },
+        {
+          "en": "The manager was slow to make a decision.",
+          "zh": "经理迟迟没有做决定。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow to make a decision",
+              "phrase": "slow to make a decision",
+              "zh": "做决定慢"
+            }
+          ]
+        },
+        {
+          "en": "The system is slow to respond.",
+          "zh": "系统响应慢。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "slow to respond",
+              "phrase": "slow to respond",
+              "zh": "响应慢"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "slow",
+      "slower",
+      "slowest",
+      "slows",
+      "slowed",
+      "slowing"
+    ],
+    "note_zh": "形容词比较级 slower；动词 slow down；副词 slowly（本词条限定 adj./v.）。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "fast",
+      "meaning_zh": "快的"
+    },
+    {
+      "word": "speed",
+      "meaning_zh": "速度"
+    },
+    {
+      "word": "quick",
+      "meaning_zh": "迅速的"
+    },
+    {
+      "word": "gradually",
+      "meaning_zh": "逐渐地"
+    }
+  ],
   "source_entries": [
     {
       "entry": "slow",
@@ -35,7 +447,632 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S L OW1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 113,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "moving": [
+        "move"
+      ],
+      "happening": [
+        "happen"
+      ],
+      "or": [
+        "or"
+      ],
+      "being": [
+        "being"
+      ],
+      "done": [
+        "do"
+      ],
+      "without": [
+        "without"
+      ],
+      "much": [
+        "much"
+      ],
+      "speed": [
+        "speed"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "slow": [
+        "slow"
+      ],
+      "train": [
+        "train"
+      ],
+      "We": [
+        "we"
+      ],
+      "went": [
+        "go"
+      ],
+      "for": [
+        "for"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "My": [
+        "my"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "very": [
+        "very"
+      ],
+      "today": [
+        "today"
+      ],
+      "The": [
+        "the"
+      ],
+      "work": [
+        "work"
+      ],
+      "but": [
+        "but"
+      ],
+      "steady": [
+        "steady"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "was": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "showing": [
+        "show"
+      ],
+      "time": [
+        "time"
+      ],
+      "that": [
+        "that"
+      ],
+      "earlier": [
+        "early"
+      ],
+      "than": [
+        "than"
+      ],
+      "correct": [
+        "correct"
+      ],
+      "clock": [
+        "clock"
+      ],
+      "five": [
+        "five"
+      ],
+      "minutes": [
+        "minute"
+      ],
+      "Your": [
+        "your"
+      ],
+      "watch": [
+        "watch"
+      ],
+      "kitchen": [
+        "kitchen"
+      ],
+      "little": [
+        "little"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "I": [
+        "i"
+      ],
+      "late": [
+        "late"
+      ],
+      "because": [
+        "because"
+      ],
+      "my": [
+        "my"
+      ],
+      "to": [
+        "to"
+      ],
+      "move": [
+        "move"
+      ],
+      "make": [
+        "make"
+      ],
+      "something": [
+        "something"
+      ],
+      "at": [
+        "at"
+      ],
+      "lower": [
+        "lower"
+      ],
+      "Please": [
+        "please"
+      ],
+      "down": [
+        "down"
+      ],
+      "near": [
+        "near"
+      ],
+      "school": [
+        "school"
+      ],
+      "He": [
+        "he"
+      ],
+      "slowed": [
+        "slow"
+      ],
+      "car": [
+        "car"
+      ],
+      "before": [
+        "before"
+      ],
+      "turn": [
+        "turn"
+      ],
+      "as": [
+        "as"
+      ],
+      "it": [
+        "it"
+      ],
+      "reached": [
+        "reach"
+      ],
+      "station": [
+        "station"
+      ],
+      "Rain": [
+        "rain"
+      ],
+      "can": [
+        "can"
+      ],
+      "traffic": [
+        "traffic"
+      ],
+      "She": [
+        "she"
+      ],
+      "let": [
+        "let"
+      ],
+      "me": [
+        "me"
+      ],
+      "catch": [
+        "catch"
+      ],
+      "up": [
+        "up"
+      ],
+      "having": [
+        "have"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "business": [
+        "business"
+      ],
+      "during": [
+        "during"
+      ],
+      "period": [
+        "period"
+      ],
+      "Business": [
+        "business"
+      ],
+      "this": [
+        "this"
+      ],
+      "week": [
+        "week"
+      ],
+      "It": [
+        "it"
+      ],
+      "day": [
+        "day"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "restaurant": [
+        "restaurant"
+      ],
+      "has": [
+        "have"
+      ],
+      "been": [
+        "be"
+      ],
+      "January": [
+        "january"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "month": [
+        "month"
+      ],
+      "here": [
+        "here"
+      ],
+      "cleaned": [
+        "clean"
+      ],
+      "store": [
+        "store"
+      ],
+      "on": [
+        "on"
+      ],
+      "afternoon": [
+        "afternoon"
+      ],
+      "taking": [
+        "take"
+      ],
+      "long": [
+        "long"
+      ],
+      "understand": [
+        "understand"
+      ],
+      "learn": [
+        "learn"
+      ],
+      "react": [
+        "react"
+      ],
+      "am": [
+        "be"
+      ],
+      "new": [
+        "new"
+      ],
+      "games": [
+        "game"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "question": [
+        "question"
+      ],
+      "reading": [
+        "reading"
+      ],
+      "texts": [
+        "text"
+      ],
+      "manager": [
+        "manager"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "system": [
+        "system"
+      ],
+      "respond": [
+        "respond"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"slow\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "slow",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "This is a slow train.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We went for a slow walk.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -16.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "My computer is very slow today.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.34,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The work is slow but steady.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The bus was slow in the rain.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "My clock is five minutes slow.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Your watch is slow.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The kitchen clock is a little slow.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "This clock is ten minutes slow.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -20.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "I was late because my watch was slow.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Please slow down near the school.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He slowed the car before the turn.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The train slowed as it reached the station.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Rain can slow traffic.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "She slowed down to let me catch up.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Business is slow this week.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "It was a slow day at the shop.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The restaurant has been slow today.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "January is usually a slow month here.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "We cleaned the store on a slow afternoon.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "I am slow to learn new games.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -22.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "He was slow to answer the question.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "She is slow at reading long texts.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The manager was slow to make a decision.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The system is slow to respond.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
