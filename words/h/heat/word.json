@@ -2,26 +2,356 @@
   "word_id": "ox3000-heat",
   "word": "heat",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/hiːt/",
+  "syllables": [
+    "heat"
+  ],
+  "display_word": "heat",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "heat-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The quality of being hot, or energy that makes things hot.",
+      "definition_zh": "热；热量",
+      "grammar_zh": "the heat of；give off heat；heat from + 来源。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "太阳发出的热量以蓝色波纹示意。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The sun gives us light and heat.",
+          "zh": "太阳给我们光和热。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "light and heat",
+              "phrase": "light and heat",
+              "zh": "光和热"
+            }
+          ]
+        },
+        {
+          "en": "The fire gives off heat.",
+          "zh": "火释放热量。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gives off heat",
+              "phrase": "gives off heat",
+              "zh": "释放热量"
+            }
+          ]
+        },
+        {
+          "en": "I could feel the heat of the sun.",
+          "zh": "我能感觉到太阳的热量。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heat of the sun",
+              "phrase": "heat of the sun",
+              "zh": "太阳的热量"
+            }
+          ]
+        },
+        {
+          "en": "Keep the glass away from heat.",
+          "zh": "让玻璃远离热源。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "away from heat",
+              "phrase": "away from heat",
+              "zh": "远离热源"
+            }
+          ]
+        },
+        {
+          "en": "Metal carries heat well.",
+          "zh": "金属导热性好。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "carries heat",
+              "phrase": "carries heat",
+              "zh": "传导热量"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "heat-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To make something hot or warm.",
+      "definition_zh": "加热；使变热",
+      "grammar_zh": "heat water；heat something up。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "锅里的水在炉上加热，热气上升。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Heat the water before you add the rice.",
+          "zh": "加米前先把水加热。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Heat the water",
+              "phrase": "heat the water",
+              "zh": "加热水"
+            }
+          ]
+        },
+        {
+          "en": "I will heat up the soup.",
+          "zh": "我要把汤热一下。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heat up the soup",
+              "phrase": "heat up the soup",
+              "zh": "加热汤"
+            }
+          ]
+        },
+        {
+          "en": "The sun heats the ground.",
+          "zh": "太阳使地面变热。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heats the ground",
+              "phrase": "heats the ground",
+              "zh": "加热地面"
+            }
+          ]
+        },
+        {
+          "en": "She heated the milk.",
+          "zh": "她把牛奶加热了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heated the milk",
+              "phrase": "heated the milk",
+              "zh": "加热牛奶"
+            }
+          ]
+        },
+        {
+          "en": "We heat our home in winter.",
+          "zh": "我们冬天给家里供暖。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heat our home",
+              "phrase": "heat our home",
+              "zh": "给家里供暖"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "heat-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Very hot weather or a high temperature in a place.",
+      "definition_zh": "炎热；高温",
+      "grammar_zh": "the heat；summer heat；in the heat。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人在炎热夏天用扇子扇风。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I do not like the summer heat.",
+          "zh": "我不喜欢夏日炎热。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "summer heat",
+              "phrase": "summer heat",
+              "zh": "夏日炎热"
+            }
+          ]
+        },
+        {
+          "en": "The heat was too much for us.",
+          "zh": "酷热让我们难以忍受。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "The heat",
+              "phrase": "the heat",
+              "zh": "酷热"
+            }
+          ]
+        },
+        {
+          "en": "Drink enough water in the heat.",
+          "zh": "炎热时喝足够的水。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the heat",
+              "phrase": "in the heat",
+              "zh": "在炎热中"
+            }
+          ]
+        },
+        {
+          "en": "We stayed inside because of the heat.",
+          "zh": "因为天气太热，我们待在室内。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "because of the heat",
+              "phrase": "because of the heat",
+              "zh": "因为酷热"
+            }
+          ]
+        },
+        {
+          "en": "The plants need water in this heat.",
+          "zh": "在这么热的天气里，植物需要水。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in this heat",
+              "phrase": "in this heat",
+              "zh": "在这种炎热天气里"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "heat-04",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A system that makes a building warm.",
+      "definition_zh": "暖气；供暖",
+      "grammar_zh": "turn on/off the heat；美式英语常用。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "房间内供暖设备发出暖气波纹。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please turn on the heat.",
+          "zh": "请打开暖气。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "turn on the heat",
+              "phrase": "turn on the heat",
+              "zh": "打开暖气"
+            }
+          ]
+        },
+        {
+          "en": "The heat is off at night.",
+          "zh": "暖气晚上关掉。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heat is off",
+              "phrase": "heat is off",
+              "zh": "暖气关闭"
+            }
+          ]
+        },
+        {
+          "en": "Our house has no heat today.",
+          "zh": "我们家今天没有暖气。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "has no heat",
+              "phrase": "has no heat",
+              "zh": "没有暖气"
+            }
+          ]
+        },
+        {
+          "en": "The heat keeps the room warm.",
+          "zh": "暖气使房间保持温暖。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "keeps the room warm",
+              "phrase": "keeps the room warm",
+              "zh": "使房间温暖"
+            }
+          ]
+        },
+        {
+          "en": "He turned down the heat.",
+          "zh": "他把暖气调低了。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "turned down the heat",
+              "phrase": "turned down the heat",
+              "zh": "调低暖气"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "heat",
+      "heats",
+      "heated",
+      "heating"
+    ],
+    "note_zh": "名词通常不可数；heat up 表示加热或变热；动词 heat + 宾语。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "hot",
+      "meaning_zh": "热的"
+    },
+    {
+      "word": "warm",
+      "meaning_zh": "温暖的"
+    },
+    {
+      "word": "temperature",
+      "meaning_zh": "温度"
+    }
+  ],
   "source_entries": [
     {
       "entry": "heat",
@@ -29,7 +359,522 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH IY1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 93,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "quality": [
+        "quality"
+      ],
+      "of": [
+        "of"
+      ],
+      "being": [
+        "being"
+      ],
+      "hot": [
+        "hot"
+      ],
+      "or": [
+        "or"
+      ],
+      "energy": [
+        "energy"
+      ],
+      "that": [
+        "that"
+      ],
+      "makes": [
+        "make"
+      ],
+      "things": [
+        "thing"
+      ],
+      "sun": [
+        "sun"
+      ],
+      "gives": [
+        "give"
+      ],
+      "us": [
+        "us"
+      ],
+      "light": [
+        "light"
+      ],
+      "and": [
+        "and"
+      ],
+      "heat": [
+        "heat"
+      ],
+      "fire": [
+        "fire"
+      ],
+      "off": [
+        "off"
+      ],
+      "I": [
+        "i"
+      ],
+      "could": [
+        "could"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "the": [
+        "the"
+      ],
+      "Keep": [
+        "keep"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "away": [
+        "away"
+      ],
+      "from": [
+        "from"
+      ],
+      "Metal": [
+        "metal"
+      ],
+      "carries": [
+        "carry"
+      ],
+      "well": [
+        "well"
+      ],
+      "To": [
+        "to"
+      ],
+      "make": [
+        "make"
+      ],
+      "something": [
+        "something"
+      ],
+      "warm": [
+        "warm"
+      ],
+      "Heat": [
+        "heat"
+      ],
+      "water": [
+        "water"
+      ],
+      "before": [
+        "before"
+      ],
+      "you": [
+        "you"
+      ],
+      "add": [
+        "add"
+      ],
+      "rice": [
+        "rice"
+      ],
+      "will": [
+        "will"
+      ],
+      "up": [
+        "up"
+      ],
+      "soup": [
+        "soup"
+      ],
+      "heats": [
+        "heat"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "She": [
+        "she"
+      ],
+      "heated": [
+        "heat"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "We": [
+        "we"
+      ],
+      "our": [
+        "our"
+      ],
+      "home": [
+        "home"
+      ],
+      "in": [
+        "in"
+      ],
+      "winter": [
+        "winter"
+      ],
+      "Very": [
+        "very"
+      ],
+      "weather": [
+        "weather"
+      ],
+      "a": [
+        "a"
+      ],
+      "high": [
+        "high"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "place": [
+        "place"
+      ],
+      "do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "like": [
+        "like"
+      ],
+      "summer": [
+        "summer"
+      ],
+      "was": [
+        "be"
+      ],
+      "too": [
+        "too"
+      ],
+      "much": [
+        "much"
+      ],
+      "for": [
+        "for"
+      ],
+      "Drink": [
+        "drink"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "stayed": [
+        "stay"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "because": [
+        "because"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "need": [
+        "need"
+      ],
+      "this": [
+        "this"
+      ],
+      "A": [
+        "a"
+      ],
+      "system": [
+        "system"
+      ],
+      "building": [
+        "building"
+      ],
+      "Please": [
+        "please"
+      ],
+      "turn": [
+        "turn"
+      ],
+      "on": [
+        "on"
+      ],
+      "is": [
+        "be"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ],
+      "Our": [
+        "our"
+      ],
+      "house": [
+        "house"
+      ],
+      "has": [
+        "have"
+      ],
+      "no": [
+        "no"
+      ],
+      "today": [
+        "today"
+      ],
+      "keeps": [
+        "keep"
+      ],
+      "room": [
+        "room"
+      ],
+      "He": [
+        "he"
+      ],
+      "turned": [
+        "turn"
+      ],
+      "down": [
+        "down"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"heat\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "heat",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The sun gives us light and heat.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The fire gives off heat.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I could feel the heat of the sun.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -21.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Keep the glass away from heat.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -19.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Metal carries heat well.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Heat the water before you add the rice.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "I will heat up the soup.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -22.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The sun heats the ground.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She heated the milk.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -17.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We heat our home in winter.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I do not like the summer heat.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The heat was too much for us.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Drink enough water in the heat.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "We stayed inside because of the heat.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The plants need water in this heat.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Please turn on the heat.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The heat is off at night.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "Our house has no heat today.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The heat keeps the room warm.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He turned down the heat.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
