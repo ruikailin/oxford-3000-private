@@ -2,27 +2,564 @@
   "word_id": "ox3000-deep",
   "word": "deep",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1"
+  ],
   "part_of_speech": [
     "adj.",
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/diːp/",
+  "syllables": [
+    "deep"
+  ],
+  "display_word": "deep",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "deep-01",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Going a long way down from the top or surface.",
+      "definition_zh": "深的（垂直深度）",
+      "grammar_zh": "deep water 深水；a deep hole 深洞。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "地面有一个很深的洞，旁边较浅的洞作为对比。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The pool is very deep.",
+          "zh": "游泳池很深。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They dug a deep hole.",
+          "zh": "他们挖了一个很深的洞。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep hole",
+              "phrase": "deep hole",
+              "zh": "深洞"
+            }
+          ]
+        },
+        {
+          "en": "Do not go into deep water.",
+          "zh": "不要进入深水区。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep water",
+              "phrase": "deep water",
+              "zh": "深水"
+            }
+          ]
+        },
+        {
+          "en": "How deep is the lake?",
+          "zh": "这个湖有多深？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The snow was deep near the house.",
+          "zh": "房子附近的积雪很深。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "deep-02",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Going a long way from front to back or from the outside toward the inside.",
+      "definition_zh": "（水平或内部）深的；纵深的",
+      "grammar_zh": "a deep cut 很深的切口；a deep shelf 进深大的架子。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一只很深的抽屉从前面到后面有很大空间。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The shelf is deep enough for these books.",
+          "zh": "这个架子足够深，可以放下这些书。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The room is very deep.",
+          "zh": "这个房间从前到后很深。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is a deep cut in the wood.",
+          "zh": "木头上有一道很深的切口。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep cut",
+              "phrase": "deep cut",
+              "zh": "深切口"
+            }
+          ]
+        },
+        {
+          "en": "The bag has a deep pocket.",
+          "zh": "包有一个很深的口袋。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The chair has a deep seat.",
+          "zh": "椅子的座面进深很大。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "deep-03",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "A long way down or into a place.",
+      "definition_zh": "深入；深深地（空间）",
+      "grammar_zh": "deep into 深入；deep inside 深处。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人从洞口往山洞深处走去，蓝色箭头表示向深处。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They went deep into the forest.",
+          "zh": "他们深入森林。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep into the forest",
+              "phrase": "deep into the forest",
+              "zh": "深入森林"
+            }
+          ]
+        },
+        {
+          "en": "The stone sank deep into the water.",
+          "zh": "石头沉入水的深处。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The roots go deep into the ground.",
+          "zh": "根深深扎入地下。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She looked deep inside the box.",
+          "zh": "她向箱子深处看去。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep inside",
+              "phrase": "deep inside",
+              "zh": "在深处"
+            }
+          ]
+        },
+        {
+          "en": "The ship went deep into the sea.",
+          "zh": "船驶向大海深处。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "deep-04",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Having a low, strong sound.",
+      "definition_zh": "（声音）低沉的",
+      "grammar_zh": "a deep voice 低沉的嗓音。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人发出低沉声音，低频波形用蓝色突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He has a deep voice.",
+          "zh": "他嗓音低沉。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep voice",
+              "phrase": "deep voice",
+              "zh": "低沉的嗓音"
+            }
+          ]
+        },
+        {
+          "en": "I heard a deep sound.",
+          "zh": "我听到一个低沉的声音。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The music had a deep sound.",
+          "zh": "音乐有低沉的音色。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She spoke in a deep voice.",
+          "zh": "她用低沉的声音说话。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The dog made a deep sound.",
+          "zh": "那只狗发出了低沉的声音。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "deep-05",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Having a color that is strong and dark.",
+      "definition_zh": "（颜色）浓的；深色的",
+      "grammar_zh": "deep blue 深蓝色；deep red 深红色。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "浅蓝与浓深蓝色块对比，浓深蓝突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The sea was a deep blue.",
+          "zh": "大海呈深蓝色。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep blue",
+              "phrase": "deep blue",
+              "zh": "深蓝色"
+            }
+          ]
+        },
+        {
+          "en": "She wore a deep red dress.",
+          "zh": "她穿着一条深红色连衣裙。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep red",
+              "phrase": "deep red",
+              "zh": "深红色"
+            }
+          ]
+        },
+        {
+          "en": "The walls are a deep green.",
+          "zh": "墙壁是深绿色。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I like the deep color of this cloth.",
+          "zh": "我喜欢这块布料的浓重颜色。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The sky turned a deep orange.",
+          "zh": "天空变成了浓橙色。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "deep-06",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Very strong or important, especially feelings or problems.",
+      "definition_zh": "深切的；强烈的；严重的",
+      "grammar_zh": "deep love 深厚的爱；deep concern 深切关切。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "两位亲人深情拥抱，蓝色爱心突出感情。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She has a deep love for her family.",
+          "zh": "她深深爱着家人。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep love",
+              "phrase": "deep love",
+              "zh": "深厚的爱"
+            }
+          ]
+        },
+        {
+          "en": "He felt deep pain.",
+          "zh": "他感到了深深的痛苦。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is deep concern about the change.",
+          "zh": "人们对这一变化深感担忧。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep concern",
+              "phrase": "deep concern",
+              "zh": "深切关切"
+            }
+          ]
+        },
+        {
+          "en": "They have a deep respect for their teacher.",
+          "zh": "他们非常尊敬老师。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The company is in deep trouble.",
+          "zh": "公司陷入严重困境。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep trouble",
+              "phrase": "deep trouble",
+              "zh": "严重困境"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "deep-07",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Showing careful thought about something that is difficult to understand.",
+      "definition_zh": "深刻的；深奥的",
+      "grammar_zh": "a deep question 深刻的问题；deep understanding 深刻理解。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "一名学生认真思考问题，头顶多层次的思路图。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "That is a deep question.",
+          "zh": "那是个深刻的问题。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep question",
+              "phrase": "deep question",
+              "zh": "深刻的问题"
+            }
+          ]
+        },
+        {
+          "en": "The book has a deep message.",
+          "zh": "这本书有深刻的寓意。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She has a deep understanding of the subject.",
+          "zh": "她对该学科有深刻的理解。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep understanding",
+              "phrase": "deep understanding",
+              "zh": "深刻理解"
+            }
+          ]
+        },
+        {
+          "en": "They had a deep conversation.",
+          "zh": "他们进行了一场深入的交谈。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His ideas are too deep for me.",
+          "zh": "他的想法对我来说太深奥了。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "deep-08",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Complete and difficult to change, especially sleep.",
+      "definition_zh": "（睡眠、状态）深沉的",
+      "grammar_zh": "deep sleep 深度睡眠；a deep sleep 沉睡。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "一个人熟睡，床边微弱响声没有惊醒他。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The baby was in a deep sleep.",
+          "zh": "宝宝正处于沉睡之中。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep sleep",
+              "phrase": "deep sleep",
+              "zh": "深度睡眠"
+            }
+          ]
+        },
+        {
+          "en": "I fell into a deep sleep.",
+          "zh": "我进入了深度睡眠。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He was in a deep sleep when the phone rang.",
+          "zh": "电话响起时他睡得很沉。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The dog was in a deep sleep.",
+          "zh": "狗睡得很沉。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The noise did not wake him from his deep sleep.",
+          "zh": "噪音没有把他从沉睡中唤醒。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "deep-09",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "Fully involved in a state or activity, or far into a period of time.",
+      "definition_zh": "深陷；深入某种状态",
+      "grammar_zh": "deep in thought 陷入沉思；deep in work 埋头工作。",
+      "illustration": "illustrations/sense_09.png",
+      "illustration_alt_zh": "一个人埋头思考，完全没有注意周围。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She was deep in thought.",
+          "zh": "她陷入了沉思。",
+          "audio": "audio/examples/sense_09_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep in thought",
+              "phrase": "deep in thought",
+              "zh": "陷入沉思"
+            }
+          ]
+        },
+        {
+          "en": "They were deep in conversation.",
+          "zh": "他们正深入交谈。",
+          "audio": "audio/examples/sense_09_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep in conversation",
+              "phrase": "deep in conversation",
+              "zh": "深入交谈"
+            }
+          ]
+        },
+        {
+          "en": "He was deep in his work.",
+          "zh": "他全神贯注地工作。",
+          "audio": "audio/examples/sense_09_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We worked deep into the night.",
+          "zh": "我们工作到深夜。",
+          "audio": "audio/examples/sense_09_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deep into the night",
+              "phrase": "deep into the night",
+              "zh": "直到深夜"
+            }
+          ]
+        },
+        {
+          "en": "She was so deep in the book that she did not hear me.",
+          "zh": "她沉浸在书中，没听见我说话。",
+          "audio": "audio/examples/sense_09_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "deep",
+      "deeper",
+      "deepest"
+    ],
+    "note_zh": "形容词和副词；由空间深度引申到声音、颜色、感情、思想和状态。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "depth",
+      "meaning_zh": "深度"
+    },
+    {
+      "word": "wide",
+      "meaning_zh": "宽的"
+    },
+    {
+      "word": "high",
+      "meaning_zh": "高的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "deep",
@@ -35,7 +572,964 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D IY1 P. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 157,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Going": [
+        "go"
+      ],
+      "a": [
+        "a"
+      ],
+      "long": [
+        "long"
+      ],
+      "way": [
+        "way"
+      ],
+      "down": [
+        "down"
+      ],
+      "from": [
+        "from"
+      ],
+      "the": [
+        "the"
+      ],
+      "top": [
+        "top"
+      ],
+      "or": [
+        "or"
+      ],
+      "surface": [
+        "surface"
+      ],
+      "The": [
+        "the"
+      ],
+      "pool": [
+        "pool"
+      ],
+      "is": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "deep": [
+        "deep"
+      ],
+      "They": [
+        "they"
+      ],
+      "dug": [
+        "dig"
+      ],
+      "hole": [
+        "hole"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "go": [
+        "go"
+      ],
+      "into": [
+        "into"
+      ],
+      "water": [
+        "water"
+      ],
+      "How": [
+        "how"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "snow": [
+        "snow"
+      ],
+      "was": [
+        "be"
+      ],
+      "near": [
+        "near"
+      ],
+      "house": [
+        "house"
+      ],
+      "front": [
+        "front"
+      ],
+      "to": [
+        "to"
+      ],
+      "back": [
+        "back"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "toward": [
+        "toward"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "shelf": [
+        "shelf"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "for": [
+        "for"
+      ],
+      "these": [
+        "this"
+      ],
+      "books": [
+        "book"
+      ],
+      "room": [
+        "room"
+      ],
+      "There": [
+        "there"
+      ],
+      "cut": [
+        "cut"
+      ],
+      "in": [
+        "in"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "has": [
+        "have"
+      ],
+      "pocket": [
+        "pocket"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "seat": [
+        "seat"
+      ],
+      "A": [
+        "a"
+      ],
+      "place": [
+        "place"
+      ],
+      "went": [
+        "go"
+      ],
+      "forest": [
+        "forest"
+      ],
+      "stone": [
+        "stone"
+      ],
+      "sank": [
+        "sink"
+      ],
+      "roots": [
+        "root"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "She": [
+        "she"
+      ],
+      "looked": [
+        "look"
+      ],
+      "box": [
+        "box"
+      ],
+      "ship": [
+        "ship"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "Having": [
+        "have"
+      ],
+      "low": [
+        "low"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "He": [
+        "he"
+      ],
+      "voice": [
+        "voice"
+      ],
+      "I": [
+        "i"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "music": [
+        "music"
+      ],
+      "had": [
+        "have"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "made": [
+        "make"
+      ],
+      "color": [
+        "color"
+      ],
+      "that": [
+        "that"
+      ],
+      "and": [
+        "and"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "wore": [
+        "wear"
+      ],
+      "red": [
+        "red"
+      ],
+      "dress": [
+        "dress"
+      ],
+      "walls": [
+        "wall"
+      ],
+      "are": [
+        "be"
+      ],
+      "green": [
+        "green"
+      ],
+      "like": [
+        "like"
+      ],
+      "of": [
+        "of"
+      ],
+      "this": [
+        "this"
+      ],
+      "cloth": [
+        "cloth"
+      ],
+      "sky": [
+        "sky"
+      ],
+      "turned": [
+        "turn"
+      ],
+      "orange": [
+        "orange"
+      ],
+      "Very": [
+        "very"
+      ],
+      "important": [
+        "important"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "feelings": [
+        "feeling"
+      ],
+      "problems": [
+        "problem"
+      ],
+      "love": [
+        "love"
+      ],
+      "her": [
+        "her"
+      ],
+      "family": [
+        "family"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "pain": [
+        "pain"
+      ],
+      "concern": [
+        "concern"
+      ],
+      "about": [
+        "about"
+      ],
+      "change": [
+        "change"
+      ],
+      "have": [
+        "have"
+      ],
+      "respect": [
+        "respect"
+      ],
+      "their": [
+        "their"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "company": [
+        "company"
+      ],
+      "trouble": [
+        "trouble"
+      ],
+      "Showing": [
+        "show"
+      ],
+      "careful": [
+        "careful"
+      ],
+      "thought": [
+        "thought"
+      ],
+      "something": [
+        "something"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "understand": [
+        "understand"
+      ],
+      "That": [
+        "that"
+      ],
+      "question": [
+        "question"
+      ],
+      "book": [
+        "book"
+      ],
+      "message": [
+        "message"
+      ],
+      "understanding": [
+        "understanding"
+      ],
+      "subject": [
+        "subject"
+      ],
+      "conversation": [
+        "conversation"
+      ],
+      "His": [
+        "his"
+      ],
+      "ideas": [
+        "idea"
+      ],
+      "too": [
+        "too"
+      ],
+      "me": [
+        "me"
+      ],
+      "Complete": [
+        "complete"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "fell": [
+        "fall"
+      ],
+      "when": [
+        "when"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "rang": [
+        "ring"
+      ],
+      "noise": [
+        "noise"
+      ],
+      "did": [
+        "do"
+      ],
+      "wake": [
+        "wake"
+      ],
+      "him": [
+        "him"
+      ],
+      "his": [
+        "his"
+      ],
+      "Fully": [
+        "fully"
+      ],
+      "involved": [
+        "involved"
+      ],
+      "state": [
+        "state"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "far": [
+        "far"
+      ],
+      "period": [
+        "period"
+      ],
+      "time": [
+        "time"
+      ],
+      "were": [
+        "be"
+      ],
+      "work": [
+        "work"
+      ],
+      "We": [
+        "we"
+      ],
+      "worked": [
+        "work"
+      ],
+      "night": [
+        "night"
+      ],
+      "so": [
+        "so"
+      ],
+      "she": [
+        "she"
+      ],
+      "hear": [
+        "hear"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 9,
+    "illustrations_present": 9,
+    "audio_expected": 46,
+    "audio_present": 46,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"deep\", \"sense_count\": 9, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "deep",
+        "duration_sec": 0.884,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The pool is very deep.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "They dug a deep hole.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Do not go into deep water.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "How deep is the lake?",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The snow was deep near the house.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The shelf is deep enough for these books.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The room is very deep.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "There is a deep cut in the wood.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The bag has a deep pocket.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The chair has a deep seat.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "They went deep into the forest.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The stone sank deep into the water.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -20.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The roots go deep into the ground.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She looked deep inside the box.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The ship went deep into the sea.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "He has a deep voice.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "I heard a deep sound.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The music had a deep sound.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "She spoke in a deep voice.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The dog made a deep sound.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The sea was a deep blue.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "She wore a deep red dress.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The walls are a deep green.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "I like the deep color of this cloth.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The sky turned a deep orange.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "She has a deep love for her family.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "He felt deep pain.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "There is deep concern about the change.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -21.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "They have a deep respect for their teacher.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The company is in deep trouble.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "That is a deep question.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "The book has a deep message.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -20.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "She has a deep understanding of the subject.",
+        "duration_sec": 2.719,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "They had a deep conversation.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "His ideas are too deep for me.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "The baby was in a deep sleep.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -21.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "I fell into a deep sleep.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -21.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "He was in a deep sleep when the phone rang.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "The dog was in a deep sleep.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "The noise did not wake him from his deep sleep.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      },
+      {
+        "text": "She was deep in thought.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_01.mp3"
+      },
+      {
+        "text": "They were deep in conversation.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_02.mp3"
+      },
+      {
+        "text": "He was deep in his work.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_03.mp3"
+      },
+      {
+        "text": "We worked deep into the night.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_04.mp3"
+      },
+      {
+        "text": "She was so deep in the book that she did not hear me.",
+        "duration_sec": 2.932,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

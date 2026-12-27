@@ -2,26 +2,220 @@
   "word_id": "ox3000-dear",
   "word": "dear",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/dɪr/",
+  "syllables": [
+    "dear"
+  ],
+  "display_word": "dear",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "dear-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Loved or important to someone.",
+      "definition_zh": "亲爱的；珍爱的",
+      "grammar_zh": "a dear friend 亲密朋友；dear to someone 对某人珍贵。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个亲密好友拥抱，蓝色爱心代表珍视。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She is a dear friend of mine.",
+          "zh": "她是我的一位亲密朋友。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dear friend",
+              "phrase": "dear friend",
+              "zh": "亲密朋友"
+            }
+          ]
+        },
+        {
+          "en": "My family is very dear to me.",
+          "zh": "家人对我十分珍贵。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dear to me",
+              "phrase": "dear to me",
+              "zh": "对我珍贵"
+            }
+          ]
+        },
+        {
+          "en": "He lost someone very dear to him.",
+          "zh": "他失去了一位非常珍爱的人。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This place is dear to my heart.",
+          "zh": "这个地方在我心中非常珍贵。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dear to my heart",
+              "phrase": "dear to my heart",
+              "zh": "对我很珍贵"
+            }
+          ]
+        },
+        {
+          "en": "She gave me a picture dear to her.",
+          "zh": "她送给我一张她非常珍爱的照片。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "dear-02",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Used before a name or title at the beginning of a letter or email.",
+      "definition_zh": "（信件称呼）亲爱的；尊敬的",
+      "grammar_zh": "Dear + 姓名或称呼；Dear Sir/Madam 正式称呼。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "信纸开头有清晰的 Dear 称呼位置，只有蓝色第一行突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Dear Mother, I hope you are well.",
+          "zh": "亲爱的妈妈，希望您一切都好。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Dear Sir, I am writing about the job.",
+          "zh": "尊敬的先生，我写信咨询这份工作。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Dear Sir",
+              "phrase": "Dear Sir",
+              "zh": "尊敬的先生"
+            }
+          ]
+        },
+        {
+          "en": "Dear Professor, thank you for your help.",
+          "zh": "尊敬的教授，谢谢您的帮助。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Dear Friend, I miss you.",
+          "zh": "亲爱的朋友，我想你了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Dear Dad, I will come home on Sunday.",
+          "zh": "亲爱的爸爸，我星期天回来。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "dear-03",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Costing a lot of money.",
+      "definition_zh": "（英式）昂贵的",
+      "grammar_zh": "too dear 太贵；美式英语通常用 expensive。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "顾客看到商品高价标签后惊讶。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "That coat is too dear for me.",
+          "zh": "那件外套对我来说太贵了。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too dear",
+              "phrase": "too dear",
+              "zh": "太贵"
+            }
+          ]
+        },
+        {
+          "en": "Food is getting dearer.",
+          "zh": "食品越来越贵了。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The tickets were very dear.",
+          "zh": "票价很贵。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I cannot buy it because it is too dear.",
+          "zh": "我买不起，因为它太贵了。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This is the dearest item in the shop.",
+          "zh": "这是店里最贵的商品。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "dear",
+      "dearer",
+      "dearest"
+    ],
+    "note_zh": "形容词；亲爱的、珍视的；信件开头 Dear...；英式英语也指昂贵。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "love",
+      "meaning_zh": "爱"
+    },
+    {
+      "word": "close",
+      "meaning_zh": "亲近的"
+    },
+    {
+      "word": "expensive",
+      "meaning_zh": "昂贵的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "dear",
@@ -29,7 +223,433 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D IH1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 80,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Loved": [
+        "love"
+      ],
+      "or": [
+        "or"
+      ],
+      "important": [
+        "important"
+      ],
+      "to": [
+        "to"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "She": [
+        "she"
+      ],
+      "is": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "dear": [
+        "dear"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "of": [
+        "of"
+      ],
+      "mine": [
+        "mine"
+      ],
+      "My": [
+        "my"
+      ],
+      "family": [
+        "family"
+      ],
+      "very": [
+        "very"
+      ],
+      "me": [
+        "me"
+      ],
+      "He": [
+        "he"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "him": [
+        "him"
+      ],
+      "This": [
+        "this"
+      ],
+      "place": [
+        "place"
+      ],
+      "my": [
+        "my"
+      ],
+      "heart": [
+        "heart"
+      ],
+      "gave": [
+        "give"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "her": [
+        "her"
+      ],
+      "Used": [
+        "used"
+      ],
+      "before": [
+        "before"
+      ],
+      "name": [
+        "name"
+      ],
+      "title": [
+        "title"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "beginning": [
+        "beginning"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "email": [
+        "email"
+      ],
+      "Dear": [
+        "dear"
+      ],
+      "Mother": [
+        "mother"
+      ],
+      "I": [
+        "i"
+      ],
+      "hope": [
+        "hope"
+      ],
+      "you": [
+        "you"
+      ],
+      "are": [
+        "be"
+      ],
+      "well": [
+        "well"
+      ],
+      "Sir": [
+        "sir"
+      ],
+      "am": [
+        "be"
+      ],
+      "writing": [
+        "writing"
+      ],
+      "about": [
+        "about"
+      ],
+      "job": [
+        "job"
+      ],
+      "Professor": [
+        "professor"
+      ],
+      "thank": [
+        "thank"
+      ],
+      "for": [
+        "for"
+      ],
+      "your": [
+        "your"
+      ],
+      "help": [
+        "help"
+      ],
+      "Friend": [
+        "friend"
+      ],
+      "miss": [
+        "miss"
+      ],
+      "Dad": [
+        "dad"
+      ],
+      "will": [
+        "will"
+      ],
+      "come": [
+        "come"
+      ],
+      "home": [
+        "home"
+      ],
+      "on": [
+        "on"
+      ],
+      "Sunday": [
+        "sunday"
+      ],
+      "Costing": [
+        "cost"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "money": [
+        "money"
+      ],
+      "That": [
+        "that"
+      ],
+      "coat": [
+        "coat"
+      ],
+      "too": [
+        "too"
+      ],
+      "Food": [
+        "food"
+      ],
+      "getting": [
+        "get"
+      ],
+      "dearer": [
+        "dear"
+      ],
+      "The": [
+        "the"
+      ],
+      "tickets": [
+        "ticket"
+      ],
+      "were": [
+        "be"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "buy": [
+        "buy"
+      ],
+      "it": [
+        "it"
+      ],
+      "because": [
+        "because"
+      ],
+      "dearest": [
+        "dear"
+      ],
+      "item": [
+        "item"
+      ],
+      "in": [
+        "in"
+      ],
+      "shop": [
+        "shop"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"dear\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "dear",
+        "duration_sec": 0.884,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She is a dear friend of mine.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -22.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "My family is very dear to me.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.33,
+        "rms_dbfs": -17.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He lost someone very dear to him.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "This place is dear to my heart.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She gave me a picture dear to her.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Dear Mother, I hope you are well.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.19,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Dear Sir, I am writing about the job.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Dear Professor, thank you for your help.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Dear Friend, I miss you.",
+        "duration_sec": 1.82,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Dear Dad, I will come home on Sunday.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "That coat is too dear for me.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Food is getting dearer.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The tickets were very dear.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.3,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "I cannot buy it because it is too dear.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.3,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "This is the dearest item in the shop.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
