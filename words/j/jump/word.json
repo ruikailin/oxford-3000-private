@@ -2,26 +2,431 @@
   "word_id": "ox3000-jump",
   "word": "jump",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/dʒʌmp/",
+  "syllables": [
+    "jump"
+  ],
+  "display_word": "jump",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "jump-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To move quickly off the ground by pushing with your legs.",
+      "definition_zh": "跳；跳跃",
+      "grammar_zh": "jump up/down、jump over；jump into。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "小孩双脚离地跳过低障碍。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The boy jumped over a small wall.",
+          "zh": "男孩跳过了一堵矮墙。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped over",
+              "phrase": "jumped over",
+              "zh": "跳过"
+            }
+          ]
+        },
+        {
+          "en": "The children jumped up and down.",
+          "zh": "孩子们上下跳跃。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped up and down",
+              "phrase": "jumped up and down",
+              "zh": "上下跳"
+            }
+          ]
+        },
+        {
+          "en": "She jumped into the water.",
+          "zh": "她跳进水里。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped into the water",
+              "phrase": "jumped into the water",
+              "zh": "跳进水里"
+            }
+          ]
+        },
+        {
+          "en": "Can you jump that high?",
+          "zh": "你能跳那么高吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jump that high",
+              "phrase": "jump that high",
+              "zh": "跳那么高"
+            }
+          ]
+        },
+        {
+          "en": "The cat jumped onto the chair.",
+          "zh": "猫跳到椅子上。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped onto the chair",
+              "phrase": "jumped onto the chair",
+              "zh": "跳到椅子上"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "jump-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A movement in which a person or animal leaves the ground quickly using the legs.",
+      "definition_zh": "一跳；跳跃动作",
+      "grammar_zh": "take a jump；a high/long jump。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人物跳跃的起点和终点，蓝色弧形箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "That was a high jump.",
+          "zh": "那是一次很高的跳跃。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "high jump",
+              "phrase": "high jump",
+              "zh": "跳得高"
+            }
+          ]
+        },
+        {
+          "en": "She made a long jump.",
+          "zh": "她跳了很远。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long jump",
+              "phrase": "long jump",
+              "zh": "跳得远"
+            }
+          ]
+        },
+        {
+          "en": "The dog went over the wall in one jump.",
+          "zh": "狗一下就跳过了墙。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in one jump",
+              "phrase": "in one jump",
+              "zh": "一跳"
+            }
+          ]
+        },
+        {
+          "en": "He took a small jump over the water.",
+          "zh": "他轻轻一跳跨过水面。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "small jump",
+              "phrase": "small jump",
+              "zh": "一小跳"
+            }
+          ]
+        },
+        {
+          "en": "The jump was easy for him.",
+          "zh": "对他来说这次跳跃很容易。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jump was easy",
+              "phrase": "jump was easy",
+              "zh": "跳跃很容易"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "jump-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To make a sudden movement because you are surprised or afraid.",
+      "definition_zh": "惊跳；吓一跳",
+      "grammar_zh": "jump at a sound；jump with surprise。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人物听到突然的响声惊跳起来。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I jumped when the phone rang.",
+          "zh": "电话铃响时我吓了一跳。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped when",
+              "phrase": "jumped when",
+              "zh": "当……时吓一跳"
+            }
+          ]
+        },
+        {
+          "en": "She jumped at the loud noise.",
+          "zh": "她被巨响吓了一跳。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped at the loud noise",
+              "phrase": "jumped at the loud noise",
+              "zh": "被巨响吓一跳"
+            }
+          ]
+        },
+        {
+          "en": "The sudden sound made me jump.",
+          "zh": "突然的声音让我吓了一跳。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made me jump",
+              "phrase": "made me jump",
+              "zh": "让我吓一跳"
+            }
+          ]
+        },
+        {
+          "en": "He jumped when I called his name.",
+          "zh": "我叫他名字时，他吓了一跳。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped when I called",
+              "phrase": "jumped when I called",
+              "zh": "我叫他时吓一跳"
+            }
+          ]
+        },
+        {
+          "en": "The child jumped with surprise.",
+          "zh": "孩子惊得跳了起来。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped with surprise",
+              "phrase": "jumped with surprise",
+              "zh": "惊跳"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "jump-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To increase suddenly by a large amount.",
+      "definition_zh": "突然增加；猛涨",
+      "grammar_zh": "prices jump；jump by + 数量；jump from ... to ...。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "折线图突然大幅上升，蓝色箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Prices jumped last month.",
+          "zh": "上个月价格突然上涨。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Prices jumped",
+              "phrase": "prices jumped",
+              "zh": "价格猛涨"
+            }
+          ]
+        },
+        {
+          "en": "Sales jumped by ten percent.",
+          "zh": "销售额猛增百分之十。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped by ten percent",
+              "phrase": "jumped by ten percent",
+              "zh": "猛增百分之十"
+            }
+          ]
+        },
+        {
+          "en": "The cost jumped from ten to twenty dollars.",
+          "zh": "费用从十美元猛涨到二十美元。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jumped from ten to twenty dollars",
+              "phrase": "jumped from ten to twenty dollars",
+              "zh": "从十美元猛涨到二十美元"
+            }
+          ]
+        },
+        {
+          "en": "The number of visitors jumped.",
+          "zh": "访客数量突然增加。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "number of visitors jumped",
+              "phrase": "number of visitors jumped",
+              "zh": "访客数量猛增"
+            }
+          ]
+        },
+        {
+          "en": "The temperature jumped quickly.",
+          "zh": "温度迅速升高。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "temperature jumped",
+              "phrase": "temperature jumped",
+              "zh": "温度突升"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "jump-05",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A sudden large increase or change in an amount or level.",
+      "definition_zh": "跃升；突然增加",
+      "grammar_zh": "a jump in prices/sales；a big jump。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "两根柱状图高低悬殊，箭头标出大幅增加。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There was a big jump in sales.",
+          "zh": "销售额出现大幅增长。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "big jump in sales",
+              "phrase": "big jump in sales",
+              "zh": "销售额大幅增长"
+            }
+          ]
+        },
+        {
+          "en": "We saw a jump in prices.",
+          "zh": "我们看到价格突然上涨。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jump in prices",
+              "phrase": "jump in prices",
+              "zh": "价格上涨"
+            }
+          ]
+        },
+        {
+          "en": "The report shows a sudden jump in costs.",
+          "zh": "报告显示成本突然上升。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sudden jump in costs",
+              "phrase": "sudden jump in costs",
+              "zh": "成本突然上涨"
+            }
+          ]
+        },
+        {
+          "en": "There was a jump in the number of students.",
+          "zh": "学生人数突然增加。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jump in the number of students",
+              "phrase": "jump in the number of students",
+              "zh": "学生人数大幅增加"
+            }
+          ]
+        },
+        {
+          "en": "The jump in temperature was unexpected.",
+          "zh": "温度的突然升高出乎意料。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jump in temperature",
+              "phrase": "jump in temperature",
+              "zh": "温度突然升高"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "jump",
+      "jumps",
+      "jumped",
+      "jumping"
+    ],
+    "note_zh": "动词可及物或不及物；名词可数；jump over 或 jump into。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "hop",
+      "meaning_zh": "跳"
+    },
+    {
+      "word": "leap",
+      "meaning_zh": "跳跃"
+    },
+    {
+      "word": "rise",
+      "meaning_zh": "上升"
+    }
+  ],
   "source_entries": [
     {
       "entry": "jump",
@@ -29,7 +434,614 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): JH AH1 M P. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 107,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "move": [
+        "move"
+      ],
+      "quickly": [
+        "quickly"
+      ],
+      "off": [
+        "off"
+      ],
+      "the": [
+        "the"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "by": [
+        "by"
+      ],
+      "pushing": [
+        "push"
+      ],
+      "with": [
+        "with"
+      ],
+      "your": [
+        "your"
+      ],
+      "legs": [
+        "leg"
+      ],
+      "The": [
+        "the"
+      ],
+      "boy": [
+        "boy"
+      ],
+      "jumped": [
+        "jump"
+      ],
+      "over": [
+        "over"
+      ],
+      "a": [
+        "a"
+      ],
+      "small": [
+        "small"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "children": [
+        "child"
+      ],
+      "up": [
+        "up"
+      ],
+      "and": [
+        "and"
+      ],
+      "down": [
+        "down"
+      ],
+      "She": [
+        "she"
+      ],
+      "into": [
+        "into"
+      ],
+      "water": [
+        "water"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "jump": [
+        "jump"
+      ],
+      "that": [
+        "that"
+      ],
+      "high": [
+        "high"
+      ],
+      "cat": [
+        "cat"
+      ],
+      "onto": [
+        "onto"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "A": [
+        "a"
+      ],
+      "movement": [
+        "movement"
+      ],
+      "in": [
+        "in"
+      ],
+      "which": [
+        "which"
+      ],
+      "person": [
+        "person"
+      ],
+      "or": [
+        "or"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "leaves": [
+        "leave"
+      ],
+      "using": [
+        "use"
+      ],
+      "That": [
+        "that"
+      ],
+      "was": [
+        "be"
+      ],
+      "made": [
+        "make"
+      ],
+      "long": [
+        "long"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "went": [
+        "go"
+      ],
+      "one": [
+        "one"
+      ],
+      "He": [
+        "he"
+      ],
+      "took": [
+        "take"
+      ],
+      "easy": [
+        "easy"
+      ],
+      "for": [
+        "for"
+      ],
+      "him": [
+        "him"
+      ],
+      "make": [
+        "make"
+      ],
+      "sudden": [
+        "sudden"
+      ],
+      "because": [
+        "because"
+      ],
+      "are": [
+        "be"
+      ],
+      "surprised": [
+        "surprised"
+      ],
+      "afraid": [
+        "afraid"
+      ],
+      "I": [
+        "i"
+      ],
+      "when": [
+        "when"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "rang": [
+        "ring"
+      ],
+      "at": [
+        "at"
+      ],
+      "loud": [
+        "loud"
+      ],
+      "noise": [
+        "noise"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "me": [
+        "me"
+      ],
+      "called": [
+        "call"
+      ],
+      "his": [
+        "his"
+      ],
+      "name": [
+        "name"
+      ],
+      "child": [
+        "child"
+      ],
+      "surprise": [
+        "surprise"
+      ],
+      "increase": [
+        "increase"
+      ],
+      "suddenly": [
+        "suddenly"
+      ],
+      "large": [
+        "large"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "Prices": [
+        "price"
+      ],
+      "last": [
+        "last"
+      ],
+      "month": [
+        "month"
+      ],
+      "prices": [
+        "price"
+      ],
+      "Sales": [
+        "sale"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "percent": [
+        "percent"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "from": [
+        "from"
+      ],
+      "to": [
+        "to"
+      ],
+      "twenty": [
+        "twenty"
+      ],
+      "dollars": [
+        "dollar"
+      ],
+      "number": [
+        "number"
+      ],
+      "of": [
+        "of"
+      ],
+      "visitors": [
+        "visitor"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "change": [
+        "change"
+      ],
+      "an": [
+        "an"
+      ],
+      "level": [
+        "level"
+      ],
+      "There": [
+        "there"
+      ],
+      "big": [
+        "big"
+      ],
+      "sales": [
+        "sale"
+      ],
+      "We": [
+        "we"
+      ],
+      "saw": [
+        "see"
+      ],
+      "report": [
+        "report"
+      ],
+      "shows": [
+        "show"
+      ],
+      "costs": [
+        "cost"
+      ],
+      "students": [
+        "student"
+      ],
+      "unexpected": [
+        "unexpected"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"jump\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "jump",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The boy jumped over a small wall.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The children jumped up and down.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She jumped into the water.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Can you jump that high?",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.4,
+        "rms_dbfs": -17.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The cat jumped onto the chair.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "That was a high jump.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She made a long jump.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -16.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The dog went over the wall in one jump.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He took a small jump over the water.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The jump was easy for him.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I jumped when the phone rang.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -20.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She jumped at the loud noise.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The sudden sound made me jump.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He jumped when I called his name.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The child jumped with surprise.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Prices jumped last month.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Sales jumped by ten percent.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -20.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The cost jumped from ten to twenty dollars.",
+        "duration_sec": 2.719,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The number of visitors jumped.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The temperature jumped quickly.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "There was a big jump in sales.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "We saw a jump in prices.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The report shows a sudden jump in costs.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "There was a jump in the number of students.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The jump in temperature was unexpected.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
