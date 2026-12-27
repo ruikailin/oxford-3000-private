@@ -2,27 +2,205 @@
   "word_id": "ox3000-mine",
   "word": "mine",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1"
+  ],
   "part_of_speech": [
     "pron.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/maɪn/",
+  "syllables": [
+    "mine"
+  ],
+  "display_word": "mine",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "mine-01",
+      "pos": "pron.",
+      "level": "A2",
+      "pos_zh": "代词",
+      "definition_en": "belonging to me",
+      "definition_zh": "我的（东西）",
+      "grammar_zh": "独立所有格代词，相当于 my + 名词；a friend of mine。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个人旁各有一个包，说话者指向自己的蓝色包",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This book is mine.",
+          "zh": "这本书是我的。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "is mine",
+              "phrase": "is mine",
+              "zh": "是我的"
+            }
+          ]
+        },
+        {
+          "en": "The blue bag is mine.",
+          "zh": "蓝色的包是我的。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bag is mine",
+              "phrase": "bag is mine",
+              "zh": "包是我的"
+            }
+          ]
+        },
+        {
+          "en": "That is a friend of mine.",
+          "zh": "那是我的一位朋友。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a friend of mine",
+              "phrase": "a friend of mine",
+              "zh": "我的一位朋友"
+            }
+          ]
+        },
+        {
+          "en": "Your room is bigger than mine.",
+          "zh": "你的房间比我的大。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bigger than mine",
+              "phrase": "bigger than mine",
+              "zh": "比我的大"
+            }
+          ]
+        },
+        {
+          "en": "These shoes are mine.",
+          "zh": "这些鞋是我的。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "are mine",
+              "phrase": "are mine",
+              "zh": "是我的"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "mine-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "a deep hole in the ground where people take out coal or metal",
+      "definition_zh": "矿井；矿山",
+      "grammar_zh": "a coal mine；work in a mine。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "矿井入口和装满煤块的小矿车",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He works in a coal mine.",
+          "zh": "他在煤矿工作。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "coal mine",
+              "phrase": "coal mine",
+              "zh": "煤矿"
+            }
+          ]
+        },
+        {
+          "en": "There is an old mine near the town.",
+          "zh": "小镇附近有一座旧矿山。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "old mine",
+              "phrase": "old mine",
+              "zh": "旧矿山"
+            }
+          ]
+        },
+        {
+          "en": "They found gold in the mine.",
+          "zh": "他们在矿井里发现了黄金。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "gold in the mine",
+              "phrase": "gold in the mine",
+              "zh": "矿井中的黄金"
+            }
+          ]
+        },
+        {
+          "en": "The mine closed last year.",
+          "zh": "那座矿去年关闭了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mine closed",
+              "phrase": "mine closed",
+              "zh": "矿井关闭"
+            }
+          ]
+        },
+        {
+          "en": "Many workers left the mine.",
+          "zh": "很多工人离开了矿井。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "left the mine",
+              "phrase": "left the mine",
+              "zh": "离开矿井"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "mine"
+    ],
+    "note_zh": "所有格代词 mine 无复数；矿井义有复数 mines。两义为同形词，不强行建立语义引申。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "my",
+      "meaning_zh": "我的"
+    },
+    {
+      "word": "me",
+      "meaning_zh": "我"
+    },
+    {
+      "word": "coal",
+      "meaning_zh": "煤"
+    }
+  ],
   "source_entries": [
     {
       "entry": "mine (belongs to me)",
@@ -35,7 +213,290 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M AY1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 49,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "belonging": [
+        "belong"
+      ],
+      "to": [
+        "to"
+      ],
+      "me": [
+        "me"
+      ],
+      "This": [
+        "this"
+      ],
+      "book": [
+        "book"
+      ],
+      "is": [
+        "be"
+      ],
+      "mine": [
+        "mine"
+      ],
+      "The": [
+        "the"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "That": [
+        "that"
+      ],
+      "a": [
+        "a"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "of": [
+        "of"
+      ],
+      "Your": [
+        "your"
+      ],
+      "room": [
+        "room"
+      ],
+      "bigger": [
+        "big"
+      ],
+      "than": [
+        "than"
+      ],
+      "These": [
+        "this"
+      ],
+      "shoes": [
+        "shoe"
+      ],
+      "are": [
+        "be"
+      ],
+      "deep": [
+        "deep"
+      ],
+      "hole": [
+        "hole"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "where": [
+        "where"
+      ],
+      "people": [
+        "people"
+      ],
+      "take": [
+        "take"
+      ],
+      "out": [
+        "out"
+      ],
+      "coal": [
+        "coal"
+      ],
+      "or": [
+        "or"
+      ],
+      "metal": [
+        "metal"
+      ],
+      "He": [
+        "he"
+      ],
+      "works": [
+        "work"
+      ],
+      "There": [
+        "there"
+      ],
+      "an": [
+        "an"
+      ],
+      "old": [
+        "old"
+      ],
+      "near": [
+        "near"
+      ],
+      "town": [
+        "town"
+      ],
+      "They": [
+        "they"
+      ],
+      "found": [
+        "found"
+      ],
+      "gold": [
+        "gold"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "Many": [
+        "many"
+      ],
+      "workers": [
+        "worker"
+      ],
+      "left": [
+        "left"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"mine\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "mine",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -16.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "This book is mine.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The blue bag is mine.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -20.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "That is a friend of mine.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Your room is bigger than mine.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "These shoes are mine.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "He works in a coal mine.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "There is an old mine near the town.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "They found gold in the mine.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The mine closed last year.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Many workers left the mine.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

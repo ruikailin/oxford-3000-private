@@ -2,26 +2,431 @@
   "word_id": "ox3000-miss",
   "word": "miss",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/mɪs/",
+  "syllables": [
+    "miss"
+  ],
+  "display_word": "miss",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "miss-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to fail to hit, reach or catch something you try to hit, reach or catch",
+      "definition_zh": "没击中；没接住",
+      "grammar_zh": "miss a target；miss the ball。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "篮球从篮筐旁边飞过未投中",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He missed the ball.",
+          "zh": "他没接住球。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the ball",
+              "phrase": "missed the ball",
+              "zh": "没接住球"
+            }
+          ]
+        },
+        {
+          "en": "The ball missed the goal.",
+          "zh": "球没进球门。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the goal",
+              "phrase": "missed the goal",
+              "zh": "没进球门"
+            }
+          ]
+        },
+        {
+          "en": "She missed the target.",
+          "zh": "她没有击中目标。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the target",
+              "phrase": "missed the target",
+              "zh": "没有击中目标"
+            }
+          ]
+        },
+        {
+          "en": "I tried to catch the ball but missed.",
+          "zh": "我试图接球但没接到。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "but missed",
+              "phrase": "but missed",
+              "zh": "但没接到"
+            }
+          ]
+        },
+        {
+          "en": "The player missed the last shot.",
+          "zh": "球员最后一投没中。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the last shot",
+              "phrase": "missed the last shot",
+              "zh": "最后一投没中"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "miss-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to arrive too late for a bus, train or event",
+      "definition_zh": "错过；没赶上",
+      "grammar_zh": "miss the bus/train；miss a meeting。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "乘客跑到站台时公交车已经开走",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I missed the bus this morning.",
+          "zh": "我今天早上没赶上公交车。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the bus",
+              "phrase": "missed the bus",
+              "zh": "没赶上公交车"
+            }
+          ]
+        },
+        {
+          "en": "Hurry or you will miss the train.",
+          "zh": "快点，否则你会错过火车。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "miss the train",
+              "phrase": "miss the train",
+              "zh": "没赶上火车"
+            }
+          ]
+        },
+        {
+          "en": "She missed her flight.",
+          "zh": "她错过了航班。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed her flight",
+              "phrase": "missed her flight",
+              "zh": "错过航班"
+            }
+          ]
+        },
+        {
+          "en": "He missed the start of the film.",
+          "zh": "他错过了电影的开头。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the start",
+              "phrase": "missed the start",
+              "zh": "错过开头"
+            }
+          ]
+        },
+        {
+          "en": "We missed the meeting yesterday.",
+          "zh": "我们昨天没赶上会议。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the meeting",
+              "phrase": "missed the meeting",
+              "zh": "错过会议"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "miss-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to fail to use a chance or take part in something",
+      "definition_zh": "错失机会；未参加",
+      "grammar_zh": "miss a chance；miss school 或 class。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人看到机会之门在眼前关上",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Do not miss this chance.",
+          "zh": "不要错过这次机会。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "miss this chance",
+              "phrase": "miss this chance",
+              "zh": "错过这次机会"
+            }
+          ]
+        },
+        {
+          "en": "She missed a day of school.",
+          "zh": "她有一天没去上学。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed a day of school",
+              "phrase": "missed a day of school",
+              "zh": "缺课一天"
+            }
+          ]
+        },
+        {
+          "en": "He missed a great opportunity.",
+          "zh": "他错过了一个很好的机会。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed a great opportunity",
+              "phrase": "missed a great opportunity",
+              "zh": "错过好机会"
+            }
+          ]
+        },
+        {
+          "en": "I missed the lesson because I was ill.",
+          "zh": "我因为生病错过了这节课。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the lesson",
+              "phrase": "missed the lesson",
+              "zh": "错过这节课"
+            }
+          ]
+        },
+        {
+          "en": "We missed the chance to see the show.",
+          "zh": "我们错过了观看演出的机会。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the chance",
+              "phrase": "missed the chance",
+              "zh": "错过机会"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "miss-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to fail to see, hear or notice something",
+      "definition_zh": "没看到；没听到；没注意到",
+      "grammar_zh": "miss a detail；miss what someone says。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人低头看手机，错过显眼的路标",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Sorry, I missed what you said.",
+          "zh": "对不起，我没听清你说的话。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed what you said",
+              "phrase": "missed what you said",
+              "zh": "没听清你说的话"
+            }
+          ]
+        },
+        {
+          "en": "She missed a small detail.",
+          "zh": "她漏掉了一个小细节。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed a small detail",
+              "phrase": "missed a small detail",
+              "zh": "漏掉小细节"
+            }
+          ]
+        },
+        {
+          "en": "Did you miss the sign on the road?",
+          "zh": "你没注意到路上的标志吗？",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "miss the sign",
+              "phrase": "miss the sign",
+              "zh": "没注意到标志"
+            }
+          ]
+        },
+        {
+          "en": "I missed the news last night.",
+          "zh": "我昨晚没看到新闻。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed the news",
+              "phrase": "missed the news",
+              "zh": "没看到新闻"
+            }
+          ]
+        },
+        {
+          "en": "Read it again so you do not miss anything.",
+          "zh": "再读一遍，以免漏掉任何内容。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "miss anything",
+              "phrase": "miss anything",
+              "zh": "遗漏任何内容"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "miss-05",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to feel sad because someone or something is not with you",
+      "definition_zh": "想念；怀念",
+      "grammar_zh": "miss someone 或 something；miss doing。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一个人抱着远方朋友的照片露出思念的表情",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I miss my family.",
+          "zh": "我想念我的家人。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "miss my family",
+              "phrase": "miss my family",
+              "zh": "想念家人"
+            }
+          ]
+        },
+        {
+          "en": "We miss you very much.",
+          "zh": "我们非常想念你。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "miss you very much",
+              "phrase": "miss you very much",
+              "zh": "非常想念你"
+            }
+          ]
+        },
+        {
+          "en": "She misses her old friends.",
+          "zh": "她想念老朋友。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "misses her old friends",
+              "phrase": "misses her old friends",
+              "zh": "想念老朋友"
+            }
+          ]
+        },
+        {
+          "en": "I miss living near the sea.",
+          "zh": "我怀念住在海边的日子。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "miss living",
+              "phrase": "miss living",
+              "zh": "怀念生活"
+            }
+          ]
+        },
+        {
+          "en": "He missed his home when he was away.",
+          "zh": "他出门在外时想念自己的家。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "missed his home",
+              "phrase": "missed his home",
+              "zh": "想念自己的家"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "miss",
+      "misses",
+      "missed",
+      "missing"
+    ],
+    "note_zh": "规则动词；注意 miss doing；miss someone 表思念。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "lose",
+      "meaning_zh": "失去"
+    },
+    {
+      "word": "catch",
+      "meaning_zh": "赶上"
+    },
+    {
+      "word": "absent",
+      "meaning_zh": "缺席的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "miss",
@@ -29,7 +434,593 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M IH1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 100,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "fail": [
+        "fail"
+      ],
+      "hit": [
+        "hit"
+      ],
+      "reach": [
+        "reach"
+      ],
+      "or": [
+        "or"
+      ],
+      "catch": [
+        "catch"
+      ],
+      "something": [
+        "something"
+      ],
+      "you": [
+        "you"
+      ],
+      "try": [
+        "try"
+      ],
+      "He": [
+        "he"
+      ],
+      "missed": [
+        "miss"
+      ],
+      "the": [
+        "the"
+      ],
+      "ball": [
+        "ball"
+      ],
+      "The": [
+        "the"
+      ],
+      "goal": [
+        "goal"
+      ],
+      "She": [
+        "she"
+      ],
+      "target": [
+        "target"
+      ],
+      "I": [
+        "i"
+      ],
+      "tried": [
+        "try"
+      ],
+      "but": [
+        "but"
+      ],
+      "player": [
+        "player"
+      ],
+      "last": [
+        "last"
+      ],
+      "shot": [
+        "shot"
+      ],
+      "arrive": [
+        "arrive"
+      ],
+      "too": [
+        "too"
+      ],
+      "late": [
+        "late"
+      ],
+      "for": [
+        "for"
+      ],
+      "a": [
+        "a"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "train": [
+        "train"
+      ],
+      "event": [
+        "event"
+      ],
+      "this": [
+        "this"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "Hurry": [
+        "hurry"
+      ],
+      "will": [
+        "will"
+      ],
+      "miss": [
+        "miss"
+      ],
+      "her": [
+        "her"
+      ],
+      "flight": [
+        "flight"
+      ],
+      "start": [
+        "start"
+      ],
+      "of": [
+        "of"
+      ],
+      "film": [
+        "film"
+      ],
+      "We": [
+        "we"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "use": [
+        "use"
+      ],
+      "chance": [
+        "chance"
+      ],
+      "take": [
+        "take"
+      ],
+      "part": [
+        "part"
+      ],
+      "in": [
+        "in"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "day": [
+        "day"
+      ],
+      "school": [
+        "school"
+      ],
+      "great": [
+        "great"
+      ],
+      "opportunity": [
+        "opportunity"
+      ],
+      "lesson": [
+        "lesson"
+      ],
+      "because": [
+        "because"
+      ],
+      "was": [
+        "be"
+      ],
+      "ill": [
+        "ill"
+      ],
+      "see": [
+        "see"
+      ],
+      "show": [
+        "show"
+      ],
+      "hear": [
+        "hear"
+      ],
+      "notice": [
+        "notice"
+      ],
+      "Sorry": [
+        "sorry"
+      ],
+      "what": [
+        "what"
+      ],
+      "said": [
+        "say"
+      ],
+      "small": [
+        "small"
+      ],
+      "detail": [
+        "detail"
+      ],
+      "Did": [
+        "do"
+      ],
+      "sign": [
+        "sign"
+      ],
+      "on": [
+        "on"
+      ],
+      "road": [
+        "road"
+      ],
+      "news": [
+        "news"
+      ],
+      "night": [
+        "night"
+      ],
+      "Read": [
+        "read"
+      ],
+      "it": [
+        "it"
+      ],
+      "again": [
+        "again"
+      ],
+      "so": [
+        "so"
+      ],
+      "do": [
+        "do"
+      ],
+      "anything": [
+        "anything"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "sad": [
+        "sad"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "is": [
+        "be"
+      ],
+      "with": [
+        "with"
+      ],
+      "my": [
+        "my"
+      ],
+      "family": [
+        "family"
+      ],
+      "very": [
+        "very"
+      ],
+      "much": [
+        "much"
+      ],
+      "misses": [
+        "miss"
+      ],
+      "old": [
+        "old"
+      ],
+      "friends": [
+        "friend"
+      ],
+      "living": [
+        "living"
+      ],
+      "near": [
+        "near"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "his": [
+        "his"
+      ],
+      "home": [
+        "home"
+      ],
+      "when": [
+        "when"
+      ],
+      "he": [
+        "he"
+      ],
+      "away": [
+        "away"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"miss\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "miss",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.4,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "He missed the ball.",
+        "duration_sec": 1.332,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The ball missed the goal.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She missed the target.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I tried to catch the ball but missed.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The player missed the last shot.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I missed the bus this morning.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Hurry or you will miss the train.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She missed her flight.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -16.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He missed the start of the film.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We missed the meeting yesterday.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Do not miss this chance.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -16.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She missed a day of school.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -16.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "He missed a great opportunity.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "I missed the lesson because I was ill.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We missed the chance to see the show.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Sorry, I missed what you said.",
+        "duration_sec": 1.971,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She missed a small detail.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -17.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "Did you miss the sign on the road?",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "I missed the news last night.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Read it again so you do not miss anything.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "I miss my family.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -21.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "We miss you very much.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "She misses her old friends.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "I miss living near the sea.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.37,
+        "rms_dbfs": -21.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "He missed his home when he was away.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
