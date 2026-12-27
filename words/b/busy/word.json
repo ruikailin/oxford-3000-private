@@ -2,26 +2,284 @@
   "word_id": "ox3000-busy",
   "word": "busy",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈbɪzi/",
+  "syllables": [
+    "bus",
+    "y"
+  ],
+  "display_word": "busy",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "busy-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Having a lot of things to do and not much free time.",
+      "definition_zh": "忙碌的；没空的",
+      "grammar_zh": "be busy with 忙于；too busy to do something 太忙而不能做某事。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人在桌前同时处理电脑和许多文件。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I am busy with my work.",
+          "zh": "我正忙于工作。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "busy with",
+              "phrase": "busy with",
+              "zh": "忙于"
+            }
+          ]
+        },
+        {
+          "en": "She is too busy to talk now.",
+          "zh": "她现在太忙了，不能说话。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too busy to talk",
+              "phrase": "too busy to talk",
+              "zh": "忙得无法说话"
+            }
+          ]
+        },
+        {
+          "en": "He is busy cooking dinner.",
+          "zh": "他正忙着做晚餐。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "busy cooking",
+              "phrase": "busy cooking",
+              "zh": "忙着做饭"
+            }
+          ]
+        },
+        {
+          "en": "Are you busy this afternoon?",
+          "zh": "你今天下午忙吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My father is always busy.",
+          "zh": "我父亲总是很忙。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "busy-02",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Full of activity or people, especially a place or time.",
+      "definition_zh": "繁忙的；热闹的",
+      "grammar_zh": "busy street 繁忙街道；a busy day 忙碌的一天。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "热闹的街道上有许多行人和车辆。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This is a busy street.",
+          "zh": "这是一条繁忙的街道。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "busy street",
+              "phrase": "busy street",
+              "zh": "繁忙街道"
+            }
+          ]
+        },
+        {
+          "en": "The store is very busy today.",
+          "zh": "商店今天非常繁忙。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We had a busy day at the hospital.",
+          "zh": "我们在医院度过了忙碌的一天。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "busy day",
+              "phrase": "busy day",
+              "zh": "忙碌的一天"
+            }
+          ]
+        },
+        {
+          "en": "The airport gets busy in the morning.",
+          "zh": "机场早上变得繁忙。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Friday is the busiest day of the week.",
+          "zh": "星期五是一周最忙的一天。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "busy-03",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "A phone line that someone is already using.",
+      "definition_zh": "（电话）占线的",
+      "grammar_zh": "the line is busy 电话占线；busy signal 占线信号。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一人打电话，另一部电话正由其他人通话，蓝色电话和信号符号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I called, but the line was busy.",
+          "zh": "我打了电话，但线路占线。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "line was busy",
+              "phrase": "line was busy",
+              "zh": "线路占线"
+            }
+          ]
+        },
+        {
+          "en": "The phone is busy.",
+          "zh": "电话正在占线。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her number was busy all morning.",
+          "zh": "她的电话号码整个上午都占线。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Try again if the line is busy.",
+          "zh": "如果线路占线，请再试一次。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I heard a busy signal.",
+          "zh": "我听到占线信号。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "busy signal",
+              "phrase": "busy signal",
+              "zh": "占线信号"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "busy-04",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Having too many different colors, shapes, or small details to look simple.",
+      "definition_zh": "（图案、设计）过于繁杂的",
+      "grammar_zh": "a busy design 繁杂的设计。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "两块布对比，一块简单，另一块有密集蓝色图案。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The design is too busy for me.",
+          "zh": "我觉得这个设计太繁杂了。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too busy",
+              "phrase": "too busy",
+              "zh": "过于繁杂"
+            }
+          ]
+        },
+        {
+          "en": "This shirt has a busy design.",
+          "zh": "这件衬衫的图案很繁杂。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The page looks busy with all those pictures.",
+          "zh": "那么多图片让页面显得杂乱。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She wants a less busy room.",
+          "zh": "她想要一个布置更简洁的房间。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The wall looks busy because of all the colors.",
+          "zh": "那么多颜色让墙面看起来很杂乱。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "busy",
+      "busier",
+      "busiest"
+    ],
+    "note_zh": "busy with something 忙于某事；busy doing something 忙着做某事。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "work",
+      "meaning_zh": "工作"
+    },
+    {
+      "word": "free",
+      "meaning_zh": "空闲的"
+    },
+    {
+      "word": "active",
+      "meaning_zh": "活跃的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "busy",
@@ -29,7 +287,537 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B IH1 Z IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 98,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Having": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ],
+      "things": [
+        "thing"
+      ],
+      "to": [
+        "to"
+      ],
+      "do": [
+        "do"
+      ],
+      "and": [
+        "and"
+      ],
+      "not": [
+        "not"
+      ],
+      "much": [
+        "much"
+      ],
+      "free": [
+        "free"
+      ],
+      "time": [
+        "time"
+      ],
+      "I": [
+        "i"
+      ],
+      "am": [
+        "be"
+      ],
+      "busy": [
+        "busy"
+      ],
+      "with": [
+        "with"
+      ],
+      "my": [
+        "my"
+      ],
+      "work": [
+        "work"
+      ],
+      "She": [
+        "she"
+      ],
+      "is": [
+        "be"
+      ],
+      "too": [
+        "too"
+      ],
+      "talk": [
+        "talk"
+      ],
+      "now": [
+        "now"
+      ],
+      "He": [
+        "he"
+      ],
+      "cooking": [
+        "cooking"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "Are": [
+        "be"
+      ],
+      "you": [
+        "you"
+      ],
+      "this": [
+        "this"
+      ],
+      "afternoon": [
+        "afternoon"
+      ],
+      "My": [
+        "my"
+      ],
+      "father": [
+        "father"
+      ],
+      "always": [
+        "always"
+      ],
+      "Full": [
+        "full"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "or": [
+        "or"
+      ],
+      "people": [
+        "people"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "place": [
+        "place"
+      ],
+      "This": [
+        "this"
+      ],
+      "street": [
+        "street"
+      ],
+      "The": [
+        "the"
+      ],
+      "store": [
+        "store"
+      ],
+      "very": [
+        "very"
+      ],
+      "today": [
+        "today"
+      ],
+      "We": [
+        "we"
+      ],
+      "had": [
+        "have"
+      ],
+      "day": [
+        "day"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "hospital": [
+        "hospital"
+      ],
+      "airport": [
+        "airport"
+      ],
+      "gets": [
+        "get"
+      ],
+      "in": [
+        "in"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "Friday": [
+        "friday"
+      ],
+      "busiest": [
+        "busy"
+      ],
+      "week": [
+        "week"
+      ],
+      "A": [
+        "a"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "line": [
+        "line"
+      ],
+      "that": [
+        "that"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "already": [
+        "already"
+      ],
+      "using": [
+        "use"
+      ],
+      "called": [
+        "call"
+      ],
+      "but": [
+        "but"
+      ],
+      "was": [
+        "be"
+      ],
+      "Her": [
+        "her"
+      ],
+      "number": [
+        "number"
+      ],
+      "all": [
+        "all"
+      ],
+      "Try": [
+        "try"
+      ],
+      "again": [
+        "again"
+      ],
+      "if": [
+        "if"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "signal": [
+        "signal"
+      ],
+      "many": [
+        "many"
+      ],
+      "different": [
+        "different"
+      ],
+      "colors": [
+        "color"
+      ],
+      "shapes": [
+        "shape"
+      ],
+      "small": [
+        "small"
+      ],
+      "details": [
+        "detail"
+      ],
+      "look": [
+        "look"
+      ],
+      "simple": [
+        "simple"
+      ],
+      "design": [
+        "design"
+      ],
+      "for": [
+        "for"
+      ],
+      "me": [
+        "me"
+      ],
+      "shirt": [
+        "shirt"
+      ],
+      "has": [
+        "have"
+      ],
+      "page": [
+        "page"
+      ],
+      "looks": [
+        "look"
+      ],
+      "those": [
+        "that"
+      ],
+      "pictures": [
+        "picture"
+      ],
+      "wants": [
+        "want"
+      ],
+      "less": [
+        "less"
+      ],
+      "room": [
+        "room"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "because": [
+        "because"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"busy\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "busy",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I am busy with my work.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She is too busy to talk now.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He is busy cooking dinner.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Are you busy this afternoon?",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "My father is always busy.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "This is a busy street.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The store is very busy today.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We had a busy day at the hospital.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The airport gets busy in the morning.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Friday is the busiest day of the week.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I called, but the line was busy.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The phone is busy.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Her number was busy all morning.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Try again if the line is busy.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I heard a busy signal.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -21.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The design is too busy for me.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "This shirt has a busy design.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The page looks busy with all those pictures.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "She wants a less busy room.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The wall looks busy because of all the colors.",
+        "duration_sec": 2.868,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -18.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

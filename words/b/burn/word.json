@@ -2,27 +2,467 @@
   "word_id": "ox3000-burn",
   "word": "burn",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/bɜrn/",
+  "syllables": [
+    "burn"
+  ],
+  "display_word": "burn",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "burn-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To be on fire or give light and heat from a fire.",
+      "definition_zh": "燃烧；着火",
+      "grammar_zh": "a fire burns 火燃烧；burn brightly 明亮地燃烧。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "壁炉中的木柴燃烧，火焰用橙红色突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The fire burned all night.",
+          "zh": "火烧了一整夜。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The wood is burning.",
+          "zh": "木头正在燃烧。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We saw a fire burning in the distance.",
+          "zh": "我们看到远处有火在燃烧。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The small fire burned for an hour.",
+          "zh": "小火烧了一个小时。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The fire is still burning.",
+          "zh": "火还在燃烧。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "burn-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To use fire to damage or destroy something.",
+      "definition_zh": "烧毁；烧掉",
+      "grammar_zh": "burn something 烧掉某物；burn down 烧毁建筑。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一张纸的角落已烧焦，旁边废纸未受损。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The fire burned the old chair.",
+          "zh": "大火烧毁了旧椅子。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The house burned down.",
+          "zh": "房子被烧毁了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "burned down",
+              "phrase": "burned down",
+              "zh": "烧毁"
+            }
+          ]
+        },
+        {
+          "en": "The fire burned the letter.",
+          "zh": "火烧掉了那封信。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The fire burned the roof of the old building.",
+          "zh": "大火烧毁了旧建筑的屋顶。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The fire burned part of the forest.",
+          "zh": "大火烧毁了部分森林。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "burn-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To use a material to make heat, light, or power.",
+      "definition_zh": "燃烧（燃料）；消耗燃料",
+      "grammar_zh": "burn gas 燃烧天然气；burn fuel 消耗燃料。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一辆车旁显示燃料指针下降，用图示表现消耗。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The car burns a lot of gas.",
+          "zh": "这辆车很费油。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "burns a lot of gas",
+              "phrase": "burns a lot of gas",
+              "zh": "消耗很多汽油"
+            }
+          ]
+        },
+        {
+          "en": "This machine burns fuel to make power.",
+          "zh": "这台机器通过消耗燃料产生动力。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The old bus burns more fuel than the new one.",
+          "zh": "旧公交车比新车消耗更多燃料。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Many homes burn gas to heat water.",
+          "zh": "很多家庭使用天然气加热水。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The car burns less gas on this road.",
+          "zh": "这辆车在这条路上耗油更少。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "burn-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To cook food too much so that it becomes black or tastes bad.",
+      "definition_zh": "烧焦；煮糊",
+      "grammar_zh": "burn the food 烧焦食物；burn the bread 烤焦面包。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "盘子里一片烤焦的黑色面包，另一片正常。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I burned the bread this morning.",
+          "zh": "我今天早上把面包烤焦了。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "burned the bread",
+              "phrase": "burned the bread",
+              "zh": "把面包烤焦"
+            }
+          ]
+        },
+        {
+          "en": "Do not burn the eggs.",
+          "zh": "不要把鸡蛋煎糊。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She burned the food while talking on the phone.",
+          "zh": "她打电话时把食物煮糊了。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The cake burned in the oven.",
+          "zh": "蛋糕在烤箱里烤焦了。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The rice will burn if you cook it too long.",
+          "zh": "米饭煮得太久就会糊。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "burn-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To hurt your skin with heat or the strong light of the sun.",
+      "definition_zh": "烧伤；烫伤；晒伤",
+      "grammar_zh": "burn your hand 烫伤手；get burned 被烫伤或晒伤。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "人手碰到热锅后一只手出现一小块红色，无伤口特写。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I burned my hand on the hot pan.",
+          "zh": "我被热锅烫伤了手。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "burned my hand",
+              "phrase": "burned my hand",
+              "zh": "烫伤了手"
+            }
+          ]
+        },
+        {
+          "en": "He burned his arm while cooking.",
+          "zh": "他做饭时烫伤了手臂。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The sun burned my face.",
+          "zh": "太阳把我的脸晒伤了。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Be careful not to burn your fingers.",
+          "zh": "小心不要烫伤手指。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She got burned at the beach.",
+          "zh": "她在海滩晒伤了。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "got burned",
+              "phrase": "got burned",
+              "zh": "晒伤"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "burn-06",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "An injury to the skin caused by heat or the strong light of the sun.",
+      "definition_zh": "烧伤；烫伤；晒伤",
+      "grammar_zh": "a serious burn 严重烧伤；a burn on one's hand 手上的烫伤。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "一个人向医生展示手背上一小块红色烫伤，无血腥。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He has a small burn on his hand.",
+          "zh": "他手上有一小块烫伤。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "burn on his hand",
+              "phrase": "burn on his hand",
+              "zh": "手上的烫伤"
+            }
+          ]
+        },
+        {
+          "en": "The doctor looked at the burn.",
+          "zh": "医生查看了烧伤处。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The burn was red and painful.",
+          "zh": "烫伤处又红又痛。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She had a burn on her arm.",
+          "zh": "她手臂上有一处烫伤。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The nurse checked the serious burn.",
+          "zh": "护士检查了严重的烧伤。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "serious burn",
+              "phrase": "serious burn",
+              "zh": "严重烧伤"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "burn-07",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To feel as if part of your body is very hot.",
+      "definition_zh": "有灼烧感；火辣辣地疼",
+      "grammar_zh": "eyes burn 眼睛有灼热感；throat burns 喉咙灼痛。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "人吃辣椒后用手扇嘴，嘴旁有红色热感符号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My mouth burns after eating this hot food.",
+          "zh": "吃了这道辣菜后我嘴里火辣辣的。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her eyes were burning.",
+          "zh": "她眼睛有灼热感。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My throat is burning.",
+          "zh": "我的喉咙灼痛。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He said his skin burned after the long walk.",
+          "zh": "他长时间步行后说皮肤有灼热感。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The hot food made my mouth burn.",
+          "zh": "辣食物让我嘴里有灼烧感。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "burn-08",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To use energy from food when your body works.",
+      "definition_zh": "消耗能量；消耗热量",
+      "grammar_zh": "burn energy 消耗能量；burn calories 消耗卡路里（常见词组）。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "一个人跑步，旁边简洁能量图标显示下降。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Running helps you burn energy.",
+          "zh": "跑步帮助你消耗能量。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "burn energy",
+              "phrase": "burn energy",
+              "zh": "消耗能量"
+            }
+          ]
+        },
+        {
+          "en": "You burn more energy when you move.",
+          "zh": "活动时你会消耗更多能量。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The body burns energy even when you sleep.",
+          "zh": "即使睡觉，身体也消耗能量。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Walking can help your body burn energy.",
+          "zh": "步行可以帮助身体消耗能量。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We burn energy during exercise.",
+          "zh": "我们锻炼时会消耗能量。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "burn",
+      "burns",
+      "burning",
+      "burned",
+      "burnt"
+    ],
+    "note_zh": "burn–burned/burnt–burned/burnt；及物和不及物均可；名词指烧伤。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "fire",
+      "meaning_zh": "火"
+    },
+    {
+      "word": "heat",
+      "meaning_zh": "热量"
+    },
+    {
+      "word": "hot",
+      "meaning_zh": "热的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "burn",
@@ -35,7 +475,917 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B ER1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 158,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "be": [
+        "be"
+      ],
+      "on": [
+        "on"
+      ],
+      "fire": [
+        "fire"
+      ],
+      "or": [
+        "or"
+      ],
+      "give": [
+        "give"
+      ],
+      "light": [
+        "light"
+      ],
+      "and": [
+        "and"
+      ],
+      "heat": [
+        "heat"
+      ],
+      "from": [
+        "from"
+      ],
+      "a": [
+        "a"
+      ],
+      "The": [
+        "the"
+      ],
+      "burned": [
+        "burn"
+      ],
+      "all": [
+        "all"
+      ],
+      "night": [
+        "night"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "is": [
+        "be"
+      ],
+      "burning": [
+        "burn"
+      ],
+      "We": [
+        "we"
+      ],
+      "saw": [
+        "see"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "distance": [
+        "distance"
+      ],
+      "small": [
+        "small"
+      ],
+      "for": [
+        "for"
+      ],
+      "an": [
+        "an"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "still": [
+        "still"
+      ],
+      "use": [
+        "use"
+      ],
+      "to": [
+        "to"
+      ],
+      "damage": [
+        "damage"
+      ],
+      "destroy": [
+        "destroy"
+      ],
+      "something": [
+        "something"
+      ],
+      "old": [
+        "old"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "house": [
+        "house"
+      ],
+      "down": [
+        "down"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "roof": [
+        "roof"
+      ],
+      "of": [
+        "of"
+      ],
+      "building": [
+        "building"
+      ],
+      "part": [
+        "part"
+      ],
+      "forest": [
+        "forest"
+      ],
+      "material": [
+        "material"
+      ],
+      "make": [
+        "make"
+      ],
+      "power": [
+        "power"
+      ],
+      "car": [
+        "car"
+      ],
+      "burns": [
+        "burn"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "gas": [
+        "gas"
+      ],
+      "This": [
+        "this"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "fuel": [
+        "fuel"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "more": [
+        "more"
+      ],
+      "than": [
+        "than"
+      ],
+      "new": [
+        "new"
+      ],
+      "one": [
+        "one"
+      ],
+      "Many": [
+        "many"
+      ],
+      "homes": [
+        "home"
+      ],
+      "burn": [
+        "burn"
+      ],
+      "water": [
+        "water"
+      ],
+      "less": [
+        "less"
+      ],
+      "this": [
+        "this"
+      ],
+      "road": [
+        "road"
+      ],
+      "cook": [
+        "cook"
+      ],
+      "food": [
+        "food"
+      ],
+      "too": [
+        "too"
+      ],
+      "much": [
+        "much"
+      ],
+      "so": [
+        "so"
+      ],
+      "that": [
+        "that"
+      ],
+      "it": [
+        "it"
+      ],
+      "becomes": [
+        "become"
+      ],
+      "black": [
+        "black"
+      ],
+      "tastes": [
+        "taste"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "I": [
+        "i"
+      ],
+      "bread": [
+        "bread"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "eggs": [
+        "egg"
+      ],
+      "She": [
+        "she"
+      ],
+      "while": [
+        "while"
+      ],
+      "talking": [
+        "talk"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "oven": [
+        "oven"
+      ],
+      "rice": [
+        "rice"
+      ],
+      "will": [
+        "will"
+      ],
+      "if": [
+        "if"
+      ],
+      "you": [
+        "you"
+      ],
+      "long": [
+        "long"
+      ],
+      "hurt": [
+        "hurt"
+      ],
+      "your": [
+        "your"
+      ],
+      "skin": [
+        "skin"
+      ],
+      "with": [
+        "with"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "sun": [
+        "sun"
+      ],
+      "my": [
+        "my"
+      ],
+      "hand": [
+        "hand"
+      ],
+      "hot": [
+        "hot"
+      ],
+      "pan": [
+        "pan"
+      ],
+      "He": [
+        "he"
+      ],
+      "his": [
+        "his"
+      ],
+      "arm": [
+        "arm"
+      ],
+      "cooking": [
+        "cooking"
+      ],
+      "face": [
+        "face"
+      ],
+      "Be": [
+        "be"
+      ],
+      "careful": [
+        "careful"
+      ],
+      "fingers": [
+        "finger"
+      ],
+      "got": [
+        "get"
+      ],
+      "at": [
+        "at"
+      ],
+      "beach": [
+        "beach"
+      ],
+      "An": [
+        "an"
+      ],
+      "injury": [
+        "injury"
+      ],
+      "caused": [
+        "cause"
+      ],
+      "by": [
+        "by"
+      ],
+      "has": [
+        "have"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "looked": [
+        "look"
+      ],
+      "was": [
+        "be"
+      ],
+      "red": [
+        "red"
+      ],
+      "painful": [
+        "painful"
+      ],
+      "had": [
+        "have"
+      ],
+      "her": [
+        "her"
+      ],
+      "nurse": [
+        "nurse"
+      ],
+      "checked": [
+        "check"
+      ],
+      "serious": [
+        "serious"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "as": [
+        "as"
+      ],
+      "body": [
+        "body"
+      ],
+      "very": [
+        "very"
+      ],
+      "My": [
+        "my"
+      ],
+      "mouth": [
+        "mouth"
+      ],
+      "after": [
+        "after"
+      ],
+      "eating": [
+        "eat"
+      ],
+      "Her": [
+        "her"
+      ],
+      "eyes": [
+        "eye"
+      ],
+      "were": [
+        "be"
+      ],
+      "throat": [
+        "throat"
+      ],
+      "said": [
+        "say"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "made": [
+        "make"
+      ],
+      "energy": [
+        "energy"
+      ],
+      "when": [
+        "when"
+      ],
+      "works": [
+        "work"
+      ],
+      "Running": [
+        "running"
+      ],
+      "helps": [
+        "help"
+      ],
+      "You": [
+        "you"
+      ],
+      "move": [
+        "move"
+      ],
+      "even": [
+        "even"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "Walking": [
+        "walk"
+      ],
+      "can": [
+        "can"
+      ],
+      "help": [
+        "help"
+      ],
+      "during": [
+        "during"
+      ],
+      "exercise": [
+        "exercise"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 41,
+    "audio_present": 41,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"burn\", \"sense_count\": 8, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "burn",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The fire burned all night.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The wood is burning.",
+        "duration_sec": 1.396,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We saw a fire burning in the distance.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The small fire burned for an hour.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The fire is still burning.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The fire burned the old chair.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The house burned down.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -18.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The fire burned the letter.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The fire burned the roof of the old building.",
+        "duration_sec": 2.655,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The fire burned part of the forest.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The car burns a lot of gas.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.37,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "This machine burns fuel to make power.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The old bus burns more fuel than the new one.",
+        "duration_sec": 2.847,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Many homes burn gas to heat water.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The car burns less gas on this road.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I burned the bread this morning.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Do not burn the eggs.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She burned the food while talking on the phone.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The cake burned in the oven.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -20.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The rice will burn if you cook it too long.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "I burned my hand on the hot pan.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.41,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "He burned his arm while cooking.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -17.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The sun burned my face.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -20.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "Be careful not to burn your fingers.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "She got burned at the beach.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -20.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "He has a small burn on his hand.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "The doctor looked at the burn.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -21.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The burn was red and painful.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -21.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "She had a burn on her arm.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.33,
+        "rms_dbfs": -19.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The nurse checked the serious burn.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "My mouth burns after eating this hot food.",
+        "duration_sec": 2.825,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "Her eyes were burning.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "My throat is burning.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "He said his skin burned after the long walk.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -22.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "The hot food made my mouth burn.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "Running helps you burn energy.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "You burn more energy when you move.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "The body burns energy even when you sleep.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "Walking can help your body burn energy.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "We burn energy during exercise.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -21.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
