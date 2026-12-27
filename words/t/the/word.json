@@ -2,26 +2,405 @@
   "word_id": "ox3000-the",
   "word": "the",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "definite article"
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/ðə/; /ðiː/",
+  "syllables": [
+    "the"
+  ],
+  "display_word": "the",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": "AI-generated American English",
+  "audio_type": "Existing project en-US word recording; Kokoro v1.0 neural TTS for examples, af_heart, en-us.",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "the-01",
+      "pos": "definite article",
+      "level": "A1",
+      "pos_zh": "定冠词",
+      "definition_en": "Used before the name of a person or thing that is already known or has been talked about.",
+      "definition_zh": "定冠词：指双方已经知道或之前提到的特定人或物。",
+      "grammar_zh": "第一次用 a／an；再次提到同一事物通常用 the。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两幅顺序图，先出现一只狗，再用蓝色箭头指向同一只狗。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I saw a dog. The dog was black.",
+          "zh": "我看见一只狗。那只狗是黑色的。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "The dog",
+              "phrase": "The dog",
+              "zh": "那只前面提到的狗"
+            }
+          ]
+        },
+        {
+          "en": "She bought a book. The book was interesting.",
+          "zh": "她买了一本书。那本书很有趣。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I met a teacher. The teacher was very kind.",
+          "zh": "我遇见了一位老师。那位老师很和蔼。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We found a key. The key opened the door.",
+          "zh": "我们找到了一把钥匙。那把钥匙打开了门。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He gave me a cup. The cup was blue.",
+          "zh": "他给了我一个杯子。那个杯子是蓝色的。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "the-02",
+      "pos": "definite article",
+      "level": "A1",
+      "pos_zh": "定冠词",
+      "definition_en": "Used when it is clear from the situation which particular thing or person is meant.",
+      "definition_zh": "定冠词：根据具体语境，双方知道指的是哪一个对象。",
+      "grammar_zh": "the door；the window；the table；语境明确时可在首次提及时使用。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两人在同一房间里，一个人指向唯一蓝色窗户。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please close the door.",
+          "zh": "请把门关上。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the door",
+              "phrase": "the door",
+              "zh": "这扇明确的门"
+            }
+          ]
+        },
+        {
+          "en": "The phone is ringing.",
+          "zh": "电话响了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can you open the window?",
+          "zh": "你能打开窗户吗？",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the window",
+              "phrase": "the window",
+              "zh": "明确指的那扇窗"
+            }
+          ]
+        },
+        {
+          "en": "Put the book on the table.",
+          "zh": "把书放在桌子上。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Where is the bathroom?",
+          "zh": "洗手间在哪里？",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "the-03",
+      "pos": "definite article",
+      "level": "A1",
+      "pos_zh": "定冠词",
+      "definition_en": "Used before the name of something that is the only one of its kind in the situation or the world.",
+      "definition_zh": "定冠词：表示语境中或世界上独一无二的对象。",
+      "grammar_zh": "the sun；the moon；the earth；the world。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "蓝色地球与唯一太阳和月亮，强调独一无二。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The sun is hot.",
+          "zh": "太阳很热。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "The sun",
+              "phrase": "The sun",
+              "zh": "太阳"
+            }
+          ]
+        },
+        {
+          "en": "The moon looks beautiful tonight.",
+          "zh": "今晚月亮很美。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "The moon",
+              "phrase": "The moon",
+              "zh": "月亮"
+            }
+          ]
+        },
+        {
+          "en": "The earth moves around the sun.",
+          "zh": "地球绕太阳转。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We want to see the world.",
+          "zh": "我们想看看世界。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the world",
+              "phrase": "the world",
+              "zh": "世界"
+            }
+          ]
+        },
+        {
+          "en": "The sky is blue today.",
+          "zh": "今天天空是蓝色的。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "the-04",
+      "pos": "definite article",
+      "level": "A1",
+      "pos_zh": "定冠词",
+      "definition_en": "Used when words after the name of something make it clear exactly which one is meant.",
+      "definition_zh": "定冠词：后置修饰语明确限定某个对象。",
+      "grammar_zh": "the book on the desk；the person who ...；the place where ...。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "多本书中桌上那一本蓝色，箭头明确限定。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I want the book on the desk.",
+          "zh": "我想要桌子上的那本书。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the book on the desk",
+              "phrase": "the book on the desk",
+              "zh": "桌子上的那本书"
+            }
+          ]
+        },
+        {
+          "en": "The woman in the blue shirt is my mother.",
+          "zh": "穿蓝衬衫的那位女士是我妈妈。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Show me the picture you took yesterday.",
+          "zh": "给我看你昨天拍的那张照片。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The key to the car is missing.",
+          "zh": "汽车的钥匙找不到了。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The boy who lives next door is my friend.",
+          "zh": "住隔壁的那个男孩是我的朋友。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "the-05",
+      "pos": "definite article",
+      "level": "A1",
+      "pos_zh": "定冠词",
+      "definition_en": "Used before words like first, last, only, or best to point to one particular person or thing.",
+      "definition_zh": "定冠词：用于序数词、only、最高级等前，表示特定顺序或唯一／最高程度的事物。",
+      "grammar_zh": "the first；the last；the best；the only。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "领奖台上蓝色最高位置突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She was the first one to arrive.",
+          "zh": "她是第一个到达的人。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the first",
+              "phrase": "the first",
+              "zh": "第一个"
+            }
+          ]
+        },
+        {
+          "en": "This is the best book I have read.",
+          "zh": "这是我读过的最好的书。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the best",
+              "phrase": "the best",
+              "zh": "最好的"
+            }
+          ]
+        },
+        {
+          "en": "He is the only student here.",
+          "zh": "他是这里唯一的学生。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the only",
+              "phrase": "the only",
+              "zh": "唯一的"
+            }
+          ]
+        },
+        {
+          "en": "Take the last bus tonight.",
+          "zh": "今晚坐末班公交车。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This is the tallest tree in the park.",
+          "zh": "这是公园里最高的树。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "the-06",
+      "pos": "definite article",
+      "level": "A1",
+      "pos_zh": "定冠词",
+      "definition_en": "Used before certain words to talk about a whole class of people or things, not just one.",
+      "definition_zh": "定冠词：用于某些词前指一类人或事物，而非仅某一个。",
+      "grammar_zh": "the rich；the poor；the piano 指乐器种类；the + 形容词可以表示一类人。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "一组人共同组成蓝色群体，表示一类人。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We should help the poor.",
+          "zh": "我们应该帮助穷人。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the poor",
+              "phrase": "the poor",
+              "zh": "穷人这一群体"
+            }
+          ]
+        },
+        {
+          "en": "The rich and the poor can work together.",
+          "zh": "富人和穷人可以一起合作。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She plays the piano every day.",
+          "zh": "她每天弹钢琴。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "plays the piano",
+              "phrase": "plays the piano",
+              "zh": "弹钢琴"
+            }
+          ]
+        },
+        {
+          "en": "He wants to learn the guitar.",
+          "zh": "他想学吉他。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The young can learn from older people.",
+          "zh": "年轻人可以向年长的人学习。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "The young",
+              "phrase": "The young",
+              "zh": "年轻人这一群体"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "the"
+    ],
+    "note_zh": "定冠词，标记明确或双方知道的对象；通常在辅音音开头的词前读 /ðə/，元音音开头的词前常读 /ði/；强调时也可读 /ðiː/。判断的是声音，不只是字母。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "a",
+      "meaning_zh": "一个"
+    },
+    {
+      "word": "an",
+      "meaning_zh": "一个（元音音前）"
+    },
+    {
+      "word": "this",
+      "meaning_zh": "这个"
+    },
+    {
+      "word": "that",
+      "meaning_zh": "那个"
+    }
+  ],
   "source_entries": [
     {
       "entry": "the",
@@ -29,7 +408,772 @@
       "pos": "definite article"
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): DH AH0 / DH AH1 / DH IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 143,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "before": [
+        "before"
+      ],
+      "the": [
+        "the"
+      ],
+      "name": [
+        "name"
+      ],
+      "of": [
+        "of"
+      ],
+      "a": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "or": [
+        "or"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "already": [
+        "already"
+      ],
+      "known": [
+        "know"
+      ],
+      "has": [
+        "have"
+      ],
+      "been": [
+        "be"
+      ],
+      "talked": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "I": [
+        "i"
+      ],
+      "saw": [
+        "see"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "The": [
+        "the"
+      ],
+      "was": [
+        "be"
+      ],
+      "black": [
+        "black"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "book": [
+        "book"
+      ],
+      "interesting": [
+        "interesting"
+      ],
+      "met": [
+        "meet"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "very": [
+        "very"
+      ],
+      "kind": [
+        "kind"
+      ],
+      "We": [
+        "we"
+      ],
+      "found": [
+        "found"
+      ],
+      "key": [
+        "key"
+      ],
+      "opened": [
+        "open"
+      ],
+      "door": [
+        "door"
+      ],
+      "He": [
+        "he"
+      ],
+      "gave": [
+        "give"
+      ],
+      "me": [
+        "me"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "when": [
+        "when"
+      ],
+      "it": [
+        "it"
+      ],
+      "clear": [
+        "clear"
+      ],
+      "from": [
+        "from"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "which": [
+        "which"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "meant": [
+        "mean"
+      ],
+      "Please": [
+        "please"
+      ],
+      "close": [
+        "close"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "ringing": [
+        "ring"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "open": [
+        "open"
+      ],
+      "window": [
+        "window"
+      ],
+      "Put": [
+        "put"
+      ],
+      "on": [
+        "on"
+      ],
+      "table": [
+        "table"
+      ],
+      "Where": [
+        "where"
+      ],
+      "bathroom": [
+        "bathroom"
+      ],
+      "something": [
+        "something"
+      ],
+      "only": [
+        "only"
+      ],
+      "one": [
+        "one"
+      ],
+      "its": [
+        "its"
+      ],
+      "in": [
+        "in"
+      ],
+      "world": [
+        "world"
+      ],
+      "sun": [
+        "sun"
+      ],
+      "hot": [
+        "hot"
+      ],
+      "moon": [
+        "moon"
+      ],
+      "looks": [
+        "look"
+      ],
+      "beautiful": [
+        "beautiful"
+      ],
+      "tonight": [
+        "tonight"
+      ],
+      "earth": [
+        "earth"
+      ],
+      "moves": [
+        "move"
+      ],
+      "around": [
+        "around"
+      ],
+      "want": [
+        "want"
+      ],
+      "to": [
+        "to"
+      ],
+      "see": [
+        "see"
+      ],
+      "sky": [
+        "sky"
+      ],
+      "today": [
+        "today"
+      ],
+      "words": [
+        "word"
+      ],
+      "after": [
+        "after"
+      ],
+      "make": [
+        "make"
+      ],
+      "exactly": [
+        "exactly"
+      ],
+      "desk": [
+        "desk"
+      ],
+      "woman": [
+        "woman"
+      ],
+      "shirt": [
+        "shirt"
+      ],
+      "my": [
+        "my"
+      ],
+      "mother": [
+        "mother"
+      ],
+      "Show": [
+        "show"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "took": [
+        "take"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "car": [
+        "car"
+      ],
+      "missing": [
+        "missing"
+      ],
+      "boy": [
+        "boy"
+      ],
+      "who": [
+        "who"
+      ],
+      "lives": [
+        "live"
+      ],
+      "next": [
+        "next"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "like": [
+        "like"
+      ],
+      "first": [
+        "first"
+      ],
+      "last": [
+        "last"
+      ],
+      "best": [
+        "best"
+      ],
+      "point": [
+        "point"
+      ],
+      "arrive": [
+        "arrive"
+      ],
+      "This": [
+        "this"
+      ],
+      "have": [
+        "have"
+      ],
+      "read": [
+        "read"
+      ],
+      "student": [
+        "student"
+      ],
+      "here": [
+        "here"
+      ],
+      "Take": [
+        "take"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "tallest": [
+        "tall"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "park": [
+        "park"
+      ],
+      "certain": [
+        "certain"
+      ],
+      "talk": [
+        "talk"
+      ],
+      "whole": [
+        "whole"
+      ],
+      "class": [
+        "class"
+      ],
+      "people": [
+        "people"
+      ],
+      "things": [
+        "thing"
+      ],
+      "not": [
+        "not"
+      ],
+      "just": [
+        "just"
+      ],
+      "should": [
+        "should"
+      ],
+      "help": [
+        "help"
+      ],
+      "poor": [
+        "poor"
+      ],
+      "rich": [
+        "rich"
+      ],
+      "and": [
+        "and"
+      ],
+      "can": [
+        "can"
+      ],
+      "work": [
+        "work"
+      ],
+      "together": [
+        "together"
+      ],
+      "plays": [
+        "play"
+      ],
+      "piano": [
+        "piano"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "wants": [
+        "want"
+      ],
+      "learn": [
+        "learn"
+      ],
+      "guitar": [
+        "guitar"
+      ],
+      "young": [
+        "young"
+      ],
+      "older": [
+        "old"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"the\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "the",
+        "duration_sec": 1.35,
+        "peak_dbfs": -12.33,
+        "rms_dbfs": -21.22,
+        "source": "existing project en-US word recording",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I saw a dog. The dog was black.",
+        "duration_sec": 2.427,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She bought a book. The book was interesting.",
+        "duration_sec": 2.595,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I met a teacher. The teacher was very kind.",
+        "duration_sec": 3.103,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We found a key. The key opened the door.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He gave me a cup. The cup was blue.",
+        "duration_sec": 2.426,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -20.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please close the door.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The phone is ringing.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Can you open the window?",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Put the book on the table.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Where is the bathroom?",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The sun is hot.",
+        "duration_sec": 1.396,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The moon looks beautiful tonight.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The earth moves around the sun.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -16.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "We want to see the world.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The sky is blue today.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I want the book on the desk.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The woman in the blue shirt is my mother.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "Show me the picture you took yesterday.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The key to the car is missing.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The boy who lives next door is my friend.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "She was the first one to arrive.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "This is the best book I have read.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "He is the only student here.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -20.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "Take the last bus tonight.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "This is the tallest tree in the park.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "We should help the poor.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "The rich and the poor can work together.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "She plays the piano every day.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "He wants to learn the guitar.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The young can learn from older people.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.45,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
