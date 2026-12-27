@@ -2,27 +2,223 @@
   "word_id": "ox3000-cook",
   "word": "cook",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kʊk/",
+  "syllables": [
+    "cook"
+  ],
+  "display_word": "cook",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "cook-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To prepare food by heating it.",
+      "definition_zh": "烹调；做饭",
+      "grammar_zh": "cook dinner 做晚饭；cook for someone 为某人做饭。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人在厨房的锅里做饭。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I cook dinner every evening.",
+          "zh": "我每天晚上做晚饭。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cook dinner",
+              "phrase": "cook dinner",
+              "zh": "做晚饭"
+            }
+          ]
+        },
+        {
+          "en": "She cooked rice for lunch.",
+          "zh": "她午餐煮了米饭。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can you cook for us today?",
+          "zh": "你今天能给我们做饭吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cook for us",
+              "phrase": "cook for us",
+              "zh": "给我们做饭"
+            }
+          ]
+        },
+        {
+          "en": "He is cooking in the kitchen.",
+          "zh": "他正在厨房做饭。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My mother taught me to cook.",
+          "zh": "妈妈教我做饭。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cook-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To become ready to eat as a result of being heated.",
+      "definition_zh": "（食物）煮熟；烹熟",
+      "grammar_zh": "let something cook 让某物煮熟。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "锅里食物由生到熟。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The rice is cooking.",
+          "zh": "米饭正在煮。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Let the food cook for ten minutes.",
+          "zh": "让食物煮十分钟。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Let the food cook",
+              "phrase": "Let the food cook",
+              "zh": "让食物煮"
+            }
+          ]
+        },
+        {
+          "en": "The chicken cooked slowly.",
+          "zh": "鸡肉慢慢煮熟了。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "These vegetables cook quickly.",
+          "zh": "这些蔬菜很快就能煮熟。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The soup is still cooking.",
+          "zh": "汤还在煮。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cook-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A person who prepares food, either at home or as a job.",
+      "definition_zh": "做饭的人；厨师",
+      "grammar_zh": "a good cook 擅长做饭的人；work as a cook 当厨师。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "家庭厨师站在餐桌边展示刚做好的菜。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My father is a good cook.",
+          "zh": "我父亲很擅长做饭。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good cook",
+              "phrase": "good cook",
+              "zh": "擅长做饭的人"
+            }
+          ]
+        },
+        {
+          "en": "She works as a cook at a school.",
+          "zh": "她在学校当厨师。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works as a cook",
+              "phrase": "works as a cook",
+              "zh": "当厨师"
+            }
+          ]
+        },
+        {
+          "en": "The cook made soup for everyone.",
+          "zh": "厨师给大家做了汤。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Who is the best cook in your family?",
+          "zh": "你家里谁最会做饭？",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We thanked the cook for dinner.",
+          "zh": "我们感谢厨师准备晚餐。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "cook",
+      "cooks",
+      "cooking",
+      "cooked"
+    ],
+    "note_zh": "动词和名词；cook food 做饭，a cook 厨师。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "food",
+      "meaning_zh": "食物"
+    },
+    {
+      "word": "kitchen",
+      "meaning_zh": "厨房"
+    },
+    {
+      "word": "chef",
+      "meaning_zh": "厨师"
+    }
+  ],
   "source_entries": [
     {
       "entry": "cook",
@@ -35,7 +231,409 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K UH1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 72,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "prepare": [
+        "prepare"
+      ],
+      "food": [
+        "food"
+      ],
+      "by": [
+        "by"
+      ],
+      "heating": [
+        "heating"
+      ],
+      "it": [
+        "it"
+      ],
+      "I": [
+        "i"
+      ],
+      "cook": [
+        "cook"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "every": [
+        "every"
+      ],
+      "evening": [
+        "evening"
+      ],
+      "She": [
+        "she"
+      ],
+      "cooked": [
+        "cook"
+      ],
+      "rice": [
+        "rice"
+      ],
+      "for": [
+        "for"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "us": [
+        "us"
+      ],
+      "today": [
+        "today"
+      ],
+      "He": [
+        "he"
+      ],
+      "is": [
+        "be"
+      ],
+      "cooking": [
+        "cooking"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "kitchen": [
+        "kitchen"
+      ],
+      "My": [
+        "my"
+      ],
+      "mother": [
+        "mother"
+      ],
+      "taught": [
+        "teach"
+      ],
+      "me": [
+        "me"
+      ],
+      "to": [
+        "to"
+      ],
+      "become": [
+        "become"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "as": [
+        "as"
+      ],
+      "a": [
+        "a"
+      ],
+      "result": [
+        "result"
+      ],
+      "of": [
+        "of"
+      ],
+      "being": [
+        "being"
+      ],
+      "heated": [
+        "heat"
+      ],
+      "The": [
+        "the"
+      ],
+      "Let": [
+        "let"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "minutes": [
+        "minute"
+      ],
+      "chicken": [
+        "chicken"
+      ],
+      "slowly": [
+        "slowly"
+      ],
+      "These": [
+        "this"
+      ],
+      "vegetables": [
+        "vegetable"
+      ],
+      "quickly": [
+        "quickly"
+      ],
+      "soup": [
+        "soup"
+      ],
+      "still": [
+        "still"
+      ],
+      "A": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "who": [
+        "who"
+      ],
+      "prepares": [
+        "prepare"
+      ],
+      "either": [
+        "either"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "or": [
+        "or"
+      ],
+      "job": [
+        "job"
+      ],
+      "father": [
+        "father"
+      ],
+      "good": [
+        "good"
+      ],
+      "works": [
+        "work"
+      ],
+      "school": [
+        "school"
+      ],
+      "made": [
+        "make"
+      ],
+      "everyone": [
+        "everyone"
+      ],
+      "Who": [
+        "who"
+      ],
+      "best": [
+        "best"
+      ],
+      "your": [
+        "your"
+      ],
+      "family": [
+        "family"
+      ],
+      "We": [
+        "we"
+      ],
+      "thanked": [
+        "thank"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"cook\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "cook",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I cook dinner every evening.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.33,
+        "rms_dbfs": -20.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She cooked rice for lunch.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Can you cook for us today?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He is cooking in the kitchen.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "My mother taught me to cook.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.48,
+        "rms_dbfs": -18.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The rice is cooking.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -19.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Let the food cook for ten minutes.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -20.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The chicken cooked slowly.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "These vegetables cook quickly.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The soup is still cooking.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "My father is a good cook.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She works as a cook at a school.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The cook made soup for everyone.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -20.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Who is the best cook in your family?",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -20.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We thanked the cook for dinner.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
