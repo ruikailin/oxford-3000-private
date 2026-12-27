@@ -2,26 +2,656 @@
   "word_id": "ox3000-play",
   "word": "play",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/pleɪ/",
+  "syllables": [
+    "play"
+  ],
+  "display_word": "play",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "play-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to spend time having fun, especially as a child",
+      "definition_zh": "玩耍；玩",
+      "grammar_zh": "play with someone/something；play outside。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "孩子们一起玩玩具",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The children are playing outside.",
+          "zh": "孩子们正在外面玩。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "playing outside",
+              "phrase": "playing outside",
+              "zh": "在外面玩"
+            }
+          ]
+        },
+        {
+          "en": "She plays with her toys.",
+          "zh": "她玩自己的玩具。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "plays with her toys",
+              "phrase": "plays with her toys",
+              "zh": "玩玩具"
+            }
+          ]
+        },
+        {
+          "en": "Come and play with us.",
+          "zh": "来和我们一起玩吧。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play with us",
+              "phrase": "play with us",
+              "zh": "和我们一起玩"
+            }
+          ]
+        },
+        {
+          "en": "The dog wants to play.",
+          "zh": "狗想玩耍。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wants to play",
+              "phrase": "wants to play",
+              "zh": "想玩"
+            }
+          ]
+        },
+        {
+          "en": "He played in the garden all day.",
+          "zh": "他在花园里玩了一整天。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "played in the garden",
+              "phrase": "played in the garden",
+              "zh": "在花园里玩"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "play-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "activity done for fun, especially by children",
+      "definition_zh": "玩耍；游戏活动",
+      "grammar_zh": "free play；time for play。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "儿童在自由活动时间玩积木",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Children learn through play.",
+          "zh": "孩子通过游戏学习。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "through play",
+              "phrase": "through play",
+              "zh": "通过游戏"
+            }
+          ]
+        },
+        {
+          "en": "There should be time for play.",
+          "zh": "应该有玩耍时间。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "time for play",
+              "phrase": "time for play",
+              "zh": "玩耍时间"
+            }
+          ]
+        },
+        {
+          "en": "The school has an area for play.",
+          "zh": "学校有一处游玩区域。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "area for play",
+              "phrase": "area for play",
+              "zh": "游玩区域"
+            }
+          ]
+        },
+        {
+          "en": "Free play is good for children.",
+          "zh": "自由玩耍对儿童有益。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Free play",
+              "phrase": "free play",
+              "zh": "自由玩耍"
+            }
+          ]
+        },
+        {
+          "en": "Their play ended at lunch time.",
+          "zh": "他们的游戏在午餐时间结束。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play ended",
+              "phrase": "play ended",
+              "zh": "玩耍结束"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "play-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to take part in a game or sport",
+      "definition_zh": "进行（游戏或运动）；打球",
+      "grammar_zh": "play + 球类或游戏通常不用 the。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "两个同学在球场打篮球",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We play basketball every Friday.",
+          "zh": "我们每周五打篮球。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play basketball",
+              "phrase": "play basketball",
+              "zh": "打篮球"
+            }
+          ]
+        },
+        {
+          "en": "Do you want to play a game?",
+          "zh": "你想玩个游戏吗？",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play a game",
+              "phrase": "play a game",
+              "zh": "玩游戏"
+            }
+          ]
+        },
+        {
+          "en": "She plays tennis after school.",
+          "zh": "她放学后打网球。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "plays tennis",
+              "phrase": "plays tennis",
+              "zh": "打网球"
+            }
+          ]
+        },
+        {
+          "en": "He played for the school team.",
+          "zh": "他为校队效力。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "played for the school team",
+              "phrase": "played for the school team",
+              "zh": "为校队效力"
+            }
+          ]
+        },
+        {
+          "en": "They played against each other.",
+          "zh": "他们互相比赛。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "played against",
+              "phrase": "played against",
+              "zh": "与……比赛"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "play-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to make music with an instrument",
+      "definition_zh": "演奏（乐器）",
+      "grammar_zh": "play the piano；play the guitar。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一名学生坐在钢琴前弹琴，无乐谱",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I play the piano.",
+          "zh": "我弹钢琴。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play the piano",
+              "phrase": "play the piano",
+              "zh": "弹钢琴"
+            }
+          ]
+        },
+        {
+          "en": "She can play the guitar.",
+          "zh": "她会弹吉他。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play the guitar",
+              "phrase": "play the guitar",
+              "zh": "弹吉他"
+            }
+          ]
+        },
+        {
+          "en": "He played a song for us.",
+          "zh": "他为我们演奏了一首歌。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "played a song",
+              "phrase": "played a song",
+              "zh": "演奏歌曲"
+            }
+          ]
+        },
+        {
+          "en": "The children are learning to play music.",
+          "zh": "孩子们正在学习演奏音乐。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play music",
+              "phrase": "play music",
+              "zh": "演奏音乐"
+            }
+          ]
+        },
+        {
+          "en": "Can you play an instrument?",
+          "zh": "你会演奏乐器吗？",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play an instrument",
+              "phrase": "play an instrument",
+              "zh": "演奏乐器"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "play-05",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to make recorded sound or video start",
+      "definition_zh": "播放",
+      "grammar_zh": "play a video；play a recording；play a song。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "手机播放器上三角形播放键突出显示",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please play the video again.",
+          "zh": "请再次播放视频。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play the video",
+              "phrase": "play the video",
+              "zh": "播放视频"
+            }
+          ]
+        },
+        {
+          "en": "She played a song on her phone.",
+          "zh": "她用手机播放歌曲。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "played a song",
+              "phrase": "played a song",
+              "zh": "播放歌曲"
+            }
+          ]
+        },
+        {
+          "en": "Can you play the recording?",
+          "zh": "你能播放录音吗？",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play the recording",
+              "phrase": "play the recording",
+              "zh": "播放录音"
+            }
+          ]
+        },
+        {
+          "en": "He played the music too loud.",
+          "zh": "他把音乐放得太响。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "played the music",
+              "phrase": "played the music",
+              "zh": "播放音乐"
+            }
+          ]
+        },
+        {
+          "en": "Play the next video, please.",
+          "zh": "请播放下一个视频。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Play the next video",
+              "phrase": "play the next video",
+              "zh": "播放下一个视频"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "play-06",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "a story performed by actors in a theater",
+      "definition_zh": "戏剧；剧本",
+      "grammar_zh": "a play；watch a play；write a play。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "舞台上演员表演，台下有观众",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We saw a play last night.",
+          "zh": "我们昨晚看了一场戏。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "saw a play",
+              "phrase": "saw a play",
+              "zh": "看了一场戏"
+            }
+          ]
+        },
+        {
+          "en": "She wrote a short play.",
+          "zh": "她写了一部短剧。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "short play",
+              "phrase": "short play",
+              "zh": "短剧"
+            }
+          ]
+        },
+        {
+          "en": "The play begins at seven.",
+          "zh": "戏剧七点开始。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play begins",
+              "phrase": "play begins",
+              "zh": "戏剧开始"
+            }
+          ]
+        },
+        {
+          "en": "He has a part in the school play.",
+          "zh": "他在学校戏剧中有一个角色。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "school play",
+              "phrase": "school play",
+              "zh": "学校戏剧"
+            }
+          ]
+        },
+        {
+          "en": "I enjoyed the play very much.",
+          "zh": "我非常喜欢这出戏。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "enjoyed the play",
+              "phrase": "enjoyed the play",
+              "zh": "喜欢这出戏"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "play-07",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to act as a particular character in a performance",
+      "definition_zh": "扮演；饰演",
+      "grammar_zh": "play a role；play the part of。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "演员在舞台上扮演戴王冠的国王",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She played the queen.",
+          "zh": "她扮演女王。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "played the queen",
+              "phrase": "played the queen",
+              "zh": "扮演女王"
+            }
+          ]
+        },
+        {
+          "en": "He plays a doctor in the film.",
+          "zh": "他在电影中扮演医生。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "plays a doctor",
+              "phrase": "plays a doctor",
+              "zh": "扮演医生"
+            }
+          ]
+        },
+        {
+          "en": "Who will play the main character?",
+          "zh": "谁将扮演主角？",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play the main character",
+              "phrase": "play the main character",
+              "zh": "扮演主角"
+            }
+          ]
+        },
+        {
+          "en": "I played the part of a king.",
+          "zh": "我扮演了国王的角色。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "played the part of",
+              "phrase": "played the part of",
+              "zh": "扮演……角色"
+            }
+          ]
+        },
+        {
+          "en": "He wants to play a different role.",
+          "zh": "他想扮演不同的角色。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play a different role",
+              "phrase": "play a different role",
+              "zh": "扮演不同角色"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "play-08",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "to have an effect or function in a situation",
+      "definition_zh": "发挥作用；起作用",
+      "grammar_zh": "play a role in；play an important part in。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "拼图中一个关键部分使整个图案完整",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Education plays an important role in life.",
+          "zh": "教育在人生中发挥重要作用。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "plays an important role",
+              "phrase": "plays an important role",
+              "zh": "发挥重要作用"
+            }
+          ]
+        },
+        {
+          "en": "Money plays a part in the decision.",
+          "zh": "钱在这个决定中起到一定作用。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "plays a part",
+              "phrase": "plays a part",
+              "zh": "起到作用"
+            }
+          ]
+        },
+        {
+          "en": "Parents play a big role in learning.",
+          "zh": "父母在学习中起着重要作用。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play a big role",
+              "phrase": "play a big role",
+              "zh": "起重要作用"
+            }
+          ]
+        },
+        {
+          "en": "The weather played a role in the result.",
+          "zh": "天气对结果起了一定作用。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "played a role",
+              "phrase": "played a role",
+              "zh": "起了作用"
+            }
+          ]
+        },
+        {
+          "en": "We all play a part in the team.",
+          "zh": "我们在团队中都发挥作用。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "play a part",
+              "phrase": "play a part",
+              "zh": "发挥作用"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "play",
+      "plays",
+      "played",
+      "playing"
+    ],
+    "note_zh": "规则动词；名词可数（戏剧）或不可数（游戏活动）。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "game",
+      "meaning_zh": "游戏"
+    },
+    {
+      "word": "sport",
+      "meaning_zh": "运动"
+    },
+    {
+      "word": "perform",
+      "meaning_zh": "表演"
+    }
+  ],
   "source_entries": [
     {
       "entry": "play",
@@ -29,7 +659,857 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P L EY1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 138,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "spend": [
+        "spend"
+      ],
+      "time": [
+        "time"
+      ],
+      "having": [
+        "have"
+      ],
+      "fun": [
+        "fun"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "as": [
+        "as"
+      ],
+      "a": [
+        "a"
+      ],
+      "child": [
+        "child"
+      ],
+      "The": [
+        "the"
+      ],
+      "children": [
+        "child"
+      ],
+      "are": [
+        "be"
+      ],
+      "playing": [
+        "play"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "She": [
+        "she"
+      ],
+      "plays": [
+        "play"
+      ],
+      "with": [
+        "with"
+      ],
+      "her": [
+        "her"
+      ],
+      "toys": [
+        "toy"
+      ],
+      "Come": [
+        "come"
+      ],
+      "and": [
+        "and"
+      ],
+      "play": [
+        "play"
+      ],
+      "us": [
+        "us"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "wants": [
+        "want"
+      ],
+      "He": [
+        "he"
+      ],
+      "played": [
+        "play"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "all": [
+        "all"
+      ],
+      "day": [
+        "day"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "done": [
+        "do"
+      ],
+      "for": [
+        "for"
+      ],
+      "by": [
+        "by"
+      ],
+      "Children": [
+        "child"
+      ],
+      "learn": [
+        "learn"
+      ],
+      "through": [
+        "through"
+      ],
+      "There": [
+        "there"
+      ],
+      "should": [
+        "should"
+      ],
+      "be": [
+        "be"
+      ],
+      "school": [
+        "school"
+      ],
+      "has": [
+        "have"
+      ],
+      "an": [
+        "an"
+      ],
+      "area": [
+        "area"
+      ],
+      "Free": [
+        "free"
+      ],
+      "is": [
+        "be"
+      ],
+      "good": [
+        "good"
+      ],
+      "free": [
+        "free"
+      ],
+      "Their": [
+        "their"
+      ],
+      "ended": [
+        "end"
+      ],
+      "at": [
+        "at"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "take": [
+        "take"
+      ],
+      "part": [
+        "part"
+      ],
+      "game": [
+        "game"
+      ],
+      "or": [
+        "or"
+      ],
+      "sport": [
+        "sport"
+      ],
+      "We": [
+        "we"
+      ],
+      "basketball": [
+        "basketball"
+      ],
+      "every": [
+        "every"
+      ],
+      "Friday": [
+        "friday"
+      ],
+      "Do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "want": [
+        "want"
+      ],
+      "tennis": [
+        "tennis"
+      ],
+      "after": [
+        "after"
+      ],
+      "team": [
+        "team"
+      ],
+      "They": [
+        "they"
+      ],
+      "against": [
+        "against"
+      ],
+      "each": [
+        "each"
+      ],
+      "other": [
+        "other"
+      ],
+      "make": [
+        "make"
+      ],
+      "music": [
+        "music"
+      ],
+      "instrument": [
+        "instrument"
+      ],
+      "I": [
+        "i"
+      ],
+      "piano": [
+        "piano"
+      ],
+      "can": [
+        "can"
+      ],
+      "guitar": [
+        "guitar"
+      ],
+      "song": [
+        "song"
+      ],
+      "learning": [
+        "learning"
+      ],
+      "Can": [
+        "can"
+      ],
+      "recorded": [
+        "record"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "video": [
+        "video"
+      ],
+      "start": [
+        "start"
+      ],
+      "Please": [
+        "please"
+      ],
+      "again": [
+        "again"
+      ],
+      "on": [
+        "on"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "recording": [
+        "recording"
+      ],
+      "too": [
+        "too"
+      ],
+      "loud": [
+        "loud"
+      ],
+      "Play": [
+        "play"
+      ],
+      "next": [
+        "next"
+      ],
+      "please": [
+        "please"
+      ],
+      "story": [
+        "story"
+      ],
+      "performed": [
+        "perform"
+      ],
+      "actors": [
+        "actor"
+      ],
+      "theater": [
+        "theater"
+      ],
+      "saw": [
+        "see"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ],
+      "wrote": [
+        "write"
+      ],
+      "short": [
+        "short"
+      ],
+      "begins": [
+        "begin"
+      ],
+      "seven": [
+        "seven"
+      ],
+      "enjoyed": [
+        "enjoy"
+      ],
+      "very": [
+        "very"
+      ],
+      "much": [
+        "much"
+      ],
+      "act": [
+        "act"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "character": [
+        "character"
+      ],
+      "performance": [
+        "performance"
+      ],
+      "queen": [
+        "queen"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "film": [
+        "film"
+      ],
+      "Who": [
+        "who"
+      ],
+      "will": [
+        "will"
+      ],
+      "main": [
+        "main"
+      ],
+      "of": [
+        "of"
+      ],
+      "king": [
+        "king"
+      ],
+      "different": [
+        "different"
+      ],
+      "role": [
+        "role"
+      ],
+      "have": [
+        "have"
+      ],
+      "effect": [
+        "effect"
+      ],
+      "function": [
+        "function"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "Education": [
+        "education"
+      ],
+      "important": [
+        "important"
+      ],
+      "life": [
+        "life"
+      ],
+      "Money": [
+        "money"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "Parents": [
+        "parent"
+      ],
+      "big": [
+        "big"
+      ],
+      "weather": [
+        "weather"
+      ],
+      "result": [
+        "result"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 41,
+    "audio_present": 41,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"play\", \"sense_count\": 8, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "play",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The children are playing outside.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She plays with her toys.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Come and play with us.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The dog wants to play.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -20.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He played in the garden all day.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Children learn through play.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "There should be time for play.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The school has an area for play.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Free play is good for children.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Their play ended at lunch time.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We play basketball every Friday.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Do you want to play a game?",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -16.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She plays tennis after school.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -21.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He played for the school team.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "They played against each other.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I play the piano.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -21.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She can play the guitar.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He played a song for us.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The children are learning to play music.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Can you play an instrument?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Please play the video again.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "She played a song on her phone.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Can you play the recording?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "He played the music too loud.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "Play the next video, please.",
+        "duration_sec": 1.935,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -17.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "We saw a play last night.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "She wrote a short play.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The play begins at seven.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "He has a part in the school play.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "I enjoyed the play very much.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "She played the queen.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "He plays a doctor in the film.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "Who will play the main character?",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "I played the part of a king.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -21.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "He wants to play a different role.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -16.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "Education plays an important role in life.",
+        "duration_sec": 2.975,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "Money plays a part in the decision.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "Parents play a big role in learning.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "The weather played a role in the result.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "We all play a part in the team.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
