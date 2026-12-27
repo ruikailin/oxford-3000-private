@@ -2,26 +2,356 @@
   "word_id": "ox3000-mail",
   "word": "mail",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/meɪl/",
+  "syllables": [
+    "mail"
+  ],
+  "display_word": "mail",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "mail-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Letters and packages that are sent or delivered through the post.",
+      "definition_zh": "邮件；邮寄物",
+      "grammar_zh": "the mail、get/check the mail；by mail。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "邮箱里有信封和一个小包裹。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Did you get the mail today?",
+          "zh": "你今天收到邮件了吗？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get the mail",
+              "phrase": "get the mail",
+              "zh": "收到邮件"
+            }
+          ]
+        },
+        {
+          "en": "The letter came by mail.",
+          "zh": "信是邮寄来的。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "by mail",
+              "phrase": "by mail",
+              "zh": "通过邮寄"
+            }
+          ]
+        },
+        {
+          "en": "She opened her mail.",
+          "zh": "她拆开了邮件。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "opened her mail",
+              "phrase": "opened her mail",
+              "zh": "拆邮件"
+            }
+          ]
+        },
+        {
+          "en": "The mail arrives in the morning.",
+          "zh": "邮件上午送达。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mail arrives",
+              "phrase": "mail arrives",
+              "zh": "邮件到达"
+            }
+          ]
+        },
+        {
+          "en": "There is no mail for me.",
+          "zh": "没有我的邮件。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mail for me",
+              "phrase": "mail for me",
+              "zh": "给我的邮件"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "mail-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To send a letter or package through the post.",
+      "definition_zh": "邮寄；寄送",
+      "grammar_zh": "mail + 物品 + to + 人／地点。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人把信封投入邮箱。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I will mail the letter tomorrow.",
+          "zh": "我明天会寄这封信。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mail the letter",
+              "phrase": "mail the letter",
+              "zh": "寄信"
+            }
+          ]
+        },
+        {
+          "en": "She mailed a package to her friend.",
+          "zh": "她给朋友寄了一个包裹。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mailed a package",
+              "phrase": "mailed a package",
+              "zh": "寄包裹"
+            }
+          ]
+        },
+        {
+          "en": "Can you mail this card for me?",
+          "zh": "你能帮我寄这张卡片吗？",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mail this card",
+              "phrase": "mail this card",
+              "zh": "邮寄卡片"
+            }
+          ]
+        },
+        {
+          "en": "He mailed the form yesterday.",
+          "zh": "他昨天寄出了表格。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mailed the form",
+              "phrase": "mailed the form",
+              "zh": "邮寄表格"
+            }
+          ]
+        },
+        {
+          "en": "They mail books to customers.",
+          "zh": "他们给客户邮寄书籍。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mail books",
+              "phrase": "mail books",
+              "zh": "邮寄书籍"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "mail-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Electronic messages sent and received through a computer or phone.",
+      "definition_zh": "电子邮件",
+      "grammar_zh": "check your mail；电子语境常明确说 email。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "电脑屏幕显示电子信封图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I check my mail every morning.",
+          "zh": "我每天早晨查看电子邮件。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "check my mail",
+              "phrase": "check my mail",
+              "zh": "查看电子邮件"
+            }
+          ]
+        },
+        {
+          "en": "There is new mail in my account.",
+          "zh": "我的账户有新邮件。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "new mail",
+              "phrase": "new mail",
+              "zh": "新邮件"
+            }
+          ]
+        },
+        {
+          "en": "She has a lot of mail to read.",
+          "zh": "她有很多电子邮件要读。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a lot of mail",
+              "phrase": "a lot of mail",
+              "zh": "大量邮件"
+            }
+          ]
+        },
+        {
+          "en": "He read his mail on the phone.",
+          "zh": "他用手机读邮件。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "read his mail",
+              "phrase": "read his mail",
+              "zh": "读邮件"
+            }
+          ]
+        },
+        {
+          "en": "My mail is not coming through.",
+          "zh": "我的电子邮件收不到。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mail is not coming through",
+              "phrase": "mail is not coming through",
+              "zh": "邮件无法送达"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "mail-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To send a message or file to someone by email.",
+      "definition_zh": "发送电子邮件",
+      "grammar_zh": "mail someone a file；mail something to + 人；email 更明确。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人用电脑发送电子信封，箭头指向另一台电脑。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please mail me the file.",
+          "zh": "请把文件用邮件发给我。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mail me the file",
+              "phrase": "mail me the file",
+              "zh": "给我发文件"
+            }
+          ]
+        },
+        {
+          "en": "She mailed the report to her manager.",
+          "zh": "她把报告通过邮件发给经理。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mailed the report",
+              "phrase": "mailed the report",
+              "zh": "发送报告"
+            }
+          ]
+        },
+        {
+          "en": "I will mail you the details.",
+          "zh": "我会把详细信息用邮件发给你。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mail you the details",
+              "phrase": "mail you the details",
+              "zh": "给你发详细信息"
+            }
+          ]
+        },
+        {
+          "en": "Can you mail the picture to us?",
+          "zh": "你能把图片发邮件给我们吗？",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mail the picture",
+              "phrase": "mail the picture",
+              "zh": "发送图片"
+            }
+          ]
+        },
+        {
+          "en": "He mailed me a copy of the letter.",
+          "zh": "他发邮件给我一份信的副本。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mailed me a copy",
+              "phrase": "mailed me a copy",
+              "zh": "给我发了一份副本"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "mail",
+      "mails",
+      "mailed",
+      "mailing"
+    ],
+    "note_zh": "名词指邮件通常不可数；动词 mail + 物品／邮件；美式 mail 与英式 post 类似。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "letter",
+      "meaning_zh": "信"
+    },
+    {
+      "word": "package",
+      "meaning_zh": "包裹"
+    },
+    {
+      "word": "email",
+      "meaning_zh": "电子邮件"
+    }
+  ],
   "source_entries": [
     {
       "entry": "mail",
@@ -29,7 +359,483 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M EY1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 80,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Letters": [
+        "letter"
+      ],
+      "and": [
+        "and"
+      ],
+      "packages": [
+        "package"
+      ],
+      "that": [
+        "that"
+      ],
+      "are": [
+        "be"
+      ],
+      "sent": [
+        "send"
+      ],
+      "or": [
+        "or"
+      ],
+      "delivered": [
+        "deliver"
+      ],
+      "through": [
+        "through"
+      ],
+      "the": [
+        "the"
+      ],
+      "post": [
+        "post"
+      ],
+      "Did": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "get": [
+        "get"
+      ],
+      "mail": [
+        "mail"
+      ],
+      "today": [
+        "today"
+      ],
+      "The": [
+        "the"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "came": [
+        "come"
+      ],
+      "by": [
+        "by"
+      ],
+      "She": [
+        "she"
+      ],
+      "opened": [
+        "open"
+      ],
+      "her": [
+        "her"
+      ],
+      "arrives": [
+        "arrive"
+      ],
+      "in": [
+        "in"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "no": [
+        "no"
+      ],
+      "for": [
+        "for"
+      ],
+      "me": [
+        "me"
+      ],
+      "To": [
+        "to"
+      ],
+      "send": [
+        "send"
+      ],
+      "a": [
+        "a"
+      ],
+      "package": [
+        "package"
+      ],
+      "I": [
+        "i"
+      ],
+      "will": [
+        "will"
+      ],
+      "tomorrow": [
+        "tomorrow"
+      ],
+      "mailed": [
+        "mail"
+      ],
+      "to": [
+        "to"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "Can": [
+        "can"
+      ],
+      "this": [
+        "this"
+      ],
+      "card": [
+        "card"
+      ],
+      "He": [
+        "he"
+      ],
+      "form": [
+        "form"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "They": [
+        "they"
+      ],
+      "books": [
+        "book"
+      ],
+      "customers": [
+        "customer"
+      ],
+      "Electronic": [
+        "electronic"
+      ],
+      "messages": [
+        "message"
+      ],
+      "received": [
+        "receive"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "check": [
+        "check"
+      ],
+      "my": [
+        "my"
+      ],
+      "every": [
+        "every"
+      ],
+      "new": [
+        "new"
+      ],
+      "account": [
+        "account"
+      ],
+      "has": [
+        "have"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ],
+      "read": [
+        "read"
+      ],
+      "his": [
+        "his"
+      ],
+      "on": [
+        "on"
+      ],
+      "My": [
+        "my"
+      ],
+      "not": [
+        "not"
+      ],
+      "coming": [
+        "come"
+      ],
+      "message": [
+        "message"
+      ],
+      "file": [
+        "file"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "email": [
+        "email"
+      ],
+      "Please": [
+        "please"
+      ],
+      "report": [
+        "report"
+      ],
+      "manager": [
+        "manager"
+      ],
+      "details": [
+        "detail"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "us": [
+        "us"
+      ],
+      "copy": [
+        "copy"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"mail\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "mail",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -16.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Did you get the mail today?",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -17.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The letter came by mail.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She opened her mail.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -21.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The mail arrives in the morning.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -18.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There is no mail for me.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -15.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I will mail the letter tomorrow.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -21.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She mailed a package to her friend.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Can you mail this card for me?",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He mailed the form yesterday.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -16.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "They mail books to customers.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I check my mail every morning.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "There is new mail in my account.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -16.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She has a lot of mail to read.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He read his mail on the phone.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "My mail is not coming through.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -16.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Please mail me the file.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She mailed the report to her manager.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "I will mail you the details.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -22.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Can you mail the picture to us?",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He mailed me a copy of the letter.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -16.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
