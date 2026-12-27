@@ -2,26 +2,294 @@
   "word_id": "ox3000-door",
   "word": "door",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/dɔr/",
+  "syllables": [
+    "door"
+  ],
+  "display_word": "door",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "door-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A piece of wood, glass, or other material that opens and closes an entrance.",
+      "definition_zh": "门",
+      "grammar_zh": "open the door 开门；close the door 关门。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一扇蓝色房门半开。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please open the door.",
+          "zh": "请开门。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "open the door",
+              "phrase": "open the door",
+              "zh": "开门"
+            }
+          ]
+        },
+        {
+          "en": "He closed the door behind him.",
+          "zh": "他进门后把门关上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The front door is locked.",
+          "zh": "前门锁着。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "front door",
+              "phrase": "front door",
+              "zh": "前门"
+            }
+          ]
+        },
+        {
+          "en": "Someone knocked on the door.",
+          "zh": "有人敲门。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "knocked on the door",
+              "phrase": "knocked on the door",
+              "zh": "敲门"
+            }
+          ]
+        },
+        {
+          "en": "The car has four doors.",
+          "zh": "汽车有四扇车门。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "door-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "An entrance or opening where a door is placed.",
+      "definition_zh": "门口；出入口",
+      "grammar_zh": "at the door 在门口；through the door 穿过门口。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人站在敞开的门口等候。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There is someone at the door.",
+          "zh": "有人在门口。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "at the door",
+              "phrase": "at the door",
+              "zh": "在门口"
+            }
+          ]
+        },
+        {
+          "en": "We met at the door of the school.",
+          "zh": "我们在学校门口见面。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The cat ran through the door.",
+          "zh": "猫跑过了门口。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "through the door",
+              "phrase": "through the door",
+              "zh": "穿过门口"
+            }
+          ]
+        },
+        {
+          "en": "She stood at the door.",
+          "zh": "她站在门口。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Wait for me by the door.",
+          "zh": "在门旁等我。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "by the door",
+              "phrase": "by the door",
+              "zh": "在门旁"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "door-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A house, room, or other place in a line of buildings or rooms.",
+      "definition_zh": "（相邻）门面；住处、房间的位置",
+      "grammar_zh": "next door 隔壁；two doors down 再往下两间。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一排相邻房屋，蓝色突出隔壁的一家。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She lives next door.",
+          "zh": "她住在隔壁。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "next door",
+              "phrase": "next door",
+              "zh": "隔壁"
+            }
+          ]
+        },
+        {
+          "en": "Our school is two doors down from the shop.",
+          "zh": "我们学校在商店往下两间的位置。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "two doors down",
+              "phrase": "two doors down",
+              "zh": "往下数两间"
+            }
+          ]
+        },
+        {
+          "en": "The doctor lives three doors away.",
+          "zh": "医生住在相隔三间的地方。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The people next door are very friendly.",
+          "zh": "隔壁的人很友善。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He works in the office next door.",
+          "zh": "他在隔壁办公室工作。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "door-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A way to reach a new opportunity or activity.",
+      "definition_zh": "门路；机会（比喻义）",
+      "grammar_zh": "open the door to 为……打开机会之门。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一扇象征性敞开的蓝色门，后面有学习和工作机会图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Education can open doors.",
+          "zh": "教育可以带来机会。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "open doors",
+              "phrase": "open doors",
+              "zh": "创造机会"
+            }
+          ]
+        },
+        {
+          "en": "This job opened the door to new opportunities.",
+          "zh": "这份工作为新机会打开了大门。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "opened the door to",
+              "phrase": "opened the door to",
+              "zh": "为……打开门路"
+            }
+          ]
+        },
+        {
+          "en": "Learning a language can open many doors.",
+          "zh": "学习一门语言可以打开很多机会之门。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The course opened a door to a new career.",
+          "zh": "这门课程为新的职业打开了大门。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The program opened the door to further study.",
+          "zh": "这个项目为进一步学习提供了机会。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "door",
+      "doors"
+    ],
+    "note_zh": "可数名词；门、门口、房屋位置及机会的比喻表达。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "window",
+      "meaning_zh": "窗户"
+    },
+    {
+      "word": "entrance",
+      "meaning_zh": "入口"
+    },
+    {
+      "word": "gate",
+      "meaning_zh": "大门"
+    }
+  ],
   "source_entries": [
     {
       "entry": "door",
@@ -29,7 +297,531 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D AO1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 96,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "or": [
+        "or"
+      ],
+      "other": [
+        "other"
+      ],
+      "material": [
+        "material"
+      ],
+      "that": [
+        "that"
+      ],
+      "opens": [
+        "open"
+      ],
+      "and": [
+        "and"
+      ],
+      "closes": [
+        "close"
+      ],
+      "an": [
+        "an"
+      ],
+      "entrance": [
+        "entrance"
+      ],
+      "Please": [
+        "please"
+      ],
+      "open": [
+        "open"
+      ],
+      "the": [
+        "the"
+      ],
+      "door": [
+        "door"
+      ],
+      "He": [
+        "he"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "behind": [
+        "behind"
+      ],
+      "him": [
+        "him"
+      ],
+      "The": [
+        "the"
+      ],
+      "front": [
+        "front"
+      ],
+      "is": [
+        "be"
+      ],
+      "locked": [
+        "lock"
+      ],
+      "Someone": [
+        "someone"
+      ],
+      "knocked": [
+        "knock"
+      ],
+      "on": [
+        "on"
+      ],
+      "car": [
+        "car"
+      ],
+      "has": [
+        "have"
+      ],
+      "four": [
+        "four"
+      ],
+      "doors": [
+        "door"
+      ],
+      "An": [
+        "an"
+      ],
+      "opening": [
+        "opening"
+      ],
+      "where": [
+        "where"
+      ],
+      "a": [
+        "a"
+      ],
+      "placed": [
+        "place"
+      ],
+      "There": [
+        "there"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "at": [
+        "at"
+      ],
+      "We": [
+        "we"
+      ],
+      "met": [
+        "meet"
+      ],
+      "school": [
+        "school"
+      ],
+      "cat": [
+        "cat"
+      ],
+      "ran": [
+        "run"
+      ],
+      "through": [
+        "through"
+      ],
+      "She": [
+        "she"
+      ],
+      "stood": [
+        "stand"
+      ],
+      "Wait": [
+        "wait"
+      ],
+      "for": [
+        "for"
+      ],
+      "me": [
+        "me"
+      ],
+      "by": [
+        "by"
+      ],
+      "house": [
+        "house"
+      ],
+      "room": [
+        "room"
+      ],
+      "place": [
+        "place"
+      ],
+      "in": [
+        "in"
+      ],
+      "line": [
+        "line"
+      ],
+      "buildings": [
+        "building"
+      ],
+      "rooms": [
+        "room"
+      ],
+      "lives": [
+        "live"
+      ],
+      "next": [
+        "next"
+      ],
+      "Our": [
+        "our"
+      ],
+      "two": [
+        "two"
+      ],
+      "down": [
+        "down"
+      ],
+      "from": [
+        "from"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "three": [
+        "three"
+      ],
+      "away": [
+        "away"
+      ],
+      "people": [
+        "people"
+      ],
+      "are": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "friendly": [
+        "friendly"
+      ],
+      "works": [
+        "work"
+      ],
+      "office": [
+        "office"
+      ],
+      "way": [
+        "way"
+      ],
+      "to": [
+        "to"
+      ],
+      "reach": [
+        "reach"
+      ],
+      "new": [
+        "new"
+      ],
+      "opportunity": [
+        "opportunity"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "Education": [
+        "education"
+      ],
+      "can": [
+        "can"
+      ],
+      "This": [
+        "this"
+      ],
+      "job": [
+        "job"
+      ],
+      "opened": [
+        "open"
+      ],
+      "opportunities": [
+        "opportunity"
+      ],
+      "Learning": [
+        "learning"
+      ],
+      "language": [
+        "language"
+      ],
+      "many": [
+        "many"
+      ],
+      "course": [
+        "course"
+      ],
+      "career": [
+        "career"
+      ],
+      "program": [
+        "program"
+      ],
+      "further": [
+        "further"
+      ],
+      "study": [
+        "study"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"door\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "door",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Please open the door.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "He closed the door behind him.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The front door is locked.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Someone knocked on the door.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -15.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The car has four doors.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "There is someone at the door.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -16.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "We met at the door of the school.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -16.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The cat ran through the door.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She stood at the door.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Wait for me by the door.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "She lives next door.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Our school is two doors down from the shop.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The doctor lives three doors away.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -20.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The people next door are very friendly.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "He works in the office next door.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Education can open doors.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "This job opened the door to new opportunities.",
+        "duration_sec": 2.911,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "Learning a language can open many doors.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The course opened a door to a new career.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The program opened the door to further study.",
+        "duration_sec": 2.762,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

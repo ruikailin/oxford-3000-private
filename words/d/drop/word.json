@@ -2,27 +2,496 @@
   "word_id": "ox3000-drop",
   "word": "drop",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/drɑp/",
+  "syllables": [
+    "drop"
+  ],
+  "display_word": "drop",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "drop-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To fall or move suddenly from a higher place to a lower place.",
+      "definition_zh": "掉下；落下",
+      "grammar_zh": "drop to the floor 掉到地板上；drop from 从……掉落。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "苹果从树枝掉到地面，蓝色箭头朝下。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The apple dropped from the tree.",
+          "zh": "苹果从树上掉落。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The key dropped to the floor.",
+          "zh": "钥匙掉在地板上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dropped to the floor",
+              "phrase": "dropped to the floor",
+              "zh": "掉在地板上"
+            }
+          ]
+        },
+        {
+          "en": "A leaf dropped into the water.",
+          "zh": "一片树叶落入水中。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The ball dropped behind the chair.",
+          "zh": "球掉在椅子后面。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her bag dropped onto the ground.",
+          "zh": "她的包掉到了地上。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drop-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To let something fall, often by accident.",
+      "definition_zh": "使掉落；丢下",
+      "grammar_zh": "drop something 弄掉某物；drop a cup 弄掉杯子。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一人不小心把蓝色杯子掉在地上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Be careful not to drop the glass.",
+          "zh": "小心别把玻璃杯弄掉。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I dropped my phone.",
+          "zh": "我把手机掉了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dropped my phone",
+              "phrase": "dropped my phone",
+              "zh": "把手机掉了"
+            }
+          ]
+        },
+        {
+          "en": "He dropped the bag on the floor.",
+          "zh": "他把包丢到地板上。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She dropped some money.",
+          "zh": "她掉了些钱。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do not drop the box.",
+          "zh": "别把盒子弄掉。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drop-03",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A small round amount of liquid.",
+      "definition_zh": "一滴；液滴",
+      "grammar_zh": "a drop of water 一滴水；a few drops 几滴。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一滴蓝色水从水龙头滴落。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "A drop of water fell on the page.",
+          "zh": "一滴水落在页面上。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drop of water",
+              "phrase": "drop of water",
+              "zh": "一滴水"
+            }
+          ]
+        },
+        {
+          "en": "There were drops of rain on the window.",
+          "zh": "窗上有几滴雨水。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Add a few drops of oil.",
+          "zh": "加几滴油。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "few drops",
+              "phrase": "few drops",
+              "zh": "几滴"
+            }
+          ]
+        },
+        {
+          "en": "I drank every drop of juice.",
+          "zh": "我喝光了每一滴果汁。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A drop of milk fell on the table.",
+          "zh": "一滴牛奶落在桌上。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drop-04",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A distance down from a higher place to a lower one.",
+      "definition_zh": "落差；垂直距离",
+      "grammar_zh": "a steep drop 陡峭的落差。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "悬崖边到低处地面之间的蓝色高度箭头，无人在危险位置。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There is a steep drop beyond the wall.",
+          "zh": "墙的另一边有陡峭落差。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "steep drop",
+              "phrase": "steep drop",
+              "zh": "陡峭的落差"
+            }
+          ]
+        },
+        {
+          "en": "The drop from the top is quite long.",
+          "zh": "从顶部到底部的落差很大。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We could see the big drop from the road.",
+          "zh": "我们从路上能看到很大的落差。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The drop into the valley was over ten meters.",
+          "zh": "到山谷的落差超过十米。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Be careful near the sudden drop.",
+          "zh": "靠近突然的落差处要小心。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drop-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To become lower in amount, level, or number, or make something lower.",
+      "definition_zh": "下降；减少；降低",
+      "grammar_zh": "prices drop 价格下降；drop the price 降低价格。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "图表中价格线由高到低，蓝色下降箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The temperature dropped at night.",
+          "zh": "夜里温度下降了。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The store dropped its prices.",
+          "zh": "商店降低了价格。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dropped its prices",
+              "phrase": "dropped its prices",
+              "zh": "降低价格"
+            }
+          ]
+        },
+        {
+          "en": "The number of students dropped.",
+          "zh": "学生人数下降了。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Sales dropped last month.",
+          "zh": "上个月销售额下降了。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Sales dropped",
+              "phrase": "Sales dropped",
+              "zh": "销售额下降"
+            }
+          ]
+        },
+        {
+          "en": "My heart rate dropped after I rested.",
+          "zh": "休息后我的心率降低了。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drop-06",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A fall or decrease in the amount, level, or number of something.",
+      "definition_zh": "下降；减少量",
+      "grammar_zh": "a drop in prices 价格下降；a sudden drop 突然下降。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "数量图表标注从高值到低值的差量，蓝色差距箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There was a drop in prices.",
+          "zh": "价格出现了下降。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drop in prices",
+              "phrase": "drop in prices",
+              "zh": "价格下降"
+            }
+          ]
+        },
+        {
+          "en": "We saw a sudden drop in sales.",
+          "zh": "我们看到销售额突然下降。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sudden drop",
+              "phrase": "sudden drop",
+              "zh": "突然下降"
+            }
+          ]
+        },
+        {
+          "en": "The report shows a drop in costs.",
+          "zh": "报告显示成本降低了。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A drop in temperature is expected.",
+          "zh": "预计温度会下降。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The drop in the number of visitors was small.",
+          "zh": "访客人数下降幅度很小。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drop-07",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To take or leave someone or something at a place while travelling.",
+      "definition_zh": "顺路送到；放下",
+      "grammar_zh": "drop someone off 顺路送某人；drop something off 把某物送到。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "汽车停在学校门口，一个孩子下车。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you drop me off at school?",
+          "zh": "你能顺路送我到学校吗？",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drop me off",
+              "phrase": "drop me off",
+              "zh": "顺路把我送到"
+            }
+          ]
+        },
+        {
+          "en": "She dropped the children off at the park.",
+          "zh": "她把孩子们送到了公园。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I will drop the letter off at your house.",
+          "zh": "我会顺路把信送到你家。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drop the letter off",
+              "phrase": "drop the letter off",
+              "zh": "顺路送信"
+            }
+          ]
+        },
+        {
+          "en": "He dropped us at the station.",
+          "zh": "他把我们送到了车站。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please drop the package off here.",
+          "zh": "请把包裹送到这里。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drop-08",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To stop doing something, taking part in it, or including it.",
+      "definition_zh": "放弃；停止；取消",
+      "grammar_zh": "drop a subject 放弃一门课；drop a plan 取消计划。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "学生把时间表上的一门课程划掉。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She dropped one of her classes.",
+          "zh": "她退选了一门课。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dropped one of her classes",
+              "phrase": "dropped one of her classes",
+              "zh": "退选一门课"
+            }
+          ]
+        },
+        {
+          "en": "They decided to drop the plan.",
+          "zh": "他们决定放弃计划。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drop the plan",
+              "phrase": "drop the plan",
+              "zh": "放弃计划"
+            }
+          ]
+        },
+        {
+          "en": "He dropped the idea after the meeting.",
+          "zh": "他在会议后放弃了那个想法。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The company dropped the old product.",
+          "zh": "公司停止提供旧产品。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I want to drop this subject next year.",
+          "zh": "我明年想放弃这门课。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "drop",
+      "drops",
+      "dropping",
+      "dropped"
+    ],
+    "note_zh": "动词 drop–dropped–dropped；名词可指液滴或下降量。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "fall",
+      "meaning_zh": "落下"
+    },
+    {
+      "word": "lower",
+      "meaning_zh": "降低"
+    },
+    {
+      "word": "leave",
+      "meaning_zh": "离开"
+    }
+  ],
   "source_entries": [
     {
       "entry": "drop",
@@ -35,7 +504,926 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D R AA1 P / D R AO1 P. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 161,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "fall": [
+        "fall"
+      ],
+      "or": [
+        "or"
+      ],
+      "move": [
+        "move"
+      ],
+      "suddenly": [
+        "suddenly"
+      ],
+      "from": [
+        "from"
+      ],
+      "a": [
+        "a"
+      ],
+      "higher": [
+        "high"
+      ],
+      "place": [
+        "place"
+      ],
+      "to": [
+        "to"
+      ],
+      "lower": [
+        "lower"
+      ],
+      "The": [
+        "the"
+      ],
+      "apple": [
+        "apple"
+      ],
+      "dropped": [
+        "drop"
+      ],
+      "the": [
+        "the"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "key": [
+        "key"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "A": [
+        "a"
+      ],
+      "leaf": [
+        "leaf"
+      ],
+      "into": [
+        "into"
+      ],
+      "water": [
+        "water"
+      ],
+      "ball": [
+        "ball"
+      ],
+      "behind": [
+        "behind"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "Her": [
+        "her"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "onto": [
+        "onto"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "let": [
+        "let"
+      ],
+      "something": [
+        "something"
+      ],
+      "often": [
+        "often"
+      ],
+      "by": [
+        "by"
+      ],
+      "accident": [
+        "accident"
+      ],
+      "Be": [
+        "be"
+      ],
+      "careful": [
+        "careful"
+      ],
+      "not": [
+        "not"
+      ],
+      "drop": [
+        "drop"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "I": [
+        "i"
+      ],
+      "my": [
+        "my"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "He": [
+        "he"
+      ],
+      "on": [
+        "on"
+      ],
+      "She": [
+        "she"
+      ],
+      "some": [
+        "some"
+      ],
+      "money": [
+        "money"
+      ],
+      "Do": [
+        "do"
+      ],
+      "box": [
+        "box"
+      ],
+      "small": [
+        "small"
+      ],
+      "round": [
+        "round"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "of": [
+        "of"
+      ],
+      "liquid": [
+        "liquid"
+      ],
+      "fell": [
+        "fall"
+      ],
+      "page": [
+        "page"
+      ],
+      "There": [
+        "there"
+      ],
+      "were": [
+        "be"
+      ],
+      "drops": [
+        "drop"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "window": [
+        "window"
+      ],
+      "Add": [
+        "add"
+      ],
+      "few": [
+        "few"
+      ],
+      "oil": [
+        "oil"
+      ],
+      "drank": [
+        "drink"
+      ],
+      "every": [
+        "every"
+      ],
+      "juice": [
+        "juice"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "table": [
+        "table"
+      ],
+      "distance": [
+        "distance"
+      ],
+      "down": [
+        "down"
+      ],
+      "one": [
+        "one"
+      ],
+      "is": [
+        "be"
+      ],
+      "steep": [
+        "steep"
+      ],
+      "beyond": [
+        "beyond"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "top": [
+        "top"
+      ],
+      "quite": [
+        "quite"
+      ],
+      "long": [
+        "long"
+      ],
+      "We": [
+        "we"
+      ],
+      "could": [
+        "could"
+      ],
+      "see": [
+        "see"
+      ],
+      "big": [
+        "big"
+      ],
+      "road": [
+        "road"
+      ],
+      "valley": [
+        "valley"
+      ],
+      "was": [
+        "be"
+      ],
+      "over": [
+        "over"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "meters": [
+        "meter"
+      ],
+      "near": [
+        "near"
+      ],
+      "sudden": [
+        "sudden"
+      ],
+      "become": [
+        "become"
+      ],
+      "in": [
+        "in"
+      ],
+      "level": [
+        "level"
+      ],
+      "number": [
+        "number"
+      ],
+      "make": [
+        "make"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ],
+      "store": [
+        "store"
+      ],
+      "its": [
+        "its"
+      ],
+      "prices": [
+        "price"
+      ],
+      "students": [
+        "student"
+      ],
+      "Sales": [
+        "sale"
+      ],
+      "last": [
+        "last"
+      ],
+      "month": [
+        "month"
+      ],
+      "My": [
+        "my"
+      ],
+      "heart": [
+        "heart"
+      ],
+      "rate": [
+        "rate"
+      ],
+      "after": [
+        "after"
+      ],
+      "rested": [
+        "rest"
+      ],
+      "decrease": [
+        "decrease"
+      ],
+      "saw": [
+        "see"
+      ],
+      "sales": [
+        "sale"
+      ],
+      "report": [
+        "report"
+      ],
+      "shows": [
+        "show"
+      ],
+      "costs": [
+        "cost"
+      ],
+      "expected": [
+        "expected"
+      ],
+      "visitors": [
+        "visitor"
+      ],
+      "take": [
+        "take"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "while": [
+        "while"
+      ],
+      "travelling": [
+        "travel"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "me": [
+        "me"
+      ],
+      "off": [
+        "off"
+      ],
+      "school": [
+        "school"
+      ],
+      "children": [
+        "child"
+      ],
+      "park": [
+        "park"
+      ],
+      "will": [
+        "will"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "your": [
+        "your"
+      ],
+      "house": [
+        "house"
+      ],
+      "us": [
+        "us"
+      ],
+      "station": [
+        "station"
+      ],
+      "Please": [
+        "please"
+      ],
+      "package": [
+        "package"
+      ],
+      "here": [
+        "here"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "doing": [
+        "do"
+      ],
+      "taking": [
+        "take"
+      ],
+      "part": [
+        "part"
+      ],
+      "it": [
+        "it"
+      ],
+      "including": [
+        "including"
+      ],
+      "her": [
+        "her"
+      ],
+      "classes": [
+        "class"
+      ],
+      "They": [
+        "they"
+      ],
+      "decided": [
+        "decide"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "company": [
+        "company"
+      ],
+      "old": [
+        "old"
+      ],
+      "product": [
+        "product"
+      ],
+      "want": [
+        "want"
+      ],
+      "this": [
+        "this"
+      ],
+      "subject": [
+        "subject"
+      ],
+      "next": [
+        "next"
+      ],
+      "year": [
+        "year"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 41,
+    "audio_present": 41,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"drop\", \"sense_count\": 8, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "drop",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The apple dropped from the tree.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -22.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The key dropped to the floor.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "A leaf dropped into the water.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The ball dropped behind the chair.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Her bag dropped onto the ground.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Be careful not to drop the glass.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "I dropped my phone.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -21.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He dropped the bag on the floor.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -20.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She dropped some money.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Do not drop the box.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "A drop of water fell on the page.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -21.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "There were drops of rain on the window.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Add a few drops of oil.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "I drank every drop of juice.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -20.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "A drop of milk fell on the table.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "There is a steep drop beyond the wall.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The drop from the top is quite long.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "We could see the big drop from the road.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The drop into the valley was over ten meters.",
+        "duration_sec": 2.868,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Be careful near the sudden drop.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -16.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The temperature dropped at night.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The store dropped its prices.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The number of students dropped.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "Sales dropped last month.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "My heart rate dropped after I rested.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "There was a drop in prices.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "We saw a sudden drop in sales.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -17.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The report shows a drop in costs.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "A drop in temperature is expected.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The drop in the number of visitors was small.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "Can you drop me off at school?",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "She dropped the children off at the park.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "I will drop the letter off at your house.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "He dropped us at the station.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "Please drop the package off here.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "She dropped one of her classes.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "They decided to drop the plan.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "He dropped the idea after the meeting.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "The company dropped the old product.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "I want to drop this subject next year.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

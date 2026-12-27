@@ -2,26 +2,527 @@
   "word_id": "ox3000-down",
   "word": "down",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adv., prep."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/daʊn/",
+  "syllables": [
+    "down"
+  ],
+  "display_word": "down",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": "AI-generated American English",
+  "audio_type": "Existing project en-US word recording; Kokoro v1.0 neural TTS for examples, af_heart, en-us.",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "down-01",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "Toward a lower place or position.",
+      "definition_zh": "向下；往下",
+      "grammar_zh": "sit down 坐下；look down 向下看；fall down 跌倒。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人沿台阶下行，蓝色箭头向下。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please sit down.",
+          "zh": "请坐下。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sit down",
+              "phrase": "sit down",
+              "zh": "坐下"
+            }
+          ]
+        },
+        {
+          "en": "The boy fell down.",
+          "zh": "男孩摔倒了。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fell down",
+              "phrase": "fell down",
+              "zh": "摔倒"
+            }
+          ]
+        },
+        {
+          "en": "Look down at your feet.",
+          "zh": "低头看你的脚。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Look down",
+              "phrase": "Look down",
+              "zh": "向下看"
+            }
+          ]
+        },
+        {
+          "en": "She went down to the garden.",
+          "zh": "她下到花园去了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Put the box down here.",
+          "zh": "把盒子放在这里。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Put the box down",
+              "phrase": "Put the box down",
+              "zh": "放下盒子"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "down-02",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "From a high point to a lower point on something.",
+      "definition_zh": "沿……向下",
+      "grammar_zh": "down the stairs 下楼梯；down the hill 下山坡。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人顺着山坡走下，蓝色方向箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We walked down the hill.",
+          "zh": "我们沿山坡往下走。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "down the hill",
+              "phrase": "down the hill",
+              "zh": "沿山坡下去"
+            }
+          ]
+        },
+        {
+          "en": "She ran down the stairs.",
+          "zh": "她跑下楼梯。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "down the stairs",
+              "phrase": "down the stairs",
+              "zh": "下楼梯"
+            }
+          ]
+        },
+        {
+          "en": "The water runs down the wall.",
+          "zh": "水顺着墙流下来。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The ball rolled down the slope.",
+          "zh": "球顺着斜坡向下滚。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He climbed down the tree.",
+          "zh": "他从树上爬下来。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "down-03",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Along a road or other long area from one point to another.",
+      "definition_zh": "沿着；顺着（不一定向低处）",
+      "grammar_zh": "down the street 沿街；down the road 沿道路。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人沿着平坦长街向远处走。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The shop is down the street.",
+          "zh": "商店在这条街往前一点。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "down the street",
+              "phrase": "down the street",
+              "zh": "沿街往前"
+            }
+          ]
+        },
+        {
+          "en": "We walked down the road.",
+          "zh": "我们沿着这条路走。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Go down this street and turn left.",
+          "zh": "沿这条街走，然后左转。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The car drove down the highway.",
+          "zh": "汽车沿高速公路行驶。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They live just down the road.",
+          "zh": "他们就住在这条路往前一点。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "down-04",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "At or to a place farther away, especially to the south or along a route.",
+      "definition_zh": "往那边；向南；到另一地点",
+      "grammar_zh": "go down to the town 去镇里；down south 在南方。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一张地图上蓝色箭头指向南方小镇。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We went down to the beach.",
+          "zh": "我们去了海滩。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They live down south.",
+          "zh": "他们住在南方。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "down south",
+              "phrase": "down south",
+              "zh": "在南方"
+            }
+          ]
+        },
+        {
+          "en": "He is going down to the store.",
+          "zh": "他要去商店。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She drove down to a small town.",
+          "zh": "她开车往一个小镇去了。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Come down to the park later.",
+          "zh": "待会儿来公园吧。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "down-05",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "To or at a smaller amount, number, price, or level.",
+      "definition_zh": "下降；减少；降低",
+      "grammar_zh": "go down 下降；turn down 调低；slow down 减速。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "柱状图由高到低，蓝色下降箭头突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The price went down.",
+          "zh": "价格下降了。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went down",
+              "phrase": "went down",
+              "zh": "下降"
+            }
+          ]
+        },
+        {
+          "en": "Please turn the music down.",
+          "zh": "请把音乐音量调低。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "turn the music down",
+              "phrase": "turn the music down",
+              "zh": "调低音乐音量"
+            }
+          ]
+        },
+        {
+          "en": "The temperature is going down.",
+          "zh": "温度正在下降。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Slow down near the school.",
+          "zh": "在学校附近减速。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Slow down",
+              "phrase": "Slow down",
+              "zh": "减速"
+            }
+          ]
+        },
+        {
+          "en": "Sales are down this month.",
+          "zh": "这个月销售额下降了。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "down-06",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "In a written or recorded form rather than only spoken or remembered.",
+      "definition_zh": "写下来；记录下来",
+      "grammar_zh": "write down 写下；note down 记下。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "学生把老师说的内容记在蓝色笔记本里。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Write down your name.",
+          "zh": "写下你的名字。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Write down",
+              "phrase": "Write down",
+              "zh": "写下"
+            }
+          ]
+        },
+        {
+          "en": "I wrote the phone number down.",
+          "zh": "我把电话号码记了下来。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Put your ideas down on paper.",
+          "zh": "把你的想法写在纸上。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Put your ideas down",
+              "phrase": "Put your ideas down",
+              "zh": "写下想法"
+            }
+          ]
+        },
+        {
+          "en": "She took down the address.",
+          "zh": "她记下了地址。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "took down",
+              "phrase": "took down",
+              "zh": "记下"
+            }
+          ]
+        },
+        {
+          "en": "Get the message down before you forget.",
+          "zh": "趁没忘把消息记下来。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "down-07",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "To a state in which something stops working or operating.",
+      "definition_zh": "停止运作；关闭",
+      "grammar_zh": "shut down 关闭；the system is down 系统故障。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "电脑屏幕显示断开状态，蓝色电源关闭图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The computer system is down.",
+          "zh": "电脑系统故障了。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "system is down",
+              "phrase": "system is down",
+              "zh": "系统故障"
+            }
+          ]
+        },
+        {
+          "en": "The factory shut down last year.",
+          "zh": "工厂去年关闭了。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "shut down",
+              "phrase": "shut down",
+              "zh": "关闭"
+            }
+          ]
+        },
+        {
+          "en": "The website went down this morning.",
+          "zh": "网站今天上午无法访问。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The machine is down for repair.",
+          "zh": "机器停机维修。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They closed the store down.",
+          "zh": "他们关闭了商店。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "down-08",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "Toward a quieter or more controlled condition.",
+      "definition_zh": "平静下来；缓和",
+      "grammar_zh": "calm down 冷静下来；settle down 安静下来。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "生气的小孩被安抚，表情逐渐平静。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please calm down.",
+          "zh": "请冷静下来。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "calm down",
+              "phrase": "calm down",
+              "zh": "冷静下来"
+            }
+          ]
+        },
+        {
+          "en": "The children settled down after lunch.",
+          "zh": "午饭后孩子们安静了下来。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "settled down",
+              "phrase": "settled down",
+              "zh": "安静下来"
+            }
+          ]
+        },
+        {
+          "en": "The noise died down.",
+          "zh": "喧闹声逐渐平息了。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "died down",
+              "phrase": "died down",
+              "zh": "渐渐平息"
+            }
+          ]
+        },
+        {
+          "en": "The dog finally calmed down.",
+          "zh": "狗终于安静下来了。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Things will calm down soon.",
+          "zh": "事情很快会平静下来。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "down"
+    ],
+    "note_zh": "副词和介词；表示向下、沿着；再引申至减少、失去运作等。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "up",
+      "meaning_zh": "向上"
+    },
+    {
+      "word": "below",
+      "meaning_zh": "在下方"
+    },
+    {
+      "word": "lower",
+      "meaning_zh": "降低"
+    }
+  ],
   "source_entries": [
     {
       "entry": "down",
@@ -29,7 +530,899 @@
       "pos": "adv., prep."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D AW1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 152,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Toward": [
+        "toward"
+      ],
+      "a": [
+        "a"
+      ],
+      "lower": [
+        "lower"
+      ],
+      "place": [
+        "place"
+      ],
+      "or": [
+        "or"
+      ],
+      "position": [
+        "position"
+      ],
+      "Please": [
+        "please"
+      ],
+      "sit": [
+        "sit"
+      ],
+      "down": [
+        "down"
+      ],
+      "The": [
+        "the"
+      ],
+      "boy": [
+        "boy"
+      ],
+      "fell": [
+        "fall"
+      ],
+      "Look": [
+        "look"
+      ],
+      "at": [
+        "at"
+      ],
+      "your": [
+        "your"
+      ],
+      "feet": [
+        "foot"
+      ],
+      "She": [
+        "she"
+      ],
+      "went": [
+        "go"
+      ],
+      "to": [
+        "to"
+      ],
+      "the": [
+        "the"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "Put": [
+        "put"
+      ],
+      "box": [
+        "box"
+      ],
+      "here": [
+        "here"
+      ],
+      "From": [
+        "from"
+      ],
+      "high": [
+        "high"
+      ],
+      "point": [
+        "point"
+      ],
+      "on": [
+        "on"
+      ],
+      "something": [
+        "something"
+      ],
+      "We": [
+        "we"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "hill": [
+        "hill"
+      ],
+      "ran": [
+        "run"
+      ],
+      "stairs": [
+        "stair"
+      ],
+      "water": [
+        "water"
+      ],
+      "runs": [
+        "run"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "ball": [
+        "ball"
+      ],
+      "rolled": [
+        "roll"
+      ],
+      "slope": [
+        "slope"
+      ],
+      "He": [
+        "he"
+      ],
+      "climbed": [
+        "climb"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "Along": [
+        "along"
+      ],
+      "road": [
+        "road"
+      ],
+      "other": [
+        "other"
+      ],
+      "long": [
+        "long"
+      ],
+      "area": [
+        "area"
+      ],
+      "from": [
+        "from"
+      ],
+      "one": [
+        "one"
+      ],
+      "another": [
+        "another"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "is": [
+        "be"
+      ],
+      "street": [
+        "street"
+      ],
+      "Go": [
+        "go"
+      ],
+      "this": [
+        "this"
+      ],
+      "and": [
+        "and"
+      ],
+      "turn": [
+        "turn"
+      ],
+      "left": [
+        "left"
+      ],
+      "car": [
+        "car"
+      ],
+      "drove": [
+        "drive"
+      ],
+      "highway": [
+        "highway"
+      ],
+      "They": [
+        "they"
+      ],
+      "live": [
+        "live"
+      ],
+      "just": [
+        "just"
+      ],
+      "At": [
+        "at"
+      ],
+      "farther": [
+        "far"
+      ],
+      "away": [
+        "away"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "south": [
+        "south"
+      ],
+      "along": [
+        "along"
+      ],
+      "route": [
+        "route"
+      ],
+      "beach": [
+        "beach"
+      ],
+      "going": [
+        "go"
+      ],
+      "store": [
+        "store"
+      ],
+      "small": [
+        "small"
+      ],
+      "town": [
+        "town"
+      ],
+      "Come": [
+        "come"
+      ],
+      "park": [
+        "park"
+      ],
+      "later": [
+        "later"
+      ],
+      "To": [
+        "to"
+      ],
+      "smaller": [
+        "small"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "number": [
+        "number"
+      ],
+      "price": [
+        "price"
+      ],
+      "level": [
+        "level"
+      ],
+      "music": [
+        "music"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "Slow": [
+        "slow"
+      ],
+      "near": [
+        "near"
+      ],
+      "school": [
+        "school"
+      ],
+      "Sales": [
+        "sale"
+      ],
+      "are": [
+        "be"
+      ],
+      "month": [
+        "month"
+      ],
+      "In": [
+        "in"
+      ],
+      "written": [
+        "written"
+      ],
+      "recorded": [
+        "record"
+      ],
+      "form": [
+        "form"
+      ],
+      "rather": [
+        "rather"
+      ],
+      "than": [
+        "than"
+      ],
+      "only": [
+        "only"
+      ],
+      "spoken": [
+        "spoken"
+      ],
+      "remembered": [
+        "remember"
+      ],
+      "Write": [
+        "write"
+      ],
+      "name": [
+        "name"
+      ],
+      "I": [
+        "i"
+      ],
+      "wrote": [
+        "write"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "ideas": [
+        "idea"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "took": [
+        "take"
+      ],
+      "address": [
+        "address"
+      ],
+      "Get": [
+        "get"
+      ],
+      "message": [
+        "message"
+      ],
+      "before": [
+        "before"
+      ],
+      "you": [
+        "you"
+      ],
+      "forget": [
+        "forget"
+      ],
+      "state": [
+        "state"
+      ],
+      "in": [
+        "in"
+      ],
+      "which": [
+        "which"
+      ],
+      "stops": [
+        "stop"
+      ],
+      "working": [
+        "working"
+      ],
+      "operating": [
+        "operate"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "system": [
+        "system"
+      ],
+      "factory": [
+        "factory"
+      ],
+      "shut": [
+        "shut"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "website": [
+        "website"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "for": [
+        "for"
+      ],
+      "repair": [
+        "repair"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "quieter": [
+        "quiet"
+      ],
+      "more": [
+        "more"
+      ],
+      "controlled": [
+        "control"
+      ],
+      "condition": [
+        "condition"
+      ],
+      "calm": [
+        "calm"
+      ],
+      "children": [
+        "child"
+      ],
+      "settled": [
+        "settle"
+      ],
+      "after": [
+        "after"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "noise": [
+        "noise"
+      ],
+      "died": [
+        "die"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "finally": [
+        "finally"
+      ],
+      "calmed": [
+        "calm"
+      ],
+      "Things": [
+        "thing"
+      ],
+      "will": [
+        "will"
+      ],
+      "soon": [
+        "soon"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 41,
+    "audio_present": 41,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"down\", \"sense_count\": 8, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "down",
+        "duration_sec": 1.81,
+        "peak_dbfs": -5.05,
+        "rms_dbfs": -20.8,
+        "source": "existing project en-US word recording",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Please sit down.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The boy fell down.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.37,
+        "rms_dbfs": -21.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Look down at your feet.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.26,
+        "rms_dbfs": -17.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She went down to the garden.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Put the box down here.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We walked down the hill.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She ran down the stairs.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The water runs down the wall.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The ball rolled down the slope.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -21.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He climbed down the tree.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The shop is down the street.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "We walked down the road.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Go down this street and turn left.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The car drove down the highway.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "They live just down the road.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "We went down to the beach.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "They live down south.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.31,
+        "rms_dbfs": -17.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He is going down to the store.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "She drove down to a small town.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Come down to the park later.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The price went down.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "Please turn the music down.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The temperature is going down.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "Slow down near the school.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "Sales are down this month.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "Write down your name.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -20.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "I wrote the phone number down.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -21.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "Put your ideas down on paper.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "She took down the address.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "Get the message down before you forget.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The computer system is down.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -17.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "The factory shut down last year.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "The website went down this morning.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The machine is down for repair.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "They closed the store down.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "Please calm down.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "The children settled down after lunch.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "The noise died down.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "The dog finally calmed down.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "Things will calm down soon.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
