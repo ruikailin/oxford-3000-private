@@ -2,26 +2,108 @@
   "word_id": "ox3000-beef",
   "word": "beef",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/biːf/",
+  "syllables": [
+    "beef"
+  ],
+  "display_word": "beef",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "beef-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Meat from a cow, used as food.",
+      "definition_zh": "牛肉；用作食物的牛的肉。",
+      "grammar_zh": "a piece of beef；cook beef；beef soup。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色盘子上有一块牛肉，牛作为原料图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We had beef and rice for dinner.",
+          "zh": "我们晚饭吃了牛肉和米饭。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She bought some beef at the store.",
+          "zh": "她在商店买了一些牛肉。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I like beef soup.",
+          "zh": "我喜欢牛肉汤。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "beef soup",
+              "phrase": "beef soup",
+              "zh": "牛肉汤"
+            }
+          ]
+        },
+        {
+          "en": "He cooked the beef in a pan.",
+          "zh": "他用锅煮了牛肉。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This pizza has beef on it.",
+          "zh": "这个披萨上有牛肉。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "beef"
+    ],
+    "note_zh": "通常不可数名词，表示牛肉；beef 在某些非正式语境中也可表示抱怨或争执，但本词表主要学习牛肉。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "meat",
+      "meaning_zh": "肉"
+    },
+    {
+      "word": "cow",
+      "meaning_zh": "牛"
+    },
+    {
+      "word": "chicken",
+      "meaning_zh": "鸡肉"
+    },
+    {
+      "word": "food",
+      "meaning_zh": "食物"
+    }
+  ],
   "source_entries": [
     {
       "entry": "beef",
@@ -29,7 +111,189 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B IY1 F. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 32,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Meat": [
+        "meat"
+      ],
+      "from": [
+        "from"
+      ],
+      "a": [
+        "a"
+      ],
+      "cow": [
+        "cow"
+      ],
+      "used": [
+        "used"
+      ],
+      "as": [
+        "as"
+      ],
+      "food": [
+        "food"
+      ],
+      "We": [
+        "we"
+      ],
+      "had": [
+        "have"
+      ],
+      "beef": [
+        "beef"
+      ],
+      "and": [
+        "and"
+      ],
+      "rice": [
+        "rice"
+      ],
+      "for": [
+        "for"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "some": [
+        "some"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "store": [
+        "store"
+      ],
+      "I": [
+        "i"
+      ],
+      "like": [
+        "like"
+      ],
+      "soup": [
+        "soup"
+      ],
+      "He": [
+        "he"
+      ],
+      "cooked": [
+        "cook"
+      ],
+      "in": [
+        "in"
+      ],
+      "pan": [
+        "pan"
+      ],
+      "This": [
+        "this"
+      ],
+      "pizza": [
+        "pizza"
+      ],
+      "has": [
+        "have"
+      ],
+      "on": [
+        "on"
+      ],
+      "it": [
+        "it"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"beef\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "beef",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We had beef and rice for dinner.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She bought some beef at the store.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I like beef soup.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -21.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He cooked the beef in a pan.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "This pizza has beef on it.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,27 +2,507 @@
   "word_id": "ox3000-beat",
   "word": "beat",
   "level": "B1",
+  "levels": [
+    "B1",
+    "B2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/biːt/",
+  "syllables": [
+    "beat"
+  ],
+  "display_word": "beat",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "beat-01",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To hit something again and again or with force.",
+      "definition_zh": "敲打；击打；反复碰击。",
+      "grammar_zh": "beat a drum；beat on the door；beat against。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一名音乐学习者敲打蓝色鼓，非暴力情境。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She beat the drum with her hands.",
+          "zh": "她用手敲鼓。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "beat the drum",
+              "phrase": "beat the drum",
+              "zh": "敲鼓"
+            }
+          ]
+        },
+        {
+          "en": "Rain beat against the window.",
+          "zh": "雨水打在窗户上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "beat against",
+              "phrase": "beat against",
+              "zh": "拍打"
+            }
+          ]
+        },
+        {
+          "en": "He beat on the door to get our attention.",
+          "zh": "他敲门引起我们的注意。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The wind beat against the house.",
+          "zh": "风拍打着房子。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do not beat the table with your hand.",
+          "zh": "不要用手反复敲桌子。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "beat-02",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To win against someone or a team in a game or competition.",
+      "definition_zh": "打败；战胜；在竞赛中获胜。",
+      "grammar_zh": "beat a team；beat someone；beat the other player。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两位运动员比赛，蓝色奖杯给予获胜者。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Our team beat their team yesterday.",
+          "zh": "我们队昨天战胜了他们队。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She beat me at tennis.",
+          "zh": "她在网球比赛中打败了我。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "beat me at",
+              "phrase": "beat me at",
+              "zh": "在……中打败我"
+            }
+          ]
+        },
+        {
+          "en": "He beat the other player by one point.",
+          "zh": "他以一分之差战胜另一位选手。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can we beat them this time?",
+          "zh": "我们这次能打败他们吗？",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The team was beaten in the last game.",
+          "zh": "球队在最后一场比赛中被打败了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "beat-03",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To move food around quickly with a tool so that it is mixed well.",
+      "definition_zh": "搅打；用工具快速搅拌食材。",
+      "grammar_zh": "beat the eggs；beat well；beat together。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "蓝色打蛋器快速搅打一碗鸡蛋。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Beat the eggs in a bowl.",
+          "zh": "在碗中打鸡蛋。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Beat the eggs",
+              "phrase": "Beat the eggs",
+              "zh": "打鸡蛋"
+            }
+          ]
+        },
+        {
+          "en": "She beat the butter and sugar together.",
+          "zh": "她把黄油和糖打在一起。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Beat the mixture well before cooking.",
+          "zh": "烹饪前把混合物充分搅打。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Beat the mixture",
+              "phrase": "Beat the mixture",
+              "zh": "搅打混合物"
+            }
+          ]
+        },
+        {
+          "en": "He is beating the eggs for breakfast.",
+          "zh": "他正在打鸡蛋做早餐。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We beat the milk and eggs together.",
+          "zh": "我们把牛奶和鸡蛋打在一起。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "beat-04",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To make a regular movement or sound, used about a heart or wings.",
+      "definition_zh": "（心脏）跳动；（翅膀）拍动。",
+      "grammar_zh": "heart beats；beat fast；beat wings。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "蓝色心脏图标与跳动的线条，普通示意。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My heart was beating fast.",
+          "zh": "我的心跳很快。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "heart was beating fast",
+              "phrase": "heart was beating fast",
+              "zh": "心跳很快"
+            }
+          ]
+        },
+        {
+          "en": "The baby's heart beats quickly.",
+          "zh": "宝宝的心脏跳动得很快。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bird beat its wings and flew away.",
+          "zh": "鸟儿拍打翅膀飞走了。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "beat its wings",
+              "phrase": "beat its wings",
+              "zh": "拍打翅膀"
+            }
+          ]
+        },
+        {
+          "en": "I could feel my heart beat.",
+          "zh": "我能感觉到自己的心跳。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His heart beat faster when he ran.",
+          "zh": "他跑步时心跳更快了。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "beat-05",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To do better than a past result, record, or price.",
+      "definition_zh": "超过；打破纪录；优于先前结果、价格等。",
+      "grammar_zh": "beat a record；beat a price；beat your best time。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "蓝色折线超过原来的纪录线。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She beat the school record.",
+          "zh": "她打破了学校纪录。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "beat the school record",
+              "phrase": "beat the school record",
+              "zh": "打破学校纪录"
+            }
+          ]
+        },
+        {
+          "en": "The runner beat his best time.",
+          "zh": "跑步者超过了自己以前的最佳成绩。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "beat his best time",
+              "phrase": "beat his best time",
+              "zh": "超过最佳成绩"
+            }
+          ]
+        },
+        {
+          "en": "Can you beat this price?",
+          "zh": "你能给出比这个更低的价格吗？",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He beat his last score.",
+          "zh": "他超过了自己上次的分数。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The company beat its sales record.",
+          "zh": "公司打破了销售纪录。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "beat-06",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To arrive or do something before someone else or before a difficult situation begins.",
+      "definition_zh": "赶在……之前；抢先；避开某种不利情况。",
+      "grammar_zh": "beat the traffic；beat someone to it；beat the rain。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "一个人提前出发到达蓝色目的地，其他人在后面，时间箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We left early to beat the traffic.",
+          "zh": "我们早出发以避开堵车。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "beat the traffic",
+              "phrase": "beat the traffic",
+              "zh": "避开堵车"
+            }
+          ]
+        },
+        {
+          "en": "She beat me to the station.",
+          "zh": "她比我先到车站。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Let us leave now to beat the rain.",
+          "zh": "我们现在就离开，以免遇到雨。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "beat the rain",
+              "phrase": "beat the rain",
+              "zh": "赶在下雨之前"
+            }
+          ]
+        },
+        {
+          "en": "I wanted the seat, but he beat me to it.",
+          "zh": "我想要那个座位，但他先占到了。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We arrived early and beat the crowd.",
+          "zh": "我们提前到达，避开了拥挤的人群。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "beat-07",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A regular repeated sound or movement in music.",
+      "definition_zh": "节拍；音乐中有规律重复的节奏。",
+      "grammar_zh": "a strong beat；to the beat；keep the beat。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "蓝色鼓与均匀间隔的简单节拍点，无特定音乐内容。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The song has a strong beat.",
+          "zh": "这首歌有强烈的节拍。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "strong beat",
+              "phrase": "strong beat",
+              "zh": "强烈的节拍"
+            }
+          ]
+        },
+        {
+          "en": "We danced to the beat of the music.",
+          "zh": "我们跟着音乐的节拍跳舞。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "to the beat",
+              "phrase": "to the beat",
+              "zh": "跟着节拍"
+            }
+          ]
+        },
+        {
+          "en": "She can keep the beat on the drum.",
+          "zh": "她能用鼓保持节拍。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I like music with a fast beat.",
+          "zh": "我喜欢快节拍的音乐。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The band played with a steady beat.",
+          "zh": "乐队以稳定的节拍演奏。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "beat-08",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "One movement or sound of a heart, or the regular movement of the heart.",
+      "definition_zh": "（心脏）一次跳动；心跳节律。",
+      "grammar_zh": "a heart beat；a regular beat；one beat。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "蓝色心脏图标旁有几个规律脉冲。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I heard the beat of my heart.",
+          "zh": "我听到了自己的心跳。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The doctor checked the baby's heart beat.",
+          "zh": "医生检查了宝宝的心跳。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His heart has a regular beat.",
+          "zh": "他的心跳很规律。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "regular beat",
+              "phrase": "regular beat",
+              "zh": "规律的跳动"
+            }
+          ]
+        },
+        {
+          "en": "I felt each beat of my heart.",
+          "zh": "我感到了自己每一次心跳。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The beat became faster when I ran.",
+          "zh": "跑步时心跳变得更快了。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "beat",
+      "beats",
+      "beat",
+      "beaten",
+      "beating"
+    ],
+    "note_zh": "动词过去式 beat，过去分词 beaten，现在分词 beating；名词表示节拍、心跳等。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "hit",
+      "meaning_zh": "打"
+    },
+    {
+      "word": "win",
+      "meaning_zh": "赢"
+    },
+    {
+      "word": "lose",
+      "meaning_zh": "输"
+    },
+    {
+      "word": "rhythm",
+      "meaning_zh": "节奏"
+    }
+  ],
   "source_entries": [
     {
       "entry": "beat",
@@ -35,7 +515,932 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B IY1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 163,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "hit": [
+        "hit"
+      ],
+      "something": [
+        "something"
+      ],
+      "again": [
+        "again"
+      ],
+      "and": [
+        "and"
+      ],
+      "or": [
+        "or"
+      ],
+      "with": [
+        "with"
+      ],
+      "force": [
+        "force"
+      ],
+      "She": [
+        "she"
+      ],
+      "beat": [
+        "beat"
+      ],
+      "the": [
+        "the"
+      ],
+      "drum": [
+        "drum"
+      ],
+      "her": [
+        "her"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "Rain": [
+        "rain"
+      ],
+      "against": [
+        "against"
+      ],
+      "window": [
+        "window"
+      ],
+      "He": [
+        "he"
+      ],
+      "on": [
+        "on"
+      ],
+      "door": [
+        "door"
+      ],
+      "to": [
+        "to"
+      ],
+      "get": [
+        "get"
+      ],
+      "our": [
+        "our"
+      ],
+      "attention": [
+        "attention"
+      ],
+      "The": [
+        "the"
+      ],
+      "wind": [
+        "wind"
+      ],
+      "house": [
+        "house"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "table": [
+        "table"
+      ],
+      "your": [
+        "your"
+      ],
+      "hand": [
+        "hand"
+      ],
+      "win": [
+        "win"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "a": [
+        "a"
+      ],
+      "team": [
+        "team"
+      ],
+      "in": [
+        "in"
+      ],
+      "game": [
+        "game"
+      ],
+      "competition": [
+        "competition"
+      ],
+      "Our": [
+        "our"
+      ],
+      "their": [
+        "their"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "me": [
+        "me"
+      ],
+      "at": [
+        "at"
+      ],
+      "tennis": [
+        "tennis"
+      ],
+      "other": [
+        "other"
+      ],
+      "player": [
+        "player"
+      ],
+      "by": [
+        "by"
+      ],
+      "one": [
+        "one"
+      ],
+      "point": [
+        "point"
+      ],
+      "Can": [
+        "can"
+      ],
+      "we": [
+        "we"
+      ],
+      "them": [
+        "them"
+      ],
+      "this": [
+        "this"
+      ],
+      "time": [
+        "time"
+      ],
+      "was": [
+        "be"
+      ],
+      "beaten": [
+        "beat"
+      ],
+      "last": [
+        "last"
+      ],
+      "move": [
+        "move"
+      ],
+      "food": [
+        "food"
+      ],
+      "around": [
+        "around"
+      ],
+      "quickly": [
+        "quickly"
+      ],
+      "tool": [
+        "tool"
+      ],
+      "so": [
+        "so"
+      ],
+      "that": [
+        "that"
+      ],
+      "it": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "mixed": [
+        "mixed"
+      ],
+      "well": [
+        "well"
+      ],
+      "Beat": [
+        "beat"
+      ],
+      "eggs": [
+        "egg"
+      ],
+      "bowl": [
+        "bowl"
+      ],
+      "butter": [
+        "butter"
+      ],
+      "sugar": [
+        "sugar"
+      ],
+      "together": [
+        "together"
+      ],
+      "mixture": [
+        "mixture"
+      ],
+      "before": [
+        "before"
+      ],
+      "cooking": [
+        "cooking"
+      ],
+      "beating": [
+        "beat"
+      ],
+      "for": [
+        "for"
+      ],
+      "breakfast": [
+        "breakfast"
+      ],
+      "We": [
+        "we"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "make": [
+        "make"
+      ],
+      "regular": [
+        "regular"
+      ],
+      "movement": [
+        "movement"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "used": [
+        "used"
+      ],
+      "about": [
+        "about"
+      ],
+      "heart": [
+        "heart"
+      ],
+      "wings": [
+        "wing"
+      ],
+      "My": [
+        "my"
+      ],
+      "fast": [
+        "fast"
+      ],
+      "baby's": [
+        "baby"
+      ],
+      "beats": [
+        "beat"
+      ],
+      "bird": [
+        "bird"
+      ],
+      "its": [
+        "its"
+      ],
+      "flew": [
+        "fly"
+      ],
+      "away": [
+        "away"
+      ],
+      "I": [
+        "i"
+      ],
+      "could": [
+        "could"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "my": [
+        "my"
+      ],
+      "His": [
+        "his"
+      ],
+      "faster": [
+        "fast"
+      ],
+      "when": [
+        "when"
+      ],
+      "he": [
+        "he"
+      ],
+      "ran": [
+        "run"
+      ],
+      "do": [
+        "do"
+      ],
+      "better": [
+        "better"
+      ],
+      "than": [
+        "than"
+      ],
+      "past": [
+        "past"
+      ],
+      "result": [
+        "result"
+      ],
+      "record": [
+        "record"
+      ],
+      "price": [
+        "price"
+      ],
+      "school": [
+        "school"
+      ],
+      "runner": [
+        "runner"
+      ],
+      "his": [
+        "his"
+      ],
+      "best": [
+        "best"
+      ],
+      "you": [
+        "you"
+      ],
+      "score": [
+        "score"
+      ],
+      "company": [
+        "company"
+      ],
+      "sales": [
+        "sale"
+      ],
+      "arrive": [
+        "arrive"
+      ],
+      "else": [
+        "else"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "begins": [
+        "begin"
+      ],
+      "left": [
+        "left"
+      ],
+      "early": [
+        "early"
+      ],
+      "traffic": [
+        "traffic"
+      ],
+      "station": [
+        "station"
+      ],
+      "Let": [
+        "let"
+      ],
+      "us": [
+        "us"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "now": [
+        "now"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "wanted": [
+        "want"
+      ],
+      "seat": [
+        "seat"
+      ],
+      "but": [
+        "but"
+      ],
+      "arrived": [
+        "arrive"
+      ],
+      "crowd": [
+        "crowd"
+      ],
+      "A": [
+        "a"
+      ],
+      "repeated": [
+        "repeated"
+      ],
+      "music": [
+        "music"
+      ],
+      "song": [
+        "song"
+      ],
+      "has": [
+        "have"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "danced": [
+        "dance"
+      ],
+      "of": [
+        "of"
+      ],
+      "can": [
+        "can"
+      ],
+      "keep": [
+        "keep"
+      ],
+      "like": [
+        "like"
+      ],
+      "band": [
+        "band"
+      ],
+      "played": [
+        "play"
+      ],
+      "steady": [
+        "steady"
+      ],
+      "One": [
+        "one"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "checked": [
+        "check"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "each": [
+        "each"
+      ],
+      "became": [
+        "become"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 41,
+    "audio_present": 41,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"beat\", \"sense_count\": 8, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "beat",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -20.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She beat the drum with her hands.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -20.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Rain beat against the window.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He beat on the door to get our attention.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The wind beat against the house.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Do not beat the table with your hand.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Our team beat their team yesterday.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -22.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She beat me at tennis.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He beat the other player by one point.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -17.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Can we beat them this time?",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The team was beaten in the last game.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Beat the eggs in a bowl.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -20.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She beat the butter and sugar together.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Beat the mixture well before cooking.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He is beating the eggs for breakfast.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We beat the milk and eggs together.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "My heart was beating fast.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The baby's heart beats quickly.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The bird beat its wings and flew away.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "I could feel my heart beat.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -23.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "His heart beat faster when he ran.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "She beat the school record.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -20.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The runner beat his best time.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Can you beat this price?",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -17.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "He beat his last score.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The company beat its sales record.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "We left early to beat the traffic.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "She beat me to the station.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "Let us leave now to beat the rain.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "I wanted the seat, but he beat me to it.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "We arrived early and beat the crowd.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The song has a strong beat.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "We danced to the beat of the music.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "She can keep the beat on the drum.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "I like music with a fast beat.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "The band played with a steady beat.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "I heard the beat of my heart.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "The doctor checked the baby's heart beat.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "His heart has a regular beat.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "I felt each beat of my heart.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "The beat became faster when I ran.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -21.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
