@@ -2,26 +2,129 @@
   "word_id": "ox3000-meal",
   "word": "meal",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/miːl/",
+  "syllables": [
+    "meal"
+  ],
+  "display_word": "meal",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "meal-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "the food you eat at one time, such as at breakfast or dinner",
+      "definition_zh": "一餐；一顿饭",
+      "grammar_zh": "a meal；three meals a day；a meal 可指食物和用餐时段。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一家人在餐桌旁吃一顿饭",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We had a meal together.",
+          "zh": "我们一起吃了一顿饭。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "had a meal",
+              "phrase": "had a meal",
+              "zh": "吃了一顿饭"
+            }
+          ]
+        },
+        {
+          "en": "She cooked a meal for her family.",
+          "zh": "她为家人做了一顿饭。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cooked a meal",
+              "phrase": "cooked a meal",
+              "zh": "做了一顿饭"
+            }
+          ]
+        },
+        {
+          "en": "I eat three meals a day.",
+          "zh": "我每天吃三顿饭。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "three meals a day",
+              "phrase": "three meals a day",
+              "zh": "一天三顿饭"
+            }
+          ]
+        },
+        {
+          "en": "Thank you for the wonderful meal.",
+          "zh": "谢谢你提供的美味餐食。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wonderful meal",
+              "phrase": "wonderful meal",
+              "zh": "美味的一餐"
+            }
+          ]
+        },
+        {
+          "en": "Wash your hands before a meal.",
+          "zh": "饭前洗手。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "before a meal",
+              "phrase": "before a meal",
+              "zh": "饭前"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "meal",
+      "meals"
+    ],
+    "note_zh": "可数名词；have a meal、cook a meal。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "breakfast",
+      "meaning_zh": "早餐"
+    },
+    {
+      "word": "lunch",
+      "meaning_zh": "午餐"
+    },
+    {
+      "word": "dinner",
+      "meaning_zh": "晚餐"
+    }
+  ],
   "source_entries": [
     {
       "entry": "meal",
@@ -29,7 +132,189 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M IY1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 32,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "the": [
+        "the"
+      ],
+      "food": [
+        "food"
+      ],
+      "you": [
+        "you"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "at": [
+        "at"
+      ],
+      "one": [
+        "one"
+      ],
+      "time": [
+        "time"
+      ],
+      "such": [
+        "such"
+      ],
+      "as": [
+        "as"
+      ],
+      "breakfast": [
+        "breakfast"
+      ],
+      "or": [
+        "or"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "We": [
+        "we"
+      ],
+      "had": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "meal": [
+        "meal"
+      ],
+      "together": [
+        "together"
+      ],
+      "She": [
+        "she"
+      ],
+      "cooked": [
+        "cook"
+      ],
+      "for": [
+        "for"
+      ],
+      "her": [
+        "her"
+      ],
+      "family": [
+        "family"
+      ],
+      "I": [
+        "i"
+      ],
+      "three": [
+        "three"
+      ],
+      "meals": [
+        "meal"
+      ],
+      "day": [
+        "day"
+      ],
+      "Thank": [
+        "thank"
+      ],
+      "wonderful": [
+        "wonderful"
+      ],
+      "Wash": [
+        "wash"
+      ],
+      "your": [
+        "your"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "before": [
+        "before"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"meal\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "meal",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -16.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We had a meal together.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -16.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She cooked a meal for her family.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I eat three meals a day.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Thank you for the wonderful meal.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -20.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Wash your hands before a meal.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
