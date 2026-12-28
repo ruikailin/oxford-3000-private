@@ -2,26 +2,98 @@
   "word_id": "ox3000-alter",
   "word": "alter",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈɔltər/",
+  "syllables": [
+    "al",
+    "ter"
+  ],
+  "display_word": "alter",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "alter-01",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To change something, often in a small way.",
+      "definition_zh": "改变；修改",
+      "grammar_zh": "alter a plan/design/size。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人修改图纸上的一条线，改动处蓝色突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We need to alter the plan.",
+          "zh": "我们需要修改计划。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The news may alter my decision.",
+          "zh": "这个消息可能改变我的决定。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can you alter the size of the picture?",
+          "zh": "你能改变图片的大小吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They altered the design.",
+          "zh": "他们修改了设计。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She will alter her dress.",
+          "zh": "她将修改自己的裙子。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "alter",
+      "alters",
+      "altered",
+      "altering"
+    ],
+    "note_zh": "alter 表示改变事物的某部分或性质；也可表示修改衣物。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "change",
+      "meaning_zh": "改变"
+    },
+    {
+      "word": "adjust",
+      "meaning_zh": "调整"
+    }
+  ],
   "source_entries": [
     {
       "entry": "alter",
@@ -29,7 +101,290 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AO1 L T ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "change": [
+        "change"
+      ],
+      "something": [
+        "something"
+      ],
+      "often": [
+        "often"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "small": [
+        "small"
+      ],
+      "way": [
+        "way"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "alter": [
+        "alter"
+      ],
+      "the": [
+        "the"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "The": [
+        "the"
+      ],
+      "news": [
+        "news"
+      ],
+      "may": [
+        "may"
+      ],
+      "my": [
+        "my"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "size": [
+        "size"
+      ],
+      "of": [
+        "of"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "They": [
+        "they"
+      ],
+      "altered": [
+        "alter"
+      ],
+      "design": [
+        "design"
+      ],
+      "She": [
+        "she"
+      ],
+      "will": [
+        "will"
+      ],
+      "her": [
+        "her"
+      ],
+      "dress": [
+        "dress"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"alter\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "alter",
+        "duration_sec": 1.14,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We need to alter the plan.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -19.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The news may alter my decision.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Can you alter the size of the picture?",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "They altered the design.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -22.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She will alter her dress.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/alter/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 124869,
+          "original_sha256": "369a0c54003705110ff1c495fcb3ec0438459a7ff511a97304fd9589e994b87f",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.0765,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 69380,
+          "new_sha256": "5085bd127f31b59b6cdbea4dc0807573030d0a314cc717d9f274e7296227b448",
+          "changed": true
+        },
+        {
+          "path": "words/a/alter/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "0bea0c980dfb86dc31574cd1d1cc3f54b5c129898923e03173331081c1c8426a",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9368,
+          "correlation": 0.9965,
+          "rms_delta_db": -0.3988,
+          "peak": 0.69282,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "202f1121b21ea0a954e17041f38b5d9b5efd97f06ce509e240b09436235f8974",
+          "changed": true
+        },
+        {
+          "path": "words/a/alter/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "96ddeea6ca75a5e10b537cfcc2e60c6599fa136358efb5a7fea73916869e9e0b",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9846,
+          "correlation": 0.996632,
+          "rms_delta_db": -0.4188,
+          "peak": 0.7004,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "cd08a2fc2426f34827746b6d5079d587dfdaa8159307c514defbe62ac818eafe",
+          "changed": true
+        },
+        {
+          "path": "words/a/alter/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "41a3278a837b99131928f7fcf5266c760fe5d481c38cd36087a0da79465aba57",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.586,
+          "correlation": 0.996069,
+          "rms_delta_db": -0.3881,
+          "peak": 0.71427,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "751e5b4144ebbeb15aa82dd1bac8519ffdb1336604c308f39aab09d4d339af98",
+          "changed": true
+        },
+        {
+          "path": "words/a/alter/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "7c70f13daf408ac96af998320fea1d45d1471d867261de93701af8fd9909e26e",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5492,
+          "correlation": 0.995041,
+          "rms_delta_db": -0.4595,
+          "peak": 0.69603,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "f152eaef9428a26441af1c2d5fbf9a609d41b0a18f123eca83376e0f02877d63",
+          "changed": true
+        },
+        {
+          "path": "words/a/alter/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "d533a12c2d1da014d7d107d0ced903524ffe7e3e57ef6936c9ffb37af37abae4",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.253,
+          "correlation": 0.995885,
+          "rms_delta_db": -0.4308,
+          "peak": 0.71186,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "502d66057d63dac81d03ca19aeb94880a10c479b0548dfff8e3c2c82dbced806",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
