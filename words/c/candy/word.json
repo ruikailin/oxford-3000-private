@@ -2,26 +2,102 @@
   "word_id": "ox3000-candy",
   "word": "candy",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈkændi/",
+  "syllables": [
+    "can",
+    "dy"
+  ],
+  "display_word": "candy",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "candy-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Sweet food made mainly from sugar.",
+      "definition_zh": "糖果",
+      "grammar_zh": "a piece of candy；a bag of candy。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一碗黑白糖果，蓝色糖纸突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The children love candy.",
+          "zh": "孩子们喜欢糖果。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She gave me a piece of candy.",
+          "zh": "她给了我一颗糖。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a piece of candy",
+              "phrase": "a piece of candy",
+              "zh": "一颗糖"
+            }
+          ]
+        },
+        {
+          "en": "I bought a bag of candy for the party.",
+          "zh": "我为聚会买了一袋糖果。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do not eat too much candy.",
+          "zh": "不要吃太多糖果。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is some candy in the box.",
+          "zh": "盒子里有一些糖果。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "candy",
+      "candies"
+    ],
+    "note_zh": "美式英语；常作不可数名词；candies 表示不同种或多颗糖果。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "sweet",
+      "meaning_zh": "甜的"
+    },
+    {
+      "word": "chocolate",
+      "meaning_zh": "巧克力"
+    }
+  ],
   "source_entries": [
     {
       "entry": "candy",
@@ -29,7 +105,293 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K AE1 N D IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 32,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Sweet": [
+        "sweet"
+      ],
+      "food": [
+        "food"
+      ],
+      "made": [
+        "make"
+      ],
+      "mainly": [
+        "mainly"
+      ],
+      "from": [
+        "from"
+      ],
+      "sugar": [
+        "sugar"
+      ],
+      "The": [
+        "the"
+      ],
+      "children": [
+        "child"
+      ],
+      "love": [
+        "love"
+      ],
+      "candy": [
+        "candy"
+      ],
+      "She": [
+        "she"
+      ],
+      "gave": [
+        "give"
+      ],
+      "me": [
+        "me"
+      ],
+      "a": [
+        "a"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "I": [
+        "i"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "for": [
+        "for"
+      ],
+      "the": [
+        "the"
+      ],
+      "party": [
+        "party"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "too": [
+        "too"
+      ],
+      "much": [
+        "much"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "some": [
+        "some"
+      ],
+      "in": [
+        "in"
+      ],
+      "box": [
+        "box"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"candy\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "candy",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -16.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The children love candy.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She gave me a piece of candy.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I bought a bag of candy for the party.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Do not eat too much candy.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There is some candy in the box.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -17.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/c/candy/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 103074,
+          "original_sha256": "ab528afc867f2c4a08643dae28d38cb72a8925c8bccf920bad406d132809ec3f",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.7173,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 57065,
+          "new_sha256": "ed41013c291df3c3e0142daed170683b8e0f692499e0a66faca6890e7e431340",
+          "changed": true
+        },
+        {
+          "path": "words/c/candy/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "9a18f6159cf414bc46971fad3da00457f50d767ae58ba3048413e977344715b8",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2778,
+          "correlation": 0.995623,
+          "rms_delta_db": -0.3824,
+          "peak": 0.70684,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "e53c8f04a864a525b305594e083c4de305e4f76ffa317fd2b58a7fb29b2672b4",
+          "changed": true
+        },
+        {
+          "path": "words/c/candy/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "8a9c786dc6b0b8db0f6703b4c30248ceedc1a8e7a3734e10ec93d0f131b177d8",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4824,
+          "correlation": 0.996378,
+          "rms_delta_db": -0.4688,
+          "peak": 0.72419,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "55dc0f45aa17be8e06f27464b05757c14a2d0bf2a3dcd81697354e934375f3d9",
+          "changed": true
+        },
+        {
+          "path": "words/c/candy/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "97155ff8798439cd86ddd10fc6fe302e47fd168d62b011378c2d4a608243ca1d",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.1165,
+          "correlation": 0.99785,
+          "rms_delta_db": -0.4521,
+          "peak": 0.69004,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "95ef70299caa62777e9cbe9a909d23f481e00ed33a37fe0b31f47a6d45aad184",
+          "changed": true
+        },
+        {
+          "path": "words/c/candy/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "58e0b1564d27848c5fed871cc9538327037bce3fa7538c01beab9064944252a5",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.61,
+          "correlation": 0.99619,
+          "rms_delta_db": -0.4064,
+          "peak": 0.71118,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "be3d7e2375b8f3bb8d0766feb2147970cc69b0db5c2f5722ea2baa07defdedc8",
+          "changed": true
+        },
+        {
+          "path": "words/c/candy/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "fee303339733a6823be561c719d6c5d15775177f456c1bac1c8c5f5220239c2b",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8374,
+          "correlation": 0.99543,
+          "rms_delta_db": -0.4574,
+          "peak": 0.69494,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "3d26960644f5c535d7ffd1449c7d426cc1b19fc5aa78023557e0067e7e05db0c",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

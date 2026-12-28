@@ -2,26 +2,154 @@
   "word_id": "ox3000-build",
   "word": "build",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/bɪld/",
+  "syllables": [
+    "build"
+  ],
+  "display_word": "build",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "build-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To make something by putting parts or materials together.",
+      "definition_zh": "建造；修建；制作",
+      "grammar_zh": "build a house；build a wall。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "工人用蓝色砖块建造房屋。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They are going to build a house.",
+          "zh": "他们打算盖一所房子。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "build a house",
+              "phrase": "build a house",
+              "zh": "盖房子"
+            }
+          ]
+        },
+        {
+          "en": "My father built this table.",
+          "zh": "我父亲做了这张桌子。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to build a new school.",
+          "zh": "我们需要建一所新学校。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children built a tower with blocks.",
+          "zh": "孩子们用积木搭了一座塔。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They built a bridge over the river.",
+          "zh": "他们在河上建了一座桥。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "build-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To create or develop something gradually over time.",
+      "definition_zh": "建立；培养；逐渐发展",
+      "grammar_zh": "build trust；build a relationship。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人们用蓝色积木搭桥，象征逐渐建立信任。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "It takes time to build trust.",
+          "zh": "建立信任需要时间。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "build trust",
+              "phrase": "build trust",
+              "zh": "建立信任"
+            }
+          ]
+        },
+        {
+          "en": "We want to build a strong team.",
+          "zh": "我们想建立一支强大的团队。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Practice helps you build confidence.",
+          "zh": "练习有助于建立信心。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She built a successful business.",
+          "zh": "她创办了一家成功的企业。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They are working to build a better future.",
+          "zh": "他们正在努力创造更美好的未来。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "build",
+      "builds",
+      "built",
+      "building"
+    ],
+    "note_zh": "不规则动词；过去式和过去分词为 built。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "make",
+      "meaning_zh": "制作"
+    },
+    {
+      "word": "develop",
+      "meaning_zh": "发展"
+    }
+  ],
   "source_entries": [
     {
       "entry": "build",
@@ -29,7 +157,508 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B IH1 L D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 54,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "make": [
+        "make"
+      ],
+      "something": [
+        "something"
+      ],
+      "by": [
+        "by"
+      ],
+      "putting": [
+        "put"
+      ],
+      "parts": [
+        "part"
+      ],
+      "or": [
+        "or"
+      ],
+      "materials": [
+        "material"
+      ],
+      "together": [
+        "together"
+      ],
+      "They": [
+        "they"
+      ],
+      "are": [
+        "be"
+      ],
+      "going": [
+        "go"
+      ],
+      "to": [
+        "to"
+      ],
+      "build": [
+        "build"
+      ],
+      "a": [
+        "a"
+      ],
+      "house": [
+        "house"
+      ],
+      "My": [
+        "my"
+      ],
+      "father": [
+        "father"
+      ],
+      "built": [
+        "build"
+      ],
+      "this": [
+        "this"
+      ],
+      "table": [
+        "table"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "new": [
+        "new"
+      ],
+      "school": [
+        "school"
+      ],
+      "The": [
+        "the"
+      ],
+      "children": [
+        "child"
+      ],
+      "tower": [
+        "tower"
+      ],
+      "with": [
+        "with"
+      ],
+      "blocks": [
+        "block"
+      ],
+      "bridge": [
+        "bridge"
+      ],
+      "over": [
+        "over"
+      ],
+      "the": [
+        "the"
+      ],
+      "river": [
+        "river"
+      ],
+      "create": [
+        "create"
+      ],
+      "develop": [
+        "develop"
+      ],
+      "gradually": [
+        "gradually"
+      ],
+      "time": [
+        "time"
+      ],
+      "It": [
+        "it"
+      ],
+      "takes": [
+        "take"
+      ],
+      "trust": [
+        "trust"
+      ],
+      "want": [
+        "want"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "team": [
+        "team"
+      ],
+      "Practice": [
+        "practice"
+      ],
+      "helps": [
+        "help"
+      ],
+      "you": [
+        "you"
+      ],
+      "confidence": [
+        "confidence"
+      ],
+      "She": [
+        "she"
+      ],
+      "successful": [
+        "successful"
+      ],
+      "business": [
+        "business"
+      ],
+      "working": [
+        "working"
+      ],
+      "better": [
+        "better"
+      ],
+      "future": [
+        "future"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"build\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "build",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "They are going to build a house.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "My father built this table.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We need to build a new school.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The children built a tower with blocks.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -19.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "They built a bridge over the river.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -20.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "It takes time to build trust.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "We want to build a strong team.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -17.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Practice helps you build confidence.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She built a successful business.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -20.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "They are working to build a better future.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -20.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/b/build/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 136461,
+          "original_sha256": "8365ec1028f7dcdfb19e0e09671d95b79072315a06b5c7aae72c046027db053f",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.0043,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 73284,
+          "new_sha256": "c7bb9274cc0cc42ae3b076e19209dac9948cf73bf5f85f5ad90305bd4c9173f1",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "cf72ca2e7df5bd4ed7a9b3338cf3eaa8c0325eb4f3e2a5fa5bc2abb25e4defb1",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1603,
+          "correlation": 0.995809,
+          "rms_delta_db": -0.4451,
+          "peak": 0.69321,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "3a4aaeec47768290c588dfc5c9818a8036f9c5310951bcc5b39fea5be269138f",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "b676d04314891f6462fe85c498a0e23021168d5b5921436ce43710d130124265",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2037,
+          "correlation": 0.996008,
+          "rms_delta_db": -0.4649,
+          "peak": 0.70099,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "b4f9bd36c16ddfeaedc814dbb1c3d1ff0cc9530553efd21918aeb9506ed50ab9",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "198358332e6d22a0a176a42bd97c4834ea6f40a348d0fb91dd59cd2e15f73d21",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9548,
+          "correlation": 0.995273,
+          "rms_delta_db": -0.3981,
+          "peak": 0.72339,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "3a915237af279292f0cb70fb436a15411c407fe1cc4ccb2aaebb6d02dd46ac30",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "0e10ddf42c8c8cc2c5be4880723fb19e2030d0ca24c9844c005a38b1fca20479",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9697,
+          "correlation": 0.995651,
+          "rms_delta_db": -0.4623,
+          "peak": 0.69049,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "dfb8f8fec30fb4b1294a7f959d5d412fab14d0bbe7daf4cadd2353d7075c79e0",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "c739b3b040419e2dc30d35fc2df4c26b0421fb87c4d08662ea1b7ede92c56c57",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.7367,
+          "correlation": 0.993364,
+          "rms_delta_db": -0.4111,
+          "peak": 0.71442,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "e158de15a9dbea549964e2143865e62d3bc96d19d9fc356697692cce8089a354",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 139319,
+          "original_sha256": "116d6833a202ea396c6c411169e8eff36b9ca5dc7cd71ee628d83009d9acbd5e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.2979,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 74678,
+          "new_sha256": "f9b49fbbe1f68c106d6ffcc979ce548a04d397754daea3a31d8bb7f4f835fc3e",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "18a7c94f40fcf1c9166d94c735656c82996c0ce66ffa6aeecdbde0674054b1e0",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.383,
+          "correlation": 0.996103,
+          "rms_delta_db": -0.4405,
+          "peak": 0.70561,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "73eec0aa466612459a5f1c35957d9111279c2a182bc3ee508f8e00471777dd7b",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "4cc5f09b8b1ea797740f56a6379612bdadef75fa7f1b8f9865157394851775cd",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7508,
+          "correlation": 0.995069,
+          "rms_delta_db": -0.4228,
+          "peak": 0.7196,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "15d462a28027292e9a3b9b9e86a9136ce3328f1cce0c2aa20a75573ff7b4c06d",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "0afffe7d55700014a67dce8efa7c812dc2ffffeb389196d90acb6cc0131d4564",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4027,
+          "correlation": 0.996195,
+          "rms_delta_db": -0.4564,
+          "peak": 0.71185,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "bcb07672ff8afe20f6d1d9335c6c8a731fb5d6fb1d60a4c7c1d0be591d3ddbff",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "1033aa8306564097633e9500c3abc204cca4696b4f8c5bd5afbeb25b07533cc1",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0192,
+          "correlation": 0.996901,
+          "rms_delta_db": -0.4508,
+          "peak": 0.70616,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "5b6f335819959e1e8e5624656cc6a48a98c4d1c14837d0962ceb017f2901623c",
+          "changed": true
+        },
+        {
+          "path": "words/b/build/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "ac89c83337d086a11f31256d705f5d110d9823fdf2f20c9d984110942b67b563",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9738,
+          "correlation": 0.996675,
+          "rms_delta_db": -0.4342,
+          "peak": 0.70161,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "0777397dab7f6cb341acc1884801c2fa1ec8a26509b3d3e1bfe4dfa485456589",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
