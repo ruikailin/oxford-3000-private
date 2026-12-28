@@ -2,26 +2,102 @@
   "word_id": "ox3000-pizza",
   "word": "pizza",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈpitsə/",
+  "syllables": [
+    "piz",
+    "za"
+  ],
+  "display_word": "pizza",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "pizza-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A round, flat food made from bread with cheese and other food on top.",
+      "definition_zh": "披萨；比萨饼",
+      "grammar_zh": "a slice of pizza；order a pizza。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "圆形披萨切成三角形，奶酪和西红柿呈自然的食物色。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We ordered a pizza for dinner.",
+          "zh": "我们晚饭点了一张披萨。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ordered a pizza",
+              "phrase": "ordered a pizza",
+              "zh": "点了一张披萨"
+            }
+          ]
+        },
+        {
+          "en": "Would you like some pizza?",
+          "zh": "你想吃些披萨吗？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She ate two pieces of pizza.",
+          "zh": "她吃了两块披萨。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The pizza is hot.",
+          "zh": "披萨很烫。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He likes pizza with extra cheese.",
+          "zh": "他喜欢多加奶酪的披萨。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "pizza",
+      "pizzas"
+    ],
+    "note_zh": "名词，可数时表示一整张披萨，不可数时表示这种食物；a slice of pizza 表示一片披萨。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "food",
+      "meaning_zh": "食物"
+    },
+    {
+      "word": "cheese",
+      "meaning_zh": "奶酪"
+    }
+  ],
   "source_entries": [
     {
       "entry": "pizza",
@@ -29,7 +105,299 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P IY1 T S AH0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 34,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "round": [
+        "round"
+      ],
+      "flat": [
+        "flat"
+      ],
+      "food": [
+        "food"
+      ],
+      "made": [
+        "make"
+      ],
+      "from": [
+        "from"
+      ],
+      "bread": [
+        "bread"
+      ],
+      "with": [
+        "with"
+      ],
+      "cheese": [
+        "cheese"
+      ],
+      "and": [
+        "and"
+      ],
+      "other": [
+        "other"
+      ],
+      "on": [
+        "on"
+      ],
+      "top": [
+        "top"
+      ],
+      "We": [
+        "we"
+      ],
+      "ordered": [
+        "order"
+      ],
+      "a": [
+        "a"
+      ],
+      "pizza": [
+        "pizza"
+      ],
+      "for": [
+        "for"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "Would": [
+        "would"
+      ],
+      "you": [
+        "you"
+      ],
+      "like": [
+        "like"
+      ],
+      "some": [
+        "some"
+      ],
+      "She": [
+        "she"
+      ],
+      "ate": [
+        "eat"
+      ],
+      "two": [
+        "two"
+      ],
+      "pieces": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "The": [
+        "the"
+      ],
+      "is": [
+        "be"
+      ],
+      "hot": [
+        "hot"
+      ],
+      "He": [
+        "he"
+      ],
+      "likes": [
+        "like"
+      ],
+      "extra": [
+        "extra"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"pizza\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "pizza",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We ordered a pizza for dinner.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Would you like some pizza?",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.7,
+        "rms_dbfs": -20.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She ate two pieces of pizza.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The pizza is hot.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -21.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He likes pizza with extra cheese.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -22.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/pizza/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 143113,
+          "original_sha256": "fb4e94dd1f4b298130c5f8de34229c909e4491a8d6c27a5b865837bd0d9c59d7",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 99.0,
+          "alpha_exact": true,
+          "method": "png_lossless_already_optimized",
+          "new_bytes": 143113,
+          "new_sha256": "fb4e94dd1f4b298130c5f8de34229c909e4491a8d6c27a5b865837bd0d9c59d7",
+          "changed": false
+        },
+        {
+          "path": "words/p/pizza/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "369fe99730bf887c900907970a2c4a3431adeabc7ea5b1095cd2865122ad0c5c",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9706,
+          "correlation": 0.996877,
+          "rms_delta_db": -0.462,
+          "peak": 0.69242,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "140a63f2afaa765266f7e070faa99232026d99274f8109a18aa95237c31b0caa",
+          "changed": true
+        },
+        {
+          "path": "words/p/pizza/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "c606b04dc8197b55f6a99a8d798c60008c5085f1da7c8291cf5a88efef5c80db",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7425,
+          "correlation": 0.995573,
+          "rms_delta_db": -0.4891,
+          "peak": 0.65331,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "8296a5e185e13238756dbb87bf6c3bf26bcd8495c968c31e62671b1545efba80",
+          "changed": true
+        },
+        {
+          "path": "words/p/pizza/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "ae327dbca6ceb33d73640fdf2e25f293ba2896d448ab74690787254dcc92bc1f",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9729,
+          "correlation": 0.995658,
+          "rms_delta_db": -0.4558,
+          "peak": 0.73059,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "ceee111646f2cefe4e7da7385d4a2c7012b16d31d1d4816e87f011f373c50bdf",
+          "changed": true
+        },
+        {
+          "path": "words/p/pizza/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 12524,
+          "original_sha256": "04abf9a6ae3673eadb46e35120420e08ee51eb81fb9c65b3e8dc223f34d42780",
+          "duration_ms": 1481.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4561,
+          "correlation": 0.995321,
+          "rms_delta_db": -0.5116,
+          "peak": 0.70083,
+          "method": "mp3_48",
+          "new_bytes": 9452,
+          "new_sha256": "6eef40653e8c7378f2fb6809acac1048fbb1b0ce533334145d5393f09dd6c94e",
+          "changed": true
+        },
+        {
+          "path": "words/p/pizza/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "6278267780ad2d0373350f251f17316d21631cc0ccffc49d826ba6c5766311be",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4991,
+          "correlation": 0.996393,
+          "rms_delta_db": -0.4628,
+          "peak": 0.69784,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "c3ab128ebb8fa08ea7658a9dcd7a03b28233dc64876be142df73e0e3cfd47001",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

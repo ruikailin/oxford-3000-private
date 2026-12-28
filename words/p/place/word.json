@@ -2,27 +2,411 @@
   "word_id": "ox3000-place",
   "word": "place",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B1"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/pleɪs/",
+  "syllables": [
+    "place"
+  ],
+  "display_word": "place",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "place-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A particular area, building, town, or other location.",
+      "definition_zh": "地方；地点",
+      "grammar_zh": "a quiet place；a place to live。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "公园地图上蓝色地标突出一个特定地点。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This is a quiet place.",
+          "zh": "这是个安静的地方。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We found a place to eat.",
+          "zh": "我们找到了一个吃饭的地方。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "What is your favorite place?",
+          "zh": "你最喜欢的地方是哪里？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The park is a great place for a walk.",
+          "zh": "公园是散步的好地方。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "place for a walk",
+              "phrase": "place for a walk",
+              "zh": "散步的地方"
+            }
+          ]
+        },
+        {
+          "en": "She is looking for a place to live.",
+          "zh": "她正在寻找住处。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "place-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The particular position where something belongs or should be.",
+      "definition_zh": "位置；原处；适当的位置",
+      "grammar_zh": "in the right place；put back in place。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色杯子放在架子上标出的正确位置。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Put the book back in its place.",
+          "zh": "把书放回原处。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Everything is in the right place.",
+          "zh": "所有东西都放在正确的位置。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "right place",
+              "phrase": "right place",
+              "zh": "正确的位置"
+            }
+          ]
+        },
+        {
+          "en": "This is the place for the key.",
+          "zh": "这里是放钥匙的位置。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The chair is out of place.",
+          "zh": "椅子没有放在适当的位置。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She put each cup in its place.",
+          "zh": "她把每个杯子放回各自的位置。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "place-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "An available seat, position, or opportunity for someone in a group or activity.",
+      "definition_zh": "座位；名额",
+      "grammar_zh": "save a place；a place in a class。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "教室里有一张蓝色空椅，表示预留的名额。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please save me a place.",
+          "zh": "请给我留个位置。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "save me a place",
+              "phrase": "save me a place",
+              "zh": "给我留个位置"
+            }
+          ]
+        },
+        {
+          "en": "There are two places left in the class.",
+          "zh": "班里还剩两个名额。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She found a place at the table.",
+          "zh": "她在桌边找到了一个座位。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He got a place on the team.",
+          "zh": "他获得了队里的一个名额。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We booked a place for the event.",
+          "zh": "我们预订了活动的名额。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "place-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A position in a competition or list based on the result.",
+      "definition_zh": "名次；排名",
+      "grammar_zh": "first place；second place。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "运动比赛获胜者站在最高领奖台，蓝色奖杯突出名次。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She won first place.",
+          "zh": "她获得了第一名。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "first place",
+              "phrase": "first place",
+              "zh": "第一名"
+            }
+          ]
+        },
+        {
+          "en": "Our team came in second place.",
+          "zh": "我们队获得了第二名。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He finished in third place.",
+          "zh": "他获得了第三名。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Who took first place in the race?",
+          "zh": "谁在赛跑中得了第一名？",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The team moved up to fifth place.",
+          "zh": "球队升到了第五名。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "place-05",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A person's home or the place where they live, in informal speech.",
+      "definition_zh": "家；住处（口语）",
+      "grammar_zh": "my place；your place。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "主人在蓝色家门前欢迎朋友来自己家。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Come to my place tonight.",
+          "zh": "今晚来我家吧。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "my place",
+              "phrase": "my place",
+              "zh": "我家"
+            }
+          ]
+        },
+        {
+          "en": "We had lunch at her place.",
+          "zh": "我们在她家吃了午饭。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Is your place near the station?",
+          "zh": "你家离车站近吗？",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He bought a place of his own.",
+          "zh": "他买了属于自己的住处。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We can meet at your place.",
+          "zh": "我们可以在你家见。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "place-06",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To put something somewhere, usually carefully.",
+      "definition_zh": "放置；安放",
+      "grammar_zh": "place something on；place something in。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "人小心将蓝色书放在桌上，向下箭头突出放置动作。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Place the book on the table.",
+          "zh": "把书放在桌子上。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Place the book on",
+              "phrase": "Place the book on",
+              "zh": "把书放在……"
+            }
+          ]
+        },
+        {
+          "en": "She placed the glass near the window.",
+          "zh": "她把玻璃杯放在窗边。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He placed the key in the box.",
+          "zh": "他把钥匙放进盒子。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Place each chair by the wall.",
+          "zh": "把每把椅子放到墙边。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children placed their pictures on the desk.",
+          "zh": "孩子们把他们的画放在桌上。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "place-07",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To make an official request or arrange for something to be done.",
+      "definition_zh": "提出（订单、请求等）；安排",
+      "grammar_zh": "place an order；place an ad。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "顾客在电脑上提交订单，蓝色购物袋图标和确认勾号表示下单。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I placed an order online.",
+          "zh": "我在网上下了订单。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "placed an order",
+              "phrase": "placed an order",
+              "zh": "下了订单"
+            }
+          ]
+        },
+        {
+          "en": "We need to place an order for food.",
+          "zh": "我们需要订餐。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She placed an ad in the paper.",
+          "zh": "她在报纸上刊登了广告。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They placed a request for more information.",
+          "zh": "他们提出了获取更多信息的请求。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He placed a call to the office.",
+          "zh": "他给办公室打了电话。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "place",
+      "places",
+      "placed",
+      "placing"
+    ],
+    "note_zh": "名词表示地方、位置、座位、名次或住处；动词表示放置、安排或提出订单。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "location",
+      "meaning_zh": "地点"
+    },
+    {
+      "word": "put",
+      "meaning_zh": "放"
+    }
+  ],
   "source_entries": [
     {
       "entry": "place",
@@ -35,7 +419,1517 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P L EY1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 142,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "area": [
+        "area"
+      ],
+      "building": [
+        "building"
+      ],
+      "town": [
+        "town"
+      ],
+      "or": [
+        "or"
+      ],
+      "other": [
+        "other"
+      ],
+      "location": [
+        "location"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "quiet": [
+        "quiet"
+      ],
+      "place": [
+        "place"
+      ],
+      "We": [
+        "we"
+      ],
+      "found": [
+        "found"
+      ],
+      "to": [
+        "to"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "What": [
+        "what"
+      ],
+      "your": [
+        "your"
+      ],
+      "favorite": [
+        "favorite"
+      ],
+      "The": [
+        "the"
+      ],
+      "park": [
+        "park"
+      ],
+      "great": [
+        "great"
+      ],
+      "for": [
+        "for"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "She": [
+        "she"
+      ],
+      "looking": [
+        "look"
+      ],
+      "live": [
+        "live"
+      ],
+      "position": [
+        "position"
+      ],
+      "where": [
+        "where"
+      ],
+      "something": [
+        "something"
+      ],
+      "belongs": [
+        "belong"
+      ],
+      "should": [
+        "should"
+      ],
+      "be": [
+        "be"
+      ],
+      "Put": [
+        "put"
+      ],
+      "the": [
+        "the"
+      ],
+      "book": [
+        "book"
+      ],
+      "back": [
+        "back"
+      ],
+      "in": [
+        "in"
+      ],
+      "its": [
+        "its"
+      ],
+      "Everything": [
+        "everything"
+      ],
+      "right": [
+        "right"
+      ],
+      "key": [
+        "key"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "out": [
+        "out"
+      ],
+      "of": [
+        "of"
+      ],
+      "put": [
+        "put"
+      ],
+      "each": [
+        "each"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "An": [
+        "an"
+      ],
+      "available": [
+        "available"
+      ],
+      "seat": [
+        "seat"
+      ],
+      "opportunity": [
+        "opportunity"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "group": [
+        "group"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "Please": [
+        "please"
+      ],
+      "save": [
+        "save"
+      ],
+      "me": [
+        "me"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "two": [
+        "two"
+      ],
+      "places": [
+        "place"
+      ],
+      "left": [
+        "left"
+      ],
+      "class": [
+        "class"
+      ],
+      "at": [
+        "at"
+      ],
+      "table": [
+        "table"
+      ],
+      "He": [
+        "he"
+      ],
+      "got": [
+        "get"
+      ],
+      "on": [
+        "on"
+      ],
+      "team": [
+        "team"
+      ],
+      "booked": [
+        "book"
+      ],
+      "event": [
+        "event"
+      ],
+      "competition": [
+        "competition"
+      ],
+      "list": [
+        "list"
+      ],
+      "based": [
+        "based"
+      ],
+      "result": [
+        "result"
+      ],
+      "won": [
+        "win"
+      ],
+      "first": [
+        "first"
+      ],
+      "Our": [
+        "our"
+      ],
+      "came": [
+        "come"
+      ],
+      "second": [
+        "second"
+      ],
+      "finished": [
+        "finish"
+      ],
+      "third": [
+        "third"
+      ],
+      "Who": [
+        "who"
+      ],
+      "took": [
+        "take"
+      ],
+      "race": [
+        "race"
+      ],
+      "moved": [
+        "move"
+      ],
+      "up": [
+        "up"
+      ],
+      "fifth": [
+        "fifth"
+      ],
+      "person's": [
+        "person"
+      ],
+      "home": [
+        "home"
+      ],
+      "they": [
+        "they"
+      ],
+      "informal": [
+        "informal"
+      ],
+      "speech": [
+        "speech"
+      ],
+      "Come": [
+        "come"
+      ],
+      "my": [
+        "my"
+      ],
+      "tonight": [
+        "tonight"
+      ],
+      "had": [
+        "have"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "her": [
+        "her"
+      ],
+      "Is": [
+        "be"
+      ],
+      "near": [
+        "near"
+      ],
+      "station": [
+        "station"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "his": [
+        "his"
+      ],
+      "own": [
+        "own"
+      ],
+      "can": [
+        "can"
+      ],
+      "meet": [
+        "meet"
+      ],
+      "To": [
+        "to"
+      ],
+      "somewhere": [
+        "somewhere"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "carefully": [
+        "carefully"
+      ],
+      "Place": [
+        "place"
+      ],
+      "placed": [
+        "place"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "window": [
+        "window"
+      ],
+      "box": [
+        "box"
+      ],
+      "by": [
+        "by"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "children": [
+        "child"
+      ],
+      "their": [
+        "their"
+      ],
+      "pictures": [
+        "picture"
+      ],
+      "desk": [
+        "desk"
+      ],
+      "make": [
+        "make"
+      ],
+      "an": [
+        "an"
+      ],
+      "official": [
+        "official"
+      ],
+      "request": [
+        "request"
+      ],
+      "arrange": [
+        "arrange"
+      ],
+      "done": [
+        "do"
+      ],
+      "I": [
+        "i"
+      ],
+      "order": [
+        "order"
+      ],
+      "online": [
+        "online"
+      ],
+      "need": [
+        "need"
+      ],
+      "food": [
+        "food"
+      ],
+      "ad": [
+        "ad"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "They": [
+        "they"
+      ],
+      "more": [
+        "more"
+      ],
+      "information": [
+        "information"
+      ],
+      "call": [
+        "call"
+      ],
+      "office": [
+        "office"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"place\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "place",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -17.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "This is a quiet place.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -20.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We found a place to eat.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.32,
+        "rms_dbfs": -20.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "What is your favorite place?",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -20.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The park is a great place for a walk.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She is looking for a place to live.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Put the book back in its place.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -20.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Everything is in the right place.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "This is the place for the key.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -21.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The chair is out of place.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -20.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She put each cup in its place.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -21.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Please save me a place.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -17.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "There are two places left in the class.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She found a place at the table.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -19.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He got a place on the team.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We booked a place for the event.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "She won first place.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Our team came in second place.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.33,
+        "rms_dbfs": -21.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "He finished in third place.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Who took first place in the race?",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The team moved up to fifth place.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -21.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Come to my place tonight.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -17.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "We had lunch at her place.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.4,
+        "rms_dbfs": -19.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Is your place near the station?",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -20.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "He bought a place of his own.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "We can meet at your place.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.31,
+        "rms_dbfs": -20.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "Place the book on the table.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "She placed the glass near the window.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "He placed the key in the box.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "Place each chair by the wall.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -20.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The children placed their pictures on the desk.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "I placed an order online.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -19.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "We need to place an order for food.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.28,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "She placed an ad in the paper.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -20.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "They placed a request for more information.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -20.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "He placed a call to the office.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/place/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 201025,
+          "original_sha256": "9369109c2160dc43e04e117558d24b67668cc7c530efd50ae39c2a0d9254ecda",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 45.2194,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 98120,
+          "new_sha256": "bd200159e1b45a6035e423d2dff9027c060d02b95265bd5b5300b00e14505dce",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "954eabd76aba47aa0348362c5190420c9f92265203966fbeaa6ca0eee8db85a8",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3691,
+          "correlation": 0.996159,
+          "rms_delta_db": -0.4507,
+          "peak": 0.70144,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "d78daa079f346e13ce07d9d1706c2b9e444724c719488fb8e9e71ec24110a401",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "339e60105eff3b3c029dc00f9942d75e7f02eaf4924206d6de9da6c4db705560",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7966,
+          "correlation": 0.99752,
+          "rms_delta_db": -0.4266,
+          "peak": 0.68254,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "069ea3092ec252b6ab8bfa60a014f616b961b8b2117fe0f7cc3e2c4ef917be17",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "fc336d12ae04935ff24d5fd236fcdc40d26ec9e124e2c28dcb08661067dd5c3c",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3524,
+          "correlation": 0.996054,
+          "rms_delta_db": -0.4395,
+          "peak": 0.70366,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "edba7773d44f4166ef77245ddf1c41747d16e52a283af69f73b8119722a29d4d",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "6bc5a2450fb89275cf688c2d42f01106015a8b1404320e8cf9ae926cdc8c0514",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0583,
+          "correlation": 0.995723,
+          "rms_delta_db": -0.4586,
+          "peak": 0.6974,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "11d3f9419d06ef8c9e1ddf273470789d52fea4e95167c68c9129e683581c7a7b",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "858f3cf970441f5594722811c9a5f2e40186322728294abede663f48db59bf30",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6779,
+          "correlation": 0.996501,
+          "rms_delta_db": -0.4563,
+          "peak": 0.70626,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "b02c93f52386762e0c11d1a5e9f15b2ff21a2a16d3095239c3b1bfdf9850a425",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 112751,
+          "original_sha256": "dcb8f38c46dc31264c15de90ad53699b0c7e80b4901fbccb70d6c27b37ec920b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.0592,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 67526,
+          "new_sha256": "67de3e8da5a3dfee7c0b19cda51fe92279a8270df901786790ee91ff0f6e67c3",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "09d7b0d5527c5a8c57f60029964eb5d767d31386849f5dda98d1f2daf7badcc1",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5772,
+          "correlation": 0.996422,
+          "rms_delta_db": -0.4486,
+          "peak": 0.70191,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "c6cc08642949bdc38e347a07df7ebc3d9ecea2722267b655c8ebdc6bbaa7d0f1",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "51daa0f2aeba25dfdbb5926988d4912989fb98c45c3f07c893e1c65653d619a5",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2267,
+          "correlation": 0.995923,
+          "rms_delta_db": -0.4542,
+          "peak": 0.69432,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "a5368eb577c5574f9465c2526fdcd956bb9826d8037230cd9b990f39f5fa3dfd",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "89b8e62cc4dc9e560081214ca33df35b05a3bd9846574d0f92bac76ba3b1edc6",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0578,
+          "correlation": 0.995644,
+          "rms_delta_db": -0.4363,
+          "peak": 0.70312,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "687b1542d4b1fdea4d7520876353eb0adf96d1b153caa7a79fe70c199ce1ca5f",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "c96365eb1c9ce7bdab27975179aa82970d8daf263ee3bd1312e717e3dbbff51f",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3134,
+          "correlation": 0.995982,
+          "rms_delta_db": -0.438,
+          "peak": 0.69163,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "7d4f13c99bc6375877e7bcf0cf71191f030faa6ec8f7d9a33add998b0958f520",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "78719d01e61d2ef39a5d70de3d65d4f54228c1ffe459aa917878deb1dd9f9edb",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3523,
+          "correlation": 0.996355,
+          "rms_delta_db": -0.4816,
+          "peak": 0.72179,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "7143f829c5e0a7cf60e9ce0ab1934a96517e5a2e10d5a3451ac000894341b691",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 187803,
+          "original_sha256": "8773afa75d6d23cfe2384e72050ca7373f1a99309bbfb708122b9ff7fa04afd2",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.9155,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 102331,
+          "new_sha256": "d7a5447c327574e7d246bb6f63020e67f1c1bc732b50e3fe2e821fd19c15ceb8",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "e3c26553f699eccc351f2cbe2b5c8a3aac779e8fec10a7ff44a4ceedbfd287d8",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.3583,
+          "correlation": 0.997971,
+          "rms_delta_db": -0.426,
+          "peak": 0.70648,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "5931e6a3956e876ec4c0d0cab20318c6062827ccbecf5fe70c8ee060bde78e25",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "9db344582b85aa8bcff916356504ceb4358244a0eff31689c81b7e62ea102825",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3273,
+          "correlation": 0.997073,
+          "rms_delta_db": -0.4334,
+          "peak": 0.71048,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "fbc2d33dbfd9f99bcf8eb3dd369d009836127286bb163f14584e7c35f7c14fb4",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "9c98f8fc9364b11e2651268d81b17e3824e504ffd2b680cb0c39f27858eb16a7",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7736,
+          "correlation": 0.995171,
+          "rms_delta_db": -0.4183,
+          "peak": 0.72798,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "a924c74c5e99f790260f5c37ab1d5b99f3d58b52ce50a17572793f9efd00dcc7",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "85b7a47a320803a0d143030f2dbf38364b234129e0931ce1e9131a01645f293a",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4562,
+          "correlation": 0.994724,
+          "rms_delta_db": -0.4211,
+          "peak": 0.73565,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "f78701b82af76ae2cf0006084c93223d0b72543eb4dfa6e57bcfc72b0cd97385",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "0159a0753f683743ca512f3c98aafb3b11e2b77a49b57851512ddd1eefb2a501",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6398,
+          "correlation": 0.9962,
+          "rms_delta_db": -0.4036,
+          "peak": 0.75329,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "579c79d1a4b8a83a85eb088a1cf94c33cffdb399a1e9e2a62648549ec445f48f",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 119641,
+          "original_sha256": "8480dc1f5ad5972f36ca3e5995249f9cedb8e58658a96971504b35adcc3e0009",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.172,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 63428,
+          "new_sha256": "601dcc28773a4be01d81508cd1bc6a6ce646ee6386059984e512f7f217f781e1",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "47f224687a9c87f5cfb0d9fbbdbe6ea7eddd667721f47b5e827fe9fe62ebd103",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2702,
+          "correlation": 0.996981,
+          "rms_delta_db": -0.4135,
+          "peak": 0.70563,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "eedd13f0375c7180ff894bec4e9487673cca8fc659a36997781daf17877f13a6",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "9eed969872c3a6f64627c0e200acac3e99acfd58e7d07b0df4533bb15fe1c73d",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0047,
+          "correlation": 0.994413,
+          "rms_delta_db": -0.4896,
+          "peak": 0.68138,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "f1278d645c6f9d415c7e873160fee9eee67895ba6116f9787c26b980d60817ce",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "b78bc97374925e108f25c972127924a97584ed46a3984225fbf82d66826edc73",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6564,
+          "correlation": 0.996572,
+          "rms_delta_db": -0.4608,
+          "peak": 0.70691,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "0e19c3634fa723f9284bec55ecf2f3aad900dc698c302d332309d7c61cdc3b04",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "4d4e25d594b485544d5748c8fe7957b2dfe0dcca4e91a770d10f86c5378873ba",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4558,
+          "correlation": 0.997126,
+          "rms_delta_db": -0.4173,
+          "peak": 0.70669,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "9fb78868e79a977b2be8104cff741273204d5df3cdc93307c865c30ffcb52fb2",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "7fa51c96aae97bf5f0b1352f71130a98dc0d881cf5bd074d8042f6604393c2a9",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1439,
+          "correlation": 0.995704,
+          "rms_delta_db": -0.413,
+          "peak": 0.69627,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "f69b09cb981b36135a7613bf2d96f1f5aa71563a783bf363c70c850f718af9ee",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/illustrations/sense_05.png",
+          "type": "image",
+          "original_bytes": 174913,
+          "original_sha256": "5802c9f077ed1b9bb12ae0d8a8b5063c9795fb51b15d2d28c9c5393ca7d0487a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.06,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 98331,
+          "new_sha256": "82838851c66707ed11c09c513f36d5d20ada9f425e53d0e3300cf9262be51a1b",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_05_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "d61295452b649bd9ac7034115c95593f9e8c9889bfccf58b773c2379b8a9e312",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2588,
+          "correlation": 0.996064,
+          "rms_delta_db": -0.4615,
+          "peak": 0.68961,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "8bbde7e233a447ed98078e195a55f0012c997c6040058f8899a3b13ccc7272c2",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_05_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "411ad7fdddb690f9f635c05614cea56ae5b231b75a7387632e707c125ecfaf17",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.318,
+          "correlation": 0.995928,
+          "rms_delta_db": -0.4283,
+          "peak": 0.67594,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "07abce6c5ac7fc1fc59ebd968293318cc2331f3c18c4392d35d61bca1f287f0f",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_05_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "36631c0d53da72df06addfe659c630240b2a3c0fbf647b543e6daf57ecf627fd",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0463,
+          "correlation": 0.996805,
+          "rms_delta_db": -0.437,
+          "peak": 0.69294,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "d59857bc91ea669edde03c6379e83dd171570631503c21f327d5e956b8f54803",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_05_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "3a26a8bed13cadc408a8fc7da5f462b5465acb53bdf6eadf13fde3ac989d2f9d",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4282,
+          "correlation": 0.996186,
+          "rms_delta_db": -0.4517,
+          "peak": 0.69644,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "d97edc932ed4fe351546da4472576ce52c37f599abfcde2de64f0e7d9f676971",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_05_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "02a883b3d98beafd01eefa709475edc62a12eacd9d4f7f2e512fb1916945a690",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4721,
+          "correlation": 0.997413,
+          "rms_delta_db": -0.4616,
+          "peak": 0.68298,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "c9a35640a9c307c8b4d1b81b55eaf90d7ff12926aaa9fe42b2474f1171410621",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/illustrations/sense_06.png",
+          "type": "image",
+          "original_bytes": 104905,
+          "original_sha256": "89b0523385dd51a922a2711a18ebe81fb99e532ac31fd9602b84345152701a74",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.8939,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 58630,
+          "new_sha256": "6c91c588b5845ac86a079c8d847616e41ef2127d774199361348d5e7b7942603",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_06_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "f4dbab098381ace5bb77df39d5c325fad48ce7d9898d20d5c36a16aa1744d609",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1947,
+          "correlation": 0.995817,
+          "rms_delta_db": -0.4364,
+          "peak": 0.70931,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "c58049b8e0537bfdf54a2486a2951b4a12754830cb2fff84889711c47613082e",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_06_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "90fe647e02c3628039ae362139872f65bd77849e9dd0fca65a4002867abdd3a4",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2267,
+          "correlation": 0.995752,
+          "rms_delta_db": -0.4252,
+          "peak": 0.71386,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "c4a99e19fdcc51b7238e50972b99b3aa1218b4b0af34f4916b7440eb54c8e220",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_06_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "0ebcf04e3ead973d13fd9efd66320e45eb798ab2904dc230c10f54da778a3c15",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.652,
+          "correlation": 0.996219,
+          "rms_delta_db": -0.3995,
+          "peak": 0.69835,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "589c4ee4893512dd89f929c56b085cfd1d806c6e06564203b775f54763989705",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_06_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "9620b1bf9b66668f950e5fb31604277bb8f1b353ad7d2615587c8bca77a225ab",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.7468,
+          "correlation": 0.993762,
+          "rms_delta_db": -0.4706,
+          "peak": 0.69809,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "c41c885032db73332934375404a6d472cb224f3c075b6f02b010298ac27269eb",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_06_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21548,
+          "original_sha256": "e736f81192983b93c749929aa6885f5aff8e88659c7a1be6e0157152219f685c",
+          "duration_ms": 2612.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2433,
+          "correlation": 0.996067,
+          "rms_delta_db": -0.4707,
+          "peak": 0.70279,
+          "method": "mp3_48",
+          "new_bytes": 16220,
+          "new_sha256": "e2bf383697629145e58886e7aecea9df3da7608e6768846912a987fa5f6be2e4",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/illustrations/sense_07.png",
+          "type": "image",
+          "original_bytes": 126135,
+          "original_sha256": "e5d2ac5061daa083cd3d70b81d31eb1ed79bbac425dbd43544cc2ba380272766",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.3889,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 75403,
+          "new_sha256": "d8833f73fc1b3c375609b7bda11c8e36fc1bb9589e2c281c3f10bc7937e9361d",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_07_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "c68b135bb3e3297b7ae42ff95cea64988b23c7188473957444e8716aa64f117a",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0363,
+          "correlation": 0.993923,
+          "rms_delta_db": -0.4278,
+          "peak": 0.69523,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "3eb7cb87f569eb1b23a6c65d9b688fa9a0d79c48b0a4559785bbe861f45f47d0",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_07_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "0554bd963cf73f8a3cdd5a6fbcbcbff58db1159a92db1761fc14e8a85d91b225",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2783,
+          "correlation": 0.997101,
+          "rms_delta_db": -0.4447,
+          "peak": 0.6855,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "4566ffec194d8eb979ce68f7f934b0e001fc3df7480344f143755c2832a60b61",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_07_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "bc18c55b72412d498d995a52e37672493b2e706c909da2f0ce46b503dabb3e1c",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6343,
+          "correlation": 0.996232,
+          "rms_delta_db": -0.419,
+          "peak": 0.72258,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "54ec8a9e04b619981b0eb654695b31620a75f44bad6323c9204c6826097951cc",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_07_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21548,
+          "original_sha256": "f6ad305f4d2a4e5264563ece448bc08c44bfa4e7797d93ef5f74dd8cd9940c91",
+          "duration_ms": 2612.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4121,
+          "correlation": 0.996046,
+          "rms_delta_db": -0.435,
+          "peak": 0.70881,
+          "method": "mp3_48",
+          "new_bytes": 16220,
+          "new_sha256": "6702b7acfdf70757e5a71868e7bcafa5351649869bfbae1830ef6d37a611e85e",
+          "changed": true
+        },
+        {
+          "path": "words/p/place/audio/examples/sense_07_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "db3ccf17d201296d1eef631779e4f6c75e5cfad94e99b0c5e7f2f95f4ee2bd42",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6954,
+          "correlation": 0.996539,
+          "rms_delta_db": -0.4548,
+          "peak": 0.72965,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "8ee20578aa73f71f36d384aa0c32d319f058ce8bdb3d0254f0cb0c82b61f6489",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

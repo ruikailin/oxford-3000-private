@@ -2,26 +2,152 @@
   "word_id": "ox3000-plane",
   "word": "plane",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/pleɪn/",
+  "syllables": [
+    "plane"
+  ],
+  "display_word": "plane",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "plane-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A vehicle with wings that flies in the air.",
+      "definition_zh": "飞机",
+      "grammar_zh": "by plane；catch a plane。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色点缀的民航客机在天空中飞行。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We traveled by plane.",
+          "zh": "我们乘飞机旅行。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "by plane",
+              "phrase": "by plane",
+              "zh": "乘飞机"
+            }
+          ]
+        },
+        {
+          "en": "The plane arrived on time.",
+          "zh": "飞机准时到达。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She got off the plane.",
+          "zh": "她下了飞机。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The plane flew over the mountains.",
+          "zh": "飞机飞过群山。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I need to catch a plane tomorrow.",
+          "zh": "我明天需要赶飞机。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "plane-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "In mathematics, a flat surface that continues without end in every direction.",
+      "definition_zh": "（数学）平面",
+      "grammar_zh": "a flat plane；on the same plane。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色平行四边形示意一个数学平面，平面内有两条相交直线。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Draw two lines on a plane.",
+          "zh": "在一个平面上画两条直线。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The points are on the same plane.",
+          "zh": "这些点在同一平面上。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "same plane",
+              "phrase": "same plane",
+              "zh": "同一平面"
+            }
+          ]
+        },
+        {
+          "en": "A plane is flat.",
+          "zh": "平面是平坦的。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Two planes can meet along a line.",
+          "zh": "两个平面可以相交于一条直线。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This figure lies in a plane.",
+          "zh": "这个图形位于一个平面内。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "plane",
+      "planes"
+    ],
+    "note_zh": "可数名词，指飞机（airplane 的常用简称），在数学中也指平面。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "airplane",
+      "meaning_zh": "飞机"
+    },
+    {
+      "word": "surface",
+      "meaning_zh": "表面"
+    }
+  ],
   "source_entries": [
     {
       "entry": "plane",
@@ -29,7 +155,508 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P L EY1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 54,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "vehicle": [
+        "vehicle"
+      ],
+      "with": [
+        "with"
+      ],
+      "wings": [
+        "wing"
+      ],
+      "that": [
+        "that"
+      ],
+      "flies": [
+        "fly"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "air": [
+        "air"
+      ],
+      "We": [
+        "we"
+      ],
+      "traveled": [
+        "travel"
+      ],
+      "by": [
+        "by"
+      ],
+      "plane": [
+        "plane"
+      ],
+      "The": [
+        "the"
+      ],
+      "arrived": [
+        "arrive"
+      ],
+      "on": [
+        "on"
+      ],
+      "time": [
+        "time"
+      ],
+      "She": [
+        "she"
+      ],
+      "got": [
+        "get"
+      ],
+      "off": [
+        "off"
+      ],
+      "flew": [
+        "fly"
+      ],
+      "over": [
+        "over"
+      ],
+      "mountains": [
+        "mountain"
+      ],
+      "I": [
+        "i"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "catch": [
+        "catch"
+      ],
+      "a": [
+        "a"
+      ],
+      "tomorrow": [
+        "tomorrow"
+      ],
+      "In": [
+        "in"
+      ],
+      "mathematics": [
+        "mathematics"
+      ],
+      "flat": [
+        "flat"
+      ],
+      "surface": [
+        "surface"
+      ],
+      "continues": [
+        "continue"
+      ],
+      "without": [
+        "without"
+      ],
+      "end": [
+        "end"
+      ],
+      "every": [
+        "every"
+      ],
+      "direction": [
+        "direction"
+      ],
+      "Draw": [
+        "draw"
+      ],
+      "two": [
+        "two"
+      ],
+      "lines": [
+        "line"
+      ],
+      "points": [
+        "point"
+      ],
+      "are": [
+        "be"
+      ],
+      "same": [
+        "same"
+      ],
+      "is": [
+        "be"
+      ],
+      "Two": [
+        "two"
+      ],
+      "planes": [
+        "plane"
+      ],
+      "can": [
+        "can"
+      ],
+      "meet": [
+        "meet"
+      ],
+      "along": [
+        "along"
+      ],
+      "line": [
+        "line"
+      ],
+      "This": [
+        "this"
+      ],
+      "figure": [
+        "figure"
+      ],
+      "lies": [
+        "lie"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"plane\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "plane",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We traveled by plane.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.76,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The plane arrived on time.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She got off the plane.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -19.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The plane flew over the mountains.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I need to catch a plane tomorrow.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.34,
+        "rms_dbfs": -23.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Draw two lines on a plane.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The points are on the same plane.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -19.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "A plane is flat.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -3.54,
+        "rms_dbfs": -22.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Two planes can meet along a line.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "This figure lies in a plane.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/plane/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 124193,
+          "original_sha256": "fb33a7e77f2934ecc6dc97bfc831718bcfb8875f100a652649a41b9abe97b7c9",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.661,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 70025,
+          "new_sha256": "eaf3fc61ee9b8b927cfdf2274e47d337d98a314fffd21069c81958d350c4248d",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "dd31210be9e70ace57ac8b6d0a714cb9b0a80535eacb8a5d9e351522bfb4a015",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 17.0962,
+          "correlation": 0.990306,
+          "rms_delta_db": -0.5067,
+          "peak": 0.64875,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "969b3044b05b3b6e0d32d42503e562381445420d9e33c0e157a70eedf2e1d1a0",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "f42305d832e1a71adf4c96154d7600fdbb412ae0b1090940af4b92e117c9cccd",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1057,
+          "correlation": 0.996849,
+          "rms_delta_db": -0.4498,
+          "peak": 0.69172,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "fdfd676f06bd8a5d10835da20155d1352f9c0a7522ff44810cdb69c81214db45",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "a7b7424aa168bd3edfaea8d5c97af3bb39a3ba531287e8500f16b708ddefeb5e",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6779,
+          "correlation": 0.994973,
+          "rms_delta_db": -0.413,
+          "peak": 0.72307,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "fde1ebedda37d7a7bd012db39952c2180155e5eed7a36709b46c0c49db8447db",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "85cbe2a02dc1acb9e6958aededae7e98eeb4af9cf8da95fe818bdc969add672a",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.16,
+          "correlation": 0.996944,
+          "rms_delta_db": -0.4451,
+          "peak": 0.72067,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "b8b7df1066b09a4dbd0560be56c52a703cd75fac16bfa735f2654cf01e58d997",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "25bc3a98a0107bb99ba6fba1c00420e28e41000347b5bf192ae47b33df83fbc9",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4919,
+          "correlation": 0.996228,
+          "rms_delta_db": -0.453,
+          "peak": 0.68102,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "81bd59b1bc1283ddf09a5ffd50b560ba98e2a8cb73082ecfd517b6d35223cdbd",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 80302,
+          "original_sha256": "0a3fbe30cea3940abc808dc10fca1cef3756a44457d4481bbe94f345ba467bd8",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.1342,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 54217,
+          "new_sha256": "276b4d4b45cdd3b968f1e376bd94684e26aa0a8caf582a5bc8c2043d101c6cab",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "dc5a98ac3a5dbd07e4121c78a50fff480a654bf7200de75af160b002c4df9674",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2685,
+          "correlation": 0.995771,
+          "rms_delta_db": -0.4257,
+          "peak": 0.6984,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "4460a922835f19b5fbb58e1903224860136003d847dd127f926e32844fad3ac6",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "51a7d066c870bf3b26e799f9cb2b411988a99dcfad59eff411fe5b042576c54f",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 17.5225,
+          "correlation": 0.99109,
+          "rms_delta_db": -0.4702,
+          "peak": 0.68766,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "9c87f7c39e5d637d905d8da4d4fc908a0c6410cc1976f86abf55fe09d7abc04e",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 12140,
+          "original_sha256": "ec78e5ef97348a1449f4071c7e308e119ead4e3fb931319eb5de41f4e9b21fba",
+          "duration_ms": 1417.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2392,
+          "correlation": 0.997404,
+          "rms_delta_db": -0.4894,
+          "peak": 0.66537,
+          "method": "mp3_48",
+          "new_bytes": 9164,
+          "new_sha256": "2f9fbdea4357dcb2815d93618df2b6b0f6faf5698f1801cc5ecdec13edfa8a9d",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "d68d2c18ec58ea350ebe10ca6a9438a687be189815be615087e77710175216df",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8894,
+          "correlation": 0.99533,
+          "rms_delta_db": -0.4453,
+          "peak": 0.70062,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "aee69af47a106c03a42305fc5b1fc9c65eac7aa67dffea200b2d85c0f2418888",
+          "changed": true
+        },
+        {
+          "path": "words/p/plane/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "f3b4e4ec41042fa105d6ba8bbc463cefbed42b87fe9ada606b0d78b34dd7cb08",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9346,
+          "correlation": 0.993832,
+          "rms_delta_db": -0.4414,
+          "peak": 0.71107,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "3f938a0173ca9254a1889bfe8307f60f4013524300b7160c9c72eebd286c6d14",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

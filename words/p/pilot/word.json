@@ -2,26 +2,153 @@
   "word_id": "ox3000-pilot",
   "word": "pilot",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈpaɪlət/",
+  "syllables": [
+    "pi",
+    "lot"
+  ],
+  "display_word": "pilot",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "pilot-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A person whose job is to fly a plane.",
+      "definition_zh": "飞行员；机师",
+      "grammar_zh": "an airline pilot；a pilot at work。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "民航飞行员坐在驾驶舱中，蓝色帽子突出身份。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My brother wants to be a pilot.",
+          "zh": "我哥哥想当飞行员。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The pilot flew the plane over the city.",
+          "zh": "飞行员驾驶飞机飞越了城市。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is an airline pilot.",
+          "zh": "她是一名民航飞行员。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "airline pilot",
+              "phrase": "airline pilot",
+              "zh": "民航飞行员"
+            }
+          ]
+        },
+        {
+          "en": "The pilot spoke to the passengers.",
+          "zh": "飞行员向乘客讲话。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The pilot landed the plane.",
+          "zh": "飞行员将飞机降落。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "pilot-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A small test of a plan or program before it is used more widely.",
+      "definition_zh": "试点；先导项目",
+      "grammar_zh": "run a pilot；a pilot test。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "少数学生先尝试新活动，蓝色测试记录板突出小规模试点。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The school started a pilot.",
+          "zh": "学校启动了一项试点。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We will run a pilot before the full program.",
+          "zh": "我们将在全面实施项目前先开展试点。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "run a pilot",
+              "phrase": "run a pilot",
+              "zh": "开展试点"
+            }
+          ]
+        },
+        {
+          "en": "The pilot involved ten students.",
+          "zh": "这次试点包括十名学生。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The team studied the results of the pilot.",
+          "zh": "团队研究了试点的结果。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The pilot helped us improve the plan.",
+          "zh": "试点帮助我们改进了计划。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "pilot",
+      "pilots"
+    ],
+    "note_zh": "可数名词，指飞行员，也可表示小规模试点或测试项目。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "airplane",
+      "meaning_zh": "飞机"
+    },
+    {
+      "word": "test",
+      "meaning_zh": "测试"
+    }
+  ],
   "source_entries": [
     {
       "entry": "pilot",
@@ -29,7 +156,499 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P AY1 L AH0 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 51,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "whose": [
+        "whose"
+      ],
+      "job": [
+        "job"
+      ],
+      "is": [
+        "be"
+      ],
+      "to": [
+        "to"
+      ],
+      "fly": [
+        "fly"
+      ],
+      "a": [
+        "a"
+      ],
+      "plane": [
+        "plane"
+      ],
+      "My": [
+        "my"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "wants": [
+        "want"
+      ],
+      "be": [
+        "be"
+      ],
+      "pilot": [
+        "pilot"
+      ],
+      "The": [
+        "the"
+      ],
+      "flew": [
+        "fly"
+      ],
+      "the": [
+        "the"
+      ],
+      "over": [
+        "over"
+      ],
+      "city": [
+        "city"
+      ],
+      "She": [
+        "she"
+      ],
+      "an": [
+        "an"
+      ],
+      "airline": [
+        "airline"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "passengers": [
+        "passenger"
+      ],
+      "landed": [
+        "land"
+      ],
+      "small": [
+        "small"
+      ],
+      "test": [
+        "test"
+      ],
+      "of": [
+        "of"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "or": [
+        "or"
+      ],
+      "program": [
+        "program"
+      ],
+      "before": [
+        "before"
+      ],
+      "it": [
+        "it"
+      ],
+      "used": [
+        "used"
+      ],
+      "more": [
+        "more"
+      ],
+      "widely": [
+        "widely"
+      ],
+      "school": [
+        "school"
+      ],
+      "started": [
+        "start"
+      ],
+      "We": [
+        "we"
+      ],
+      "will": [
+        "will"
+      ],
+      "run": [
+        "run"
+      ],
+      "full": [
+        "full"
+      ],
+      "involved": [
+        "involved"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "students": [
+        "student"
+      ],
+      "team": [
+        "team"
+      ],
+      "studied": [
+        "study"
+      ],
+      "results": [
+        "result"
+      ],
+      "helped": [
+        "help"
+      ],
+      "us": [
+        "us"
+      ],
+      "improve": [
+        "improve"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"pilot\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "pilot",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -17.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "My brother wants to be a pilot.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -17.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The pilot flew the plane over the city.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She is an airline pilot.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -17.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The pilot spoke to the passengers.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The pilot landed the plane.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The school started a pilot.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -20.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "We will run a pilot before the full program.",
+        "duration_sec": 2.719,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The pilot involved ten students.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The team studied the results of the pilot.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -20.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The pilot helped us improve the plan.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/pilot/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 213194,
+          "original_sha256": "abbfe1b03fa3b081567aa0b3685d5cc651117b330d94d944f31f113ef254779b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.7402,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 110795,
+          "new_sha256": "82cd35dec6a8e4f576f90537599bb032b802f6befc12425a604560ecadb97c4a",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "86b7e8ef5ca82af33d9caff0707ae77fa8db18c2b20e40400cb6c1508b111388",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7512,
+          "correlation": 0.99632,
+          "rms_delta_db": -0.4147,
+          "peak": 0.69967,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "9ee13acee3b7bd910b2297a791e0ce6822d2879db035ed4c9a0a673dd5945a8f",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "4ddce28829dcef1ecce18de5fa6d9cc8f546e330710082966b205738cc0b286b",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1041,
+          "correlation": 0.995708,
+          "rms_delta_db": -0.4469,
+          "peak": 0.69113,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "32ef9fe69dfb45d22a74ecf9447b5fadc29812d38bb9afcb81daeec97048ef8f",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "026013c99f82d2bbcca81fde1a965005fe73c6f6deb0762c260229276365144f",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8263,
+          "correlation": 0.995294,
+          "rms_delta_db": -0.4443,
+          "peak": 0.69444,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "04e5ba701c3862fe866f257935f124b77aaaea787fe7dd6b3be129906370438a",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "2db255a7fdec65cc23aa5f907bd81e1afd9421a9d2e64f0253e887e699a818e8",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9975,
+          "correlation": 0.995723,
+          "rms_delta_db": -0.4656,
+          "peak": 0.69227,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "afc669eaa22779da9e32924671e540b1f45efc34b54f03f2ff342a7a4583448f",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "db7178e4161676b97166e70d168134413c3f87257b03e9f0c85bb229fba23b40",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4243,
+          "correlation": 0.997114,
+          "rms_delta_db": -0.4362,
+          "peak": 0.6969,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "bfa29f5b6d1fe9326043031945e35cdd7ed8175e98a5db7fdff0574e0fb57e42",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 188989,
+          "original_sha256": "fed7e3a002c244284ed2e6c2edd337b5a57cac04503fe9b5dc5989a30aa8c6b6",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.9359,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 100425,
+          "new_sha256": "a533f548fe9b5b57f28227bb8bed2be6a0ede0d6e1db7d41bab06ab40174d5b1",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "6514da75d78d9dc776ccbe8a7555a45d306ca54ab472f6e22a61a26082c01e10",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0538,
+          "correlation": 0.994064,
+          "rms_delta_db": -0.417,
+          "peak": 0.7145,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "236794bae4ceccb4157ffb0353ac78c903bed354c535ed5cc998579a4d86b079",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 22508,
+          "original_sha256": "1ebbfdac6e81f50686ac5c5c41c8845e1326382c04a8e3076432292deeae13a3",
+          "duration_ms": 2718.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.1039,
+          "correlation": 0.997783,
+          "rms_delta_db": -0.438,
+          "peak": 0.72154,
+          "method": "mp3_48",
+          "new_bytes": 16940,
+          "new_sha256": "eb6a1dcfb854fa0595edd592ad0563de184eb8252f3715df9949383b1a3bd12a",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "69f53ff2ba5c3b03232b955e66e88ba397f586e17dede6660447fa22d8e320ae",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8553,
+          "correlation": 0.996644,
+          "rms_delta_db": -0.4441,
+          "peak": 0.70801,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "515c4f64b277e43465e4212db2e29f762673f8ca11c3ee93e7d0bac07082a453",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20588,
+          "original_sha256": "fb77f5facc74bb367bca7b286079ff852195a7922b91686271452c96dfc3c83e",
+          "duration_ms": 2484.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5159,
+          "correlation": 0.996309,
+          "rms_delta_db": -0.4557,
+          "peak": 0.70898,
+          "method": "mp3_48",
+          "new_bytes": 15500,
+          "new_sha256": "cca2f6fec59b8c9b343d0dc5a5ace3782b95ae293ee0ba96d7ca19c6f3f99252",
+          "changed": true
+        },
+        {
+          "path": "words/p/pilot/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "4e6eb63bc6ffc8e4695f7c0c106a9c6476d2cf16943fd9afe3e9ec73e6e5669c",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7045,
+          "correlation": 0.995269,
+          "rms_delta_db": -0.4626,
+          "peak": 0.73939,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "c68fd1e78806261ba8de5d262fae17289579afbecb42ea028df18087d19cf22b",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

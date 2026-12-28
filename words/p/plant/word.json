@@ -2,27 +2,258 @@
   "word_id": "ox3000-plant",
   "word": "plant",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/plænt/",
+  "syllables": [
+    "plant"
+  ],
+  "display_word": "plant",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "plant-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A living thing that grows, usually in soil, and generally has leaves and roots.",
+      "definition_zh": "植物",
+      "grammar_zh": "a green plant；water a plant。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色花盆中有一株生长的绿叶植物。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This plant needs water.",
+          "zh": "这株植物需要水。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We have many plants in our garden.",
+          "zh": "我们的花园里有很多植物。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She waters the plant every day.",
+          "zh": "她每天给植物浇水。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "waters the plant",
+              "phrase": "waters the plant",
+              "zh": "给植物浇水"
+            }
+          ]
+        },
+        {
+          "en": "The plant is growing well.",
+          "zh": "这株植物长得很好。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A plant needs light to grow.",
+          "zh": "植物生长需要光线。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "plant-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A factory or building where goods are made or power is produced.",
+      "definition_zh": "工厂；生产设施",
+      "grammar_zh": "a power plant；a manufacturing plant。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "工业厂区包含厂房与蓝色屋顶，表示生产设施。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He works at a power plant.",
+          "zh": "他在一家发电厂工作。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "power plant",
+              "phrase": "power plant",
+              "zh": "发电厂"
+            }
+          ]
+        },
+        {
+          "en": "The company opened a new plant.",
+          "zh": "公司开办了一家新工厂。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Many people work at the plant.",
+          "zh": "很多人在这家工厂工作。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The plant produces cars.",
+          "zh": "这家工厂生产汽车。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The old plant closed last year.",
+          "zh": "老工厂去年关闭了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "plant-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To put a seed or young plant in the ground so it will grow.",
+      "definition_zh": "种植；栽种",
+      "grammar_zh": "plant a tree；plant seeds。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "园丁戴着蓝色手套将幼苗栽入泥土中。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We planted a tree in the garden.",
+          "zh": "我们在花园里种了一棵树。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "planted a tree",
+              "phrase": "planted a tree",
+              "zh": "种了一棵树"
+            }
+          ]
+        },
+        {
+          "en": "She wants to plant flowers.",
+          "zh": "她想种花。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children planted seeds.",
+          "zh": "孩子们种下了种子。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Spring is a good time to plant.",
+          "zh": "春天是种植的好时节。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They plant vegetables every year.",
+          "zh": "他们每年种植蔬菜。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "plant-04",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To put something in a particular position so that it does not move.",
+      "definition_zh": "牢牢放置；插入",
+      "grammar_zh": "plant a sign；plant your feet。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "人将蓝色标牌牢牢插在地面上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He planted his feet on the ground.",
+          "zh": "他双脚稳稳地站在地面上。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They planted a sign by the road.",
+          "zh": "他们在路旁插了一块标牌。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "planted a sign",
+              "phrase": "planted a sign",
+              "zh": "插了一块标牌"
+            }
+          ]
+        },
+        {
+          "en": "She planted the flag in the sand.",
+          "zh": "她把旗子插在沙地上。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Plant your feet and stand still.",
+          "zh": "双脚站稳，保持不动。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He planted the stick in the ground.",
+          "zh": "他把棍子插入地面。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "plant",
+      "plants",
+      "planted",
+      "planting"
+    ],
+    "note_zh": "名词指植物或工厂；动词表示种植、将某物牢牢置于某处。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "grow",
+      "meaning_zh": "生长"
+    },
+    {
+      "word": "factory",
+      "meaning_zh": "工厂"
+    }
+  ],
   "source_entries": [
     {
       "entry": "plant",
@@ -35,7 +266,938 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P L AE1 N T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 98,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "living": [
+        "living"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "that": [
+        "that"
+      ],
+      "grows": [
+        "grow"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "in": [
+        "in"
+      ],
+      "soil": [
+        "soil"
+      ],
+      "and": [
+        "and"
+      ],
+      "generally": [
+        "generally"
+      ],
+      "has": [
+        "have"
+      ],
+      "leaves": [
+        "leave"
+      ],
+      "roots": [
+        "root"
+      ],
+      "This": [
+        "this"
+      ],
+      "plant": [
+        "plant"
+      ],
+      "needs": [
+        "need"
+      ],
+      "water": [
+        "water"
+      ],
+      "We": [
+        "we"
+      ],
+      "have": [
+        "have"
+      ],
+      "many": [
+        "many"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "our": [
+        "our"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "She": [
+        "she"
+      ],
+      "waters": [
+        "water"
+      ],
+      "the": [
+        "the"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "The": [
+        "the"
+      ],
+      "is": [
+        "be"
+      ],
+      "growing": [
+        "grow"
+      ],
+      "well": [
+        "well"
+      ],
+      "light": [
+        "light"
+      ],
+      "to": [
+        "to"
+      ],
+      "grow": [
+        "grow"
+      ],
+      "factory": [
+        "factory"
+      ],
+      "or": [
+        "or"
+      ],
+      "building": [
+        "building"
+      ],
+      "where": [
+        "where"
+      ],
+      "goods": [
+        "goods"
+      ],
+      "are": [
+        "be"
+      ],
+      "made": [
+        "make"
+      ],
+      "power": [
+        "power"
+      ],
+      "produced": [
+        "produce"
+      ],
+      "He": [
+        "he"
+      ],
+      "works": [
+        "work"
+      ],
+      "at": [
+        "at"
+      ],
+      "a": [
+        "a"
+      ],
+      "company": [
+        "company"
+      ],
+      "opened": [
+        "open"
+      ],
+      "new": [
+        "new"
+      ],
+      "Many": [
+        "many"
+      ],
+      "people": [
+        "people"
+      ],
+      "work": [
+        "work"
+      ],
+      "produces": [
+        "produce"
+      ],
+      "cars": [
+        "car"
+      ],
+      "old": [
+        "old"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "To": [
+        "to"
+      ],
+      "put": [
+        "put"
+      ],
+      "seed": [
+        "seed"
+      ],
+      "young": [
+        "young"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "so": [
+        "so"
+      ],
+      "it": [
+        "it"
+      ],
+      "will": [
+        "will"
+      ],
+      "planted": [
+        "plant"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "wants": [
+        "want"
+      ],
+      "flowers": [
+        "flower"
+      ],
+      "children": [
+        "child"
+      ],
+      "seeds": [
+        "seed"
+      ],
+      "Spring": [
+        "spring"
+      ],
+      "good": [
+        "good"
+      ],
+      "time": [
+        "time"
+      ],
+      "They": [
+        "they"
+      ],
+      "vegetables": [
+        "vegetable"
+      ],
+      "something": [
+        "something"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "position": [
+        "position"
+      ],
+      "does": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "move": [
+        "move"
+      ],
+      "his": [
+        "his"
+      ],
+      "feet": [
+        "foot"
+      ],
+      "on": [
+        "on"
+      ],
+      "sign": [
+        "sign"
+      ],
+      "by": [
+        "by"
+      ],
+      "road": [
+        "road"
+      ],
+      "flag": [
+        "flag"
+      ],
+      "sand": [
+        "sand"
+      ],
+      "Plant": [
+        "plant"
+      ],
+      "your": [
+        "your"
+      ],
+      "stand": [
+        "stand"
+      ],
+      "still": [
+        "still"
+      ],
+      "stick": [
+        "stick"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"plant\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "plant",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "This plant needs water.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -19.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We have many plants in our garden.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She waters the plant every day.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -20.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The plant is growing well.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "A plant needs light to grow.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.41,
+        "rms_dbfs": -20.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "He works at a power plant.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The company opened a new plant.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Many people work at the plant.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The plant produces cars.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The old plant closed last year.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We planted a tree in the garden.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She wants to plant flowers.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The children planted seeds.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Spring is a good time to plant.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -17.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "They plant vegetables every year.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "He planted his feet on the ground.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "They planted a sign by the road.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She planted the flag in the sand.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Plant your feet and stand still.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He planted the stick in the ground.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/plant/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 80192,
+          "original_sha256": "39c339abbe601b4ea3dd59fe656d61803546bca11256e7d71eba9ecfe5c0ceb6",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.9345,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 40851,
+          "new_sha256": "4dc7d3631fb6e222f3be6ff9b7d9c3667e8ab89cdaa35365bc7410adf2452f1e",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "66c6a016feee6ba8dfdb875162fdf297d923e17e9af8e6670037334923cf270e",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3961,
+          "correlation": 0.994757,
+          "rms_delta_db": -0.4542,
+          "peak": 0.71615,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "8a6b8e68b4604163bb8562ae6435ec53560be7b94fe6b4e4cb51dbf960186b2f",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "e0610ef28e8e55fc230bb2f7c1769f0f526e2be5f91bae54a77e8a8b7e981b51",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.6256,
+          "correlation": 0.993613,
+          "rms_delta_db": -0.4947,
+          "peak": 0.71814,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "6fe8a2193548bde3f1ec594331001f35af70a2656250d7b7de3ea6718068362a",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "1719adf263647dc7183fae8d9ffcf86329320ca0d19a9e41b980c12c6767d46f",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9975,
+          "correlation": 0.996745,
+          "rms_delta_db": -0.4377,
+          "peak": 0.69839,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "4c0cd4f3c4eafe12e2ebbc3cd5cf3aadf45d127ee533d57d183d0bae826e3e28",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "00c7d78db9aab6e1d9ce700fd0e04775cc063fa93908e6bac02a23ced62e84b7",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.406,
+          "correlation": 0.994856,
+          "rms_delta_db": -0.4755,
+          "peak": 0.69859,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "9b0aa525ef6b82705c6439e330db392d948881eeaf2677660abb3cf26ec16872",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "590264f7a09778f5b06198a7f65b126a4bb492462a63e7fb20a64179cb839df9",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1867,
+          "correlation": 0.994323,
+          "rms_delta_db": -0.4431,
+          "peak": 0.67503,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "63974394305d309c9ba6c2c9dd83e98f25ead1bec2d3f3835a7170854f8d9e1d",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 162770,
+          "original_sha256": "1a1aa37c9113837c84c8e2f4bffa21dab4db915f847c4e1d6388eac556f9c0be",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.1475,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 106014,
+          "new_sha256": "2d0487a66914b70b9238fd69b913679eb5122dda0c1cfe28f1662269738bb52b",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "2d2e111fc91dbba993ab6a8e05af1ef118cde86eddfe8ae3812c82e5da773622",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.8907,
+          "correlation": 0.997795,
+          "rms_delta_db": -0.4609,
+          "peak": 0.69527,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "7250e90997c7004e1ab09484b957d980f98747478734e6660686d86b396593d9",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "bf7ef505df2faa28129b26217f0861fa9a4c02822c866e64e719151fb4d263fd",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2642,
+          "correlation": 0.996883,
+          "rms_delta_db": -0.4149,
+          "peak": 0.74615,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "a9168f81e003059bd28faa2f898646ad621a50c7febf593d6fdec4241d50dbdf",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "65326aacfb5491cedb622e64b55b6d3e3f23ac9c0d0f80a7f4d8dc84f1cd7361",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.218,
+          "correlation": 0.995766,
+          "rms_delta_db": -0.4233,
+          "peak": 0.70936,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "f4c530e16725676d22e13fa1264789e72d3e756023eda35a0a577e8de0aa4772",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "0b6854c00a062efded9dee91b1584868338e2f230412b090429a5c49e827d04f",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6166,
+          "correlation": 0.996446,
+          "rms_delta_db": -0.4521,
+          "peak": 0.69612,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "60038a9d3662cb310c598fe47fb429df4fb275775a263dec482a167374434a54",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "c19f6af42007f52c7b0de930d232f3ac42865fff856158827aeb9612fcf245b3",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7993,
+          "correlation": 0.996605,
+          "rms_delta_db": -0.4495,
+          "peak": 0.69696,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "b785e5e19078551bb3453d871cec1adb484bb9367d8094ca017ef0761003833c",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 192540,
+          "original_sha256": "1bc09b8f246738b2571c8dd4148fb9d0cfe1dfc69f5178492526a65acbdd399e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.4363,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 105352,
+          "new_sha256": "7aa131f93fde6efdf3282619c6d729cd4bb63ffe23c0f4b3f1d22e0d5ab857c9",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "0568c534ccb6ed769743e3a72a8b95a3d9d378180017b6e6a37fb6b96751a5c0",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5305,
+          "correlation": 0.996282,
+          "rms_delta_db": -0.4551,
+          "peak": 0.70525,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "9d43d39134107a01745dd0b26222e48862dc06d53ba7dd99264ab221c8945d2d",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "0400d645fdf68460d1c899b6e50f721633b4db17819f88a37642bee84c8bd064",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6725,
+          "correlation": 0.996427,
+          "rms_delta_db": -0.4384,
+          "peak": 0.72289,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "48423926c251c559107a90900c2f1c9e95bb1717168dd7518aaa1b5062fb12ec",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "2481ce028d8fed0a3b9dc458539d8f340c86e63fd6ead2a9b7c02887a7b12649",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.614,
+          "correlation": 0.995209,
+          "rms_delta_db": -0.4644,
+          "peak": 0.70558,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "4a5d556852e858be5cf1236573e60c065c583c4e196d861bdc01a9f048884665",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "d812e5d10babb461f295bb105730b7cbb54d8b775653333e7a4898856f74bffa",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0741,
+          "correlation": 0.996874,
+          "rms_delta_db": -0.4472,
+          "peak": 0.70509,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "42f0460490e8f6a5757d354e405cdbd3a1dd5f41becdc0fc7ab27a76a497d6c0",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "63fff3817942b81b07364816170fc791ede5cc2155cab79b84e6e0b82343302f",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2691,
+          "correlation": 0.995817,
+          "rms_delta_db": -0.4329,
+          "peak": 0.69703,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "77662d3aaca509524a55597d0929a446007c6c155ec1dc11f8bd1d91ea485e3d",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 152773,
+          "original_sha256": "433f56cf46c964ef757a7d71be5bda971fdcebfe7eda13fe5d40e5788a2e9bfe",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.605,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 86232,
+          "new_sha256": "3c936df43f043305c3fbbab19302f5e03ad640c9bd729244fa06925dd094a103",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "cfcb11b4e4a789d3c4c567edb01bd1527e275c8688208407c3718c895818d8b8",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9016,
+          "correlation": 0.996746,
+          "rms_delta_db": -0.4579,
+          "peak": 0.69954,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "463a0174aa7d0c25cf4baadf992ccda38c7e9a9f64ca22cca5fc45c7de184b1b",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "089950440fb57939dea3636a4bdccc45355a2321ef6f30423b8988687c056a32",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.3424,
+          "correlation": 0.992331,
+          "rms_delta_db": -0.3676,
+          "peak": 0.71151,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "6ced6eb71702e1f9c95a832de88b993acc146b02f7f6c0eb7be7e4f200f4ecaa",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "2edd5d3cc41d95ab36a2ef5b59fd39b1f3426637aeb5ed7c7945acde5d9f8395",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3461,
+          "correlation": 0.996049,
+          "rms_delta_db": -0.4518,
+          "peak": 0.69693,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "7e54c91b3548b5c0f55c150241b2e6af38970e952b16a70eed20f064a7f72587",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "dbddb7de067010a4c3960577612e4708e63e2ccab8486e62d04a153e7a452cb8",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.5208,
+          "correlation": 0.993201,
+          "rms_delta_db": -0.4488,
+          "peak": 0.72739,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "78047757636457dcdb1988de450da5fe20eab28fd7e9d227491c92cde93a12b6",
+          "changed": true
+        },
+        {
+          "path": "words/p/plant/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "0d7ffb6f8059c1396d9edd5bd9c743cfb97cdfb7c3ee660d7e806b6df8d1dd9f",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9828,
+          "correlation": 0.995726,
+          "rms_delta_db": -0.4714,
+          "peak": 0.72254,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "9930ccfaf19d7c64932b6eece66eb395a30a0df2e4a614b85ef1795a53ff06f2",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
