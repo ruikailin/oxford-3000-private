@@ -2,26 +2,111 @@
   "word_id": "ox3000-actor",
   "word": "actor",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈæktər/",
+  "syllables": [
+    "ac",
+    "tor"
+  ],
+  "display_word": "actor",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "base_and_agent_suffix",
+    "parts": [
+      {
+        "part": "act",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "perform",
+        "meaning_zh": "表演"
+      },
+      {
+        "part": "-or",
+        "type_en": "Agent suffix",
+        "type_zh": "施事后缀",
+        "meaning_en": "person who does an action",
+        "meaning_zh": "做某事的人"
+      }
+    ],
+    "combined_meaning_zh": "表演的人；演员",
+    "note_zh": "act（表演）+ -or（做某事的人）",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "actor-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A person who plays a part in a movie or play.",
+      "definition_zh": "演员",
+      "grammar_zh": "复数 actors；可指舞台或影视演员。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "舞台上一个人在表演， spotlight 照亮演员，其他背景留白。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He is a good actor.",
+          "zh": "他是一位好演员。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She wants to be an actor.",
+          "zh": "她想当演员。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The actor plays a doctor.",
+          "zh": "这位演员扮演医生。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We met an actor at the show.",
+          "zh": "我们在演出现场遇到了一位演员。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The actor is on the stage.",
+          "zh": "演员在舞台上。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "actor",
+      "actors"
+    ],
+    "note_zh": "可数名词，演员。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "act",
+      "meaning_zh": "表演"
+    },
+    {
+      "word": "actress",
+      "meaning_zh": "女演员"
+    }
+  ],
   "source_entries": [
     {
       "entry": "actor",
@@ -29,7 +114,281 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AE1 K T ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 28,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "who": [
+        "who"
+      ],
+      "plays": [
+        "play"
+      ],
+      "a": [
+        "a"
+      ],
+      "part": [
+        "part"
+      ],
+      "in": [
+        "in"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "or": [
+        "or"
+      ],
+      "play": [
+        "play"
+      ],
+      "He": [
+        "he"
+      ],
+      "is": [
+        "be"
+      ],
+      "good": [
+        "good"
+      ],
+      "actor": [
+        "actor"
+      ],
+      "She": [
+        "she"
+      ],
+      "wants": [
+        "want"
+      ],
+      "to": [
+        "to"
+      ],
+      "be": [
+        "be"
+      ],
+      "an": [
+        "an"
+      ],
+      "The": [
+        "the"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "We": [
+        "we"
+      ],
+      "met": [
+        "meet"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "show": [
+        "show"
+      ],
+      "on": [
+        "on"
+      ],
+      "stage": [
+        "stage"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"actor\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "actor",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -20.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "He is a good actor.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She wants to be an actor.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The actor plays a doctor.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -23.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We met an actor at the show.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.94,
+        "rms_dbfs": -21.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The actor is on the stage.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -24.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/actor/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 113997,
+          "original_sha256": "7d170b02de726aa1bbad78654713fa95dd37189285b2e00a5617677c13e12e5f",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.2649,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 63707,
+          "new_sha256": "5c938721b9c378229a446425272b4c7305d074b8cbefb2ee095356bd21b5cc14",
+          "changed": true
+        },
+        {
+          "path": "words/a/actor/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12716,
+          "original_sha256": "974c07db327dce005f9de07fbe157e371a8997812aeedcb0789893b452349acf",
+          "duration_ms": 1502.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2466,
+          "correlation": 0.99587,
+          "rms_delta_db": -0.4278,
+          "peak": 0.69779,
+          "method": "mp3_48",
+          "new_bytes": 9596,
+          "new_sha256": "4c12693289050b485c4e18e7f220ce6e943b95e985f7007d8ee01d72acec88d7",
+          "changed": true
+        },
+        {
+          "path": "words/a/actor/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "fac2c8f26c69ac422be8ba074ef3cc69e4aaf12a9ea4cccea91bffb41a0b2869",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4583,
+          "correlation": 0.995108,
+          "rms_delta_db": -0.4874,
+          "peak": 0.70337,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "bc402ec1cad24eadf929ed6b32a1ea335658fc11a59e461696298001f0d72f4f",
+          "changed": true
+        },
+        {
+          "path": "words/a/actor/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "49be95cc864dd9d7d5e495e1d146ee50bf3b28b3443c3b466e1bbbd211c3fc5d",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0134,
+          "correlation": 0.996812,
+          "rms_delta_db": -0.4456,
+          "peak": 0.69979,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "ef1517b13e21112d5cd4eb3199477624aadc738530724524b3d197f986a8c3a0",
+          "changed": true
+        },
+        {
+          "path": "words/a/actor/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "0274bfc5b83f1c9ad29027fd11f564dc1becfc099d0213b5873229a4109b6c76",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9344,
+          "correlation": 0.995779,
+          "rms_delta_db": -0.4858,
+          "peak": 0.63497,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "303e2b2ed92802d19af8dcec268d58d51a4a7ee7f26c68f262d68d8eff450cb7",
+          "changed": true
+        },
+        {
+          "path": "words/a/actor/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "b81bbb4be4b1eebd31371a14d8d35c4c436bb683af9daf503a726c85759efc69",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7144,
+          "correlation": 0.996438,
+          "rms_delta_db": -0.4417,
+          "peak": 0.68401,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "7600cd1c73b772fe99702cbae5bdb9ce139edcb3f290f6299941bff22ebd3d0c",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
