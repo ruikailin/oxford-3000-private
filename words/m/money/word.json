@@ -2,26 +2,101 @@
   "word_id": "ox3000-money",
   "word": "money",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈmʌni/",
+  "syllables": [
+    "mon",
+    "ey"
+  ],
+  "display_word": "money",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "money-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Coins, paper notes, or other value used to buy things and pay for services.",
+      "definition_zh": "钱；货币；资金",
+      "grammar_zh": "make money；save money；spend money。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色钱包旁有硬币和纸币。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I need some money for lunch.",
+          "zh": "我需要一些钱买午饭。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She saves money every month.",
+          "zh": "她每个月存钱。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "saves money",
+              "phrase": "saves money",
+              "zh": "存钱"
+            }
+          ]
+        },
+        {
+          "en": "How much money do you have?",
+          "zh": "你有多少钱？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He spent all his money.",
+          "zh": "他花光了所有的钱。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We can make money from our work.",
+          "zh": "我们可以通过工作赚钱。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "money"
+    ],
+    "note_zh": "通常不可数名词，表示钱、货币或可支配的资金；much money / some money。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "cash",
+      "meaning_zh": "现金"
+    },
+    {
+      "word": "pay",
+      "meaning_zh": "支付"
+    }
+  ],
   "source_entries": [
     {
       "entry": "money",
@@ -29,7 +104,311 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M AH1 N IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 38,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Coins": [
+        "coin"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "notes": [
+        "note"
+      ],
+      "or": [
+        "or"
+      ],
+      "other": [
+        "other"
+      ],
+      "value": [
+        "value"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "buy": [
+        "buy"
+      ],
+      "things": [
+        "thing"
+      ],
+      "and": [
+        "and"
+      ],
+      "pay": [
+        "pay"
+      ],
+      "for": [
+        "for"
+      ],
+      "services": [
+        "service"
+      ],
+      "I": [
+        "i"
+      ],
+      "need": [
+        "need"
+      ],
+      "some": [
+        "some"
+      ],
+      "money": [
+        "money"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "She": [
+        "she"
+      ],
+      "saves": [
+        "save"
+      ],
+      "every": [
+        "every"
+      ],
+      "month": [
+        "month"
+      ],
+      "How": [
+        "how"
+      ],
+      "much": [
+        "much"
+      ],
+      "do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "have": [
+        "have"
+      ],
+      "He": [
+        "he"
+      ],
+      "spent": [
+        "spend"
+      ],
+      "all": [
+        "all"
+      ],
+      "his": [
+        "his"
+      ],
+      "We": [
+        "we"
+      ],
+      "can": [
+        "can"
+      ],
+      "make": [
+        "make"
+      ],
+      "from": [
+        "from"
+      ],
+      "our": [
+        "our"
+      ],
+      "work": [
+        "work"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"money\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "money",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I need some money for lunch.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -20.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She saves money every month.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "How much money do you have?",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -16.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He spent all his money.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We can make money from our work.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -17.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/m/money/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 130931,
+          "original_sha256": "623e15385641baceafc8721db8176dd7758512988f8e0f71564d6f4e50a049a8",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.5328,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 77608,
+          "new_sha256": "4e22c5862b16cb7f1043249f320ac72522ce7575b7fd2e19f293ee9c1815a1f2",
+          "changed": true
+        },
+        {
+          "path": "words/m/money/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "839a507127f0b59f30ccd3ec504a3989d23a1ba30d719f1167529bc3aada2c4e",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.1404,
+          "correlation": 0.992011,
+          "rms_delta_db": -0.3712,
+          "peak": 0.69925,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "f9710658de872e2a7d5c5d3aa4e6181109a9a437b176410d38a535d7850789e3",
+          "changed": true
+        },
+        {
+          "path": "words/m/money/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "84cd4ca94d274cf2298379ec95d121c2efeb66f94ec1fb18b9c0c7a38558a16d",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7334,
+          "correlation": 0.995087,
+          "rms_delta_db": -0.4267,
+          "peak": 0.70751,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "613ff7e379bb8cf4c89a1f5e3b6e623110c5acd739ef4f4c4ca7d627b7740b01",
+          "changed": true
+        },
+        {
+          "path": "words/m/money/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "f6f30f4dc6df3cb0becbbb476f26a499d5f44fc4e550dba6661d7deabffe22d0",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.0617,
+          "correlation": 0.99785,
+          "rms_delta_db": -0.4515,
+          "peak": 0.71995,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "aa31fb871cca8d928b5746f9d530cf65bfc4d86d4b21b6a103c7b4db889c3ed8",
+          "changed": true
+        },
+        {
+          "path": "words/m/money/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "c5ab56154939bfe7696bee55a6d546e63ee9a2f52ef5764422d79ea00ae16edb",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7824,
+          "correlation": 0.995339,
+          "rms_delta_db": -0.4553,
+          "peak": 0.68955,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "bb31fafac93e49098dc11ba4e45235092a39307061b7a87360eca9068876d67f",
+          "changed": true
+        },
+        {
+          "path": "words/m/money/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "fc00dc6e89b3343841aea4b9d125dfa15ac30b9583d8e6976e81f6cf0aa7be65",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.2105,
+          "correlation": 0.997865,
+          "rms_delta_db": -0.4392,
+          "peak": 0.69547,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "cbf4bfa622cf00996b3ab6aec211d6295792ecfcc67986359f08b9c4d9faf4e2",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

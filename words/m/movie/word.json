@@ -2,26 +2,102 @@
   "word_id": "ox3000-movie",
   "word": "movie",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈmuvi/",
+  "syllables": [
+    "mov",
+    "ie"
+  ],
+  "display_word": "movie",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "movie-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A story or event shown in moving pictures on a screen.",
+      "definition_zh": "电影；影片",
+      "grammar_zh": "watch a movie；go to the movies。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "电影院里的观众观看蓝色大屏幕上原创山景画面。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We watched a movie last night.",
+          "zh": "我们昨晚看了一部电影。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "watched a movie",
+              "phrase": "watched a movie",
+              "zh": "看电影"
+            }
+          ]
+        },
+        {
+          "en": "What is your favorite movie?",
+          "zh": "你最喜欢的电影是什么？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The movie starts at eight.",
+          "zh": "电影八点开始。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She wants to go to the movies.",
+          "zh": "她想去电影院看电影。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The movie was very funny.",
+          "zh": "这部电影很有趣。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "movie",
+      "movies"
+    ],
+    "note_zh": "可数名词，表示电影；美式常用 movie，film 也可表示电影。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "film",
+      "meaning_zh": "电影"
+    },
+    {
+      "word": "theater",
+      "meaning_zh": "电影院"
+    }
+  ],
   "source_entries": [
     {
       "entry": "movie",
@@ -29,7 +105,296 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M UW1 V IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 33,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "story": [
+        "story"
+      ],
+      "or": [
+        "or"
+      ],
+      "event": [
+        "event"
+      ],
+      "shown": [
+        "show"
+      ],
+      "in": [
+        "in"
+      ],
+      "moving": [
+        "move"
+      ],
+      "pictures": [
+        "picture"
+      ],
+      "on": [
+        "on"
+      ],
+      "a": [
+        "a"
+      ],
+      "screen": [
+        "screen"
+      ],
+      "We": [
+        "we"
+      ],
+      "watched": [
+        "watch"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ],
+      "What": [
+        "what"
+      ],
+      "is": [
+        "be"
+      ],
+      "your": [
+        "your"
+      ],
+      "favorite": [
+        "favorite"
+      ],
+      "The": [
+        "the"
+      ],
+      "starts": [
+        "start"
+      ],
+      "at": [
+        "at"
+      ],
+      "eight": [
+        "eight"
+      ],
+      "She": [
+        "she"
+      ],
+      "wants": [
+        "want"
+      ],
+      "to": [
+        "to"
+      ],
+      "go": [
+        "go"
+      ],
+      "the": [
+        "the"
+      ],
+      "movies": [
+        "movie"
+      ],
+      "was": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "funny": [
+        "funny"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"movie\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "movie",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -16.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We watched a movie last night.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "What is your favorite movie?",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -20.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The movie starts at eight.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She wants to go to the movies.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The movie was very funny.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/m/movie/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 166112,
+          "original_sha256": "c48e1e409aaf86a974b61b42e73b5113322a92df2a8dd237ee5e5710fc45b899",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.9013,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 99601,
+          "new_sha256": "ab686e7302004b8995cfdb8dc184b12aafffb6959f562b9498811327e011e341",
+          "changed": true
+        },
+        {
+          "path": "words/m/movie/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "8b9d95ea30515b874ed21cf313a76ae10b61d7f954874272a034e0885663cb27",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0265,
+          "correlation": 0.996834,
+          "rms_delta_db": -0.4445,
+          "peak": 0.70536,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "63686345bb55744a41df6a0e990b6a4a308215aec21d3733f4060fae8e13c3d1",
+          "changed": true
+        },
+        {
+          "path": "words/m/movie/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "34b572baf3d36242575e5472368aacb05a50e06b72e77e93319b822e086b51fc",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.7583,
+          "correlation": 0.993948,
+          "rms_delta_db": -0.4987,
+          "peak": 0.69774,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "61764c42e45f83d5c6571c44d874d8dc05180b18e7500055d929d60cba86f466",
+          "changed": true
+        },
+        {
+          "path": "words/m/movie/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "a994b352c7fe3b4af7cbd922a659666d0151685d4f37a441e9f013ea356fc3ea",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6747,
+          "correlation": 0.997503,
+          "rms_delta_db": -0.443,
+          "peak": 0.71817,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "d33798b9fff0fd3485dc2f7aea8636961107f0a3ec6bb169e70258a25a9a2d23",
+          "changed": true
+        },
+        {
+          "path": "words/m/movie/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "4bc238134b9ee0c2b15b8f3e0c50e921ef2eb30a1ab43aacd1efc3f421d985e7",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1526,
+          "correlation": 0.996999,
+          "rms_delta_db": -0.4462,
+          "peak": 0.74236,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "5b358ef311f2ef48c6f188279f64fb7d548a413755aa5d30785d68babc76824c",
+          "changed": true
+        },
+        {
+          "path": "words/m/movie/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "6b65bac52a7fc9522d3cf6e46d4becd1f3293c6cac5dd171eb9d2df86e180f27",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.841,
+          "correlation": 0.996887,
+          "rms_delta_db": -0.4842,
+          "peak": 0.6967,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "3ab4f3e7c9fd40c8a69790bc272d43d41129a08e81ce16ddb6f2b816ce799724",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
