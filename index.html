@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Oxford 3000 Words</title><meta name="description" content="American English · Oxford 3000 vocabulary study"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/study.css"><link rel="stylesheet" href="assets/feedback.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Oxford 3000 Words</title><meta name="description" content="American English · Oxford 3000 vocabulary study"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/study.css"><link rel="stylesheet" href="assets/feedback.css"><link rel="stylesheet" href="assets/visitor-stats.css"></head>
 <body>
 <header class="masthead"><div class="wrap top"><div class="brand"><span class="brand-mark" aria-hidden="true">O</span><div><span class="brand-name">Oxford 3000</span><span class="brand-sub">AMERICAN ENGLISH</span></div></div><div class="top-right"><details class="download" id="download"><summary>下载词库</summary><div class="download-menu"><a href="downloads/oxford-3000-folders.zip" download>全部单词文件夹 <small>2,980 个词条，含现有录音和漫画</small></a><a href="downloads/change.zip" download>change <small>3 个词义 · 15 句例句</small></a><a href="downloads/remember.zip" download>remember <small>2 个词义 · 10 句例句</small></a></div></details><span class="divider"></span><span class="progress-top"><span id="readyCount">2</span> / <span id="totalCount">2980</span> 完整词条</span></div></div></header>
 <main class="wrap">
@@ -122,5 +122,23 @@
     <noscript><p>请在浏览器中启用 JavaScript 后提交反馈。Enable JavaScript to submit feedback.</p></noscript>
   </form>
 </section>
+<section class="visitor-panel" id="visitor-statistics" aria-labelledby="visitorTitle">
+  <div class="visitor-head">
+    <h2 id="visitorTitle"><span lang="en">Visitor Statistics</span><small>网站访问统计</small></h2>
+    <p id="visitorSince" class="visitor-since" aria-live="polite">正在读取统计数据…</p>
+  </div>
+  <div class="visitor-grid" aria-label="访问量汇总">
+    <div class="visitor-metric"><strong id="visitorTotalViews">—</strong><span lang="en">Total Views</span><small>累计访问量</small></div>
+    <div class="visitor-metric"><strong id="visitorTodayViews">—</strong><span lang="en">Today's Views</span><small>今日访问量</small></div>
+    <div class="visitor-metric"><strong id="visitorTotalUnique">—</strong><span lang="en">Unique Visitors</span><small>独立访客数（估算）</small></div>
+    <div class="visitor-metric"><strong id="visitorTodayUnique">—</strong><span lang="en">Today's Visitors</span><small>今日独立访客（估算）</small></div>
+  </div>
+  <p id="visitorStatus" class="visitor-status" role="status"></p>
+  <div class="visitor-footer">
+    <p><span lang="en">Homepage visits only. Repeat loads within 10 minutes are counted once per browser; unique visitors are estimates.</span><br>仅统计主页访问；同一浏览器 10 分钟内重复访问合并计数。独立访客按匿名浏览器估算，不关联账号。每日按加州时间统计。</p>
+    <label class="visitor-optout" title="停止此浏览器今后的访问计数"><input id="visitorOptOut" type="checkbox" disabled> <span>不参与统计 <small lang="en">Opt out</small></span></label>
+  </div>
+  <noscript><p>启用 JavaScript 可查看访问统计。Enable JavaScript to view visitor statistics.</p></noscript>
+</section>
 <footer class="footer"><span>词表来源：用户提供的 American Oxford 3000 by CEFR level。</span><span>同一拼写的不同词性及级别合并为一个独立页面；空格、连字符和撇号不计入字母数。</span></footer>
-</main><script src="assets/data.js"></script><script src="assets/app.js"></script><script src="assets/study.js"></script><script src="assets/dashboard.js"></script><script src="assets/feedback.js" defer></script></body></html>
+</main><script src="assets/data.js"></script><script src="assets/app.js"></script><script src="assets/study.js"></script><script src="assets/dashboard.js"></script><script src="assets/feedback.js" defer></script><script src="assets/visitor-stats.js" defer></script></body></html>
