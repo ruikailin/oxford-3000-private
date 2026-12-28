@@ -2,26 +2,102 @@
   "word_id": "ox3000-mayor",
   "word": "mayor",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈmeɪər/",
+  "syllables": [
+    "may",
+    "or"
+  ],
+  "display_word": "mayor",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "mayor-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The head of the government of a city or town.",
+      "definition_zh": "市长；镇长",
+      "grammar_zh": "the mayor of a city；elect a mayor。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "市长在市政厅前迎接居民，蓝色绶带突出其身份。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The mayor visited our school.",
+          "zh": "市长参观了我们的学校。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is the mayor of this city.",
+          "zh": "她是这座城市的市长。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "mayor of this city",
+              "phrase": "mayor of this city",
+              "zh": "本市市长"
+            }
+          ]
+        },
+        {
+          "en": "People will elect a new mayor.",
+          "zh": "人们将选举一位新市长。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The mayor spoke at the meeting.",
+          "zh": "市长在会议上发言。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We wrote a letter to the mayor.",
+          "zh": "我们给市长写了一封信。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "mayor",
+      "mayors"
+    ],
+    "note_zh": "可数名词，指城市或城镇政府的市长。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "city",
+      "meaning_zh": "城市"
+    },
+    {
+      "word": "leader",
+      "meaning_zh": "领导者"
+    }
+  ],
   "source_entries": [
     {
       "entry": "mayor",
@@ -29,7 +105,278 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M EY1 ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 27,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "head": [
+        "head"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "government": [
+        "government"
+      ],
+      "a": [
+        "a"
+      ],
+      "city": [
+        "city"
+      ],
+      "or": [
+        "or"
+      ],
+      "town": [
+        "town"
+      ],
+      "mayor": [
+        "mayor"
+      ],
+      "visited": [
+        "visit"
+      ],
+      "our": [
+        "our"
+      ],
+      "school": [
+        "school"
+      ],
+      "She": [
+        "she"
+      ],
+      "is": [
+        "be"
+      ],
+      "this": [
+        "this"
+      ],
+      "People": [
+        "people"
+      ],
+      "will": [
+        "will"
+      ],
+      "elect": [
+        "elect"
+      ],
+      "new": [
+        "new"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "at": [
+        "at"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "We": [
+        "we"
+      ],
+      "wrote": [
+        "write"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "to": [
+        "to"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"mayor\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "mayor",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -16.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The mayor visited our school.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She is the mayor of this city.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "People will elect a new mayor.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The mayor spoke at the meeting.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We wrote a letter to the mayor.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/m/mayor/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 214673,
+          "original_sha256": "d1ebc6dc273ae99cb4cc0b8b6894957af5d9cabcba1bda362ebc565a751a267b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.2178,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 109679,
+          "new_sha256": "52887b5672883f44e92bac017cbeda6f6ff0bfc1938834198b3339227775752c",
+          "changed": true
+        },
+        {
+          "path": "words/m/mayor/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "02b24f26ae27b1b366bc755513eddec2d0d8444f579491d783132012d58943b9",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7377,
+          "correlation": 0.997499,
+          "rms_delta_db": -0.4423,
+          "peak": 0.69354,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "9f2d132edca6cee4710b6cc507a33810f5eb13dd4bf095ea0d89e65a408ff516",
+          "changed": true
+        },
+        {
+          "path": "words/m/mayor/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "c52505b926f578cb7eb3744abfae2371b3b4231ea57c9cd948990d6c264a3060",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9739,
+          "correlation": 0.99559,
+          "rms_delta_db": -0.4512,
+          "peak": 0.70299,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "34e5f1d203fafa7e50c35cec0f4cffcd34589f8d4126b8810abaac5b368de2f9",
+          "changed": true
+        },
+        {
+          "path": "words/m/mayor/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "9495eb6fe02ef688b5a485aa2a0fbf21f319d3f781f84563d66fb758deadf20d",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8892,
+          "correlation": 0.993894,
+          "rms_delta_db": -0.4765,
+          "peak": 0.69178,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "fbb0f365479c6e05f27b665bc28c62867d8ea3194ee15414c1452b6d7afdec48",
+          "changed": true
+        },
+        {
+          "path": "words/m/mayor/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "3459f231e62cd1266cf0480d88df534d557ddb14cb3641041db81d9a4ea10659",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8655,
+          "correlation": 0.995451,
+          "rms_delta_db": -0.4494,
+          "peak": 0.69524,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "88305155743fae4249d0756d377b12804d1bd3cad158f754f40b183b10ee34da",
+          "changed": true
+        },
+        {
+          "path": "words/m/mayor/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "d509539d682b07898ce2bb93d756706f18216ca15a5a846e239b67a72d282015",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3636,
+          "correlation": 0.994485,
+          "rms_delta_db": -0.4269,
+          "peak": 0.71129,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "00c00c9fc9f93f2fdc014f3e4645f1a9bfd224fe7014f6724cf3a3840f434216",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

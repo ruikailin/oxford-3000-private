@@ -2,26 +2,167 @@
   "word_id": "ox3000-maybe",
   "word": "maybe",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈmeɪbi/",
+  "syllables": [
+    "may",
+    "be"
+  ],
+  "display_word": "maybe",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "compound",
+    "parts": [
+      {
+        "part": "may",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "possible",
+        "meaning_zh": "可能"
+      },
+      {
+        "part": "be",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "exist or happen",
+        "meaning_zh": "是；发生"
+      }
+    ],
+    "combined_meaning_zh": "也许；可能",
+    "note_zh": "maybe 为一个副词；may be 分开写时是情态动词 may 和动词 be，语法功能不同。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "maybe-01",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "Used to say that something is possible but not certain.",
+      "definition_zh": "也许；可能",
+      "grammar_zh": "maybe + 句子；maybe not。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人考虑是否带雨伞，蓝色问号突出不确定性。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Maybe it will rain.",
+          "zh": "也许会下雨。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Maybe he is at home.",
+          "zh": "也许他在家。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is maybe ten years old.",
+          "zh": "她可能十岁左右。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Maybe we can go tomorrow.",
+          "zh": "也许我们明天可以去。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Will she come? Maybe not.",
+          "zh": "她会来吗？也许不会。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Maybe not",
+              "phrase": "Maybe not",
+              "zh": "也许不会"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "maybe-02",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "Used when making a suggestion or offering an idea in a gentle way.",
+      "definition_zh": "或许可以；不妨（委婉建议）",
+      "grammar_zh": "maybe we should；maybe you could。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "朋友温和提议去公园散步，蓝色小路出现在思考泡泡中。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Maybe we should take a walk.",
+          "zh": "或许我们应该去散步。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Maybe we should",
+              "phrase": "Maybe we should",
+              "zh": "或许我们应该"
+            }
+          ]
+        },
+        {
+          "en": "Maybe you could try again.",
+          "zh": "你不妨再试一次。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Maybe we can meet for lunch.",
+          "zh": "或许我们可以一起吃午饭。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Maybe it is time to rest.",
+          "zh": "也许该休息一下了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Maybe you should ask for help.",
+          "zh": "你或许应该寻求帮助。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "maybe"
+    ],
+    "note_zh": "副词，表示也许、可能；也可用于委婉建议。与 may be（情态动词 + be）区别。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "perhaps",
+      "meaning_zh": "也许"
+    },
+    {
+      "word": "possibly",
+      "meaning_zh": "可能"
+    }
+  ],
   "source_entries": [
     {
       "entry": "maybe",
@@ -29,7 +170,508 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M EY1 B IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 54,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "say": [
+        "say"
+      ],
+      "that": [
+        "that"
+      ],
+      "something": [
+        "something"
+      ],
+      "is": [
+        "be"
+      ],
+      "possible": [
+        "possible"
+      ],
+      "but": [
+        "but"
+      ],
+      "not": [
+        "not"
+      ],
+      "certain": [
+        "certain"
+      ],
+      "Maybe": [
+        "maybe"
+      ],
+      "it": [
+        "it"
+      ],
+      "will": [
+        "will"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "he": [
+        "he"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "She": [
+        "she"
+      ],
+      "maybe": [
+        "maybe"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "years": [
+        "year"
+      ],
+      "old": [
+        "old"
+      ],
+      "we": [
+        "we"
+      ],
+      "can": [
+        "can"
+      ],
+      "go": [
+        "go"
+      ],
+      "tomorrow": [
+        "tomorrow"
+      ],
+      "Will": [
+        "will"
+      ],
+      "she": [
+        "she"
+      ],
+      "come": [
+        "come"
+      ],
+      "when": [
+        "when"
+      ],
+      "making": [
+        "make"
+      ],
+      "a": [
+        "a"
+      ],
+      "suggestion": [
+        "suggestion"
+      ],
+      "or": [
+        "or"
+      ],
+      "offering": [
+        "offer"
+      ],
+      "an": [
+        "an"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "in": [
+        "in"
+      ],
+      "gentle": [
+        "gentle"
+      ],
+      "way": [
+        "way"
+      ],
+      "should": [
+        "should"
+      ],
+      "take": [
+        "take"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "you": [
+        "you"
+      ],
+      "could": [
+        "could"
+      ],
+      "try": [
+        "try"
+      ],
+      "again": [
+        "again"
+      ],
+      "meet": [
+        "meet"
+      ],
+      "for": [
+        "for"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "time": [
+        "time"
+      ],
+      "rest": [
+        "rest"
+      ],
+      "ask": [
+        "ask"
+      ],
+      "help": [
+        "help"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"maybe\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "maybe",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -16.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Maybe it will rain.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -18.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Maybe he is at home.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She is maybe ten years old.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Maybe we can go tomorrow.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -4.24,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Will she come? Maybe not.",
+        "duration_sec": 1.985,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Maybe we should take a walk.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -17.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Maybe you could try again.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Maybe we can meet for lunch.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -17.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Maybe it is time to rest.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -17.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Maybe you should ask for help.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/m/maybe/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 171102,
+          "original_sha256": "de45bd8aa0cbb47dd7e4520521eaa4c63ddc0ef2e20c6add0322e5913022af78",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.9925,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 96105,
+          "new_sha256": "30b4d3b28d0e9312a3bbf396f64b0b64696981f7dcd271cc9ebf09ad9026188a",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12140,
+          "original_sha256": "8984a356b64d0024f25efd24930101ddd3b158d6cddba61e3c2fb0f74201e939",
+          "duration_ms": 1417.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.433,
+          "correlation": 0.99593,
+          "rms_delta_db": -0.4237,
+          "peak": 0.70617,
+          "method": "mp3_48",
+          "new_bytes": 9164,
+          "new_sha256": "dc3a9e9e5c0ccfddb1a67a3da54b9c5f13eab8f30999a68d03ed6d8c12832eee",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13292,
+          "original_sha256": "d6094884eb8de38d817b09eee4358cbc322f06ba9346f8d9b2985b6de0f46722",
+          "duration_ms": 1566.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.1394,
+          "correlation": 0.997962,
+          "rms_delta_db": -0.4595,
+          "peak": 0.71715,
+          "method": "mp3_48",
+          "new_bytes": 10028,
+          "new_sha256": "dc47923ce9dc1b7c48fabe88712e11d8efff6fb13824bb0de6d10049816264b4",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "303a7df20fcec38507fde95369ca401e8f1174d90c472b0a90feee0e997f8388",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7405,
+          "correlation": 0.996456,
+          "rms_delta_db": -0.4418,
+          "peak": 0.69951,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "b49f9305c594993b38aff8b99913597d3585ebfd4efa9853ad371a9fa9c370c3",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "cc4ac05ce810e56f29082d4e0c129ff9cbc942022dad40e0167f1618d73d76be",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2037,
+          "correlation": 0.994564,
+          "rms_delta_db": -0.4915,
+          "peak": 0.61368,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "4b5f9db9114895fe2d95c0571ed145f8e7ce2370af1ac4ff79b574da1827b63c",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "4a950d0d2bb0c04663a97defecb2f85a9783b15bd2ce32c93e95ddaa3adea1fb",
+          "duration_ms": 1985.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7372,
+          "correlation": 0.995141,
+          "rms_delta_db": -0.421,
+          "peak": 0.69468,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "829f0c5d0c4b127e02dfd40008e6d07cc1b251f2408d07a0d4d8527ff6cc2f13",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 196050,
+          "original_sha256": "714ac200caf47ae463490ca79804dfcc3a17c939c27ba2884957e887acb68565",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.3865,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 103121,
+          "new_sha256": "96ea38dcc70a936a0f12c8c3e6bcf84989778d331911a517fadbb3afa5f7ae52",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "2d618a325521b00c6921ea6c8cf79138455256e6a5eff201d647c29ce16eda85",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8635,
+          "correlation": 0.996566,
+          "rms_delta_db": -0.431,
+          "peak": 0.71493,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "ca4b0188ecd440ed88159e781b399906c47e68cdd5bd5fdc31176369f5a7a12b",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "c390d91bcb887d585925741970f3b41d2b01da6a84d4887482a22dc34334b327",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2078,
+          "correlation": 0.997217,
+          "rms_delta_db": -0.4805,
+          "peak": 0.68413,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "c70150e86eaf86e851b691e93e567f756f6678f7753127ec7b3baaa3e4a9b02b",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "3e735d8339c53fd60b80c86bbb34ae8cca31c1ef3c79d6a710f2f2bdeae85656",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2241,
+          "correlation": 0.997037,
+          "rms_delta_db": -0.4524,
+          "peak": 0.69838,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "183730a4510b03379e9315ec7922428fa86e4e7fad0dbac5bb87245b5b0d4161",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "a8d6568e1da5411e53b6e099ff13b272968eb7a61e3d0fc7cc482b4edc317cb2",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1535,
+          "correlation": 0.996992,
+          "rms_delta_db": -0.4509,
+          "peak": 0.70487,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "6f89627470b86c530dcf84b22f8f8fdd234620e3dd362ee015dbe8472aec534f",
+          "changed": true
+        },
+        {
+          "path": "words/m/maybe/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "62e993412d239203ece9d6ad04348ca80cd3863f4eba150b330117914deb43b3",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9761,
+          "correlation": 0.995647,
+          "rms_delta_db": -0.4587,
+          "peak": 0.70541,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "ba9623f38adbc55e67921660ef95ef2f9fe274876721b6e6c1b3bdda8af50abe",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
