@@ -2,26 +2,100 @@
   "word_id": "ox3000-blood",
   "word": "blood",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/blʌd/",
+  "syllables": [
+    "blood"
+  ],
+  "display_word": "blood",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "blood-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The red liquid that moves through the body and carries what the body needs to live.",
+      "definition_zh": "血；血液",
+      "grammar_zh": "blood test；lose blood。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "简笔心脏和血管，蓝色箭头显示液体在血管中流动，非写实。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The heart moves blood around the body.",
+          "zh": "心脏推动血液在全身流动。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The doctor took some blood for a test.",
+          "zh": "医生抽了一些血做检查。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I need a blood test.",
+          "zh": "我需要做血液检查。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "blood test",
+              "phrase": "blood test",
+              "zh": "血液检查"
+            }
+          ]
+        },
+        {
+          "en": "There was blood on his hand.",
+          "zh": "他手上有血。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Blood moves through the heart.",
+          "zh": "血液流经心脏。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "blood"
+    ],
+    "note_zh": "不可数名词；常用于 blood test、blood pressure。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "heart",
+      "meaning_zh": "心脏"
+    },
+    {
+      "word": "body",
+      "meaning_zh": "身体"
+    }
+  ],
   "source_entries": [
     {
       "entry": "blood",
@@ -29,7 +103,290 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B L AH1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "red": [
+        "red"
+      ],
+      "liquid": [
+        "liquid"
+      ],
+      "that": [
+        "that"
+      ],
+      "moves": [
+        "move"
+      ],
+      "through": [
+        "through"
+      ],
+      "the": [
+        "the"
+      ],
+      "body": [
+        "body"
+      ],
+      "and": [
+        "and"
+      ],
+      "carries": [
+        "carry"
+      ],
+      "what": [
+        "what"
+      ],
+      "needs": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "live": [
+        "live"
+      ],
+      "heart": [
+        "heart"
+      ],
+      "blood": [
+        "blood"
+      ],
+      "around": [
+        "around"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "took": [
+        "take"
+      ],
+      "some": [
+        "some"
+      ],
+      "for": [
+        "for"
+      ],
+      "a": [
+        "a"
+      ],
+      "test": [
+        "test"
+      ],
+      "I": [
+        "i"
+      ],
+      "need": [
+        "need"
+      ],
+      "There": [
+        "there"
+      ],
+      "was": [
+        "be"
+      ],
+      "on": [
+        "on"
+      ],
+      "his": [
+        "his"
+      ],
+      "hand": [
+        "hand"
+      ],
+      "Blood": [
+        "blood"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"blood\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "blood",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -16.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The heart moves blood around the body.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -17.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The doctor took some blood for a test.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -20.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I need a blood test.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -20.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "There was blood on his hand.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Blood moves through the heart.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/b/blood/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 145364,
+          "original_sha256": "3b0b4fb3c0ea09220f009465a9448d1bca902fd45afb3c1d97817a283906d82b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.9755,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 80340,
+          "new_sha256": "54067f4673f2758a842942c508aad33b3f7ed89b6b9e65213612ee909caeceae",
+          "changed": true
+        },
+        {
+          "path": "words/b/blood/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 20012,
+          "original_sha256": "69aa0152ceb2dc1b6956ca2a6dfca1d8d508510ffdb7fb2b9c993e2e55368d9b",
+          "duration_ms": 2420.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5465,
+          "correlation": 0.996312,
+          "rms_delta_db": -0.4596,
+          "peak": 0.69258,
+          "method": "mp3_48",
+          "new_bytes": 15068,
+          "new_sha256": "0764e051205de8206d7d776e97aacee92dcc0a1cfc880647e0c39e8078f41347",
+          "changed": true
+        },
+        {
+          "path": "words/b/blood/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "cb53368baceb2e653c18f371d461e648fb18401333f12d230586ef62706cfe05",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3817,
+          "correlation": 0.996026,
+          "rms_delta_db": -0.4308,
+          "peak": 0.69794,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "903038b64bf0b271f4160eef4fe9c936950923d64ef9bbe2dfa00da90b6f3289",
+          "changed": true
+        },
+        {
+          "path": "words/b/blood/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13292,
+          "original_sha256": "d96dcf7b78193766a96913a7f7f3308b52b8ab575f92402a28fce982f667332b",
+          "duration_ms": 1566.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7852,
+          "correlation": 0.996685,
+          "rms_delta_db": -0.4546,
+          "peak": 0.7214,
+          "method": "mp3_48",
+          "new_bytes": 10028,
+          "new_sha256": "f3b9b2b18a98192f1bf1cb28e551c3e834015a4684c550fdca315c1dad834b73",
+          "changed": true
+        },
+        {
+          "path": "words/b/blood/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "fb91b1d796541a8b2b0cea1dd4407a7a3be9b7e7b24bee53676f945ef0a729f6",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8431,
+          "correlation": 0.996797,
+          "rms_delta_db": -0.4735,
+          "peak": 0.73193,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "56b0fda1a3946dc43c0e8bea0648fda0cf89294fa40358ce2e664d16d03ff0c2",
+          "changed": true
+        },
+        {
+          "path": "words/b/blood/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "b1f3b0d130286057a40e57a16bd192fe994bd85d931a87fa124598876771c947",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6683,
+          "correlation": 0.99656,
+          "rms_delta_db": -0.4565,
+          "peak": 0.71129,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "c2aeeb3d4f6dcaa6c28bf862d80bb117d1b9256749cf0b91f7fc0104c146c0e9",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

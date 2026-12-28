@@ -2,26 +2,101 @@
   "word_id": "ox3000-blond",
   "word": "blond",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/blɑnd/",
+  "syllables": [
+    "blond"
+  ],
+  "display_word": "blond",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": "AI-generated American English",
+  "audio_type": "Existing project en-US word recording; Kokoro v1.0 neural TTS for examples, af_heart, en-us.",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "blond-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Having hair that is very light in color.",
+      "definition_zh": "金发的；浅金色的",
+      "grammar_zh": "blond hair；a blond child。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "黑白人物头像，浅发用稀疏线条并用蓝色箭头指向头发。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She has long blond hair.",
+          "zh": "她有一头长长的金发。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "blond hair",
+              "phrase": "blond hair",
+              "zh": "金发"
+            }
+          ]
+        },
+        {
+          "en": "The boy with blond hair is my cousin.",
+          "zh": "那个金发男孩是我的表弟。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His hair was blond as a child.",
+          "zh": "他小时候是金发。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A blond woman came into the shop.",
+          "zh": "一位金发女士走进商店。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Both sisters have blond hair.",
+          "zh": "姐妹俩都是金发。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "blond",
+      "blonde"
+    ],
+    "note_zh": "形容词，形容浅金色头发或有此发色的人；blonde 是常见的另一种拼法。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "hair",
+      "meaning_zh": "头发"
+    },
+    {
+      "word": "light",
+      "meaning_zh": "浅色的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "blond",
@@ -29,7 +104,290 @@
       "pos": "adj."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B L AA1 N D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Having": [
+        "have"
+      ],
+      "hair": [
+        "hair"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "light": [
+        "light"
+      ],
+      "in": [
+        "in"
+      ],
+      "color": [
+        "color"
+      ],
+      "She": [
+        "she"
+      ],
+      "has": [
+        "have"
+      ],
+      "long": [
+        "long"
+      ],
+      "blond": [
+        "blond"
+      ],
+      "The": [
+        "the"
+      ],
+      "boy": [
+        "boy"
+      ],
+      "with": [
+        "with"
+      ],
+      "my": [
+        "my"
+      ],
+      "cousin": [
+        "cousin"
+      ],
+      "His": [
+        "his"
+      ],
+      "was": [
+        "be"
+      ],
+      "as": [
+        "as"
+      ],
+      "a": [
+        "a"
+      ],
+      "child": [
+        "child"
+      ],
+      "A": [
+        "a"
+      ],
+      "woman": [
+        "woman"
+      ],
+      "came": [
+        "come"
+      ],
+      "into": [
+        "into"
+      ],
+      "the": [
+        "the"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "Both": [
+        "both"
+      ],
+      "sisters": [
+        "sister"
+      ],
+      "have": [
+        "have"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"blond\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "blond",
+        "duration_sec": 1.56,
+        "peak_dbfs": -8.36,
+        "rms_dbfs": -21.02,
+        "source": "existing project en-US word recording",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She has long blond hair.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The boy with blond hair is my cousin.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -20.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "His hair was blond as a child.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "A blond woman came into the shop.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -23.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Both sisters have blond hair.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -19.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/b/blond/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 73931,
+          "original_sha256": "37a1a3cb9060d886b6571d9cf27b6565ea0bad4e9eb5ec425fe9e3d48211e396",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.9168,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 39650,
+          "new_sha256": "490293c99f51ee4ff70a3398c70dcb55a502384be20523e258d98f157eb6efdb",
+          "changed": true
+        },
+        {
+          "path": "words/b/blond/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "df52ece6631fd5fec25da29d402544aa3adad8d42222963d58f85a28b25ec9cd",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8965,
+          "correlation": 0.993669,
+          "rms_delta_db": -0.42,
+          "peak": 0.7183,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "7b9e549a69c6eaa4e04746bfc16369347b9199f7f2142bb7bba02dead5d4df3b",
+          "changed": true
+        },
+        {
+          "path": "words/b/blond/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "097fd1fb29a6422745703f400538cd143347573736f8b703f4550cc19986e066",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1609,
+          "correlation": 0.995913,
+          "rms_delta_db": -0.4758,
+          "peak": 0.70135,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "e3856ae9b1f4fe20dbe978e94446c9f34f6e0712bac924528868a65060315aa0",
+          "changed": true
+        },
+        {
+          "path": "words/b/blond/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "c2cf9d96171de7adf766dd2370e005e0091e8402d9f147dd6782809ef28c9003",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9691,
+          "correlation": 0.993697,
+          "rms_delta_db": -0.3972,
+          "peak": 0.69812,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "a4cc0dd43f1e4bba9d17de7aced1d513bac87611572b92c74f3d6ceccd35f28f",
+          "changed": true
+        },
+        {
+          "path": "words/b/blond/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "7219fdfd243326609eaf140ae33501dbc7aa28461292e74245230c7b89f2ca86",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9415,
+          "correlation": 0.996454,
+          "rms_delta_db": -0.4095,
+          "peak": 0.71247,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "84a68d2511e2db17163b8746e7d7596ef376e50211a5374ec23168f0e1c8055c",
+          "changed": true
+        },
+        {
+          "path": "words/b/blond/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "e06c545579c30c6ef5c792eba8c71c8e6495da3e8aaea91b19d75a22e6d8d080",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2477,
+          "correlation": 0.996812,
+          "rms_delta_db": -0.4003,
+          "peak": 0.69969,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "e6a90094a0245151d3ca78c42bccec41ca753a78b262bfad4fffb843ede5bf51",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

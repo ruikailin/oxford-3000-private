@@ -2,26 +2,100 @@
   "word_id": "ox3000-bread",
   "word": "bread",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/bred/",
+  "syllables": [
+    "bread"
+  ],
+  "display_word": "bread",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "bread-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Food made from flour and water that is usually cooked in an oven.",
+      "definition_zh": "面包",
+      "grammar_zh": "a piece of bread；a slice of bread。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "简笔整条面包及切片，用蓝色框突出切片。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I eat bread for breakfast.",
+          "zh": "我早餐吃面包。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She bought fresh bread this morning.",
+          "zh": "她今天早上买了新鲜面包。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can I have a piece of bread?",
+          "zh": "我能吃一块面包吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a piece of bread",
+              "phrase": "a piece of bread",
+              "zh": "一块面包"
+            }
+          ]
+        },
+        {
+          "en": "We make bread at home.",
+          "zh": "我们在家做面包。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He put some butter on his bread.",
+          "zh": "他在面包上涂了一些黄油。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "bread"
+    ],
+    "note_zh": "不可数名词；不能直接用 a bread 表示一片或一条面包。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "flour",
+      "meaning_zh": "面粉"
+    },
+    {
+      "word": "toast",
+      "meaning_zh": "烤面包"
+    }
+  ],
   "source_entries": [
     {
       "entry": "bread",
@@ -29,7 +103,311 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B R EH1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 38,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Food": [
+        "food"
+      ],
+      "made": [
+        "make"
+      ],
+      "from": [
+        "from"
+      ],
+      "flour": [
+        "flour"
+      ],
+      "and": [
+        "and"
+      ],
+      "water": [
+        "water"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "cooked": [
+        "cook"
+      ],
+      "in": [
+        "in"
+      ],
+      "an": [
+        "an"
+      ],
+      "oven": [
+        "oven"
+      ],
+      "I": [
+        "i"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "bread": [
+        "bread"
+      ],
+      "for": [
+        "for"
+      ],
+      "breakfast": [
+        "breakfast"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "fresh": [
+        "fresh"
+      ],
+      "this": [
+        "this"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "Can": [
+        "can"
+      ],
+      "have": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "We": [
+        "we"
+      ],
+      "make": [
+        "make"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "He": [
+        "he"
+      ],
+      "put": [
+        "put"
+      ],
+      "some": [
+        "some"
+      ],
+      "butter": [
+        "butter"
+      ],
+      "on": [
+        "on"
+      ],
+      "his": [
+        "his"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"bread\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "bread",
+        "duration_sec": 0.842,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I eat bread for breakfast.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She bought fresh bread this morning.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Can I have a piece of bread?",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We make bread at home.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -17.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He put some butter on his bread.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -19.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/b/bread/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 135594,
+          "original_sha256": "bce93f40b43077f8869b94e72d1b38346661e46bc927e81d1b5e55f4dd038ee0",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.5191,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 82375,
+          "new_sha256": "eb96ed76d1d1edd3817a1f35aa1004d581d22e400231d3db8a291277ef6b1acc",
+          "changed": true
+        },
+        {
+          "path": "words/b/bread/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "8b2528c052183b3246db52da41dd16069d5ed107c18e18f9e63e69eea803a72f",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2382,
+          "correlation": 0.997081,
+          "rms_delta_db": -0.4466,
+          "peak": 0.73502,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "0bd4b7fb411509b57e704ac8eff11781ebde57bf3951d2ebd9e6d355fff02999",
+          "changed": true
+        },
+        {
+          "path": "words/b/bread/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "416b5075b9481355f7bcf602bd37b5a1b3853c2efef77a08ebfa1b383def9175",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3244,
+          "correlation": 0.996075,
+          "rms_delta_db": -0.4493,
+          "peak": 0.69096,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "8b747435250f90017d0a2a47e0792db698204678e7fb87eded523450955d2e9c",
+          "changed": true
+        },
+        {
+          "path": "words/b/bread/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "e9508ca06a58b07f03d91ccad015e6436f00cb1c2c3c84f044d3af4b520c4a5e",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8616,
+          "correlation": 0.994105,
+          "rms_delta_db": -0.4949,
+          "peak": 0.69571,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "367b0394f1f3cf07c351cddb29d879bfaf71446561568738909d84730c3641be",
+          "changed": true
+        },
+        {
+          "path": "words/b/bread/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "96304fbfb76fd297250415f394c45a3b0bd5692fafffc1694d140a582b07db9a",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.1422,
+          "correlation": 0.997842,
+          "rms_delta_db": -0.4367,
+          "peak": 0.71919,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "c51e7b2cb00e9efa9a129c4b6275c4b3a25182eb665b47d49acc98cfd553e88f",
+          "changed": true
+        },
+        {
+          "path": "words/b/bread/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "a0b6347cadd3b4c3eb058bf68578cc2ef04ac6afa34841bbe6db0284aec33b06",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6537,
+          "correlation": 0.995275,
+          "rms_delta_db": -0.4736,
+          "peak": 0.70375,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "c404b542fe31a7bcb2a0dabcd38d61ba5879297bf23c4f8a44cf0566f3e03951",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
