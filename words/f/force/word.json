@@ -2,26 +2,307 @@
   "word_id": "ox3000-force",
   "word": "force",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/fɔrs/",
+  "syllables": [
+    "force"
+  ],
+  "display_word": "force",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "force-01",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A push or pull that makes something move, stop, or change direction.",
+      "definition_zh": "力；作用力",
+      "grammar_zh": "the force of；a strong force。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色箭头指示手推箱子的力，其他黑白。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The force of the wind moved the door.",
+          "zh": "风力使门移动了。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "force of the wind",
+              "phrase": "force of the wind",
+              "zh": "风力"
+            }
+          ]
+        },
+        {
+          "en": "Use less force when you push.",
+          "zh": "推的时候少用一点力。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A force can change the speed of an object.",
+          "zh": "力可以改变物体的速度。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The force lifted the heavy object.",
+          "zh": "这股力把重物抬了起来。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The force of the water moved the boat.",
+          "zh": "水的力量推动了船。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "force-02",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To make something move or open by using a lot of physical strength.",
+      "definition_zh": "用力使……移动；强行打开",
+      "grammar_zh": "force something open；force something into place。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人用力推动蓝色门，门被卡住但无破坏细节。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She forced the window open.",
+          "zh": "她用力打开了窗户。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "forced the window open",
+              "phrase": "forced the window open",
+              "zh": "用力打开窗户"
+            }
+          ]
+        },
+        {
+          "en": "Do not force the door.",
+          "zh": "不要硬推门。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He forced the heavy chair into place.",
+          "zh": "他用力把沉重的椅子移到位。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We forced the box open.",
+          "zh": "我们用力打开了箱子。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The water forced the gate open.",
+          "zh": "水流冲开了闸门。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "force-03",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To make someone do something that they do not want to do, or make something necessary.",
+      "definition_zh": "强迫；迫使",
+      "grammar_zh": "force someone to do something。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人指向蓝色任务单，另一个人不情愿地接受。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Do not force him to agree.",
+          "zh": "不要强迫他同意。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The rain forced us to stay inside.",
+          "zh": "雨迫使我们待在室内。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "forced us to stay",
+              "phrase": "forced us to stay",
+              "zh": "迫使我们留下"
+            }
+          ]
+        },
+        {
+          "en": "They forced her to leave.",
+          "zh": "他们迫使她离开。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The problem forced us to change the plan.",
+          "zh": "问题迫使我们改变计划。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "No one can force you to go.",
+          "zh": "没有人能强迫你去。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "force-04",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A group of people organized to do a particular job, especially in public service.",
+      "definition_zh": "队伍；力量；部队",
+      "grammar_zh": "police force；work force。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一队穿普通制服的人员并肩站立，蓝色徽章突出组织性，无装备细节。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She joined the police force.",
+          "zh": "她加入了警队。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "police force",
+              "phrase": "police force",
+              "zh": "警队"
+            }
+          ]
+        },
+        {
+          "en": "The town has a small police force.",
+          "zh": "小镇有一支规模较小的警队。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The company has a large work force.",
+          "zh": "这家公司有大量员工。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The force worked together during the storm.",
+          "zh": "暴风雨期间这支队伍共同工作。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The local force helps keep people safe.",
+          "zh": "当地警队帮助保护人们的安全。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "force-05",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A powerful influence that makes changes happen.",
+      "definition_zh": "影响力；推动力",
+      "grammar_zh": "a force for change；driving force。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "蓝色齿轮带动多个代表社会变化的黑白图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Education can be a force for change.",
+          "zh": "教育能成为变革的推动力。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "force for change",
+              "phrase": "force for change",
+              "zh": "变革推动力"
+            }
+          ]
+        },
+        {
+          "en": "She is a strong force in the community.",
+          "zh": "她在社区中有很大影响力。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Technology is a major force in modern life.",
+          "zh": "技术是现代生活中的重要推动力。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The group became a force for good.",
+          "zh": "这个团体成为了积极的力量。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Love is a powerful force.",
+          "zh": "爱是一种强大的力量。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "force",
+      "forces",
+      "forced",
+      "forcing"
+    ],
+    "note_zh": "名词表示力、力量、影响力或有组织的队伍；动词表示强迫或用力使某物移动。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "power",
+      "meaning_zh": "力量"
+    },
+    {
+      "word": "push",
+      "meaning_zh": "推"
+    }
+  ],
   "source_entries": [
     {
       "entry": "force",
@@ -29,7 +310,1132 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F AO1 R S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 113,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "push": [
+        "push"
+      ],
+      "or": [
+        "or"
+      ],
+      "pull": [
+        "pull"
+      ],
+      "that": [
+        "that"
+      ],
+      "makes": [
+        "make"
+      ],
+      "something": [
+        "something"
+      ],
+      "move": [
+        "move"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "change": [
+        "change"
+      ],
+      "direction": [
+        "direction"
+      ],
+      "The": [
+        "the"
+      ],
+      "force": [
+        "force"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "wind": [
+        "wind"
+      ],
+      "moved": [
+        "move"
+      ],
+      "door": [
+        "door"
+      ],
+      "Use": [
+        "use"
+      ],
+      "less": [
+        "less"
+      ],
+      "when": [
+        "when"
+      ],
+      "you": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "speed": [
+        "speed"
+      ],
+      "an": [
+        "an"
+      ],
+      "object": [
+        "object"
+      ],
+      "lifted": [
+        "lift"
+      ],
+      "heavy": [
+        "heavy"
+      ],
+      "water": [
+        "water"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "To": [
+        "to"
+      ],
+      "make": [
+        "make"
+      ],
+      "open": [
+        "open"
+      ],
+      "by": [
+        "by"
+      ],
+      "using": [
+        "use"
+      ],
+      "a": [
+        "a"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "physical": [
+        "physical"
+      ],
+      "strength": [
+        "strength"
+      ],
+      "She": [
+        "she"
+      ],
+      "forced": [
+        "force"
+      ],
+      "window": [
+        "window"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "He": [
+        "he"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "into": [
+        "into"
+      ],
+      "place": [
+        "place"
+      ],
+      "We": [
+        "we"
+      ],
+      "box": [
+        "box"
+      ],
+      "gate": [
+        "gate"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "do": [
+        "do"
+      ],
+      "they": [
+        "they"
+      ],
+      "want": [
+        "want"
+      ],
+      "to": [
+        "to"
+      ],
+      "necessary": [
+        "necessary"
+      ],
+      "him": [
+        "him"
+      ],
+      "agree": [
+        "agree"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "us": [
+        "us"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "They": [
+        "they"
+      ],
+      "her": [
+        "her"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "No": [
+        "no"
+      ],
+      "one": [
+        "one"
+      ],
+      "go": [
+        "go"
+      ],
+      "group": [
+        "group"
+      ],
+      "people": [
+        "people"
+      ],
+      "organized": [
+        "organized"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "job": [
+        "job"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "in": [
+        "in"
+      ],
+      "public": [
+        "public"
+      ],
+      "service": [
+        "service"
+      ],
+      "joined": [
+        "join"
+      ],
+      "police": [
+        "police"
+      ],
+      "town": [
+        "town"
+      ],
+      "has": [
+        "have"
+      ],
+      "small": [
+        "small"
+      ],
+      "company": [
+        "company"
+      ],
+      "large": [
+        "large"
+      ],
+      "work": [
+        "work"
+      ],
+      "worked": [
+        "work"
+      ],
+      "together": [
+        "together"
+      ],
+      "during": [
+        "during"
+      ],
+      "storm": [
+        "storm"
+      ],
+      "local": [
+        "local"
+      ],
+      "helps": [
+        "help"
+      ],
+      "keep": [
+        "keep"
+      ],
+      "safe": [
+        "safe"
+      ],
+      "powerful": [
+        "powerful"
+      ],
+      "influence": [
+        "influence"
+      ],
+      "changes": [
+        "change"
+      ],
+      "happen": [
+        "happen"
+      ],
+      "Education": [
+        "education"
+      ],
+      "be": [
+        "be"
+      ],
+      "for": [
+        "for"
+      ],
+      "is": [
+        "be"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "community": [
+        "community"
+      ],
+      "Technology": [
+        "technology"
+      ],
+      "major": [
+        "major"
+      ],
+      "modern": [
+        "modern"
+      ],
+      "life": [
+        "life"
+      ],
+      "became": [
+        "become"
+      ],
+      "good": [
+        "good"
+      ],
+      "Love": [
+        "love"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"force\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "force",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The force of the wind moved the door.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Use less force when you push.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "A force can change the speed of an object.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -21.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The force lifted the heavy object.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The force of the water moved the boat.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.36,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "She forced the window open.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Do not force the door.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -16.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He forced the heavy chair into place.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We forced the box open.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The water forced the gate open.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Do not force him to agree.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The rain forced us to stay inside.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "They forced her to leave.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The problem forced us to change the plan.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -19.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "No one can force you to go.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -17.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "She joined the police force.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The town has a small police force.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The company has a large work force.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The force worked together during the storm.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The local force helps keep people safe.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Education can be a force for change.",
+        "duration_sec": 2.719,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -21.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "She is a strong force in the community.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Technology is a major force in modern life.",
+        "duration_sec": 3.231,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The group became a force for good.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -20.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "Love is a powerful force.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -17.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/f/force/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 104031,
+          "original_sha256": "0d306e22a0e0889224a4cdc120115b8bc2ee3e358f29144ce4e6cd905f24f9d5",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.4731,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 63839,
+          "new_sha256": "265e40e251659333cd6f9659c95cd08632a93fc2a73d961af692b5995b9d1dcd",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "4e3c91adc410706bfd2ce143afe8e25f9d698ddcacfcb2e9fb5ba64d5654c276",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.2175,
+          "correlation": 0.997898,
+          "rms_delta_db": -0.438,
+          "peak": 0.6926,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "b6f420d71f6e24265f78c0b23e1a33195d569d68869f338ea429cbd348676e78",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "2db5d64aa875c37725f6e22c1705ba82a5ec376e14c1560161d05429d8b0f7d4",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7468,
+          "correlation": 0.996377,
+          "rms_delta_db": -0.4104,
+          "peak": 0.69516,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "256c3053810500dafd2f1992f076070f7421eb7f40698348fb70f2d1b33dd54a",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 22700,
+          "original_sha256": "e6a18a332fa35c33de0e60a3d6b1a752bd8f2c4a7535d04fb2693708305758b6",
+          "duration_ms": 2740.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6287,
+          "correlation": 0.996344,
+          "rms_delta_db": -0.438,
+          "peak": 0.71403,
+          "method": "mp3_48",
+          "new_bytes": 17084,
+          "new_sha256": "7f40b5fac607025c72592f8b57a1e9fe69acdee73a4190fc2e0c52899c596f1c",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "bd7f81de5cb11631ffe59f352e9ebc931c9895991048c715df3b1cb9d3b2d716",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3614,
+          "correlation": 0.997153,
+          "rms_delta_db": -0.4413,
+          "peak": 0.70167,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "58b549fb0d9ddf003244783c3f1a9ec57c481c74b31e496ebb23fec14762d162",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "db75aa64411b1d507db254007d882a0032d89b0fcb0abb903e135848201dec8e",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7002,
+          "correlation": 0.996522,
+          "rms_delta_db": -0.4609,
+          "peak": 0.67895,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "9862c0382e7c7120d954783f362a92d09023413c2a3c04d9136ade1ed86a1c66",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 118919,
+          "original_sha256": "cc887d1f69d0caad1dd5ecbc0214820f348af5094ad6601fb20530a87555921b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.8243,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 70917,
+          "new_sha256": "4934709702ca8dbb71c1cb856415780e933e1f6085cd2504724fe8f98c5f6f87",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "e1efe6c29741db99f1f1a9a1663ecc5a01879e49707ae4d71bbdeed43ed4edca",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8769,
+          "correlation": 0.995456,
+          "rms_delta_db": -0.4458,
+          "peak": 0.711,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "7aba8f01e69ad1ee36155b2be327d1dbd2afa6ac009cd27f185c6fb52724531b",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "0765a226162edc95c59b9a5d9ecadc5a1a07802199d48252380dcc5d4f97c2da",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3392,
+          "correlation": 0.997108,
+          "rms_delta_db": -0.4298,
+          "peak": 0.70047,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "e9f83717666c13ec83d94ab7098c2aba63850fc659acc74a01d717c0baa6d36f",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "626885178d647f0f41aab6ef39209710a5d0ab0209bdf84acf2cb449b52f05e4",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1247,
+          "correlation": 0.997103,
+          "rms_delta_db": -0.469,
+          "peak": 0.69072,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "120a650a9a2cb3b4b2a7a76010012f324127c0f7ef926b03258edc364df778ad",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "66cf9f6750fc4319faebfd705187203b97bbd6b1efd2c022dd2b27340ce95c5e",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3973,
+          "correlation": 0.995971,
+          "rms_delta_db": -0.4091,
+          "peak": 0.71619,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "36851aea2fb57c563bba27e14b52fa47ce20e4169af138546d2dfbeeb05fb254",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "1a30174e825dccefc8b3022ee38e82a96ddd2b2035a0e2484403bccc21fdcca6",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1285,
+          "correlation": 0.996954,
+          "rms_delta_db": -0.4481,
+          "peak": 0.6916,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "53bfae00917769ab13144e8de506e7ca0d37335f23c23a29e3adf2c3d7a01e4c",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 141410,
+          "original_sha256": "ac437f851be86f10cc6b648ad6be9eaad17cc3d4cbc3e5fc1c05e90024f4f859",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.1652,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 79149,
+          "new_sha256": "ac8a38f388158fd7a8869ae9e774ad724fde3959b59d2f6b95452378520e7018",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "d667a5848cb13a4f20175833d75676ae28a1cc806df37449c4a5929ae869bc75",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1348,
+          "correlation": 0.996019,
+          "rms_delta_db": -0.4794,
+          "peak": 0.69346,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "cd098a16b8bd4d79c3740b0ad2a2da4901f2f7acdc68c97db9638ff7c6da21f2",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "ac2a6294ca33643b671c664a4ee3cc6e9322046c434989272c523b6b9a58b7dc",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3744,
+          "correlation": 0.997183,
+          "rms_delta_db": -0.4465,
+          "peak": 0.68654,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "f82efd8680c511a1246a70e36a1ab368690fa28f1051661da4d5dab171cd6437",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "58583a483fb8cb2621104d77fa876c734a551e8794960baf36f8b26567294749",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9564,
+          "correlation": 0.997542,
+          "rms_delta_db": -0.4121,
+          "peak": 0.70061,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "d272db931bd528d90668a7c4c9dfa8a34326fb8294be0e703018d8b99003bcf5",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "2c1211bc9bdd723bab4bf52c31340d17378c74d3daff01aa40905cef0a64b53a",
+          "duration_ms": 2548.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6777,
+          "correlation": 0.996567,
+          "rms_delta_db": -0.4651,
+          "peak": 0.70821,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "3c7c8638e4c2f8be42c26b0e80d428a1cb13049d117ae4aaa7bba386bc6936c8",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "5eed816e198f1e0e5b6d53b1ec5d664bdb0e7f4e9c6d7d41e5d46c97e4329f0f",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1996,
+          "correlation": 0.996769,
+          "rms_delta_db": -0.407,
+          "peak": 0.72871,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "a76df0d0401081bff8bbd3651ab6227bbce77c6c84a331425a3a85d9975b0348",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 152410,
+          "original_sha256": "125bb86fb7ee6616e4562358984cf86d29e4b971b43a611debadddc67fffe6cd",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.6087,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 85499,
+          "new_sha256": "7e665d385efcca02269ea480536129f51ce141e0e76cbe0df4f57f2254e8e687",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "2e3ec45130eb47b91f6e84e0631834c152bfee102c4f3e5e7dd222fd43aaa77b",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0147,
+          "correlation": 0.996856,
+          "rms_delta_db": -0.447,
+          "peak": 0.72222,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "91017a04d2abc159c7a442299595b5049927ff78c68228408cddd95e6645e8e1",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "f7e6dfabe250a9509d59edce69ef7ec79ce7a4938b98e2cf551402cd7a8c7bc0",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7119,
+          "correlation": 0.996447,
+          "rms_delta_db": -0.4433,
+          "peak": 0.72359,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "00fe533824a5767592a59e350d73a1d42c500fec2a00b6fb0b99664fc4d68f5b",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 20204,
+          "original_sha256": "5968485a1b8602ff51eb8fb1da93c84ae64584f71de73ce54459213fb945306a",
+          "duration_ms": 2441.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8319,
+          "correlation": 0.996745,
+          "rms_delta_db": -0.4699,
+          "peak": 0.69384,
+          "method": "mp3_48",
+          "new_bytes": 15212,
+          "new_sha256": "c0e84b8b297595d2ad0fb65e79bf2818b3539486687fccc1945e004510e16ea3",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20012,
+          "original_sha256": "7f290a468ca6531a81b6b1e1f0f70a158aa15c680c60f5b3322aabce9e64e99f",
+          "duration_ms": 2420.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.185,
+          "correlation": 0.99591,
+          "rms_delta_db": -0.4631,
+          "peak": 0.70344,
+          "method": "mp3_48",
+          "new_bytes": 15068,
+          "new_sha256": "21e27cf844f40a63d92582e734a63f38f7f1ebfb1cc5edd32f191639ce5063a2",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21740,
+          "original_sha256": "e56e8764209bb133db98750023e485756b52cc9d79053ad3918e9c48b6b30844",
+          "duration_ms": 2633.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2932,
+          "correlation": 0.997065,
+          "rms_delta_db": -0.4319,
+          "peak": 0.71251,
+          "method": "mp3_48",
+          "new_bytes": 16364,
+          "new_sha256": "1cb3d463227b716746e5f4fb85661d29c2cb6a51e8b5ceb8ce982f8f7f4b5f78",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/illustrations/sense_05.png",
+          "type": "image",
+          "original_bytes": 138594,
+          "original_sha256": "3d1860dd8eeb799463b5e307d939b554a4a5e4f0f117c0d6e654d50b6d8bc447",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.8731,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 81953,
+          "new_sha256": "0aad2cb6dc1ae05526e60731a722586201724482e0939e3cab4b62580cbb5c33",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_05_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 22508,
+          "original_sha256": "068b59b88dd489f922e214c2d74ade3f1a6efc903e44eec80d97af7a6975fad1",
+          "duration_ms": 2718.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4356,
+          "correlation": 0.997237,
+          "rms_delta_db": -0.442,
+          "peak": 0.71356,
+          "method": "mp3_48",
+          "new_bytes": 16940,
+          "new_sha256": "6767b6d97ab0ba3b1a8493639259cd702c5716ae2e94b7dfbe5c638d7431a0b9",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_05_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "be18d8d726128892f46243987424ae2031432c2b77d530c013f6956523bf69e3",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0891,
+          "correlation": 0.995734,
+          "rms_delta_db": -0.4549,
+          "peak": 0.69836,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "93001a281e67ed333a5f127e42ea9dca03057017b395fc7e4fd3de2f0aeac1aa",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_05_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 26540,
+          "original_sha256": "1bbad342f387ea5691e4554a580a668aa9bfaf70f8c2169fd408d1a1f6dc5ae3",
+          "duration_ms": 3230.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7388,
+          "correlation": 0.996379,
+          "rms_delta_db": -0.4323,
+          "peak": 0.70415,
+          "method": "mp3_48",
+          "new_bytes": 19964,
+          "new_sha256": "74826c069ecdd84b420897ba29b4e4f2bfb1dd8f0bbac0f889d9c3a7d68310e1",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_05_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "d7cd48e3913f25687673a0af487998d08b6763aaa69f96183f5cecddc50a80a9",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1635,
+          "correlation": 0.996038,
+          "rms_delta_db": -0.476,
+          "peak": 0.70428,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "0166aaf89ce840f033051fec7534b4cbd2b7e4ee9e859325a3b49ed1d792e62d",
+          "changed": true
+        },
+        {
+          "path": "words/f/force/audio/examples/sense_05_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "cba51cdb7458b3ca9cec3c69ee6e18a70a1cc728deef2daba06d3018a9f94cf6",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9393,
+          "correlation": 0.996651,
+          "rms_delta_db": -0.4341,
+          "peak": 0.71538,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "f3a37e11dc5842971821ff0ecf4c511a3613bf4f33b0f5fdca84870c31461c12",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

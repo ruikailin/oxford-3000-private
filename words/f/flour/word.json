@@ -2,26 +2,100 @@
   "word_id": "ox3000-flour",
   "word": "flour",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/flaʊər/",
+  "syllables": [
+    "flour"
+  ],
+  "display_word": "flour",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "flour-01",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A fine white or brown powder made from grain and used to make food such as bread or cakes.",
+      "definition_zh": "面粉；谷物粉",
+      "grammar_zh": "a bag of flour；mix flour with water。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝边面粉袋倒出白色粉末，旁边黑白面包。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We need flour to make bread.",
+          "zh": "我们需要面粉做面包。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She bought a bag of flour.",
+          "zh": "她买了一袋面粉。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bag of flour",
+              "phrase": "bag of flour",
+              "zh": "一袋面粉"
+            }
+          ]
+        },
+        {
+          "en": "Mix the flour with water.",
+          "zh": "把面粉和水混合。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Put the flour in a large bowl.",
+          "zh": "把面粉放进一个大碗里。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Add a little more flour.",
+          "zh": "再加一点面粉。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "flour"
+    ],
+    "note_zh": "不可数名词，表示面粉、谷物等磨成的粉。与 flower（花）同音，拼写含义不同。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "bread",
+      "meaning_zh": "面包"
+    },
+    {
+      "word": "wheat",
+      "meaning_zh": "小麦"
+    }
+  ],
   "source_entries": [
     {
       "entry": "flour",
@@ -29,7 +103,308 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F L AW1 ER0 / F L AW1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 37,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "fine": [
+        "fine"
+      ],
+      "white": [
+        "white"
+      ],
+      "or": [
+        "or"
+      ],
+      "brown": [
+        "brown"
+      ],
+      "powder": [
+        "powder"
+      ],
+      "made": [
+        "make"
+      ],
+      "from": [
+        "from"
+      ],
+      "grain": [
+        "grain"
+      ],
+      "and": [
+        "and"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "make": [
+        "make"
+      ],
+      "food": [
+        "food"
+      ],
+      "such": [
+        "such"
+      ],
+      "as": [
+        "as"
+      ],
+      "bread": [
+        "bread"
+      ],
+      "cakes": [
+        "cake"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "flour": [
+        "flour"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "a": [
+        "a"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "of": [
+        "of"
+      ],
+      "Mix": [
+        "mix"
+      ],
+      "the": [
+        "the"
+      ],
+      "with": [
+        "with"
+      ],
+      "water": [
+        "water"
+      ],
+      "Put": [
+        "put"
+      ],
+      "in": [
+        "in"
+      ],
+      "large": [
+        "large"
+      ],
+      "bowl": [
+        "bowl"
+      ],
+      "Add": [
+        "add"
+      ],
+      "little": [
+        "little"
+      ],
+      "more": [
+        "more"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"flour\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "flour",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We need flour to make bread.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.59,
+        "rms_dbfs": -17.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She bought a bag of flour.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Mix the flour with water.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Put the flour in a large bowl.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Add a little more flour.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -17.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/f/flour/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 102863,
+          "original_sha256": "2c679fef946620f0e94f6a66692e7670678a2006ab25da4ffaeb46e2c1e06e05",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.3144,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 62634,
+          "new_sha256": "2f961efbdfce76e530f3d5681846864eac3ac7c09db1e0dedcd5181744dc5b1a",
+          "changed": true
+        },
+        {
+          "path": "words/f/flour/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "8995dc890f9d003936755c80f3f6486137594af23c34d3344d67bf7e63ce667b",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.2377,
+          "correlation": 0.998031,
+          "rms_delta_db": -0.4549,
+          "peak": 0.6614,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "af0dc24d2a1532f547657c1be32d7b0b43ebf94730a033080e4c7af27546010a",
+          "changed": true
+        },
+        {
+          "path": "words/f/flour/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "5b477fbe5711d53ff9f518490e57ca3e953c5327d3b4417495df6e2cf8a76acf",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3996,
+          "correlation": 0.995919,
+          "rms_delta_db": -0.4159,
+          "peak": 0.70539,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "381324ec88213496ddde7dffcd0c68edbf7feb5370b6b2bd49a0ced2fa9fff97",
+          "changed": true
+        },
+        {
+          "path": "words/f/flour/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "e5022855d005a74a30664b2407e8713f4a2798c35d9601bf71c47f01879e249c",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8674,
+          "correlation": 0.994077,
+          "rms_delta_db": -0.4761,
+          "peak": 0.69499,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "a82dff134a99dae48b1a6045c50f955bbfc2952d1b93ed4acf52ae7e1ab56075",
+          "changed": true
+        },
+        {
+          "path": "words/f/flour/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "a93768827fccacf29b7c5fc9595e339be4094143a12506da9f5fde21eb2dedef",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1001,
+          "correlation": 0.996695,
+          "rms_delta_db": -0.4236,
+          "peak": 0.71499,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "6c41da5676a4156550dbeac536fe6345b940a9f63cf29065656f91b85955dff8",
+          "changed": true
+        },
+        {
+          "path": "words/f/flour/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "88a412e96bdbb217b31a5ccb10efdb7a9cdfad406987d5c1f4cc7bd0a3f13b94",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.0917,
+          "correlation": 0.997654,
+          "rms_delta_db": -0.4224,
+          "peak": 0.70278,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "31038fb959b1d930ed0e329f2c3d8f2d88235dabf6c43a926cca26c52f342d43",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
