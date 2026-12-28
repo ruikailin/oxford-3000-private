@@ -2,26 +2,101 @@
   "word_id": "ox3000-prize",
   "word": "prize",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/praɪz/",
+  "syllables": [
+    "prize"
+  ],
+  "display_word": "prize",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "prize-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Something given to a person who wins a competition or does something especially well.",
+      "definition_zh": "奖品；奖项；奖金",
+      "grammar_zh": "win a prize；first prize。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "获胜者在舞台上接过蓝色奖杯。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She won a prize.",
+          "zh": "她获得了一项奖励。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "won a prize",
+              "phrase": "won a prize",
+              "zh": "获奖"
+            }
+          ]
+        },
+        {
+          "en": "He received the first prize.",
+          "zh": "他获得了一等奖。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The prize was a new bike.",
+          "zh": "奖品是一辆新自行车。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They gave a prize to each winner.",
+          "zh": "他们给每位获胜者发了奖品。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The school offers a prize for the best story.",
+          "zh": "学校为最佳故事提供奖品。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "prize",
+      "prizes"
+    ],
+    "note_zh": "可数名词，指比赛等奖励的奖品、奖金或奖项；注意与 price（价格）发音和含义不同。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "award",
+      "meaning_zh": "奖项"
+    },
+    {
+      "word": "winner",
+      "meaning_zh": "获胜者"
+    }
+  ],
   "source_entries": [
     {
       "entry": "prize",
@@ -29,7 +104,296 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P R AY1 Z. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 33,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Something": [
+        "something"
+      ],
+      "given": [
+        "give"
+      ],
+      "to": [
+        "to"
+      ],
+      "a": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "who": [
+        "who"
+      ],
+      "wins": [
+        "win"
+      ],
+      "competition": [
+        "competition"
+      ],
+      "or": [
+        "or"
+      ],
+      "does": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "well": [
+        "well"
+      ],
+      "She": [
+        "she"
+      ],
+      "won": [
+        "win"
+      ],
+      "prize": [
+        "prize"
+      ],
+      "He": [
+        "he"
+      ],
+      "received": [
+        "receive"
+      ],
+      "the": [
+        "the"
+      ],
+      "first": [
+        "first"
+      ],
+      "The": [
+        "the"
+      ],
+      "was": [
+        "be"
+      ],
+      "new": [
+        "new"
+      ],
+      "bike": [
+        "bike"
+      ],
+      "They": [
+        "they"
+      ],
+      "gave": [
+        "give"
+      ],
+      "each": [
+        "each"
+      ],
+      "winner": [
+        "winner"
+      ],
+      "school": [
+        "school"
+      ],
+      "offers": [
+        "offer"
+      ],
+      "for": [
+        "for"
+      ],
+      "best": [
+        "best"
+      ],
+      "story": [
+        "story"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"prize\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "prize",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She won a prize.",
+        "duration_sec": 1.396,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "He received the first prize.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The prize was a new bike.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.28,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "They gave a prize to each winner.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The school offers a prize for the best story.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -21.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/prize/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 195373,
+          "original_sha256": "13b9615023dc86e65a53f5eff172c6c1b968ce0dabecb53cc76e838fcd3df229",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.5884,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 107173,
+          "new_sha256": "8322fd677644f413d6178c556887a448854a8553e4f0cbed4ee30603a9a977b4",
+          "changed": true
+        },
+        {
+          "path": "words/p/prize/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 11948,
+          "original_sha256": "05e0276000847d80dbc6742b7529ee64f349f69d4d4983d509ddb44a465926f5",
+          "duration_ms": 1396.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.58,
+          "correlation": 0.995052,
+          "rms_delta_db": -0.4376,
+          "peak": 0.70947,
+          "method": "mp3_48",
+          "new_bytes": 9020,
+          "new_sha256": "7b61b1d91579abded7811962394a849116541e046349eae5077532409c522d03",
+          "changed": true
+        },
+        {
+          "path": "words/p/prize/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "d5bd467f4a2f6f5500eac6b7f6533e24bbba21072411a2719dbd8383bbe63661",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3813,
+          "correlation": 0.996092,
+          "rms_delta_db": -0.4359,
+          "peak": 0.68778,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "e5c1856f0bcf83c160dee24aa3081de00993bccbc8a34c2625d3341fc869581d",
+          "changed": true
+        },
+        {
+          "path": "words/p/prize/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "3c1e1eca98a1511fa8bab5c3fcca40b961608219bd42c735a36bc7d364b01716",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.5781,
+          "correlation": 0.997188,
+          "rms_delta_db": -0.4135,
+          "peak": 0.6858,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "5bc433af6e5a723808c15636e2cb4cdb14a447984dc33c69c9171627e37544c2",
+          "changed": true
+        },
+        {
+          "path": "words/p/prize/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "dc5d6332bb91dc219a64942a014c8b68cc0408c1bdd6b44d230fc43a81e3f301",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1581,
+          "correlation": 0.996929,
+          "rms_delta_db": -0.4367,
+          "peak": 0.70352,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "6476587f7da7aa8598ebae90b88129106607059415a701fd187382aa2c92eed8",
+          "changed": true
+        },
+        {
+          "path": "words/p/prize/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21548,
+          "original_sha256": "9bf43bf3224e5992d6cf28ff8088d2f8b5a323a6c346518d9c0b76fdda9b1e29",
+          "duration_ms": 2612.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4322,
+          "correlation": 0.994687,
+          "rms_delta_db": -0.4418,
+          "peak": 0.72711,
+          "method": "mp3_48",
+          "new_bytes": 16220,
+          "new_sha256": "978883d69698f13cf4567123d51ac5bb2171b74ee28b5ca87babc42980e8e61c",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

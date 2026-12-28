@@ -2,27 +2,309 @@
   "word_id": "ox3000-print",
   "word": "print",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/prɪnt/",
+  "syllables": [
+    "print"
+  ],
+  "display_word": "print",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "print-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To produce words or pictures on paper using a machine, or publish them in this way.",
+      "definition_zh": "打印；印刷；刊印",
+      "grammar_zh": "print a document；print a copy。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "打印机输出一张蓝色纸，突出打印过程。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please print the document.",
+          "zh": "请打印这份文件。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "print the document",
+              "phrase": "print the document",
+              "zh": "打印文件"
+            }
+          ]
+        },
+        {
+          "en": "She printed two copies.",
+          "zh": "她打印了两份。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The newspaper printed the story.",
+          "zh": "报纸刊登了这个故事。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to print the tickets.",
+          "zh": "我们需要打印车票。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He will print the pictures later.",
+          "zh": "他稍后会打印图片。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "print-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To write each letter clearly, rather than joining letters together.",
+      "definition_zh": "用印刷体书写；正楷书写",
+      "grammar_zh": "print your name；print in large letters。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "孩子用蓝色铅笔写出清晰分开的印刷体字母 A B C。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please print your name.",
+          "zh": "请用印刷体写您的名字。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "print your name",
+              "phrase": "print your name",
+              "zh": "用印刷体写名字"
+            }
+          ]
+        },
+        {
+          "en": "She printed the letters carefully.",
+          "zh": "她认真地用印刷体写了字母。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Print your address on the form.",
+          "zh": "请用印刷体在表格上写地址。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He learned to print his name.",
+          "zh": "他学会了用印刷体写名字。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Print in large letters.",
+          "zh": "请用大号印刷体字母书写。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "print-03",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "Words or letters that have been printed, especially their size or appearance.",
+      "definition_zh": "印刷文字；印刷字体",
+      "grammar_zh": "small print；large print。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "书中黑色细线代表小字体，蓝色粗线突出大字体。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The print is too small to read.",
+          "zh": "字体太小，无法阅读。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This book is available in large print.",
+          "zh": "这本书有大字版。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "large print",
+              "phrase": "large print",
+              "zh": "大字体"
+            }
+          ]
+        },
+        {
+          "en": "Read the small print first.",
+          "zh": "先读小字条款。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The black print is clear.",
+          "zh": "黑色印刷文字很清晰。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The print on the label is difficult to see.",
+          "zh": "标签上的印刷字很难看清。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "print-04",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A picture or copy made by printing.",
+      "definition_zh": "印刷品；印制的照片或画作",
+      "grammar_zh": "a photo print；a print of something。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "蓝色画框中装着一幅原创山景画的印刷副本。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She bought a print of the picture.",
+          "zh": "她买了这幅画的印刷品。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We ordered two photo prints.",
+          "zh": "我们订了两张照片冲印品。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "photo prints",
+              "phrase": "photo prints",
+              "zh": "冲印照片"
+            }
+          ]
+        },
+        {
+          "en": "The print is on the wall.",
+          "zh": "印刷画挂在墙上。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He made a large print from the photo.",
+          "zh": "他把那张照片冲印成大幅相片。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The museum sells prints of its art.",
+          "zh": "博物馆出售艺术品的印刷复制品。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "print-05",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A mark left by a finger, hand, foot, or other object on a surface.",
+      "definition_zh": "印记；痕迹；手印或脚印",
+      "grammar_zh": "a finger print；leave a print。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "白纸上有一个蓝色手印，旁边显示手掌。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There was a print on the glass.",
+          "zh": "玻璃上有一个印记。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The child left a hand print on the paper.",
+          "zh": "孩子在纸上留下了手印。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hand print",
+              "phrase": "hand print",
+              "zh": "手印"
+            }
+          ]
+        },
+        {
+          "en": "The dog left prints in the snow.",
+          "zh": "狗在雪地里留下了脚印。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She saw a small print in the mud.",
+          "zh": "她在泥地里看见一个小小的印记。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The wet shoe left a print on the floor.",
+          "zh": "湿鞋在地板上留下了鞋印。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "print",
+      "prints",
+      "printed",
+      "printing"
+    ],
+    "note_zh": "动词表示印刷、打印或用印刷体书写；名词指印刷文字、印刷品或印记。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "paper",
+      "meaning_zh": "纸"
+    },
+    {
+      "word": "copy",
+      "meaning_zh": "副本"
+    }
+  ],
   "source_entries": [
     {
       "entry": "print",
@@ -35,7 +317,1120 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P R IH1 N T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 109,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "produce": [
+        "produce"
+      ],
+      "words": [
+        "word"
+      ],
+      "or": [
+        "or"
+      ],
+      "pictures": [
+        "picture"
+      ],
+      "on": [
+        "on"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "using": [
+        "use"
+      ],
+      "a": [
+        "a"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "publish": [
+        "publish"
+      ],
+      "them": [
+        "them"
+      ],
+      "in": [
+        "in"
+      ],
+      "this": [
+        "this"
+      ],
+      "way": [
+        "way"
+      ],
+      "Please": [
+        "please"
+      ],
+      "print": [
+        "print"
+      ],
+      "the": [
+        "the"
+      ],
+      "document": [
+        "document"
+      ],
+      "She": [
+        "she"
+      ],
+      "printed": [
+        "print"
+      ],
+      "two": [
+        "two"
+      ],
+      "copies": [
+        "copy"
+      ],
+      "The": [
+        "the"
+      ],
+      "newspaper": [
+        "newspaper"
+      ],
+      "story": [
+        "story"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "tickets": [
+        "ticket"
+      ],
+      "He": [
+        "he"
+      ],
+      "will": [
+        "will"
+      ],
+      "later": [
+        "later"
+      ],
+      "write": [
+        "write"
+      ],
+      "each": [
+        "each"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "clearly": [
+        "clearly"
+      ],
+      "rather": [
+        "rather"
+      ],
+      "than": [
+        "than"
+      ],
+      "joining": [
+        "join"
+      ],
+      "letters": [
+        "letter"
+      ],
+      "together": [
+        "together"
+      ],
+      "your": [
+        "your"
+      ],
+      "name": [
+        "name"
+      ],
+      "carefully": [
+        "carefully"
+      ],
+      "Print": [
+        "print"
+      ],
+      "address": [
+        "address"
+      ],
+      "form": [
+        "form"
+      ],
+      "learned": [
+        "learn"
+      ],
+      "his": [
+        "his"
+      ],
+      "large": [
+        "large"
+      ],
+      "Words": [
+        "word"
+      ],
+      "that": [
+        "that"
+      ],
+      "have": [
+        "have"
+      ],
+      "been": [
+        "be"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "their": [
+        "their"
+      ],
+      "size": [
+        "size"
+      ],
+      "appearance": [
+        "appearance"
+      ],
+      "is": [
+        "be"
+      ],
+      "too": [
+        "too"
+      ],
+      "small": [
+        "small"
+      ],
+      "read": [
+        "read"
+      ],
+      "This": [
+        "this"
+      ],
+      "book": [
+        "book"
+      ],
+      "available": [
+        "available"
+      ],
+      "Read": [
+        "read"
+      ],
+      "first": [
+        "first"
+      ],
+      "black": [
+        "black"
+      ],
+      "clear": [
+        "clear"
+      ],
+      "label": [
+        "label"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "see": [
+        "see"
+      ],
+      "A": [
+        "a"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "copy": [
+        "copy"
+      ],
+      "made": [
+        "make"
+      ],
+      "by": [
+        "by"
+      ],
+      "printing": [
+        "printing"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "of": [
+        "of"
+      ],
+      "ordered": [
+        "order"
+      ],
+      "photo": [
+        "photo"
+      ],
+      "prints": [
+        "print"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "from": [
+        "from"
+      ],
+      "museum": [
+        "museum"
+      ],
+      "sells": [
+        "sell"
+      ],
+      "its": [
+        "its"
+      ],
+      "art": [
+        "art"
+      ],
+      "mark": [
+        "mark"
+      ],
+      "left": [
+        "left"
+      ],
+      "finger": [
+        "finger"
+      ],
+      "hand": [
+        "hand"
+      ],
+      "foot": [
+        "foot"
+      ],
+      "other": [
+        "other"
+      ],
+      "object": [
+        "object"
+      ],
+      "surface": [
+        "surface"
+      ],
+      "There": [
+        "there"
+      ],
+      "was": [
+        "be"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "child": [
+        "child"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "snow": [
+        "snow"
+      ],
+      "saw": [
+        "see"
+      ],
+      "mud": [
+        "mud"
+      ],
+      "wet": [
+        "wet"
+      ],
+      "shoe": [
+        "shoe"
+      ],
+      "floor": [
+        "floor"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"print\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "print",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Please print the document.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -21.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She printed two copies.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The newspaper printed the story.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We need to print the tickets.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -17.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He will print the pictures later.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please print your name.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She printed the letters carefully.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -20.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Print your address on the form.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He learned to print his name.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Print in large letters.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The print is too small to read.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -19.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "This book is available in large print.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Read the small print first.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The black print is clear.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The print on the label is difficult to see.",
+        "duration_sec": 2.655,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "She bought a print of the picture.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -19.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "We ordered two photo prints.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -19.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The print is on the wall.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -19.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "He made a large print from the photo.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -16.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The museum sells prints of its art.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "There was a print on the glass.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The child left a hand print on the paper.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -20.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The dog left prints in the snow.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -20.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "She saw a small print in the mud.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -17.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The wet shoe left a print on the floor.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.38,
+        "rms_dbfs": -20.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/print/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 98450,
+          "original_sha256": "76aa2681cdd96d0d56787aa63cea267bbd4612e53c1e2a1ca568e43e07a2ac76",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.8506,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 62556,
+          "new_sha256": "011d39f4a0dca22a4214b2e8bfe7822d6bf52e8040dfb45aa1d8dbed62370aad",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "d02896ff29f2b1471de28bc07b7bc79d578217f989f807cd8a7b3bc25cebf1e0",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6558,
+          "correlation": 0.995494,
+          "rms_delta_db": -0.4952,
+          "peak": 0.69198,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "df38283489072a78bc1c439a9e5b006b3dee549d0d2ffca867434041af66e34a",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "aecb6faddfd0543c713708d42ea17691808fec48a65aeaf432a4130b17864447",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2662,
+          "correlation": 0.996078,
+          "rms_delta_db": -0.4561,
+          "peak": 0.71379,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "50ed2708cc7b3f88cce7b9376d817e35537cfbcb3384bedab31c59c1b55c9f89",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "43519aee6584f45a1ef076f8867718fd127ad359955b702669087ece33574823",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5839,
+          "correlation": 0.996376,
+          "rms_delta_db": -0.4463,
+          "peak": 0.69454,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "70721e0a6650b4529f1aedac77eb09ee7c1a6dc439527cbc39e265a2538cc812",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "d2fd6a3f02555ed15935338aee1543330467e60cdb5ebbeb2b80b6744da9f8bf",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0508,
+          "correlation": 0.995811,
+          "rms_delta_db": -0.4547,
+          "peak": 0.68778,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "689d2de4d8d121e55ee6bc5b05771a8827533deca06dfd92000b08de514a544c",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "cda51ce6ab119a3f48d07ca2cc07363f3735abf17ae54392aaf6da411afe638a",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2434,
+          "correlation": 0.997015,
+          "rms_delta_db": -0.4338,
+          "peak": 0.70722,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "fe06b82d84595e6e87003f8f73b5d1fadc8aebd042c2ab047b0a0bfd54ffdd3c",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 138635,
+          "original_sha256": "ffadbca67f0b0240d3988a257daf407dc680a4e3d4bd644ded6a8ae519036828",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.3955,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 82847,
+          "new_sha256": "c1ec165cb3e3b6d7f6f3b3929b56f3fb943ad7278e949a50a20a0a04b01cbb14",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "a3bb840cffb3bca2b666359edef66fccfb965744bcc8511253d7ffb2612b5f46",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3018,
+          "correlation": 0.996851,
+          "rms_delta_db": -0.4009,
+          "peak": 0.7093,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "0ca2be47dae949fa5318e71411b31480298377e2260f58850662459446b97939",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "d4c9b405b52475208cb0654b378a89f9502633f20e80f6ca0dc649735722193b",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9494,
+          "correlation": 0.996683,
+          "rms_delta_db": -0.4358,
+          "peak": 0.71091,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "38db0af41ec4e058cc451dce32376a1e3b3714b109cc1f5640401d901bdb7254",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "844883d042241dc7ef376644655d72ea504034d64f5aa0c8eb0c59231f0c4314",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7554,
+          "correlation": 0.996379,
+          "rms_delta_db": -0.4215,
+          "peak": 0.71261,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "49cb9e8e06a74d323018cd5f9b0be932678d2c9196fde75533555ec0431d4b17",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "1e4547acf7e0271881a53851d0ee1074f1633259c0b70c4abfd67eb12d154c8c",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1813,
+          "correlation": 0.997024,
+          "rms_delta_db": -0.4527,
+          "peak": 0.70067,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "cc5e6fb9e0f21a7fd805aa9ba586e2383bbe536e61c3e813e810beaddad67a24",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "bd76fd1d3f6852b24f4dad48f7be51a285b438430d29a555ad44c49e4cadde6f",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2505,
+          "correlation": 0.997132,
+          "rms_delta_db": -0.456,
+          "peak": 0.69572,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "bb13e5d154fdb037780f55492272745203dcec97405fb3964d59bb6d2554e52f",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 140993,
+          "original_sha256": "2a0b449c52bfe506efbd0eb415d1d83ff0328d0bc131f9ca9b4ca1da4021cc7e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.9769,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 88942,
+          "new_sha256": "867dfa18c02201a1592a9b2d55150b212b07f160057e9e7f7cfe71290b753593",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "a72e7b6c00e78aec0e815b703a4cb12a2d8dbbfe3b88ba73f24514f5b6ba8b69",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6091,
+          "correlation": 0.995132,
+          "rms_delta_db": -0.4575,
+          "peak": 0.69254,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "444b85fa2672b1e4bb4ac040c5987e740ddfd0be06dae2652500e890049076f0",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 20204,
+          "original_sha256": "6670b8611587276d26cedcd2a1d132ded62f4c565b74b4c7a3bce8055b967141",
+          "duration_ms": 2441.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2469,
+          "correlation": 0.99451,
+          "rms_delta_db": -0.465,
+          "peak": 0.69889,
+          "method": "mp3_48",
+          "new_bytes": 15212,
+          "new_sha256": "9f69a8c17a542b460c25b0e84bb062b82084cf8b50f1efc4ae9ccee8069bc72f",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "9ab20648db1fc69fe6dcf58ca645ecd45b532621ad36a07f6e4217c847f1e021",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6387,
+          "correlation": 0.995102,
+          "rms_delta_db": -0.4339,
+          "peak": 0.69993,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "77a835c68654b82c7e8ae08bd5e5b9a963a0ebeb0c740993ddf572803350d06d",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "71e0a55edab11a5413a1ba61df36f766432b890bccc44badade43f51a8f63394",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4279,
+          "correlation": 0.997017,
+          "rms_delta_db": -0.3992,
+          "peak": 0.73946,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "021ec5e11dfbadcbc7495d5a69a8522855a21ccb968ed51d126a15ba76a661f0",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21932,
+          "original_sha256": "b4e03902f48a31faa045bba208886a24b5c4ef8ad5c384a2b30195d232687e7e",
+          "duration_ms": 2654.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1488,
+          "correlation": 0.994438,
+          "rms_delta_db": -0.4661,
+          "peak": 0.70582,
+          "method": "mp3_48",
+          "new_bytes": 16508,
+          "new_sha256": "a9908a66e3b730818163c2fbf2f978c4013681bcd7516c4129888b6f02a0a147",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 92813,
+          "original_sha256": "d29218556318a96304e9c586bd36e5442190db7fe333113ac38747cc1b7b7dd5",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.4386,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 59352,
+          "new_sha256": "2efb9902cfb06efa8f8db5e6e22ee2efe9ab91feb69e6267f97433d421451963",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "e5f74e53c8cc96492f690135376cd641ec651350bd60fe8502879a345afcd663",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2222,
+          "correlation": 0.995966,
+          "rms_delta_db": -0.4495,
+          "peak": 0.7049,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "7906b21e69bfc0c9aa5e38b68adb26b7f7f9a10e489f79bdd59073eb9c862dff",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "2e78ab6ba5d1fe37170008bfe67d6044aa98e4fb790880b4334b4cd250248338",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9976,
+          "correlation": 0.995674,
+          "rms_delta_db": -0.4561,
+          "peak": 0.70043,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "76a8b858d7d174d27c8d4ee205d5378bfdbe89ff20ffc05aba6a5307026d3331",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "c415b4d66a9d373727cf7c27400034547cc789433839d35b8f764b518c377bff",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8715,
+          "correlation": 0.99412,
+          "rms_delta_db": -0.495,
+          "peak": 0.69326,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "9a998599ad2dbaebdbfaa44fa865c8b1808b6075b343870383c2ca4a475b2829",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "e90bae7549c357c368f70a2f4bf4818ef57144e5a70ad68fb0073dd44f74408a",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7689,
+          "correlation": 0.997585,
+          "rms_delta_db": -0.4537,
+          "peak": 0.70747,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "f2de9b1a8f671d9a960fb4310b19635a1acd2e586660c7f496bc27a854835a56",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "d62c44670be00497eee4c45e0b9cb0b6f41b6ac13d1f017799f21609221de36b",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4433,
+          "correlation": 0.996331,
+          "rms_delta_db": -0.4706,
+          "peak": 0.69644,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "31b910c6e9d4c66ab9c9d8ddcd83a3eaafded06eea6127bdfb589775de2e716c",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/illustrations/sense_05.png",
+          "type": "image",
+          "original_bytes": 122033,
+          "original_sha256": "4a92cb1cf2a1ebb43e584fb76419a59a0fe33b8b17f1e660f958cc216e7e672a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.6104,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 80370,
+          "new_sha256": "ec84801f461f0e8c18c4ec06c04b5c3e88bedfcbd5c44e5c74eb82bfa59f8fe1",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_05_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "906e68982bc01d4073b060dba0cf8ba399b8e5de1fbea95029700e64a7673178",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3081,
+          "correlation": 0.996156,
+          "rms_delta_db": -0.468,
+          "peak": 0.70361,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "595a3c65e5f914dccff0e5b2607dd58a726b8d5c1c04d7cbee448d6af97c04f1",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_05_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 21548,
+          "original_sha256": "d8269472ad58674d875d76059b392e33c534482df92b94dde698c93cb0b1a0af",
+          "duration_ms": 2612.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9597,
+          "correlation": 0.995475,
+          "rms_delta_db": -0.4444,
+          "peak": 0.696,
+          "method": "mp3_48",
+          "new_bytes": 16220,
+          "new_sha256": "439b3802f241889cb8b2cf6ec777c7637052456024abc532849017a2bbf0643c",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_05_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "f94c6b81e088623037073c5a4ea41c252e744d6709e8efd4ab3dcfe5324a12ce",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4592,
+          "correlation": 0.994878,
+          "rms_delta_db": -0.4537,
+          "peak": 0.71248,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "b0cfad19c2a3b470730b396d71e35ee337e742861c2b9c84b5a96389f3583b60",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_05_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "e306c53a1c6a27b96d1fd5501daeff116de0f80b415333d25ebfac76f9bb565f",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.15,
+          "correlation": 0.994264,
+          "rms_delta_db": -0.439,
+          "peak": 0.70838,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "cfd2db3a110c2bb7444c23ecca25d1577d962dd82624b6534ced830e155bd886",
+          "changed": true
+        },
+        {
+          "path": "words/p/print/audio/examples/sense_05_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "ed239a905dff2778a860ecb32e1bfdc6e86bc588809e18d4f8c8f4ec28af744b",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2599,
+          "correlation": 0.995874,
+          "rms_delta_db": -0.4356,
+          "peak": 0.67773,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "23825bc958ada02989b649cfe990879c59c50cae04c5ba203df854670a0f263c",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

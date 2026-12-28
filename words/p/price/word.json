@@ -2,27 +2,207 @@
   "word_id": "ox3000-price",
   "word": "price",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/praɪs/",
+  "syllables": [
+    "price"
+  ],
+  "display_word": "price",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "price-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The amount of money that you must pay to buy something.",
+      "definition_zh": "价格；售价",
+      "grammar_zh": "the price of；a high price。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "商店架上商品挂着蓝色价格标签。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "What is the price of this bag?",
+          "zh": "这个包多少钱？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "price of",
+              "phrase": "price of",
+              "zh": "……的价格"
+            }
+          ]
+        },
+        {
+          "en": "The price is too high.",
+          "zh": "价格太高了。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Prices went up last month.",
+          "zh": "上个月价格上涨了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She paid the full price.",
+          "zh": "她支付了全价。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The store reduced the price.",
+          "zh": "商店降低了价格。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "price-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Something difficult or unpleasant that you must accept in order to achieve something else.",
+      "definition_zh": "代价；牺牲",
+      "grammar_zh": "pay the price；the price of success。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人为实现学习目标牺牲休闲时间，蓝色时钟代表付出的代价。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Hard work is the price of success.",
+          "zh": "辛勤工作是成功的代价。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "price of success",
+              "phrase": "price of success",
+              "zh": "成功的代价"
+            }
+          ]
+        },
+        {
+          "en": "He paid a high price for his mistake.",
+          "zh": "他为错误付出了沉重代价。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Lost sleep was the price of finishing the work.",
+          "zh": "完成工作的代价是睡眠不足。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It was a small price to pay.",
+          "zh": "那是一个很小的代价。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She paid the price for her poor choice.",
+          "zh": "她为自己的错误选择付出了代价。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "price-03",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To decide how much money something will cost.",
+      "definition_zh": "定价；给……标价",
+      "grammar_zh": "price something at；be priced at。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "店主给商品贴上蓝色价格标签，表示定价。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The store priced the shirt at twenty dollars.",
+          "zh": "商店把衬衫定价为二十美元。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The book is priced at ten dollars.",
+          "zh": "书的定价为十美元。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "priced at",
+              "phrase": "priced at",
+              "zh": "定价为"
+            }
+          ]
+        },
+        {
+          "en": "They priced the food too high.",
+          "zh": "他们把食物的价格定得太高。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "How should we price this product?",
+          "zh": "我们该怎样给这个产品定价？",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The company priced the new phone lower.",
+          "zh": "公司把新手机的价格定得更低。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "price",
+      "prices",
+      "priced",
+      "pricing"
+    ],
+    "note_zh": "名词表示价格或代价；动词表示给商品定价。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "cost",
+      "meaning_zh": "成本"
+    },
+    {
+      "word": "pay",
+      "meaning_zh": "支付"
+    }
+  ],
   "source_entries": [
     {
       "entry": "price",
@@ -35,7 +215,729 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P R AY1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 78,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "of": [
+        "of"
+      ],
+      "money": [
+        "money"
+      ],
+      "that": [
+        "that"
+      ],
+      "you": [
+        "you"
+      ],
+      "must": [
+        "must"
+      ],
+      "pay": [
+        "pay"
+      ],
+      "to": [
+        "to"
+      ],
+      "buy": [
+        "buy"
+      ],
+      "something": [
+        "something"
+      ],
+      "What": [
+        "what"
+      ],
+      "is": [
+        "be"
+      ],
+      "the": [
+        "the"
+      ],
+      "price": [
+        "price"
+      ],
+      "this": [
+        "this"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "too": [
+        "too"
+      ],
+      "high": [
+        "high"
+      ],
+      "Prices": [
+        "price"
+      ],
+      "went": [
+        "go"
+      ],
+      "up": [
+        "up"
+      ],
+      "last": [
+        "last"
+      ],
+      "month": [
+        "month"
+      ],
+      "She": [
+        "she"
+      ],
+      "paid": [
+        "pay"
+      ],
+      "full": [
+        "full"
+      ],
+      "store": [
+        "store"
+      ],
+      "reduced": [
+        "reduce"
+      ],
+      "Something": [
+        "something"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "or": [
+        "or"
+      ],
+      "unpleasant": [
+        "unpleasant"
+      ],
+      "accept": [
+        "accept"
+      ],
+      "in": [
+        "in"
+      ],
+      "order": [
+        "order"
+      ],
+      "achieve": [
+        "achieve"
+      ],
+      "else": [
+        "else"
+      ],
+      "Hard": [
+        "hard"
+      ],
+      "work": [
+        "work"
+      ],
+      "success": [
+        "success"
+      ],
+      "He": [
+        "he"
+      ],
+      "a": [
+        "a"
+      ],
+      "for": [
+        "for"
+      ],
+      "his": [
+        "his"
+      ],
+      "mistake": [
+        "mistake"
+      ],
+      "Lost": [
+        "lost"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "was": [
+        "be"
+      ],
+      "finishing": [
+        "finish"
+      ],
+      "It": [
+        "it"
+      ],
+      "small": [
+        "small"
+      ],
+      "her": [
+        "her"
+      ],
+      "poor": [
+        "poor"
+      ],
+      "choice": [
+        "choice"
+      ],
+      "To": [
+        "to"
+      ],
+      "decide": [
+        "decide"
+      ],
+      "how": [
+        "how"
+      ],
+      "much": [
+        "much"
+      ],
+      "will": [
+        "will"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "priced": [
+        "price"
+      ],
+      "shirt": [
+        "shirt"
+      ],
+      "at": [
+        "at"
+      ],
+      "twenty": [
+        "twenty"
+      ],
+      "dollars": [
+        "dollar"
+      ],
+      "book": [
+        "book"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "They": [
+        "they"
+      ],
+      "food": [
+        "food"
+      ],
+      "How": [
+        "how"
+      ],
+      "should": [
+        "should"
+      ],
+      "we": [
+        "we"
+      ],
+      "product": [
+        "product"
+      ],
+      "company": [
+        "company"
+      ],
+      "new": [
+        "new"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "lower": [
+        "lower"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"price\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "price",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "What is the price of this bag?",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The price is too high.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -19.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Prices went up last month.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She paid the full price.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -19.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The store reduced the price.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Hard work is the price of success.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "He paid a high price for his mistake.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Lost sleep was the price of finishing the work.",
+        "duration_sec": 2.868,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -19.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "It was a small price to pay.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She paid the price for her poor choice.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The store priced the shirt at twenty dollars.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The book is priced at ten dollars.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -19.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "They priced the food too high.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -18.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "How should we price this product?",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The company priced the new phone lower.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/price/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 110305,
+          "original_sha256": "92d8ee8e471b755dbf09aa2cf3628e3fa80af851b6e26f3666535ae83c64861a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.151,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 73544,
+          "new_sha256": "ac344a7adca62bc03aa6a03f46b28e6a380ddc0e1c2863e2402d52efdb2ce861",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "c92e82b2fcd0cc6c8f932178a63e00738303f70dad9c341abfbd2ef8cedbab5d",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2717,
+          "correlation": 0.995755,
+          "rms_delta_db": -0.4085,
+          "peak": 0.69812,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "9b9d2b763f8ad24567e1d4997fec61b310185fcd149011488d6f07491cce5c16",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "879a5634894d994700745c8183dfd68a2ed3eb17a81b60317af615a4f4237e4d",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1341,
+          "correlation": 0.995787,
+          "rms_delta_db": -0.4449,
+          "peak": 0.69421,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "eebc75eed502c5cbe975d2e92d170404bfa9a2f938dcc3b1401f2a3db40f033f",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "6639916d6e2ab569ede47c84cce61a7e42b5ef49f57d6f410ccd2209312c035d",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5592,
+          "correlation": 0.996175,
+          "rms_delta_db": -0.4298,
+          "peak": 0.69813,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "1a35a5a9364dbc5bffd7402435ddae7e8afbcd8214833a6203e4beefff2b5d2d",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "4fde19f38f4a69fcfaabcbe7f2a2fb561c7eedbcf701e9195213bfb331fed66b",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2942,
+          "correlation": 0.995937,
+          "rms_delta_db": -0.4293,
+          "peak": 0.71692,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "baa1b3554ad8029d6524916c37d08639f5aa165f24919c5cdef5d72d2a1cbcfe",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "10f66381ca6f14ce492f1818ba4a3ded99adc7fdba99ba7d6a44c2bc4f576322",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0117,
+          "correlation": 0.99581,
+          "rms_delta_db": -0.4689,
+          "peak": 0.69356,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "33d34993123e05140f1b5c9d64d05fbbb73b565ab4126c21fbbca45554a69495",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 181986,
+          "original_sha256": "8012b73524a9ae5b16ccb1d30ebe925dd1c71be52b2d8ac9c6c2948fbeb12d7a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.0422,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 98603,
+          "new_sha256": "317531cd57fe031f2f966eb286a0a47f3b7912ce5662e6afe9ff18b42e9af4b9",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "28bcd7dba940656f36f89883a6556741d0a20c9dd9003da3e1c94f0daf566af4",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7601,
+          "correlation": 0.996451,
+          "rms_delta_db": -0.4235,
+          "peak": 0.72374,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "57f02bd0aa1f02e58fa16f209dfd43eac0444e5f927b2889afbc2e4e01163f83",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "2a2d69f453b1a5e68edcd0fb4bcaf50240d00adbb7fdb98aa9ea8f23e346e7e5",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7834,
+          "correlation": 0.99649,
+          "rms_delta_db": -0.4373,
+          "peak": 0.7473,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "2bb1090f6ec1f6a9726c43325bea71ac23d8ce75048c8bd9ddcd1695ebd22e54",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 23660,
+          "original_sha256": "51c53868b5120b18d25128896803cf1b9a83cb21768c563da8d44ae62bf8e907",
+          "duration_ms": 2868.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0859,
+          "correlation": 0.995781,
+          "rms_delta_db": -0.4551,
+          "peak": 0.69446,
+          "method": "mp3_48",
+          "new_bytes": 17804,
+          "new_sha256": "1b521d892d73fb9fba44c8adfd61a78ec288275d2f3c97ae3274198f6a6f242c",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "93fe1a97f366f901f166eab2934f38ee87a6ee4e11607b7e08844c80b6bab7f2",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3979,
+          "correlation": 0.996035,
+          "rms_delta_db": -0.4265,
+          "peak": 0.70647,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "35a66d7b2ac3222acf2219c1e9f151a83cc69146dd66003731d1be3daf54661e",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "27ecdc4ca20751b7929dd295f396075e3420845bd4ad141a05e81bf74b7b36dc",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5513,
+          "correlation": 0.996365,
+          "rms_delta_db": -0.4569,
+          "peak": 0.70407,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "9053af53cd3ab5b1be78bfa80d37968674f66b368b0adbf3cbdc7b03a9ac7e0b",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 164737,
+          "original_sha256": "dcf8594fd37c0faf22bff0201418559ca8217bd5a0349f47439e48e092ffbdb8",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.1421,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 94545,
+          "new_sha256": "1dc8c0110dfcca116f3971d31d15b76dfb00b48c73c495cd75c5dbbe8dd25c87",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 20972,
+          "original_sha256": "24560b6ac16bcb82bab7034bef3b4d84a049d5464ebf5e59bfcc1540fd411b03",
+          "duration_ms": 2526.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8323,
+          "correlation": 0.995311,
+          "rms_delta_db": -0.439,
+          "peak": 0.69878,
+          "method": "mp3_48",
+          "new_bytes": 15788,
+          "new_sha256": "e746095ce4e5254f7fc3972117016648dacb15c965ea783fa74650d12caab2af",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "117824eeebe13427c39641f72bad42377215c397dc18e46fd9e4ee69db1e8f7f",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6524,
+          "correlation": 0.996576,
+          "rms_delta_db": -0.4679,
+          "peak": 0.70829,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "9d41df3531b14a2a9053c43fa9400ea79bcc62a249a90e6cfb765b25418517a3",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "88cd6a24421df49d15f01429d47359a59ad22e7c4306d52cb44543b394f3c7ec",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2392,
+          "correlation": 0.995957,
+          "rms_delta_db": -0.4478,
+          "peak": 0.70272,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "10d21a2764c1248a3292168363164b74b6a5b83f283bd1371c3a5479f01c0953",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "e98356e88baaf32aa4e87b247ae64c0ab7767d156e9448a02f86a1d395fa3d68",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6887,
+          "correlation": 0.996445,
+          "rms_delta_db": -0.4394,
+          "peak": 0.69127,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "1f018487a8665a29af36ba6dfe167c1158aadd0ec1f552ff217f364a15bc023d",
+          "changed": true
+        },
+        {
+          "path": "words/p/price/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "66961c7c27c561ad1db361529ddaadb05e31c78a459b9c0329485cd34f048609",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3455,
+          "correlation": 0.997115,
+          "rms_delta_db": -0.4448,
+          "peak": 0.7051,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "9975f4bae1c329b24bbc90258806b26041c04c0f8c11cb9788b98dbffd085f80",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
