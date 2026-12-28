@@ -2,28 +2,505 @@
   "word_id": "ox3000-light",
   "word": "light",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "n., adj.",
     "v.",
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/laɪt/",
+  "syllables": [
+    "light"
+  ],
+  "display_word": "light",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "light-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The natural or artificial energy that allows people to see.",
+      "definition_zh": "光；光线",
+      "grammar_zh": "sunlight；natural light。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "阳光穿过窗户，黄色光束突出可见的光。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The room gets a lot of light.",
+          "zh": "这个房间光线充足。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Plants need light to grow.",
+          "zh": "植物生长需要光线。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There was very little light outside.",
+          "zh": "外面光线很少。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We read by natural light.",
+          "zh": "我们借自然光阅读。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "natural light",
+              "phrase": "natural light",
+              "zh": "自然光"
+            }
+          ]
+        },
+        {
+          "en": "Light came through the window.",
+          "zh": "光线透过窗户照了进来。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "light-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Something such as a lamp that produces light.",
+      "definition_zh": "灯；光源",
+      "grammar_zh": "turn on the light；turn off the light。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "开着的台灯，蓝色灯罩突出光源。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Turn on the light, please.",
+          "zh": "请开灯。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Turn on the light",
+              "phrase": "Turn on the light",
+              "zh": "打开灯"
+            }
+          ]
+        },
+        {
+          "en": "She turned off the light.",
+          "zh": "她关了灯。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The light above the table is broken.",
+          "zh": "桌子上方的灯坏了。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need another light in this room.",
+          "zh": "我们需要给这个房间再添一盏灯。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A small light was on in the hall.",
+          "zh": "大厅有一盏小灯亮着。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "light-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A signal using colored light to tell people when to stop or go.",
+      "definition_zh": "信号灯；交通灯",
+      "grammar_zh": "traffic light；red light；green light。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "路口交通灯亮着绿色信号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Stop at the red light.",
+          "zh": "红灯时停车。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "red light",
+              "phrase": "red light",
+              "zh": "红灯"
+            }
+          ]
+        },
+        {
+          "en": "The traffic light changed.",
+          "zh": "交通信号灯变了。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Wait for the green light.",
+          "zh": "等绿灯。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She stopped at the lights.",
+          "zh": "她在交通信号灯处停车。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The light was green when we crossed.",
+          "zh": "我们通过时是绿灯。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "light-04",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Having plenty of light so that things can be seen easily.",
+      "definition_zh": "明亮的；光线充足的",
+      "grammar_zh": "a light room；get light（天变亮）。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "白天的房间阳光充足，蓝色窗帘突出明亮环境。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The room is light and warm.",
+          "zh": "房间明亮又温暖。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It was still light outside.",
+          "zh": "外面天还亮着。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The sky is getting light.",
+          "zh": "天渐渐亮了。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We want a light kitchen.",
+          "zh": "我们想要一个明亮的厨房。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It stays light until late in summer.",
+          "zh": "夏天天黑得晚。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "light-05",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Pale in color, rather than dark.",
+      "definition_zh": "浅色的；淡色的",
+      "grammar_zh": "light blue；light green。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "浅蓝色布与深蓝色布并排对比。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She wore a light blue dress.",
+          "zh": "她穿了一条浅蓝色连衣裙。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "light blue",
+              "phrase": "light blue",
+              "zh": "浅蓝色"
+            }
+          ]
+        },
+        {
+          "en": "The walls are light green.",
+          "zh": "墙壁是浅绿色的。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I prefer light colors.",
+          "zh": "我更喜欢浅色。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His hair is light brown.",
+          "zh": "他的头发是浅棕色的。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The light shade looks better here.",
+          "zh": "浅色在这里看起来更好。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "light-06",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To make something begin to burn.",
+      "definition_zh": "点燃；点着",
+      "grammar_zh": "light a candle；light a fire。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "人用火柴点燃生日蛋糕上的蜡烛，蓝色突出盘子。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She lit a match.",
+          "zh": "她划燃了一根火柴。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lit a match",
+              "phrase": "lit a match",
+              "zh": "划燃火柴"
+            }
+          ]
+        },
+        {
+          "en": "He will light the fire.",
+          "zh": "他将点火。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We lit the fire to keep warm.",
+          "zh": "我们点火取暖。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please do not light a match here.",
+          "zh": "请不要在这里划火柴。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She lit the lamp before dinner.",
+          "zh": "她晚饭前点亮了油灯。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "light-07",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To provide light for a place or an object.",
+      "definition_zh": "照亮；给……照明",
+      "grammar_zh": "light a room；light up。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "灯照亮桌面和书，蓝色光束突出照明作用。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The lamp lights the desk.",
+          "zh": "台灯照亮了桌面。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The sun lights the room.",
+          "zh": "太阳照亮了房间。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A small lamp lit the hall.",
+          "zh": "一盏小灯照亮了大厅。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The stars light up the sky.",
+          "zh": "星星照亮了夜空。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "light up",
+              "phrase": "light up",
+              "zh": "照亮"
+            }
+          ]
+        },
+        {
+          "en": "Two lamps light our garden.",
+          "zh": "两盏灯照亮我们的花园。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "light-08",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Not heavy and easy to lift or carry.",
+      "definition_zh": "轻的；重量小的",
+      "grammar_zh": "a light bag；as light as a feather。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "人轻松提起蓝色小包，羽毛图标象征重量轻。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This bag is very light.",
+          "zh": "这个包很轻。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Choose a light jacket.",
+          "zh": "选一件轻便的夹克。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The box feels light.",
+          "zh": "这个箱子感觉很轻。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This chair is light enough to carry.",
+          "zh": "这把椅子够轻，可以搬动。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The new phone is lighter.",
+          "zh": "新手机更轻。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "light-09",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Small in amount, force, or degree, or easy for the body to deal with.",
+      "definition_zh": "少量的；轻微的；清淡的",
+      "grammar_zh": "a light meal；light rain；light exercise。",
+      "illustration": "illustrations/sense_09.png",
+      "illustration_alt_zh": "蓝色餐盘中盛少量汤和水果，表示清淡的一餐。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I had a light lunch.",
+          "zh": "我吃了一顿清淡的午餐。",
+          "audio": "audio/examples/sense_09_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "light lunch",
+              "phrase": "light lunch",
+              "zh": "清淡的午餐"
+            }
+          ]
+        },
+        {
+          "en": "There was light rain this morning.",
+          "zh": "今天早上下了小雨。",
+          "audio": "audio/examples/sense_09_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She does light exercise every day.",
+          "zh": "她每天做轻度运动。",
+          "audio": "audio/examples/sense_09_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The traffic was light today.",
+          "zh": "今天交通流量不大。",
+          "audio": "audio/examples/sense_09_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He wants a light meal before work.",
+          "zh": "他想在上班前吃点清淡的食物。",
+          "audio": "audio/examples/sense_09_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "light",
+      "lights",
+      "lit",
+      "lighted",
+      "lighting",
+      "lighter",
+      "lightest"
+    ],
+    "note_zh": "名词表示光或灯；动词过去式与过去分词 lit 或 lighted，表示点亮或照亮；形容词表示明亮、浅色、轻或少量。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "bright",
+      "meaning_zh": "明亮的"
+    },
+    {
+      "word": "heavy",
+      "meaning_zh": "重的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "light (from the sun/a lamp)",
@@ -41,7 +518,1914 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L AY1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 175,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "natural": [
+        "natural"
+      ],
+      "or": [
+        "or"
+      ],
+      "artificial": [
+        "artificial"
+      ],
+      "energy": [
+        "energy"
+      ],
+      "that": [
+        "that"
+      ],
+      "allows": [
+        "allow"
+      ],
+      "people": [
+        "people"
+      ],
+      "to": [
+        "to"
+      ],
+      "see": [
+        "see"
+      ],
+      "room": [
+        "room"
+      ],
+      "gets": [
+        "get"
+      ],
+      "a": [
+        "a"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ],
+      "light": [
+        "light"
+      ],
+      "Plants": [
+        "plant"
+      ],
+      "need": [
+        "need"
+      ],
+      "grow": [
+        "grow"
+      ],
+      "There": [
+        "there"
+      ],
+      "was": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "little": [
+        "little"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "We": [
+        "we"
+      ],
+      "read": [
+        "read"
+      ],
+      "by": [
+        "by"
+      ],
+      "Light": [
+        "light"
+      ],
+      "came": [
+        "come"
+      ],
+      "through": [
+        "through"
+      ],
+      "the": [
+        "the"
+      ],
+      "window": [
+        "window"
+      ],
+      "Something": [
+        "something"
+      ],
+      "such": [
+        "such"
+      ],
+      "as": [
+        "as"
+      ],
+      "lamp": [
+        "lamp"
+      ],
+      "produces": [
+        "produce"
+      ],
+      "Turn": [
+        "turn"
+      ],
+      "on": [
+        "on"
+      ],
+      "please": [
+        "please"
+      ],
+      "She": [
+        "she"
+      ],
+      "turned": [
+        "turn"
+      ],
+      "off": [
+        "off"
+      ],
+      "above": [
+        "above"
+      ],
+      "table": [
+        "table"
+      ],
+      "is": [
+        "be"
+      ],
+      "broken": [
+        "broken"
+      ],
+      "another": [
+        "another"
+      ],
+      "in": [
+        "in"
+      ],
+      "this": [
+        "this"
+      ],
+      "A": [
+        "a"
+      ],
+      "small": [
+        "small"
+      ],
+      "hall": [
+        "hall"
+      ],
+      "signal": [
+        "signal"
+      ],
+      "using": [
+        "use"
+      ],
+      "colored": [
+        "colored"
+      ],
+      "tell": [
+        "tell"
+      ],
+      "when": [
+        "when"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "go": [
+        "go"
+      ],
+      "Stop": [
+        "stop"
+      ],
+      "at": [
+        "at"
+      ],
+      "red": [
+        "red"
+      ],
+      "traffic": [
+        "traffic"
+      ],
+      "changed": [
+        "change"
+      ],
+      "Wait": [
+        "wait"
+      ],
+      "for": [
+        "for"
+      ],
+      "green": [
+        "green"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "lights": [
+        "light"
+      ],
+      "we": [
+        "we"
+      ],
+      "crossed": [
+        "cross"
+      ],
+      "Having": [
+        "have"
+      ],
+      "plenty": [
+        "plenty"
+      ],
+      "so": [
+        "so"
+      ],
+      "things": [
+        "thing"
+      ],
+      "can": [
+        "can"
+      ],
+      "be": [
+        "be"
+      ],
+      "seen": [
+        "see"
+      ],
+      "easily": [
+        "easily"
+      ],
+      "and": [
+        "and"
+      ],
+      "warm": [
+        "warm"
+      ],
+      "It": [
+        "it"
+      ],
+      "still": [
+        "still"
+      ],
+      "sky": [
+        "sky"
+      ],
+      "getting": [
+        "get"
+      ],
+      "want": [
+        "want"
+      ],
+      "kitchen": [
+        "kitchen"
+      ],
+      "stays": [
+        "stay"
+      ],
+      "until": [
+        "until"
+      ],
+      "late": [
+        "late"
+      ],
+      "summer": [
+        "summer"
+      ],
+      "Pale": [
+        "pale"
+      ],
+      "color": [
+        "color"
+      ],
+      "rather": [
+        "rather"
+      ],
+      "than": [
+        "than"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "wore": [
+        "wear"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "dress": [
+        "dress"
+      ],
+      "walls": [
+        "wall"
+      ],
+      "are": [
+        "be"
+      ],
+      "I": [
+        "i"
+      ],
+      "prefer": [
+        "prefer"
+      ],
+      "colors": [
+        "color"
+      ],
+      "His": [
+        "his"
+      ],
+      "hair": [
+        "hair"
+      ],
+      "brown": [
+        "brown"
+      ],
+      "shade": [
+        "shade"
+      ],
+      "looks": [
+        "look"
+      ],
+      "better": [
+        "better"
+      ],
+      "here": [
+        "here"
+      ],
+      "To": [
+        "to"
+      ],
+      "make": [
+        "make"
+      ],
+      "something": [
+        "something"
+      ],
+      "begin": [
+        "begin"
+      ],
+      "burn": [
+        "burn"
+      ],
+      "lit": [
+        "light"
+      ],
+      "match": [
+        "match"
+      ],
+      "He": [
+        "he"
+      ],
+      "will": [
+        "will"
+      ],
+      "fire": [
+        "fire"
+      ],
+      "keep": [
+        "keep"
+      ],
+      "Please": [
+        "please"
+      ],
+      "do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "before": [
+        "before"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "provide": [
+        "provide"
+      ],
+      "place": [
+        "place"
+      ],
+      "an": [
+        "an"
+      ],
+      "object": [
+        "object"
+      ],
+      "desk": [
+        "desk"
+      ],
+      "sun": [
+        "sun"
+      ],
+      "stars": [
+        "star"
+      ],
+      "up": [
+        "up"
+      ],
+      "Two": [
+        "two"
+      ],
+      "lamps": [
+        "lamp"
+      ],
+      "our": [
+        "our"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "Not": [
+        "not"
+      ],
+      "heavy": [
+        "heavy"
+      ],
+      "easy": [
+        "easy"
+      ],
+      "lift": [
+        "lift"
+      ],
+      "carry": [
+        "carry"
+      ],
+      "This": [
+        "this"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "Choose": [
+        "choose"
+      ],
+      "jacket": [
+        "jacket"
+      ],
+      "box": [
+        "box"
+      ],
+      "feels": [
+        "feel"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "new": [
+        "new"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "lighter": [
+        "light"
+      ],
+      "Small": [
+        "small"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "force": [
+        "force"
+      ],
+      "degree": [
+        "degree"
+      ],
+      "body": [
+        "body"
+      ],
+      "deal": [
+        "deal"
+      ],
+      "with": [
+        "with"
+      ],
+      "had": [
+        "have"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "does": [
+        "do"
+      ],
+      "exercise": [
+        "exercise"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "today": [
+        "today"
+      ],
+      "wants": [
+        "want"
+      ],
+      "meal": [
+        "meal"
+      ],
+      "work": [
+        "work"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 9,
+    "illustrations_present": 9,
+    "audio_expected": 46,
+    "audio_present": 46,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"light\", \"sense_count\": 9, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "light",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -16.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The room gets a lot of light.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -20.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Plants need light to grow.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -18.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "There was very little light outside.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We read by natural light.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -20.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Light came through the window.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Turn on the light, please.",
+        "duration_sec": 1.755,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -17.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She turned off the light.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -3.24,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The light above the table is broken.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We need another light in this room.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "A small light was on in the hall.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Stop at the red light.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The traffic light changed.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -20.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Wait for the green light.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -21.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She stopped at the lights.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The light was green when we crossed.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The room is light and warm.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -19.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "It was still light outside.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The sky is getting light.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -20.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We want a light kitchen.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -17.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "It stays light until late in summer.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "She wore a light blue dress.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The walls are light green.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "I prefer light colors.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.45,
+        "rms_dbfs": -17.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "His hair is light brown.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The light shade looks better here.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "She lit a match.",
+        "duration_sec": 1.353,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -17.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "He will light the fire.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "We lit the fire to keep warm.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "Please do not light a match here.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "She lit the lamp before dinner.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The lamp lights the desk.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.4,
+        "rms_dbfs": -18.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "The sun lights the room.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -18.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "A small lamp lit the hall.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -21.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The stars light up the sky.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -20.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "Two lamps light our garden.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "This bag is very light.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "Choose a light jacket.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "The box feels light.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -3.26,
+        "rms_dbfs": -20.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "This chair is light enough to carry.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -20.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "The new phone is lighter.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      },
+      {
+        "text": "I had a light lunch.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.31,
+        "rms_dbfs": -22.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_09_example_01.mp3"
+      },
+      {
+        "text": "There was light rain this morning.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_09_example_02.mp3"
+      },
+      {
+        "text": "She does light exercise every day.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_09_example_03.mp3"
+      },
+      {
+        "text": "The traffic was light today.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -20.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_09_example_04.mp3"
+      },
+      {
+        "text": "He wants a light meal before work.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.35,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_09_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/l/light/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 135097,
+          "original_sha256": "b226b25b8d39e9de68ff151db0ae907e9a28486fa11fbf9867e51f8257949da5",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.3228,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 78824,
+          "new_sha256": "610d74f6bab2913cf227f1655fe1801ea78ef80b3e8ace6428e6e47869188427",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "a88ef61803238b9410abd00aa7fcfa458de4aa6d1e1ba9400fdcd5d2e308dfcb",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9047,
+          "correlation": 0.995491,
+          "rms_delta_db": -0.4526,
+          "peak": 0.69522,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "d14e4c776af595ff83aa0ea3bb59de4e265d80e9daad01ebd83ef24b407de85a",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "1970b53169ea382930dceab2d2ba8e357a021661f315904990e3df03f0b2dcf0",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2527,
+          "correlation": 0.995877,
+          "rms_delta_db": -0.4377,
+          "peak": 0.69751,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "8a5f21508aa66dbd56107e7267fc2dd8f87e523d923726a0e25499d00c88aeb5",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "1e45196e6c9b09540f1f834e449acd5b5ad82f530c4f36b52fb9e89b634a75e0",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9104,
+          "correlation": 0.994007,
+          "rms_delta_db": -0.488,
+          "peak": 0.70922,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "5629c76df1913d5ef416e050cabc0e67a30e33f73cf15256b6dab439f25e60cb",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "c4ca40873a97f1535830753ee315d2472574e5047e62caa4fa869a54e2ac5fa8",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3253,
+          "correlation": 0.996925,
+          "rms_delta_db": -0.4226,
+          "peak": 0.72139,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "b5dde7e4533fe6b4a516e51184dc371349fa958edfc36decf680924ecb3d8748",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "83e958432616c08d4da3a0f85e7ecf1bd0476c4a8aef1e2e253aeec95234ef91",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9256,
+          "correlation": 0.997566,
+          "rms_delta_db": -0.4269,
+          "peak": 0.69344,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "fb7bceccfaf42c7f7d4a07b754a5dbf258b443adfb0d9c1ec130c2a2f2f46716",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 113635,
+          "original_sha256": "8f3c80949c6a2c21522ad0bce5353892546015ff5b292612305ac01786d04dd1",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.8898,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 74894,
+          "new_sha256": "fb96e1d84b41ae24223ef120001295df7f641d00890f7743308d95810b018c38",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "57c18ab58916efce3b89535fe806259f163b113d590992e15769438480c2a2e7",
+          "duration_ms": 1754.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4039,
+          "correlation": 0.996172,
+          "rms_delta_db": -0.4536,
+          "peak": 0.69017,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "a84382c86aaf8c8e800fa178cc12c19e997e2eb9c7ba742513513bb0de181b84",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "c781c0de24edea32e7a7e29e4d748d0102a08859a8b84386e98602f92eb33742",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3469,
+          "correlation": 0.996125,
+          "rms_delta_db": -0.4572,
+          "peak": 0.68901,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "95cf2d7cb3fd83248853aa68a4859062f9af3ce63b18a98f3e013944b206f4bf",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "71e6b9056b6b1b0006cc3a4127fa5c5e1a0ef36fe29f437e2571e8be82f20495",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5906,
+          "correlation": 0.996204,
+          "rms_delta_db": -0.4289,
+          "peak": 0.71869,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "e689ab6234edb778b6bf403726393f66f95e12e993bb38d49d66e7c0af6b88dc",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "e12c6361b227f6c207ccf2600e09fcf4c854b4b993fdb1f3b9c5462a6c9ada2b",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4765,
+          "correlation": 0.997224,
+          "rms_delta_db": -0.443,
+          "peak": 0.71003,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "01e1ff1f421e2b405109487286d1ea87043989e7d23a9b7193f17be5fb5c03f3",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "78acc4bb27be279ea6f2fa3b54e9f64a58fc0734fe10ebdc60b625f9acaf397f",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.046,
+          "correlation": 0.99215,
+          "rms_delta_db": -0.4494,
+          "peak": 0.73437,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "00ef601839fcf149682fef1a872774cd30cb70548ff9d8fd25b8d7c47e4358f9",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 122109,
+          "original_sha256": "ddbc6e91a36dfa10acac8c7a4f514d182a003a6ddeb94f4c951b055649d18f96",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.7868,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 77723,
+          "new_sha256": "76fb12e51231fe5892949e7207d1a3b2e04a20b663e4732704363497b7d3b125",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "2c85465836a4f06bf5a871797e61d7a89426337a9917630c4311b4d00afe8104",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3375,
+          "correlation": 0.994482,
+          "rms_delta_db": -0.4113,
+          "peak": 0.69653,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "6a562b9eb70e96c596bccfb45931e0cb654421b1bb83b7263e13a6ab17e762e2",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "54db150ea0cffd4e032d71dcf95f1e2654ed954355fed6072a0d910968a88e7c",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1822,
+          "correlation": 0.996197,
+          "rms_delta_db": -0.4958,
+          "peak": 0.71883,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "ed2350a3fb991630563de4709f66121246c60ea9d01f20919a36d7636e02ea0b",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "92ef19c952e246817427904335d78312626d2f236b24f4151347b5004116a49b",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3767,
+          "correlation": 0.997308,
+          "rms_delta_db": -0.4637,
+          "peak": 0.70182,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "6bd7c402740191d642cb78967cc5091aa45d81a2e569e3a779323fd3f4f7e2e6",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "cabe6974413795f1680052e2124c508e545ff8376795ae9daf1e910e8ae60338",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2461,
+          "correlation": 0.996157,
+          "rms_delta_db": -0.4716,
+          "peak": 0.69785,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "55db0ba92557ca21576a85c7b26d8dfc94d83c822a5ce12803ef0566c184b72a",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "c961fd7a4871dbd9a8de481efae53825f9dd16ea9992fed84c17680c83c10481",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3035,
+          "correlation": 0.9961,
+          "rms_delta_db": -0.4645,
+          "peak": 0.69728,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "8c2143c1745d9f2450a11ba12aa59bd3f32daaa66d9748dd3a59aa496e521d2e",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 156622,
+          "original_sha256": "1bada2ff02a4ab32f9cb30b69628c082116153889a795a6f6ca6f3099c365753",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.5379,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 92123,
+          "new_sha256": "45f1e6c7d39b882f49b3e57a6b4a70dba5c64f424a5fa748fde96fbb77b1c3b0",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "6dd2eef856524578757534c24de8629f344161bd33741df4be637c00bf816665",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1486,
+          "correlation": 0.994061,
+          "rms_delta_db": -0.4214,
+          "peak": 0.69295,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "a985753911c70655cbca8bf67e8a3ad619939d4d3f7177102fb9cbf94bfb5ead",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "96feb873147c8cd8f3f3d5162425796cb657a26fbc5e21e498a7b03a76c0e37c",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.134,
+          "correlation": 0.994274,
+          "rms_delta_db": -0.4471,
+          "peak": 0.7089,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "f31d2afc6afabd7d59c3bd2b4b9f2e134011e2496a89c2809a0860342017d641",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "b50f88d46324e35d8b08572d0edb674383fa22c607a25269b0d510a60ff29dfa",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.0481,
+          "correlation": 0.992316,
+          "rms_delta_db": -0.4758,
+          "peak": 0.69706,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "a417a183a2b5261cfc6f5d50c48d2a69e232263ea0f5b916f77495c9f3be29e1",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "1aee4b9fd083f44180f9345ede0ba438f1cbea3ed9f98357bdaab827c61fc601",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1856,
+          "correlation": 0.995872,
+          "rms_delta_db": -0.4502,
+          "peak": 0.708,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "ebca50a4ca67042c3205cf4c487bdfb2f15520b2fabdd05f65652a06ed23be84",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "4e610cce73df3b95acce3b81673b24f17fac709edbf83efded10694524a93869",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.15,
+          "correlation": 0.992319,
+          "rms_delta_db": -0.4275,
+          "peak": 0.70922,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "9c3ecbbdef4e9e8c942962c4a521f380e4b0c3fcd3a790a343730f6d4c955e0c",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/illustrations/sense_05.png",
+          "type": "image",
+          "original_bytes": 87326,
+          "original_sha256": "51c17e2376c178473acec0b0f28a40a5aa5635cf7027be3d3c8b8657184ea0a8",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.8802,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 52387,
+          "new_sha256": "00a16f784836e7adf09bbb4350603be29775ce3707df12d1e8e63c1750c25f3d",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_05_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "35bf5e4ee13092551f4c6c1a1c787267561b2c5690a65da2cde8ded8b10e4ed9",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.446,
+          "correlation": 0.996111,
+          "rms_delta_db": -0.4377,
+          "peak": 0.71328,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "b46ff3f477250c01cdaaa4fcd933b497e1aa9f8007e62d1b57354a501b87a6b2",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_05_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "8b48c4d684600c8c00d13b4b07211edbd2b29d9318012c297b68145d800a8ded",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6617,
+          "correlation": 0.995203,
+          "rms_delta_db": -0.4765,
+          "peak": 0.69833,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "a0a172d8db8699570b9d133215c0897096766786ad2c16ab5966aeb20bb9bfc3",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_05_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "ba103884ba2da62f50fe4abe5ec34e85107fdec4bb021b1790c19bee7dd1bb15",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7555,
+          "correlation": 0.996524,
+          "rms_delta_db": -0.4474,
+          "peak": 0.67227,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "1f2b4d58fef833abca4b63692ce8b50be1df9e386e0af745edbadb08caaa8041",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_05_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "6e4a41167b2f4646a4ab4eaf1ffe0da4b1f9ba2e1a912be8dce397a81d7a2ade",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4355,
+          "correlation": 0.994438,
+          "rms_delta_db": -0.3935,
+          "peak": 0.69206,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "86b250dacc82bfb790b3a0564c2dbecc1f0c25a5562192519fa3e4952a26e532",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_05_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "94ddcacabf56e55a87a3b0d8b03968c2e13f268f8a7cbdd2cac699c46bf56a2f",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8863,
+          "correlation": 0.995485,
+          "rms_delta_db": -0.4522,
+          "peak": 0.70525,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "092d196328a91bd67ee86f91cfd1b219389840aab675fedcbdf1821235758072",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/illustrations/sense_06.png",
+          "type": "image",
+          "original_bytes": 150052,
+          "original_sha256": "0102b12bccc71edab46677908979327bbaed8759252581f53efe95b6725816c1",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.086,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 86005,
+          "new_sha256": "ec05c23cfb1c71607bb34c6af6307150b081c30cbdf61356fc76d426dfe95997",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_06_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 11564,
+          "original_sha256": "cefe0bacb3b16e3c6adf18485a351d729809172482b7b775373c2ac845743089",
+          "duration_ms": 1353.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0702,
+          "correlation": 0.996873,
+          "rms_delta_db": -0.4307,
+          "peak": 0.71448,
+          "method": "mp3_48",
+          "new_bytes": 8732,
+          "new_sha256": "f0174db558d4353ddce9c64348862a30ed737e06522484fa21e6c076678f42d2",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_06_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "fcb13bdb678fda31f2beeb083639c5762385ffb3d5607a0882d0b14c9653f9bf",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.5492,
+          "correlation": 0.998272,
+          "rms_delta_db": -0.4562,
+          "peak": 0.69337,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "a423578461d11f177f05b4cad248fe77b3c5f3bd124d1891918531b8dc69ad7e",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_06_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "aa26a11a1501fc8095156de67de705a13c299fa85707a75197b6d2014cf4b776",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2493,
+          "correlation": 0.997108,
+          "rms_delta_db": -0.4515,
+          "peak": 0.70743,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "08e1a3c1c3d90551ff703170cfb94a4102ae3f67df0d1bc2cdf48812fb7450df",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_06_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "0d5fb179aca2b397fbe563e24dfa65cef048c269f41faf3f36173fa2f69bc262",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1028,
+          "correlation": 0.995745,
+          "rms_delta_db": -0.454,
+          "peak": 0.70337,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "7efa0aa51c9175534c3b2cf730d95bf226847760a3c47ec16305e9d40b299d64",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_06_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "b6312291242efb6def7c31578c8555fa8cf38cddc6880c283ab142c93ce53048",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5134,
+          "correlation": 0.996339,
+          "rms_delta_db": -0.4623,
+          "peak": 0.68988,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "44881e6d43851cf7e7bd0971ad78e2e67a609bc44066730253a22c84097f1df9",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/illustrations/sense_07.png",
+          "type": "image",
+          "original_bytes": 141834,
+          "original_sha256": "9e7b6d4fefabf23beaa18e343b09f65fcf1050ca282d7ce3a5875c1bd28b4f66",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.4871,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 88481,
+          "new_sha256": "c6001b0b064703b93041e567ce987d3820115276d86eb1082580fbfe1f2aa23c",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_07_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "464baa6db0d3503e1185e516322add513fe18898f535f941a014f00ccf5fc87b",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9601,
+          "correlation": 0.995702,
+          "rms_delta_db": -0.4632,
+          "peak": 0.67637,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "bc97969edaa522c61d31dfde8a51da322579fa6dc1bfc25a26f4eda7e779df18",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_07_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "57f5dd67d69bff731cf58345d4715ff7341305e6be15c2ab6e4c2fc142289dec",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8431,
+          "correlation": 0.993893,
+          "rms_delta_db": -0.4598,
+          "peak": 0.70835,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "77cf874b2253b13a0a16442d2c0fdcb367f61230848dc9d61125be0b46e3be35",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_07_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "e24740319567e735b1f2d360eb46f4e7f06d2db67234f8fd7b5ba9e236a2b1db",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.7394,
+          "correlation": 0.993448,
+          "rms_delta_db": -0.4135,
+          "peak": 0.68392,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "d056e84d98a7105008aedf7dc05e60374243ab2e546426ca223f90accbc3a5ba",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_07_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "b0e616348140ef5962c3e2610f1460ba29f17f89de842b732bbaa7bbb9eec07e",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8569,
+          "correlation": 0.995252,
+          "rms_delta_db": -0.4234,
+          "peak": 0.70766,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "44baee54b906efa8fa0168c3544d23ab8f58b48c6bef4383adf500cf81246681",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_07_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "5fa805fb92c47bc97bee51ff4c3802ab06e0d072526226465b32a41b96e8f039",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4745,
+          "correlation": 0.994642,
+          "rms_delta_db": -0.4259,
+          "peak": 0.69674,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "eb351efe5c0029998ed2fb8698862093ff0a7da6801ba4411d659c9515e56b29",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/illustrations/sense_08.png",
+          "type": "image",
+          "original_bytes": 151563,
+          "original_sha256": "fa81a8349b38c55b15702d99560d9a732f945eb00fb392f97f8e74a80e232ed4",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.6012,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 87162,
+          "new_sha256": "a2811bea3ee134cdb467391562743a75a350b742fe962b19c19ecc9f67e9a058",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_08_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "73b8dac19979656022ee69940a2cbbefc37faaaa4517d4a09e30e3df5d5dd324",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2023,
+          "correlation": 0.995961,
+          "rms_delta_db": -0.4696,
+          "peak": 0.70193,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "e8491f2d18290c75d5f557acb0129458b7d9c7d68cac7b9143c18382a8abf960",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_08_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "7d2e1d47bfcbfa738c91c1e5556d9168f10f724113a816f319a027f88eb48df7",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0664,
+          "correlation": 0.995865,
+          "rms_delta_db": -0.466,
+          "peak": 0.7035,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "a42673b1874e0508bc42cd21ee2594442f422ddfe3231f055fd3e83399a0feb0",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_08_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "927958cb2fa477bfa676f5a037b7047bc49b4a62d3f8f24f5ee95d74ea0eefd4",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9016,
+          "correlation": 0.995385,
+          "rms_delta_db": -0.4229,
+          "peak": 0.68705,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "78d80d2c467ebd2f3f63055cddacbf10382a63a6dfe92609706cc497c1a809d9",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_08_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "189aa373d3c16fe32701eb624c429cc61a96164605abd164b1a6c86f9a54879c",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4665,
+          "correlation": 0.994918,
+          "rms_delta_db": -0.4674,
+          "peak": 0.71043,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "47094778eff42e1cd7a3ff81fa19b4ec54c2cbe3b1d5e7246ef57bee02bbd60b",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_08_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "b7162e3fa7c68c7edf7b4f810a2e0ab494e8851654712a1cec1692d81272469b",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1577,
+          "correlation": 0.996214,
+          "rms_delta_db": -0.5051,
+          "peak": 0.69501,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "734f6c0a985759e2d3f4f99b3609e348e5a16a6c8db15397db80d51b90c833dd",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/illustrations/sense_09.png",
+          "type": "image",
+          "original_bytes": 119493,
+          "original_sha256": "a5331464cb2fcd4e4387ffca7aef99fcc02fe7bf6c3395940a39bb7da59428a1",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.3267,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 70611,
+          "new_sha256": "c22a03bdd94c0214b44ff42a1471301db05c7571879ada41044208cd4f24a86b",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_09_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "a54ac3ff11539458ef2fb5ea558032fbe80ba996b21638ed25a42aab0b628099",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4219,
+          "correlation": 0.996229,
+          "rms_delta_db": -0.4692,
+          "peak": 0.68299,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "75ac2cd3e81cbc7462981c532ba80fdf956d004cb06e8527ef3144a87a3970e6",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_09_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "872099ef5ab49901c70714efd603afaccc8d5ce89d1babf57db16f7041344c65",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5573,
+          "correlation": 0.994736,
+          "rms_delta_db": -0.4207,
+          "peak": 0.69825,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "217657eef2b2a5519a75cc1c8a326a8020bcfe05df7a40b59627b1601bee1a37",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_09_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "844945623d11500c3581cdad376b3ec350bdfc6e109d021d9bfb7ecd006a5cd9",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3632,
+          "correlation": 0.99604,
+          "rms_delta_db": -0.448,
+          "peak": 0.70821,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "14c8ed99dd717fb6c473e9eeac7b1690f1e73a4347b99d5ec80080cba6dafc9c",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_09_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "b523f9466924872424e92bcc7e7ca6ff431cf244cafde303b50e85ec1b675550",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6395,
+          "correlation": 0.995228,
+          "rms_delta_db": -0.4671,
+          "peak": 0.70642,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "04507b1810cc4a902ba70d93d9f180e62a8b1218584931b8020a0a2956bf636d",
+          "changed": true
+        },
+        {
+          "path": "words/l/light/audio/examples/sense_09_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "e71152ca7247e736b58695895f73fb8b06eaa39eb228b318263035b1e93aa5b4",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.835,
+          "correlation": 0.997635,
+          "rms_delta_db": -0.4549,
+          "peak": 0.68007,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "ac5582bc53528b1fb759a294e416b80505f65d3af2d1efa5ef0a7a5cb85544f1",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

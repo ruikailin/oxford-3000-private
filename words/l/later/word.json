@@ -2,27 +2,169 @@
   "word_id": "ox3000-later",
   "word": "later",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "adv.",
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈleɪtər/",
+  "syllables": [
+    "la",
+    "ter"
+  ],
+  "display_word": "later",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "regular_comparative",
+    "parts": [
+      {
+        "part": "late",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "after the usual time",
+        "meaning_zh": "晚"
+      },
+      {
+        "part": "-r",
+        "type_en": "Comparative inflection",
+        "type_zh": "比较级词尾",
+        "meaning_en": "more",
+        "meaning_zh": "更"
+      }
+    ],
+    "combined_meaning_zh": "更晚；稍后",
+    "note_zh": "late 已以 e 结尾，比较级直接加 -r：late → later。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "later-01",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "At a time after the present time or after another time.",
+      "definition_zh": "稍后；后来；以后",
+      "grammar_zh": "see you later；a little later。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个时刻的活动，蓝色时钟突出稍后的时间。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I will call you later.",
+          "zh": "我稍后给你打电话。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "See you later.",
+          "zh": "回头见。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "See you later",
+              "phrase": "See you later",
+              "zh": "回头见"
+            }
+          ]
+        },
+        {
+          "en": "She arrived a little later.",
+          "zh": "她稍晚一点到了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We finished the work two days later.",
+          "zh": "两天后我们完成了工作。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I can do it later today.",
+          "zh": "我今天晚些时候可以做。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "later-02",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Happening or coming after another time or event.",
+      "definition_zh": "后来的；更晚的",
+      "grammar_zh": "a later flight；a later date。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两班不同时间的车，蓝色公交车与时钟突出较晚的班次。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We took a later bus.",
+          "zh": "我们乘坐了较晚的一班公交车。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The meeting moved to a later date.",
+          "zh": "会议推迟到了较晚的日期。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "later date",
+              "phrase": "later date",
+              "zh": "较晚的日期"
+            }
+          ]
+        },
+        {
+          "en": "I booked a later flight.",
+          "zh": "我预订了较晚的航班。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The later chapters are shorter.",
+          "zh": "后面的章节更短。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "In later years, he lived near the sea.",
+          "zh": "后来几年他住在海边。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "later"
+    ],
+    "note_zh": "late 的比较级形式，可作副词或形容词，表示稍后或更晚的。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "late",
+      "meaning_zh": "晚的"
+    },
+    {
+      "word": "after",
+      "meaning_zh": "在……之后"
+    }
+  ],
   "source_entries": [
     {
       "entry": "later",
@@ -35,7 +177,487 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L EY1 T ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 47,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "At": [
+        "at"
+      ],
+      "a": [
+        "a"
+      ],
+      "time": [
+        "time"
+      ],
+      "after": [
+        "after"
+      ],
+      "the": [
+        "the"
+      ],
+      "present": [
+        "present"
+      ],
+      "or": [
+        "or"
+      ],
+      "another": [
+        "another"
+      ],
+      "I": [
+        "i"
+      ],
+      "will": [
+        "will"
+      ],
+      "call": [
+        "call"
+      ],
+      "you": [
+        "you"
+      ],
+      "later": [
+        "later"
+      ],
+      "See": [
+        "see"
+      ],
+      "She": [
+        "she"
+      ],
+      "arrived": [
+        "arrive"
+      ],
+      "little": [
+        "little"
+      ],
+      "We": [
+        "we"
+      ],
+      "finished": [
+        "finish"
+      ],
+      "work": [
+        "work"
+      ],
+      "two": [
+        "two"
+      ],
+      "days": [
+        "day"
+      ],
+      "can": [
+        "can"
+      ],
+      "do": [
+        "do"
+      ],
+      "it": [
+        "it"
+      ],
+      "today": [
+        "today"
+      ],
+      "Happening": [
+        "happen"
+      ],
+      "coming": [
+        "come"
+      ],
+      "event": [
+        "event"
+      ],
+      "took": [
+        "take"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "The": [
+        "the"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "moved": [
+        "move"
+      ],
+      "to": [
+        "to"
+      ],
+      "date": [
+        "date"
+      ],
+      "booked": [
+        "book"
+      ],
+      "flight": [
+        "flight"
+      ],
+      "chapters": [
+        "chapter"
+      ],
+      "are": [
+        "be"
+      ],
+      "shorter": [
+        "short"
+      ],
+      "In": [
+        "in"
+      ],
+      "years": [
+        "year"
+      ],
+      "he": [
+        "he"
+      ],
+      "lived": [
+        "live"
+      ],
+      "near": [
+        "near"
+      ],
+      "sea": [
+        "sea"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"later\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "later",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I will call you later.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -21.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "See you later.",
+        "duration_sec": 1.247,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -17.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She arrived a little later.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We finished the work two days later.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -18.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I can do it later today.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -23.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We took a later bus.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The meeting moved to a later date.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -16.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "I booked a later flight.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -21.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The later chapters are shorter.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "In later years, he lived near the sea.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.57,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/l/later/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 141132,
+          "original_sha256": "77c17852cbf865900e770217d1056beac0e61db341915c67edf2ec8310e2c997",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.9882,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 81210,
+          "new_sha256": "74efaed4f38abefd40b32c498ce134e7f8c5cad45ed58417469855cc76515f9f",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12716,
+          "original_sha256": "a31e2c693c8c0f84091cda7c943237b9052cb909cd6e48d5dd0409320a5ac34c",
+          "duration_ms": 1502.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.9761,
+          "correlation": 0.99845,
+          "rms_delta_db": -0.439,
+          "peak": 0.71367,
+          "method": "mp3_48",
+          "new_bytes": 9596,
+          "new_sha256": "884969792c77d005ef20d71503d18aa6bf80137c8f717fe4492dda90342ae6c4",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 10604,
+          "original_sha256": "f168b62386a2ba6367225c13b6fe12d721a2f4d46ef943f42b1ce4a9e697998d",
+          "duration_ms": 1246.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.0782,
+          "correlation": 0.992324,
+          "rms_delta_db": -0.4166,
+          "peak": 0.70659,
+          "method": "mp3_48",
+          "new_bytes": 8012,
+          "new_sha256": "8bf3b311a471f6a759ad16020832181fe3f358426dfa0d91d67a6ac5f4c85d88",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "5161072cf1ca1ba3ad19b9fdc9abb63fbeeae15d237948d45fc743bed3f2fe2a",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.804,
+          "correlation": 0.996438,
+          "rms_delta_db": -0.4349,
+          "peak": 0.70082,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "57b699431b21c61a879b775caa491ce2e0863bdf348a0e8e3089abb0fbc91c36",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "102165dd626466cdaa6751b6bdbb4d6ffc6c27dc65c7b80a494e6d10189defbc",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3798,
+          "correlation": 0.995819,
+          "rms_delta_db": -0.3949,
+          "peak": 0.69474,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "09144b262e7b81638317f7260984e156c8e37040583dc51dcc1123332520eeb8",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "daccbcbaf9589e26949959b893294b246c5d33709f1f784465650f2eec75e023",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0843,
+          "correlation": 0.995836,
+          "rms_delta_db": -0.4715,
+          "peak": 0.68754,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "6d371b00fa573d4c48b717a93c995faa10b6b7ffd0ec7c1f7532b9b62dd8b35c",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 115155,
+          "original_sha256": "68d28fc8157b8791fd1ccaa98d7b763990d7d2ab18a9cd80b02137149909f40a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.5073,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 73185,
+          "new_sha256": "4147bda2c9396d5e83c1a77ffe337b88766a002ccf40691402f051e4aa6f2428",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12524,
+          "original_sha256": "7c8499f269ba2b9dc7bfbac18f00bf100c8ac07b7308f53705b27dc0e626e150",
+          "duration_ms": 1481.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7428,
+          "correlation": 0.996508,
+          "rms_delta_db": -0.4345,
+          "peak": 0.7028,
+          "method": "mp3_48",
+          "new_bytes": 9452,
+          "new_sha256": "b2a12b98246095350c4681ccedacfa3a52d6430af5d58a727531cf7ade56af5c",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "aff90a3f6abe7ec9a77b9f20ab0a96d420261eb9ddddb44264e999b8205eaab2",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.1125,
+          "correlation": 0.997901,
+          "rms_delta_db": -0.4592,
+          "peak": 0.71282,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "e5ecf65081372202bae0b87ba65070bed33b260543857c3042cf3047f1684be5",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "e61bc4a7989134e0b9ddfe73091e2d15b058634d066e242481beed8a00419f70",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9589,
+          "correlation": 0.997609,
+          "rms_delta_db": -0.4219,
+          "peak": 0.69317,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "5cc5ab149d8d0dd3545646c84040f4d9cff1a64e504511b37531b80f4d89ca88",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "8e4723b60eebdc380833c30b7921b8520cb5211cd5e6fffb4f2aba7d8b55e116",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0896,
+          "correlation": 0.995677,
+          "rms_delta_db": -0.4423,
+          "peak": 0.69088,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "24b1cf89d10dce95480fa10f1967cacd973d0e059ab31d59aac8a3162fc3a0ff",
+          "changed": true
+        },
+        {
+          "path": "words/l/later/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "5c824b3d0e9a1c87e80b7411121002ab604dc89f447d2ecaafa8ca3bed1bcb51",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0732,
+          "correlation": 0.996862,
+          "rms_delta_db": -0.4435,
+          "peak": 0.66334,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "d49dab81b4d4b5f23461b92356a27f6dde79dff3d4eec79a8ed7f1933323eb62",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

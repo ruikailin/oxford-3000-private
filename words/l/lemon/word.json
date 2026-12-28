@@ -2,26 +2,102 @@
   "word_id": "ox3000-lemon",
   "word": "lemon",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈlɛmən/",
+  "syllables": [
+    "lem",
+    "on"
+  ],
+  "display_word": "lemon",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "lemon-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A yellow fruit with a sharp taste, used in drinks and cooking.",
+      "definition_zh": "柠檬",
+      "grammar_zh": "lemon juice；a piece of lemon。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "新鲜的黄色柠檬和切开的一半。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She put lemon in her tea.",
+          "zh": "她在茶里放了柠檬。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Add a little lemon juice.",
+          "zh": "加一点柠檬汁。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lemon juice",
+              "phrase": "lemon juice",
+              "zh": "柠檬汁"
+            }
+          ]
+        },
+        {
+          "en": "The lemon tastes sharp.",
+          "zh": "柠檬的味道很酸。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I bought three lemons.",
+          "zh": "我买了三个柠檬。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Cut the lemon in half.",
+          "zh": "把柠檬切成两半。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "lemon",
+      "lemons"
+    ],
+    "note_zh": "可数名词，指柠檬；表示柠檬汁或柠檬味时常与其他名词搭配。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "fruit",
+      "meaning_zh": "水果"
+    },
+    {
+      "word": "juice",
+      "meaning_zh": "果汁"
+    }
+  ],
   "source_entries": [
     {
       "entry": "lemon",
@@ -29,7 +105,284 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L EH1 M AH0 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 29,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "yellow": [
+        "yellow"
+      ],
+      "fruit": [
+        "fruit"
+      ],
+      "with": [
+        "with"
+      ],
+      "a": [
+        "a"
+      ],
+      "sharp": [
+        "sharp"
+      ],
+      "taste": [
+        "taste"
+      ],
+      "used": [
+        "used"
+      ],
+      "in": [
+        "in"
+      ],
+      "drinks": [
+        "drink"
+      ],
+      "and": [
+        "and"
+      ],
+      "cooking": [
+        "cooking"
+      ],
+      "She": [
+        "she"
+      ],
+      "put": [
+        "put"
+      ],
+      "lemon": [
+        "lemon"
+      ],
+      "her": [
+        "her"
+      ],
+      "tea": [
+        "tea"
+      ],
+      "Add": [
+        "add"
+      ],
+      "little": [
+        "little"
+      ],
+      "juice": [
+        "juice"
+      ],
+      "The": [
+        "the"
+      ],
+      "tastes": [
+        "taste"
+      ],
+      "I": [
+        "i"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "three": [
+        "three"
+      ],
+      "lemons": [
+        "lemon"
+      ],
+      "Cut": [
+        "cut"
+      ],
+      "the": [
+        "the"
+      ],
+      "half": [
+        "half"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"lemon\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "lemon",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -17.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She put lemon in her tea.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -21.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Add a little lemon juice.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.26,
+        "rms_dbfs": -20.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The lemon tastes sharp.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I bought three lemons.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.47,
+        "rms_dbfs": -19.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Cut the lemon in half.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -17.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/l/lemon/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 125653,
+          "original_sha256": "0d0890dde5691f7ba91946f627f658c19d54d8e84413a92614ac501e5fcebf78",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.2675,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 74585,
+          "new_sha256": "818d7cade30b1a797be4b6fad07daedbe9b9dc093cac0aad9d9ca2e1b9bd2ea4",
+          "changed": true
+        },
+        {
+          "path": "words/l/lemon/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "2653be90e3d338f9debb4165f65480419b34d3555146e454eb97de99645caeae",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.059,
+          "correlation": 0.995562,
+          "rms_delta_db": -0.4288,
+          "peak": 0.69294,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "0484695af7f6403d5cf1d3335d41a5953e18e4396bfa2c7b6165f28c50f96084",
+          "changed": true
+        },
+        {
+          "path": "words/l/lemon/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "e8df78a1abeff581a89271d297bd6157fa46ca24b58f2cf9c9ccdd1489a1111c",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9203,
+          "correlation": 0.995097,
+          "rms_delta_db": -0.3908,
+          "peak": 0.68677,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "7fac610e8302b53657dae9e6fb666b05849b23a33b3b492f3aeeb11865a527bf",
+          "changed": true
+        },
+        {
+          "path": "words/l/lemon/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "6b34efe43c3b109aae3892454e39705e278dee840b04727ab2622c3094176d72",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.5288,
+          "correlation": 0.997264,
+          "rms_delta_db": -0.4273,
+          "peak": 0.68354,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "74da3b3aaf8bbf0cfc37ec7d1922813d4a1d75c8d4d996f2a476b633a7030b66",
+          "changed": true
+        },
+        {
+          "path": "words/l/lemon/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "ed0059aacfdd311b16415f7173de47354316cdd2de5311da24c2ec9721b3e907",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3534,
+          "correlation": 0.996018,
+          "rms_delta_db": -0.4386,
+          "peak": 0.67089,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "172a48ed3d01f33dab592ce3f5d1b02efa4d3d774872841e292ecc6d67da6e71",
+          "changed": true
+        },
+        {
+          "path": "words/l/lemon/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "29155d868ee03b0b9b3c773257e29cb6f86db2a7cb50755511276de5b3d1fc2d",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.7623,
+          "correlation": 0.998354,
+          "rms_delta_db": -0.4448,
+          "peak": 0.7059,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "19d5413138918ab0828aa19e3cc5303c167fa20d42a53fee81b96e82dd898a52",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
