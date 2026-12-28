@@ -2,26 +2,117 @@
   "word_id": "ox3000-sixty",
   "word": "sixty",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "number"
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈsɪksti/",
+  "syllables": [
+    "six",
+    "ty"
+  ],
+  "display_word": "sixty",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "transparent_derivation",
+    "parts": [
+      {
+        "part": "six",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "6",
+        "meaning_zh": "六"
+      },
+      {
+        "part": "-ty",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "tens",
+        "meaning_zh": "整十"
+      }
+    ],
+    "combined_meaning_zh": "六十",
+    "note_zh": "six（六）＋ -ty（整十后缀）＝ sixty（六十）；sixteen 表示十六，不要混淆。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "sixty-01",
+      "pos": "number",
+      "level": "A1",
+      "pos_zh": "数词",
+      "definition_en": "The number equal to six groups of ten.",
+      "definition_zh": "六十；六十个",
+      "grammar_zh": "sixty minutes；sixty years。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色数字 60 和等式 6 × 10 = 60。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There are sixty minutes in an hour.",
+          "zh": "一小时有六十分钟。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sixty minutes",
+              "phrase": "sixty minutes",
+              "zh": "六十分钟"
+            }
+          ]
+        },
+        {
+          "en": "He is sixty years old.",
+          "zh": "他六十岁。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The room has sixty chairs.",
+          "zh": "房间里有六十把椅子。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The trip is sixty miles long.",
+          "zh": "这段旅程有六十英里。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She paid sixty dollars.",
+          "zh": "她付了六十美元。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "sixty",
+      "sixties"
+    ],
+    "note_zh": "基数词，表示 60；the sixties 指六十年代或六十多岁，具体语境决定。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "six",
+      "meaning_zh": "六"
+    },
+    {
+      "word": "sixtieth",
+      "meaning_zh": "第六十"
+    }
+  ],
   "source_entries": [
     {
       "entry": "sixty",
@@ -29,7 +120,281 @@
       "pos": "number"
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S IH1 K S T IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 28,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "number": [
+        "number"
+      ],
+      "equal": [
+        "equal"
+      ],
+      "to": [
+        "to"
+      ],
+      "six": [
+        "six"
+      ],
+      "groups": [
+        "group"
+      ],
+      "of": [
+        "of"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "sixty": [
+        "sixty"
+      ],
+      "minutes": [
+        "minute"
+      ],
+      "in": [
+        "in"
+      ],
+      "an": [
+        "an"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "He": [
+        "he"
+      ],
+      "is": [
+        "be"
+      ],
+      "years": [
+        "year"
+      ],
+      "old": [
+        "old"
+      ],
+      "room": [
+        "room"
+      ],
+      "has": [
+        "have"
+      ],
+      "chairs": [
+        "chair"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "miles": [
+        "mile"
+      ],
+      "long": [
+        "long"
+      ],
+      "She": [
+        "she"
+      ],
+      "paid": [
+        "pay"
+      ],
+      "dollars": [
+        "dollar"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"sixty\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "sixty",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "There are sixty minutes in an hour.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -17.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "He is sixty years old.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The room has sixty chairs.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.39,
+        "rms_dbfs": -19.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The trip is sixty miles long.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -20.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She paid sixty dollars.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -21.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/sixty/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 132912,
+          "original_sha256": "7e71ec0d76f7b96daaeadb85979ee94927fdcd6e9169df8a625a335c681fa004",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.0257,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 84262,
+          "new_sha256": "bc08b2a27b37bdd005b3013435b2e8585dd1e166c1d7677c914c01b496b8dfc6",
+          "changed": true
+        },
+        {
+          "path": "words/s/sixty/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "b6e45d5a415677f2770959169d0cad44793efe9b5f5c17e97c05ca86ad0b3725",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1195,
+          "correlation": 0.995754,
+          "rms_delta_db": -0.4518,
+          "peak": 0.70888,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "bd7d9c6815a4762c15aafcc93dfd63d4642971fba32f1d3bc2ca92aac394ba65",
+          "changed": true
+        },
+        {
+          "path": "words/s/sixty/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "31334ded12ab3385a603dc78f00d5d8c61a68722712ccf832fe44f2b9020b68c",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2572,
+          "correlation": 0.996049,
+          "rms_delta_db": -0.4559,
+          "peak": 0.7054,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "81c14f9642a813dd22e0bbce8acf74f15d1737a5af61e28dec92dd3e636a3107",
+          "changed": true
+        },
+        {
+          "path": "words/s/sixty/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "e0e3a58b65d3f3c20f7037b842dd4cdccb8629a0a15386729d520eec69b854a0",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2454,
+          "correlation": 0.99602,
+          "rms_delta_db": -0.4554,
+          "peak": 0.67669,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "66e20fd581dd26bfff9bff6179c4a2c2ec36ff55d9d802cf34e0dac68a9d044f",
+          "changed": true
+        },
+        {
+          "path": "words/s/sixty/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "b88de4dbe7adafa873a207d8fe8e08fb8b4bc48b24d6b042a79b044f557b2f4f",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6335,
+          "correlation": 0.995163,
+          "rms_delta_db": -0.4564,
+          "peak": 0.6931,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "e86402550765b7a90ae50321e0f9d0d4ce1284b01a355d98a0fcce5af0267d6f",
+          "changed": true
+        },
+        {
+          "path": "words/s/sixty/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "696d4927ba91fc2457bd7440bd2be69678db3a6d1993c2c70c666b35f03e8c8b",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1288,
+          "correlation": 0.995857,
+          "rms_delta_db": -0.453,
+          "peak": 0.71162,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "4f1f41b6817c53cf5f6f3628dc62cd9beff3153076e5e5fd4fd783e7dd3aa9af",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
