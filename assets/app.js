@@ -80,8 +80,4 @@ $('search').addEventListener('input',render);$('level').addEventListener('change
 render();
 
 $('audioOnly').addEventListener('click',()=>{audioOnly=!audioOnly;$('audioOnly').setAttribute('aria-pressed',String(audioOnly));render()});
-const menu=$('download');
-if(menu){
- document.addEventListener('click',ev=>{if(!menu.contains(ev.target)||ev.target.closest('a'))menu.open=false});
- document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}});
-}
+
