@@ -2,26 +2,147 @@
   "word_id": "ox3000-hello",
   "word": "hello",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "exclam./n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/həˈloʊ/",
+  "syllables": [
+    "hel",
+    "lo"
+  ],
+  "display_word": "hello",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 2,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "hello-01",
+      "pos": "exclam.",
+      "level": "A1",
+      "pos_zh": "感叹词",
+      "definition_en": "A word you say when you meet someone or answer a phone.",
+      "definition_zh": "你好；喂",
+      "grammar_zh": "Hello!；Hello, how are you?",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两人挥手打招呼，一人穿蓝袖外套。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Hello, how are you?",
+          "zh": "你好，你好吗？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Hello, nice to meet you.",
+          "zh": "你好，很高兴见到你。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Hello, is anyone there?",
+          "zh": "喂，有人在吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Hello, can I help you?",
+          "zh": "你好，我能帮你吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Hello, welcome to our home.",
+          "zh": "你好，欢迎来到我们家。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "hello-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A friendly word or action used when you meet someone.",
+      "definition_zh": "问候；招呼",
+      "grammar_zh": "say hello；a quick hello。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两位邻居在门前友好问候，蓝色突出一人的围巾。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please say hello to your family.",
+          "zh": "请代我向你的家人问好。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "say hello",
+              "phrase": "say hello",
+              "zh": "打招呼"
+            }
+          ]
+        },
+        {
+          "en": "She gave me a friendly hello.",
+          "zh": "她友好地向我问好。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We stopped to say hello.",
+          "zh": "我们停下来打招呼。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He said a quick hello.",
+          "zh": "他简短地打了个招呼。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A simple hello can make someone happy.",
+          "zh": "简单的一句问候可以让人开心。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "hello",
+      "hellos"
+    ],
+    "note_zh": "感叹词用于打招呼；名词表示问候。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "hi",
+      "meaning_zh": "你好"
+    },
+    {
+      "word": "greeting",
+      "meaning_zh": "问候"
+    }
+  ],
   "source_entries": [
     {
       "entry": "hello",
@@ -29,7 +150,475 @@
       "pos": "exclam./n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH AH0 L OW1 / HH EH0 L OW1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 43,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "word": [
+        "word"
+      ],
+      "you": [
+        "you"
+      ],
+      "say": [
+        "say"
+      ],
+      "when": [
+        "when"
+      ],
+      "meet": [
+        "meet"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "or": [
+        "or"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "a": [
+        "a"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "Hello": [
+        "hello"
+      ],
+      "how": [
+        "how"
+      ],
+      "are": [
+        "be"
+      ],
+      "nice": [
+        "nice"
+      ],
+      "to": [
+        "to"
+      ],
+      "is": [
+        "be"
+      ],
+      "anyone": [
+        "anyone"
+      ],
+      "there": [
+        "there"
+      ],
+      "can": [
+        "can"
+      ],
+      "I": [
+        "i"
+      ],
+      "help": [
+        "help"
+      ],
+      "welcome": [
+        "welcome"
+      ],
+      "our": [
+        "our"
+      ],
+      "home": [
+        "home"
+      ],
+      "friendly": [
+        "friendly"
+      ],
+      "action": [
+        "action"
+      ],
+      "used": [
+        "used"
+      ],
+      "Please": [
+        "please"
+      ],
+      "hello": [
+        "hello"
+      ],
+      "your": [
+        "your"
+      ],
+      "family": [
+        "family"
+      ],
+      "She": [
+        "she"
+      ],
+      "gave": [
+        "give"
+      ],
+      "me": [
+        "me"
+      ],
+      "We": [
+        "we"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "He": [
+        "he"
+      ],
+      "said": [
+        "say"
+      ],
+      "quick": [
+        "quick"
+      ],
+      "simple": [
+        "simple"
+      ],
+      "make": [
+        "make"
+      ],
+      "happy": [
+        "happy"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"hello\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "hello",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Hello, how are you?",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -17.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Hello, nice to meet you.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Hello, is anyone there?",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Hello, can I help you?",
+        "duration_sec": 1.806,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -17.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Hello, welcome to our home.",
+        "duration_sec": 2.012,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please say hello to your family.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.29,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She gave me a friendly hello.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -22.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We stopped to say hello.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He said a quick hello.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -17.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "A simple hello can make someone happy.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -18.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/h/hello/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 190200,
+          "original_sha256": "8e77ba4486d108bf8c4bba2bffde0b9359472d88b5bcd1981b908b539fe4cd77",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.3637,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 103109,
+          "new_sha256": "626345f4124b3114a5de8eef3b1728f6e3734af14fcd2344a580c5cb503f9ee1",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12332,
+          "original_sha256": "b3744989c99ec28d70b207ff83b82b4da99a4a9d7b18904e4887879acaa0eac2",
+          "duration_ms": 1460.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.7548,
+          "correlation": 0.99846,
+          "rms_delta_db": -0.4645,
+          "peak": 0.72455,
+          "method": "mp3_48",
+          "new_bytes": 9308,
+          "new_sha256": "3e43cd931065784935159155ab4ee65871ffc49c3ccb35d1865e637793883b4b",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "7798b6cb47bfae742d9c72cd134e72507ad5e8e956a2374dcecaf60853ee4c95",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7423,
+          "correlation": 0.997448,
+          "rms_delta_db": -0.4332,
+          "peak": 0.7097,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "5e3a43cc20741f491a9d2c77c20e24525a779889508cf69f5a9c051c3d393a6f",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "eca83b956cfbf05737049dd93612e1cc3884008f43746a308ec47481d3258306",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6259,
+          "correlation": 0.995205,
+          "rms_delta_db": -0.4846,
+          "peak": 0.69573,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "9307a6c90b6ffcb80b959df6c135df4e3bbcf809a60b2959f569fbbd440a5d1d",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "c058ea61f7624b17e48b7c0cac8424a4e232f84e1090bee3172013aa80dd7f58",
+          "duration_ms": 1806.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.4696,
+          "correlation": 0.997843,
+          "rms_delta_db": -0.3957,
+          "peak": 0.71601,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "c68fade0c4890dc81cc379a5261d3c1c50e5cc01c9c77512b36587bf3a1cfd58",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "590b9f639d1912f9f7e050370d5669f7601bb0881bf16e2a95b6aaf92a52c9a3",
+          "duration_ms": 2012.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.023,
+          "correlation": 0.996657,
+          "rms_delta_db": -0.4265,
+          "peak": 0.69423,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "442ca0d92e8f58b778e6509e417eb2ffd7670391ace6311c4476fcc7412de14d",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 204776,
+          "original_sha256": "c05111219aec199db56e8cea4fff4fabf6630830a559d25f12fe037b0b96b6ed",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.2178,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 115537,
+          "new_sha256": "75a18eeb8b29468a03113ea5cf6ce4d78abe6aa49077a7b04eaf4245cfad7931",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "f67479b79907b11c010d6cd8b5f8d18a6e4015cea20d6866ead9715d9a211d31",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6319,
+          "correlation": 0.995079,
+          "rms_delta_db": -0.4577,
+          "peak": 0.68504,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "dc77147d182711735abf8e5259ca79749b2fab46bb6ba7e5490f6887e727eb4e",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "d81519d70485c09807d99a19ac5537c73bddf3736073482ccbfe89249f74652a",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9478,
+          "correlation": 0.995494,
+          "rms_delta_db": -0.4485,
+          "peak": 0.69018,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "90c5037492c58f9f07501df7491ac146982a956815fad51505974bbd7f7eff78",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "1ac7e8928678e0d5e5773dd3a8812e4c9188f3044809bb122af961ffcbdee947",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9355,
+          "correlation": 0.995416,
+          "rms_delta_db": -0.4265,
+          "peak": 0.71682,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "c5e4bb8c38de6c6f046ce7fc0cf20e26c6debf3f3dc57167523d61dc958f980d",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "4ef73c4cd351b49a8565f939ae5f6c009e6ea1039af48769c8a01927fcad04a4",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.6634,
+          "correlation": 0.993385,
+          "rms_delta_db": -0.4154,
+          "peak": 0.7089,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "f456e468932b3a2ee75b104d76052425da053570f1dfa3f1905da49aa1329e74",
+          "changed": true
+        },
+        {
+          "path": "words/h/hello/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20588,
+          "original_sha256": "941887023fa4fa5a116887beb777be016f3db26358d980491d20798e617cdd1b",
+          "duration_ms": 2484.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.2801,
+          "correlation": 0.992698,
+          "rms_delta_db": -0.4576,
+          "peak": 0.71059,
+          "method": "mp3_48",
+          "new_bytes": 15500,
+          "new_sha256": "994b5c5357f4065ed0909f229791dc1776a6866dd405a2749fcd4dcf5c08bcd9",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

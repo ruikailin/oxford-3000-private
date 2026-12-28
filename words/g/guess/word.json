@@ -2,26 +2,154 @@
   "word_id": "ox3000-guess",
   "word": "guess",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ɡɛs/",
+  "syllables": [
+    "guess"
+  ],
+  "display_word": "guess",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "guess-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To give an answer or opinion when you are not sure it is right.",
+      "definition_zh": "猜；猜测；估计",
+      "grammar_zh": "guess the answer；guess what；guess that。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "女孩试着猜哪个盒子里有球，蓝色突出不确定的选择。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you guess the answer?",
+          "zh": "你能猜出答案吗？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "guess the answer",
+              "phrase": "guess the answer",
+              "zh": "猜答案"
+            }
+          ]
+        },
+        {
+          "en": "I guess he is at home.",
+          "zh": "我猜他在家。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She guessed my age.",
+          "zh": "她猜出了我的年龄。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Guess what is in the bag.",
+          "zh": "猜猜包里有什么。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He is guessing the price.",
+          "zh": "他正在猜价格。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "guess-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "An answer or opinion based on what you think, rather than what you know.",
+      "definition_zh": "猜测；推测",
+      "grammar_zh": "make a guess；a good guess。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "男孩猜瓶子里的糖果数量，蓝色突出瓶子。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Make a guess.",
+          "zh": "猜一猜吧。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Make a guess",
+              "phrase": "Make a guess",
+              "zh": "作出猜测"
+            }
+          ]
+        },
+        {
+          "en": "That was a good guess.",
+          "zh": "那个猜测很不错。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My guess is ten.",
+          "zh": "我猜是十个。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her guess was right.",
+          "zh": "她猜对了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It is only a guess.",
+          "zh": "这只是个猜测。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "guess",
+      "guesses",
+      "guessed",
+      "guessing"
+    ],
+    "note_zh": "动词指猜测；名词表示一次猜测或推测。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "think",
+      "meaning_zh": "认为"
+    },
+    {
+      "word": "answer",
+      "meaning_zh": "答案"
+    }
+  ],
   "source_entries": [
     {
       "entry": "guess",
@@ -29,7 +157,493 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): G EH1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 49,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "give": [
+        "give"
+      ],
+      "an": [
+        "an"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "or": [
+        "or"
+      ],
+      "opinion": [
+        "opinion"
+      ],
+      "when": [
+        "when"
+      ],
+      "you": [
+        "you"
+      ],
+      "are": [
+        "be"
+      ],
+      "not": [
+        "not"
+      ],
+      "sure": [
+        "sure"
+      ],
+      "it": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "right": [
+        "right"
+      ],
+      "Can": [
+        "can"
+      ],
+      "guess": [
+        "guess"
+      ],
+      "the": [
+        "the"
+      ],
+      "I": [
+        "i"
+      ],
+      "he": [
+        "he"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "She": [
+        "she"
+      ],
+      "guessed": [
+        "guess"
+      ],
+      "my": [
+        "my"
+      ],
+      "age": [
+        "age"
+      ],
+      "Guess": [
+        "guess"
+      ],
+      "what": [
+        "what"
+      ],
+      "in": [
+        "in"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "He": [
+        "he"
+      ],
+      "guessing": [
+        "guess"
+      ],
+      "price": [
+        "price"
+      ],
+      "An": [
+        "an"
+      ],
+      "based": [
+        "based"
+      ],
+      "on": [
+        "on"
+      ],
+      "think": [
+        "think"
+      ],
+      "rather": [
+        "rather"
+      ],
+      "than": [
+        "than"
+      ],
+      "know": [
+        "know"
+      ],
+      "Make": [
+        "make"
+      ],
+      "a": [
+        "a"
+      ],
+      "That": [
+        "that"
+      ],
+      "was": [
+        "be"
+      ],
+      "good": [
+        "good"
+      ],
+      "My": [
+        "my"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "Her": [
+        "her"
+      ],
+      "It": [
+        "it"
+      ],
+      "only": [
+        "only"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"guess\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "guess",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Can you guess the answer?",
+        "duration_sec": 1.588,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I guess he is at home.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.44,
+        "rms_dbfs": -20.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She guessed my age.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -3.43,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Guess what is in the bag.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He is guessing the price.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Make a guess.",
+        "duration_sec": 1.289,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -17.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "That was a good guess.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "My guess is ten.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -3.31,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Her guess was right.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.36,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "It is only a guess.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/g/guess/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 159758,
+          "original_sha256": "626eeca6f15eb7c7090a939f2f15e89747e5cdd38ef4331e175fca6143204987",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.4922,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 91635,
+          "new_sha256": "ca961d8ca78d29f5d43c567dc19482640f57a0b1f1aebfab9109a9bdaa2a20c3",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "2954c5d1fba0cbac7bbb644eb1c59e1c0fa2b325a460de7ba8c94606cb483e31",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7766,
+          "correlation": 0.99665,
+          "rms_delta_db": -0.4528,
+          "peak": 0.69708,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "56a04320b6fe2ce53e82538ff2e63d0f07003738d4a5587099e905ba68e9cde9",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "d55ee871eca2b1ed12f68a902281edc37dd6995d86959cfca61a2104551f42d4",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.725,
+          "correlation": 0.995384,
+          "rms_delta_db": -0.473,
+          "peak": 0.67283,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "9f311cab4861d50ef32e22d0c37dedd002b11ac18782096f51569c5404700d67",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "a1473aec27a2d390102e9755744eb568cb0beccab99833e1bce93d1158d52fa8",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5184,
+          "correlation": 0.996318,
+          "rms_delta_db": -0.4466,
+          "peak": 0.67337,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "feb2ad2033815073207ddb995736a1360bfd40b329285d5a9c590c3aa48e3c6c",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "4741a19a6efdcdb332a1e334605e91a1ffd8869fd16c7fafc0f921c442a58e0e",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6094,
+          "correlation": 0.994947,
+          "rms_delta_db": -0.4227,
+          "peak": 0.68397,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "0695f8fe11e765187654f15a46cef18596cb74e090dbe641ce59f32ff0b12b96",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "70d0d95339da884a5afdb850702d5a3b860a195f407aaec8261079b46f1a22fe",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0175,
+          "correlation": 0.996946,
+          "rms_delta_db": -0.4578,
+          "peak": 0.70754,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "d0a27f63ee4bd464ad3e91fa850641fc7d57d5c63cfd3d53c91c8b744f49ae8e",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 195586,
+          "original_sha256": "09622d3f8a2fcea4f88d46088ff2cc47852f48f9161bcdbd87edacf04f4033df",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.5795,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 105043,
+          "new_sha256": "a0c3c93e198d0820549e099b0306a8a885e7aac47f8103d165cca0e775036b86",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 10988,
+          "original_sha256": "55a7744c1dd471a3ad5774b57d0e4fba1118a5bc39bca4b0ca8adb937aeedfc0",
+          "duration_ms": 1289.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0862,
+          "correlation": 0.99685,
+          "rms_delta_db": -0.4168,
+          "peak": 0.70896,
+          "method": "mp3_48",
+          "new_bytes": 8300,
+          "new_sha256": "1221439579e5030e5349e0b2b7020a00312057ccfb0fd645ad76169229fd1a67",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 12332,
+          "original_sha256": "62a879d70f8645b0fa83b1d2c664abc3304a211abecfe4f1cec77445e2651310",
+          "duration_ms": 1460.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6836,
+          "correlation": 0.995451,
+          "rms_delta_db": -0.4847,
+          "peak": 0.69836,
+          "method": "mp3_48",
+          "new_bytes": 9308,
+          "new_sha256": "f2ad0e85e4e87adf6a74d05415fde9cc982989aefbce654adc5c5f1c2e730357",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "cd0aa241df1aa1dcd48c7632b0b9f7c73685d6befbcf7edeedea5f8b4809e9da",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4043,
+          "correlation": 0.996297,
+          "rms_delta_db": -0.4667,
+          "peak": 0.68296,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "29093e1ddff911fa89a3fd8feb35a917a8d38a843684e7e4640c8c90fb99d2b8",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "1157807d1762d705f13826c209e7b452c31777c0a2f41da7ac547f0bfee6efd0",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1211,
+          "correlation": 0.995922,
+          "rms_delta_db": -0.4641,
+          "peak": 0.67913,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "aafc5d0edf9857c5101e6e351839e41e6962ead68dd013e17e7ce3b8e080bc7a",
+          "changed": true
+        },
+        {
+          "path": "words/g/guess/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "37933045ae865779ca0ef01484bc9f248767957247eb17166b900bdf47e87ca3",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6253,
+          "correlation": 0.997408,
+          "rms_delta_db": -0.4403,
+          "peak": 0.70171,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "ceea92bc16e22e5075a2e077a8313addc5bf4e17b2d088fafc63e14c6746c074",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

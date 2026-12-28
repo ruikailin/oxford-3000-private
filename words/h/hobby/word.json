@@ -2,26 +2,102 @@
   "word_id": "ox3000-hobby",
   "word": "hobby",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈhɑbi/",
+  "syllables": [
+    "hob",
+    "by"
+  ],
+  "display_word": "hobby",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "hobby-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "An activity that you enjoy doing in your free time.",
+      "definition_zh": "爱好；业余爱好",
+      "grammar_zh": "have a hobby；take up a hobby。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人在空闲时享受绘画，蓝色颜料突出其爱好。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Painting is my favorite hobby.",
+          "zh": "绘画是我最喜欢的爱好。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "What is your hobby?",
+          "zh": "你的爱好是什么？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She has many hobbies.",
+          "zh": "她有很多爱好。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He took up a new hobby.",
+          "zh": "他开始了一项新的爱好。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "took up a new hobby",
+              "phrase": "took up a new hobby",
+              "zh": "开始一项新爱好"
+            }
+          ]
+        },
+        {
+          "en": "Reading is a hobby we share.",
+          "zh": "阅读是我们共同的爱好。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "hobby",
+      "hobbies"
+    ],
+    "note_zh": "可数名词，指闲暇时喜欢做的活动；复数 hobbies。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "interest",
+      "meaning_zh": "兴趣"
+    },
+    {
+      "word": "activity",
+      "meaning_zh": "活动"
+    }
+  ],
   "source_entries": [
     {
       "entry": "hobby",
@@ -29,7 +105,290 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH AA1 B IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 28,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "An": [
+        "an"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "that": [
+        "that"
+      ],
+      "you": [
+        "you"
+      ],
+      "enjoy": [
+        "enjoy"
+      ],
+      "doing": [
+        "do"
+      ],
+      "in": [
+        "in"
+      ],
+      "your": [
+        "your"
+      ],
+      "free": [
+        "free"
+      ],
+      "time": [
+        "time"
+      ],
+      "Painting": [
+        "painting"
+      ],
+      "is": [
+        "be"
+      ],
+      "my": [
+        "my"
+      ],
+      "favorite": [
+        "favorite"
+      ],
+      "hobby": [
+        "hobby"
+      ],
+      "What": [
+        "what"
+      ],
+      "She": [
+        "she"
+      ],
+      "has": [
+        "have"
+      ],
+      "many": [
+        "many"
+      ],
+      "hobbies": [
+        "hobby"
+      ],
+      "He": [
+        "he"
+      ],
+      "took": [
+        "take"
+      ],
+      "up": [
+        "up"
+      ],
+      "a": [
+        "a"
+      ],
+      "new": [
+        "new"
+      ],
+      "Reading": [
+        "reading"
+      ],
+      "we": [
+        "we"
+      ],
+      "share": [
+        "share"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"hobby\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "hobby",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Painting is my favorite hobby.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "What is your hobby?",
+        "duration_sec": 1.396,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She has many hobbies.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -16.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He took up a new hobby.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -20.17,
+        "source": "Kokoro v1.0 en-US direct 48kbps from PCM, speed 1.0",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Reading is a hobby we share.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/h/hobby/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 201966,
+          "original_sha256": "1453d0e542f2726cc4e58fd255afa7889e6d659844608ec3222b18b49d2e1965",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.5045,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 107991,
+          "new_sha256": "170bbe042bb8a8e6a7b441f9c24f2349705fe14cfafbed2c40854e931bf1daae",
+          "changed": true
+        },
+        {
+          "path": "words/h/hobby/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "9ba5d221ab111321ad6caa9dcf85f5206a0db365c103b97ebca1dd506a8640e7",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.931,
+          "correlation": 0.996702,
+          "rms_delta_db": -0.4453,
+          "peak": 0.7056,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "341e2b9191acd70e0673a13d0413889601ea338b13fdf2071f15209039426161",
+          "changed": true
+        },
+        {
+          "path": "words/h/hobby/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 11948,
+          "original_sha256": "f0dd377683a293163523187a1dcc84076015d66dbfdabd8c979de1b83e69e90e",
+          "duration_ms": 1396.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7478,
+          "correlation": 0.995182,
+          "rms_delta_db": -0.4364,
+          "peak": 0.70692,
+          "method": "mp3_48",
+          "new_bytes": 9020,
+          "new_sha256": "4fae597e8672cdb46474c4168e34da93b72b8d159eee4b4370c8dc7abdf7c106",
+          "changed": true
+        },
+        {
+          "path": "words/h/hobby/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "2f1905480d58d71bbf645ee434918ec1f6ccb9784d3f4ab6532cc14e54ac3417",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0474,
+          "correlation": 0.996887,
+          "rms_delta_db": -0.4499,
+          "peak": 0.71072,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "8a4f480a0641b3553a658cd4c444815024e217bfcbd3c18a7a8c7034c9e7c05f",
+          "changed": true
+        },
+        {
+          "path": "words/h/hobby/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "4f7c57535ff9950276311f2ab1ef9737be30c949d543832629936b3babd791c2",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9932,
+          "correlation": 0.994024,
+          "rms_delta_db": -0.4349,
+          "peak": 0.75332,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "825e750cda69cb952b1616c401f21791f0f7e6b04105afeb30b1bf1b57ca5303",
+          "changed": true,
+          "reference": "newly generated source PCM; direct 48kbps encode",
+          "comparison_to_reference_64kbps": {
+            "duration_ms": 1630.667,
+            "duration_delta_ms": 0.0,
+            "snr_db": 20.1629,
+            "correlation": 0.994664,
+            "rms_delta_db": 0.0233,
+            "peak": 0.75332
+          }
+        },
+        {
+          "path": "words/h/hobby/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "f0f995e7a8169ba5f72bd13f4ceba6c1c49a43f60b9ae62ba07612be93f276cb",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8338,
+          "correlation": 0.996653,
+          "rms_delta_db": -0.4559,
+          "peak": 0.70313,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "a3bab1ad6bb14ae8551dc23f6ca3e8ea62957f46e42cb6e3e3e512ef18766427",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
