@@ -2,26 +2,169 @@
   "word_id": "ox3000-dirty",
   "word": "dirty",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈdɝti/",
+  "syllables": [
+    "dir",
+    "ty"
+  ],
+  "display_word": "dirty",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "regular_suffix",
+    "parts": [
+      {
+        "part": "dirt",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "dirt",
+        "meaning_zh": "污垢"
+      },
+      {
+        "part": "-y",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "having",
+        "meaning_zh": "带有"
+      }
+    ],
+    "combined_meaning_zh": "脏的",
+    "note_zh": "dirt＋-y＝dirty，带有污垢的。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "dirty-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Not clean, or covered with dirt.",
+      "definition_zh": "脏的；不干净的",
+      "grammar_zh": "dirty clothes；get dirty。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "黑白衬衫上明显蓝色污迹。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Your hands are dirty.",
+          "zh": "你的手很脏。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The floor is dirty.",
+          "zh": "地板很脏。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Put the dirty clothes in the bag.",
+          "zh": "把脏衣服放进袋子里。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dirty clothes",
+              "phrase": "dirty clothes",
+              "zh": "脏衣服"
+            }
+          ]
+        },
+        {
+          "en": "My shoes got dirty in the rain.",
+          "zh": "我的鞋在雨中弄脏了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do not eat from a dirty plate.",
+          "zh": "不要用脏盘子吃东西。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "dirty-02",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Dishonest or unfair, or dealing with something people consider not polite.",
+      "definition_zh": "不诚实的；卑鄙的；不雅的",
+      "grammar_zh": "a dirty trick；a dirty joke。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "游戏棋盘旁一个人不公平地私藏蓝色额外棋子。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "That was a dirty trick.",
+          "zh": "那是个卑鄙的伎俩。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "dirty trick",
+              "phrase": "dirty trick",
+              "zh": "卑鄙伎俩"
+            }
+          ]
+        },
+        {
+          "en": "He does not want to play dirty.",
+          "zh": "他不想用卑鄙手段比赛。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The team won by using dirty tricks.",
+          "zh": "那支队伍用卑鄙手段获胜。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He told a dirty joke.",
+          "zh": "他讲了一个不雅的笑话。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Stay away from dirty business.",
+          "zh": "远离不正当的生意。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "dirty",
+      "dirtier",
+      "dirtiest"
+    ],
+    "note_zh": "形容词，基本义为脏的，也可表示肮脏、不诚实或不雅。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "clean",
+      "meaning_zh": "干净的"
+    },
+    {
+      "word": "dirt",
+      "meaning_zh": "灰尘"
+    }
+  ],
   "source_entries": [
     {
       "entry": "dirty",
@@ -29,7 +172,505 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D ER1 T IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 53,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Not": [
+        "not"
+      ],
+      "clean": [
+        "clean"
+      ],
+      "or": [
+        "or"
+      ],
+      "covered": [
+        "covered"
+      ],
+      "with": [
+        "with"
+      ],
+      "dirt": [
+        "dirt"
+      ],
+      "Your": [
+        "your"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "are": [
+        "be"
+      ],
+      "dirty": [
+        "dirty"
+      ],
+      "The": [
+        "the"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "is": [
+        "be"
+      ],
+      "Put": [
+        "put"
+      ],
+      "the": [
+        "the"
+      ],
+      "clothes": [
+        "clothes"
+      ],
+      "in": [
+        "in"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "My": [
+        "my"
+      ],
+      "shoes": [
+        "shoe"
+      ],
+      "got": [
+        "get"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "from": [
+        "from"
+      ],
+      "a": [
+        "a"
+      ],
+      "plate": [
+        "plate"
+      ],
+      "Dishonest": [
+        "dishonest"
+      ],
+      "unfair": [
+        "unfair"
+      ],
+      "dealing": [
+        "deal"
+      ],
+      "something": [
+        "something"
+      ],
+      "people": [
+        "people"
+      ],
+      "consider": [
+        "consider"
+      ],
+      "polite": [
+        "polite"
+      ],
+      "That": [
+        "that"
+      ],
+      "was": [
+        "be"
+      ],
+      "trick": [
+        "trick"
+      ],
+      "He": [
+        "he"
+      ],
+      "does": [
+        "do"
+      ],
+      "want": [
+        "want"
+      ],
+      "to": [
+        "to"
+      ],
+      "play": [
+        "play"
+      ],
+      "team": [
+        "team"
+      ],
+      "won": [
+        "win"
+      ],
+      "by": [
+        "by"
+      ],
+      "using": [
+        "use"
+      ],
+      "tricks": [
+        "trick"
+      ],
+      "told": [
+        "tell"
+      ],
+      "joke": [
+        "joke"
+      ],
+      "Stay": [
+        "stay"
+      ],
+      "away": [
+        "away"
+      ],
+      "business": [
+        "business"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"dirty\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "dirty",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -17.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Your hands are dirty.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.59,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The floor is dirty.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Put the dirty clothes in the bag.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "My shoes got dirty in the rain.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Do not eat from a dirty plate.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -17.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "That was a dirty trick.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "He does not want to play dirty.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -17.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The team won by using dirty tricks.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He told a dirty joke.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Stay away from dirty business.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -19.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/d/dirty/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 142528,
+          "original_sha256": "6b36ab99e2b2504d3ab3ab023661693830c0846b689606a10894b13b6d5518a8",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 55.2899,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 82800,
+          "new_sha256": "2ff98f5c21fc516abfd310df91be2ab3c607ff8b5bd999af9bb84934d761cf51",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "c304aa33cf55ec3db07494040bc576bd9ef1d7d3c4aca6d944cba1c919a2c384",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2096,
+          "correlation": 0.995958,
+          "rms_delta_db": -0.4671,
+          "peak": 0.66175,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "75022e5eb3020a9bd94e8ea91bc20c84ac28ed5b79bfa64e2c49cdd93d4dbd4d",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "af318371aa1c0cc110634fa80c869efd1a6cac0f0cb48a589a3c4cda4bfe191f",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3842,
+          "correlation": 0.997244,
+          "rms_delta_db": -0.4544,
+          "peak": 0.69676,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "791f6a96d4b36f50b6b4c9bbb712d180f2f2de6a4804dea42d60db9f160c80eb",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "ddfab6adb3d24a18e7eb15386396708b795ba8874f9daa8dbdcb80b7f5ef3f9d",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3881,
+          "correlation": 0.996037,
+          "rms_delta_db": -0.4403,
+          "peak": 0.73196,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "fedb14ab279641d4aa0277c1e5325d5d10e49b2560479ccef6596d79953d62ce",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "f6ec373a138f7a9ec18b69b6e276448a4ba0f0b0b3666c62e904bfd83e69b01d",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0727,
+          "correlation": 0.9969,
+          "rms_delta_db": -0.459,
+          "peak": 0.70595,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "4f0bff31af7ea7fff69e1329df65563decab01d33730f41933e7258ea1fedef3",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "b9f26c53ac06f17cfc517dbf916a15eb42e1aea91a42bcc52aedd8acbfda7fa4",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.715,
+          "correlation": 0.997571,
+          "rms_delta_db": -0.4532,
+          "peak": 0.70959,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "ee8f2edebb7b8917766ff1ca22091ee70d8b3eea882cac1bf488bb9b77f1ace9",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 200390,
+          "original_sha256": "7cbeee08ca6ee0c3d7cf6a262e118b004bc4f7b58b905985638d1f56b32d09cc",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.9546,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 121144,
+          "new_sha256": "c9c65bc869b074dda42789130d18219e1510077f7bb0e02c18dd9bf4cccc3417",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "9db59e9cfa3b0c013a1ae911f197ce142c25bf66c94c4071be62d7f84f908fe7",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5203,
+          "correlation": 0.996156,
+          "rms_delta_db": -0.4222,
+          "peak": 0.71168,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "fad31fc874d7f048afc549256a6acb489a4c4aa73634d5ec5ea1bbfb3945eb7c",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "d6b3f8c6ae411dd6c9050b6f85f93f123debc3039a036547052fc5fdc2c7c5c8",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8721,
+          "correlation": 0.995304,
+          "rms_delta_db": -0.4319,
+          "peak": 0.70614,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "af7aa9897309434c4edf0e4b310ed4a22ed6a92027f781329191939df7989608",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 20012,
+          "original_sha256": "a75aee3521c32ac9d88c96ec638ab1f552ae1a5d7cedf67df4ba0eae02878e63",
+          "duration_ms": 2420.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.241,
+          "correlation": 0.995955,
+          "rms_delta_db": -0.4558,
+          "peak": 0.69314,
+          "method": "mp3_48",
+          "new_bytes": 15068,
+          "new_sha256": "74335892e65290e265287667a60f430a78287fdfd15c6e183ef9ac55e0812539",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "a99c45fa6767db4e316b422fa4395bc08eb4626aecd3badfa31133b73f514627",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7764,
+          "correlation": 0.997683,
+          "rms_delta_db": -0.4625,
+          "peak": 0.6934,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "2fb579615908c7933c4fa605a6ea7710b16ae6b16daf7e2fb976c6fab438fa8b",
+          "changed": true
+        },
+        {
+          "path": "words/d/dirty/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "733804988e92ba61e5931a726442c8a8448dfd36e386d0bf966ee0cedac4c9fe",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.0278,
+          "correlation": 0.997771,
+          "rms_delta_db": -0.4479,
+          "peak": 0.70141,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "45a9db1127e141c462cf4f83633cbb62c8d3510b968b404936a7ee614fc6e967",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,27 +2,175 @@
   "word_id": "ox3000-daily",
   "word": "daily",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1"
+  ],
   "part_of_speech": [
     "adj.",
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈdeɪli/",
+  "syllables": [
+    "dai",
+    "ly"
+  ],
+  "display_word": "daily",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "regular_suffix",
+    "parts": [
+      {
+        "part": "day",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "day",
+        "meaning_zh": "天"
+      },
+      {
+        "part": "-ly",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "every day or of each day",
+        "meaning_zh": "每日的／每日"
+      }
+    ],
+    "combined_meaning_zh": "每日的；每天",
+    "note_zh": "day＋-ly，拼写中 y 变为 i，组成 daily。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "daily-01",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Happening or needed every day.",
+      "definition_zh": "每日的；日常的",
+      "grammar_zh": "daily routine；daily life。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一周日历每格有蓝色对勾与相同日常活动图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Walking is part of my daily routine.",
+          "zh": "散步是我日常生活的一部分。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "daily routine",
+              "phrase": "daily routine",
+              "zh": "日常习惯"
+            }
+          ]
+        },
+        {
+          "en": "She reads the daily news.",
+          "zh": "她阅读每日新闻。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Exercise is a daily habit for him.",
+          "zh": "锻炼是他每天的习惯。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This is part of our daily life.",
+          "zh": "这是我们日常生活的一部分。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "daily life",
+              "phrase": "daily life",
+              "zh": "日常生活"
+            }
+          ]
+        },
+        {
+          "en": "He keeps a daily record of his work.",
+          "zh": "他每天记录自己的工作。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "daily-02",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "Every day or once each day.",
+      "definition_zh": "每天；每日",
+      "grammar_zh": "exercise daily；check daily。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人每天晨跑，蓝色日历连续日期打勾。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I check my email daily.",
+          "zh": "我每天查看电子邮件。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She exercises daily.",
+          "zh": "她每天锻炼。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bus runs daily.",
+          "zh": "公共汽车每天运行。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We use this room daily.",
+          "zh": "我们每天使用这个房间。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The store is open daily.",
+          "zh": "这家商店每天营业。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "open daily",
+              "phrase": "open daily",
+              "zh": "每天营业"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "daily"
+    ],
+    "note_zh": "形容词表示每日的，通常在名词前；副词表示每天，常置于动词或动作后；day＋-ly。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "day",
+      "meaning_zh": "天"
+    },
+    {
+      "word": "regular",
+      "meaning_zh": "定期的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "daily",
@@ -35,7 +183,481 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D EY1 L IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 45,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Happening": [
+        "happen"
+      ],
+      "or": [
+        "or"
+      ],
+      "needed": [
+        "need"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "Walking": [
+        "walk"
+      ],
+      "is": [
+        "be"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "my": [
+        "my"
+      ],
+      "daily": [
+        "daily"
+      ],
+      "routine": [
+        "routine"
+      ],
+      "She": [
+        "she"
+      ],
+      "reads": [
+        "read"
+      ],
+      "the": [
+        "the"
+      ],
+      "news": [
+        "news"
+      ],
+      "Exercise": [
+        "exercise"
+      ],
+      "a": [
+        "a"
+      ],
+      "habit": [
+        "habit"
+      ],
+      "for": [
+        "for"
+      ],
+      "him": [
+        "him"
+      ],
+      "This": [
+        "this"
+      ],
+      "our": [
+        "our"
+      ],
+      "life": [
+        "life"
+      ],
+      "He": [
+        "he"
+      ],
+      "keeps": [
+        "keep"
+      ],
+      "record": [
+        "record"
+      ],
+      "his": [
+        "his"
+      ],
+      "work": [
+        "work"
+      ],
+      "Every": [
+        "every"
+      ],
+      "once": [
+        "once"
+      ],
+      "each": [
+        "each"
+      ],
+      "I": [
+        "i"
+      ],
+      "check": [
+        "check"
+      ],
+      "email": [
+        "email"
+      ],
+      "exercises": [
+        "exercise"
+      ],
+      "The": [
+        "the"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "runs": [
+        "run"
+      ],
+      "We": [
+        "we"
+      ],
+      "use": [
+        "use"
+      ],
+      "this": [
+        "this"
+      ],
+      "room": [
+        "room"
+      ],
+      "store": [
+        "store"
+      ],
+      "open": [
+        "open"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"daily\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "daily",
+        "duration_sec": 1.055,
+        "peak_dbfs": -1.94,
+        "rms_dbfs": -18.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Walking is part of my daily routine.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She reads the daily news.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Exercise is a daily habit for him.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -3.61,
+        "rms_dbfs": -22.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "This is part of our daily life.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -20.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He keeps a daily record of his work.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -20.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I check my email daily.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -20.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She exercises daily.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -23.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The bus runs daily.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -20.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We use this room daily.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -17.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The store is open daily.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.28,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/d/daily/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 139632,
+          "original_sha256": "4f52d721ef01e14aa47b7a4c51ebbb19ecc5e101d5cb38e6c33532576e88eac8",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.342,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 81823,
+          "new_sha256": "f568947a6394c6dfbff20157ed1ec96709fbdc6686ef40631fddd041a2216a3e",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "c280a785bf3c9cbf109f8d89d0d83ef01e4d311502376bd52c7cb53bcdebb07b",
+          "duration_ms": 2569.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6479,
+          "correlation": 0.996331,
+          "rms_delta_db": -0.4373,
+          "peak": 0.72844,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "4272a410e56beeb5c9bd0a8b8df4dc42b327cb749e705eb82f41218e352a1c64",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "bdb70a0e492ab8ecfe36437bf7d54d0fe5f0a085b5f168d066178522c8371fe1",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.118,
+          "correlation": 0.995792,
+          "rms_delta_db": -0.4602,
+          "peak": 0.70682,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "e37a4c9f715bcbbc19f12769fe5e14858689ee4e85f0cffbb99e48684e954106",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "c3b364c983e29ae63bcdc0941e56fef0028f17530107672ac45d15725e0bf5c9",
+          "duration_ms": 2548.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.493,
+          "correlation": 0.99484,
+          "rms_delta_db": -0.4495,
+          "peak": 0.66009,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "d2b91bf5ca6d6b971f0ad3aa7b1a970272cfb78034198e654df7041b6403ffa0",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "45dd0d7411ec636ce47190148fa3e26462bc6a19c2d6f84cb9a0f3754dbd3947",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5158,
+          "correlation": 0.99639,
+          "rms_delta_db": -0.476,
+          "peak": 0.70055,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "5925e96323c04599ca363f9a94b145e909ad5081abac7b46f16a51c14fa661b3",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "9456ace6f8909a4edbb694169ae1f3c93ee0bb8e6c57e9773d440fd8f9f8fadc",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9037,
+          "correlation": 0.995396,
+          "rms_delta_db": -0.4372,
+          "peak": 0.69692,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "60ca39fa814347520909c1990a51dab533a71dd702a4f4d199f8c3c171a6b649",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 197341,
+          "original_sha256": "a0d201de31891b50021dc9aed586f687361c11dd8238f0a1aa67e268d0b4ccd6",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.5844,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 105477,
+          "new_sha256": "f26d615be59a0017e31a2afe19421def830a1a2516935dd8bed61a0392bd956a",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "bb6308ace00cbdf0c3e7f7809825d44cf9131f9836d4e2e59142e105908180cf",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4495,
+          "correlation": 0.994803,
+          "rms_delta_db": -0.4558,
+          "peak": 0.71609,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "6871ac19cbbe5122e751d934cd4ad0d67a0caecf18083589bd1bf7f50d227982",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "9360576eb41e8b7325c05c431eb20bb4fa060c6c3cbf58b94c7512e5a906b6b6",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.13,
+          "correlation": 0.995622,
+          "rms_delta_db": -0.4247,
+          "peak": 0.70294,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "547862a11d1771b747b35e03065a7f56ebd5a6d2096fdaf2afc8d22d38bf8110",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "1c7c076d54f0f00dfc58ef0a25e9eee909428944e20cf47327d3301aeaa6dc58",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5079,
+          "correlation": 0.996294,
+          "rms_delta_db": -0.4506,
+          "peak": 0.69682,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "50591ca3af8d36561882749337b8417819099d96c2134db2a24b90a773b3d138",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "799ebfc7c87fa6767903085c89f83494b01d6a4128b696ddb417a3dc6da10e27",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.893,
+          "correlation": 0.996652,
+          "rms_delta_db": -0.4466,
+          "peak": 0.72337,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "add3eaaeb55a6f94da65501449e95a62e60a8ea9f0c054bd91fce5b7339b4e37",
+          "changed": true
+        },
+        {
+          "path": "words/d/daily/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "fb47737c9451e18b738f4d1996947e16e2edc703aa1814ef503b119718fcbfa0",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0005,
+          "correlation": 0.99426,
+          "rms_delta_db": -0.4807,
+          "peak": 0.68556,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "472b24f0c5c6508f85dc30b2d53f1553393b30abce63e4ff5f01fe091c1c36ee",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
