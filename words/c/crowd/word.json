@@ -2,26 +2,101 @@
   "word_id": "ox3000-crowd",
   "word": "crowd",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kraʊd/",
+  "syllables": [
+    "crowd"
+  ],
+  "display_word": "crowd",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "crowd-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A large group of people gathered together in the same place.",
+      "definition_zh": "人群；群众",
+      "grammar_zh": "a large crowd；in the crowd。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "广场聚集许多人，蓝色边框圈出人群。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "A large crowd waited outside.",
+          "zh": "一大群人在外面等候。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "large crowd",
+              "phrase": "large crowd",
+              "zh": "一大群人"
+            }
+          ]
+        },
+        {
+          "en": "We walked through the crowd.",
+          "zh": "我们穿过人群。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She saw her friend in the crowd.",
+          "zh": "她在人群中看见了朋友。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The crowd shouted when the team won.",
+          "zh": "球队获胜时人群欢呼了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A crowd formed around the bus.",
+          "zh": "公共汽车周围聚集了一群人。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "crowd",
+      "crowds"
+    ],
+    "note_zh": "可数名词，表示聚集在一起的一大群人；通常接单数动词。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "group",
+      "meaning_zh": "群"
+    },
+    {
+      "word": "people",
+      "meaning_zh": "人们"
+    }
+  ],
   "source_entries": [
     {
       "entry": "crowd",
@@ -29,7 +104,284 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K R AW1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 29,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "large": [
+        "large"
+      ],
+      "group": [
+        "group"
+      ],
+      "of": [
+        "of"
+      ],
+      "people": [
+        "people"
+      ],
+      "gathered": [
+        "gather"
+      ],
+      "together": [
+        "together"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "same": [
+        "same"
+      ],
+      "place": [
+        "place"
+      ],
+      "crowd": [
+        "crowd"
+      ],
+      "waited": [
+        "wait"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "We": [
+        "we"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "through": [
+        "through"
+      ],
+      "She": [
+        "she"
+      ],
+      "saw": [
+        "see"
+      ],
+      "her": [
+        "her"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "The": [
+        "the"
+      ],
+      "shouted": [
+        "shout"
+      ],
+      "when": [
+        "when"
+      ],
+      "team": [
+        "team"
+      ],
+      "won": [
+        "win"
+      ],
+      "formed": [
+        "form"
+      ],
+      "around": [
+        "around"
+      ],
+      "bus": [
+        "bus"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"crowd\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "crowd",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "A large crowd waited outside.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.53,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We walked through the crowd.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She saw her friend in the crowd.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The crowd shouted when the team won.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "A crowd formed around the bus.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -21.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/c/crowd/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 203606,
+          "original_sha256": "86d22261eabcf77ace400c74a7290b1d70bfbc15318bee601952ca699338ec74",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.2178,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 115965,
+          "new_sha256": "40651a89821f38de224269bf524aa31ea60d77f7c11ea9daf9b289388760fad4",
+          "changed": true
+        },
+        {
+          "path": "words/c/crowd/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "4151f6ac4a9041372ccad194b54ae6dd9de9e4dc5e496a189354e70bbef7d6a3",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3337,
+          "correlation": 0.994547,
+          "rms_delta_db": -0.4487,
+          "peak": 0.66615,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "e79edcc1a6334c8f37ffd35d6a5267c86de8e2386155149fc32388cb8fbb2078",
+          "changed": true
+        },
+        {
+          "path": "words/c/crowd/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "596f1a4a6a9a4fa051bf3d16b17be5afecaa4e6a85d83ca6e54c0b037255eb15",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2652,
+          "correlation": 0.997206,
+          "rms_delta_db": -0.4594,
+          "peak": 0.70232,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "fb939ed518579355f762a97afc0c29a675eea1058ee9e92b529f9ded3ce973ca",
+          "changed": true
+        },
+        {
+          "path": "words/c/crowd/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "fcd9cb733e80a34e25565d5acb9f1a818fc369ad3e8b157d9a49a21214412ed5",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2205,
+          "correlation": 0.994435,
+          "rms_delta_db": -0.4471,
+          "peak": 0.7008,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "6e387b33638f0e706f25596ba43395374fd69f10cdc0dfcf19f71e2ea8bd70a6",
+          "changed": true
+        },
+        {
+          "path": "words/c/crowd/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "08a778a2861eac440fd7c13fddb0a4a4947bfb849c6c8b2d684f56379d98f073",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1404,
+          "correlation": 0.995847,
+          "rms_delta_db": -0.4641,
+          "peak": 0.69711,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "6d2d31e079895d69c26f1c7c952bbc0c8abaf4d4925044717e040c2dc418754f",
+          "changed": true
+        },
+        {
+          "path": "words/c/crowd/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "773ce7a7043bea894c39827fdec96234647a2ab18e10dab992556c80b13b1bfe",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0871,
+          "correlation": 0.995697,
+          "rms_delta_db": -0.4502,
+          "peak": 0.69076,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "d975963d11c01e34157a6e34fe301b7e7d15a5eabb73c961825265c910ab4fef",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

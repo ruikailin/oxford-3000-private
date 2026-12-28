@@ -2,26 +2,101 @@
   "word_id": "ox3000-crime",
   "word": "crime",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kraɪm/",
+  "syllables": [
+    "crime"
+  ],
+  "display_word": "crime",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "crime-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "An action that breaks the law, or such actions in general.",
+      "definition_zh": "犯罪；罪行",
+      "grammar_zh": "commit a crime；report a crime。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "法律书与蓝色警示符号表明违法行为。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The police are trying to solve the crime.",
+          "zh": "警方正在努力侦破这起犯罪案件。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It is a crime to steal.",
+          "zh": "偷窃是违法犯罪行为。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He reported the crime to the police.",
+          "zh": "他向警方报告了这起犯罪。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "reported the crime",
+              "phrase": "reported the crime",
+              "zh": "报告犯罪"
+            }
+          ]
+        },
+        {
+          "en": "The city wants to reduce crime.",
+          "zh": "市政府希望减少犯罪。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The man was punished for his crime.",
+          "zh": "那个人因自己的罪行受到惩罚。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "crime",
+      "crimes"
+    ],
+    "note_zh": "可数名词指某一犯罪行为，不可数名词指犯罪活动总体。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "law",
+      "meaning_zh": "法律"
+    },
+    {
+      "word": "criminal",
+      "meaning_zh": "罪犯"
+    }
+  ],
   "source_entries": [
     {
       "entry": "crime",
@@ -29,7 +104,293 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K R AY1 M. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 32,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "An": [
+        "an"
+      ],
+      "action": [
+        "action"
+      ],
+      "that": [
+        "that"
+      ],
+      "breaks": [
+        "break"
+      ],
+      "the": [
+        "the"
+      ],
+      "law": [
+        "law"
+      ],
+      "or": [
+        "or"
+      ],
+      "such": [
+        "such"
+      ],
+      "actions": [
+        "action"
+      ],
+      "in": [
+        "in"
+      ],
+      "general": [
+        "general"
+      ],
+      "The": [
+        "the"
+      ],
+      "police": [
+        "police"
+      ],
+      "are": [
+        "be"
+      ],
+      "trying": [
+        "try"
+      ],
+      "to": [
+        "to"
+      ],
+      "solve": [
+        "solve"
+      ],
+      "crime": [
+        "crime"
+      ],
+      "It": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "steal": [
+        "steal"
+      ],
+      "He": [
+        "he"
+      ],
+      "reported": [
+        "report"
+      ],
+      "city": [
+        "city"
+      ],
+      "wants": [
+        "want"
+      ],
+      "reduce": [
+        "reduce"
+      ],
+      "man": [
+        "man"
+      ],
+      "was": [
+        "be"
+      ],
+      "punished": [
+        "punish"
+      ],
+      "for": [
+        "for"
+      ],
+      "his": [
+        "his"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"crime\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "crime",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The police are trying to solve the crime.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.23,
+        "rms_dbfs": -19.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "It is a crime to steal.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He reported the crime to the police.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -19.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The city wants to reduce crime.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The man was punished for his crime.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/c/crime/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 99420,
+          "original_sha256": "b1dd1690276159f1d5c1e126364a329a533efdd5c4bcd5f0bf32a8ec599c028a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.9402,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 66800,
+          "new_sha256": "bb5f9a99723429c2545929ff50105dd8bd79050d91c6bea43f2c580d525956b6",
+          "changed": true
+        },
+        {
+          "path": "words/c/crime/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "c3b6d8479c37aef8c23b531423aeac80069de521a230fc3ef8d8df8a9260e32d",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8317,
+          "correlation": 0.995226,
+          "rms_delta_db": -0.4294,
+          "peak": 0.77362,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "543ebffcc160421b940d6652bba727c222144f1efcfeefce10a61c0d8d317aa0",
+          "changed": true
+        },
+        {
+          "path": "words/c/crime/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "ec2c503de38b5019efd28745f6d6538b383f47a3a5fb0625b0750926bb12298a",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5424,
+          "correlation": 0.994925,
+          "rms_delta_db": -0.4448,
+          "peak": 0.72249,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "6da9459ecabfca8ebc6a8654aff0a0ec5de3ac37b96c421f6fd46491272dd2d8",
+          "changed": true
+        },
+        {
+          "path": "words/c/crime/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "3c046a2bbe81db3903d00fc086166e98e5588ec83ccae2ef3fdc525357144b2a",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3407,
+          "correlation": 0.996086,
+          "rms_delta_db": -0.4527,
+          "peak": 0.71071,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "955e54939a3647a661e08748a756524d35c5e03567248b16ebec4399d04e70bd",
+          "changed": true
+        },
+        {
+          "path": "words/c/crime/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "1dcad444cf06a185cd2b33a266a23e4b4052eed6b8687d074b18bd5af07cc971",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0554,
+          "correlation": 0.994182,
+          "rms_delta_db": -0.4458,
+          "peak": 0.70153,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "8b7b3a0613033cd9ee3fea19eadb08c9ef2a44f6513c2e3cd629727aa73b13f0",
+          "changed": true
+        },
+        {
+          "path": "words/c/crime/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "170137be5a536d30d8cdd52bcf033677589794fcfc066f4cca4d718443fccc1d",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8547,
+          "correlation": 0.996675,
+          "rms_delta_db": -0.4501,
+          "peak": 0.69106,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "d05a954cf4fa1780a3a3c48c0dce35b8c7b2f7b4aeaaa968d4042689d51108d5",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
