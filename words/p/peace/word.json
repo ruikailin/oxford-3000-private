@@ -2,26 +2,151 @@
   "word_id": "ox3000-peace",
   "word": "peace",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/pis/",
+  "syllables": [
+    "peace"
+  ],
+  "display_word": "peace",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "peace-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A situation in which there is no war or fighting between people or countries.",
+      "definition_zh": "和平；和解",
+      "grammar_zh": "world peace；make peace。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两群人握手言和，蓝色和平鸽象征和平。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "People hope for peace.",
+          "zh": "人们希望和平。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The two countries agreed to make peace.",
+          "zh": "两国同意实现和平。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "make peace",
+              "phrase": "make peace",
+              "zh": "讲和"
+            }
+          ]
+        },
+        {
+          "en": "We want to live in peace.",
+          "zh": "我们想生活在和平中。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The leaders talked about world peace.",
+          "zh": "领导人谈到了世界和平。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Peace returned to the area.",
+          "zh": "这个地区恢复了和平。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "peace-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A state of being calm, quiet, or free from worry.",
+      "definition_zh": "宁静；平静；安宁",
+      "grammar_zh": "peace and quiet；peace of mind。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人闭眼静坐在安静的蓝色湖边，感受平静。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I need some peace and quiet.",
+          "zh": "我需要一些宁静。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "peace and quiet",
+              "phrase": "peace and quiet",
+              "zh": "宁静"
+            }
+          ]
+        },
+        {
+          "en": "She found peace in the garden.",
+          "zh": "她在花园中找到了平静。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We enjoyed the peace of the lake.",
+          "zh": "我们享受湖边的宁静。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The good news gave him peace of mind.",
+          "zh": "好消息让他安心了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please leave me in peace.",
+          "zh": "请让我安静一会儿。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "peace"
+    ],
+    "note_zh": "通常不可数名词，指和平、没有冲突，也表示宁静或内心平静。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "war",
+      "meaning_zh": "战争"
+    },
+    {
+      "word": "quiet",
+      "meaning_zh": "安静"
+    }
+  ],
   "source_entries": [
     {
       "entry": "peace",
@@ -29,7 +154,520 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P IY1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 58,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "in": [
+        "in"
+      ],
+      "which": [
+        "which"
+      ],
+      "there": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "no": [
+        "no"
+      ],
+      "war": [
+        "war"
+      ],
+      "or": [
+        "or"
+      ],
+      "fighting": [
+        "fighting"
+      ],
+      "between": [
+        "between"
+      ],
+      "people": [
+        "people"
+      ],
+      "countries": [
+        "country"
+      ],
+      "People": [
+        "people"
+      ],
+      "hope": [
+        "hope"
+      ],
+      "for": [
+        "for"
+      ],
+      "peace": [
+        "peace"
+      ],
+      "The": [
+        "the"
+      ],
+      "two": [
+        "two"
+      ],
+      "agreed": [
+        "agree"
+      ],
+      "to": [
+        "to"
+      ],
+      "make": [
+        "make"
+      ],
+      "We": [
+        "we"
+      ],
+      "want": [
+        "want"
+      ],
+      "live": [
+        "live"
+      ],
+      "leaders": [
+        "leader"
+      ],
+      "talked": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "world": [
+        "world"
+      ],
+      "Peace": [
+        "peace"
+      ],
+      "returned": [
+        "return"
+      ],
+      "the": [
+        "the"
+      ],
+      "area": [
+        "area"
+      ],
+      "state": [
+        "state"
+      ],
+      "of": [
+        "of"
+      ],
+      "being": [
+        "being"
+      ],
+      "calm": [
+        "calm"
+      ],
+      "quiet": [
+        "quiet"
+      ],
+      "free": [
+        "free"
+      ],
+      "from": [
+        "from"
+      ],
+      "worry": [
+        "worry"
+      ],
+      "I": [
+        "i"
+      ],
+      "need": [
+        "need"
+      ],
+      "some": [
+        "some"
+      ],
+      "and": [
+        "and"
+      ],
+      "She": [
+        "she"
+      ],
+      "found": [
+        "found"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "enjoyed": [
+        "enjoy"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "good": [
+        "good"
+      ],
+      "news": [
+        "news"
+      ],
+      "gave": [
+        "give"
+      ],
+      "him": [
+        "him"
+      ],
+      "mind": [
+        "mind"
+      ],
+      "Please": [
+        "please"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "me": [
+        "me"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"peace\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "peace",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "People hope for peace.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -20.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The two countries agreed to make peace.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -20.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We want to live in peace.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The leaders talked about world peace.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Peace returned to the area.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -17.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I need some peace and quiet.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -20.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She found peace in the garden.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We enjoyed the peace of the lake.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -16.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The good news gave him peace of mind.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Please leave me in peace.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/peace/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 179186,
+          "original_sha256": "8f449c27ad03d6bedb769088f99ee9ae350b63b392713c9026d60b31abc3a13d",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.1036,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 94770,
+          "new_sha256": "41f80bebfebcab4de65bf883e5f73e496b29f717acd7511f6314f3d078a58226",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "78bd96edfb550c51c4abfbba8d4947dcc549cb34f743edc8a678244e36c3f31f",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9704,
+          "correlation": 0.997842,
+          "rms_delta_db": -0.4537,
+          "peak": 0.72187,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "484094eab9bd8015465155cd828f203385b9064bd34c67bc7128b866dcb909f9",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "af1033ca15777772bdb09aac0a5614f7e343bcf1221bc23a874c2b491b2a983c",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.3939,
+          "correlation": 0.992921,
+          "rms_delta_db": -0.4416,
+          "peak": 0.70088,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "2bbb7e85425f1395b6ea336bae931b5ac776939047654a355c0a1bb8cccd4e73",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "596f248ca308a7bed373b666d880a5bf8c66c920a798d17becb7878d3481062a",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3439,
+          "correlation": 0.99605,
+          "rms_delta_db": -0.4444,
+          "peak": 0.71163,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "31195b138e639422dd6f4928e3716cf5bd859a7ad8aedbe97b26a5ec80d19c6a",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "aec36fafcde2a7a21e627414aaa8779cc3a3bbe331472e223ae5fa625168b9c2",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4092,
+          "correlation": 0.997268,
+          "rms_delta_db": -0.4526,
+          "peak": 0.72947,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "6668e25698e33a6622c28d9c7189bfe2d65ab0a2e700ec5c673a413a6d259c02",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "3817e0944da140a27a632b02dcf23127841aa56b7a969f737cdb9fb93c505b4a",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7314,
+          "correlation": 0.995098,
+          "rms_delta_db": -0.4293,
+          "peak": 0.71324,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "035c54a57b19e87cf594d412556681fdee68f615857618dc61b99285559a2f1f",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 191880,
+          "original_sha256": "0330c0cc78727653dd727a149b253815eed51d06d2094f5f664321119ac69dc9",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.3937,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 99126,
+          "new_sha256": "6015c36fd9c10109b764515bd2d1d0c2f35489f19e8b1acda21a620a225b629e",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "406a0851867a658eb0eee479a02a381cbef94ee27df8ab8167fabc6d0a587478",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9032,
+          "correlation": 0.996609,
+          "rms_delta_db": -0.4252,
+          "peak": 0.69797,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "018bb0575eed88136b511c790f2172d8c76228bf51ec49eedf4e300f8e5059f0",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "12345d74c97cef02e3ff79866b1bb79cdd499bab3386a09ec3f7c1a08cb3f6eb",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.003,
+          "correlation": 0.995705,
+          "rms_delta_db": -0.4624,
+          "peak": 0.70189,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "d08889bfba9b234e270b1ed49bc5dfaf8c8b1fa455c14dc3b4553f1f95ebcfb5",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "4720e689b4d690bf8697384760b68848e38ba305a99c59ca179efe45960faec8",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3025,
+          "correlation": 0.996184,
+          "rms_delta_db": -0.4739,
+          "peak": 0.70044,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "38200168803f18ab173c839fef0549cc19e3248be6ecab92b1d6491f53400eb0",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "9c2a73c12691fe228bc6e7fe251921895eeeea48d2955b2fa518d6832ce9cb59",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3529,
+          "correlation": 0.997114,
+          "rms_delta_db": -0.4367,
+          "peak": 0.70613,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "0cb912440a418588d3e2330009abac26c4e67d6770eb8455dcef8d03177aef3c",
+          "changed": true
+        },
+        {
+          "path": "words/p/peace/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "d55641e7098d23d340b8ccec90444c7c2cfa8733bd42747e68919560ad07da14",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6424,
+          "correlation": 0.996634,
+          "rms_delta_db": -0.4813,
+          "peak": 0.70876,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "e8f55e1f79d8fb4e798564ef9fac531df916317bd4fa810fe7878c111613bd61",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

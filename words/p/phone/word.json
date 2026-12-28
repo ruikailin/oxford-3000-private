@@ -2,26 +2,154 @@
   "word_id": "ox3000-phone",
   "word": "phone",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/foʊn/",
+  "syllables": [
+    "phone"
+  ],
+  "display_word": "phone",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "phone-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A device used to speak to someone who is in another place, and often for other kinds of communication.",
+      "definition_zh": "电话；手机",
+      "grammar_zh": "cell phone；on the phone。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色屏幕的现代手机。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I left my phone at home.",
+          "zh": "我把手机落在家里了。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her phone is on the desk.",
+          "zh": "她的手机在书桌上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can I use your phone?",
+          "zh": "我可以用一下你的手机吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He is talking on the phone.",
+          "zh": "他正在打电话。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the phone",
+              "phrase": "on the phone",
+              "zh": "在打电话"
+            }
+          ]
+        },
+        {
+          "en": "I need a new cell phone.",
+          "zh": "我需要一部新手机。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "phone-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To call someone using a phone.",
+      "definition_zh": "给……打电话",
+      "grammar_zh": "phone someone；phone for help。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人将蓝色手机贴近耳边打电话，小声波表示交流。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please phone me later.",
+          "zh": "请稍后给我打电话。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "phone me",
+              "phrase": "phone me",
+              "zh": "给我打电话"
+            }
+          ]
+        },
+        {
+          "en": "She phoned her mother.",
+          "zh": "她给母亲打了电话。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I will phone the hotel.",
+          "zh": "我会给酒店打电话。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He phoned for help.",
+          "zh": "他打电话求助。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They phoned us last night.",
+          "zh": "他们昨晚给我们打了电话。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "phone",
+      "phones",
+      "phoned",
+      "phoning"
+    ],
+    "note_zh": "名词表示电话、手机；动词表示打电话；ph 在此发 /f/。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "telephone",
+      "meaning_zh": "电话"
+    },
+    {
+      "word": "call",
+      "meaning_zh": "打电话"
+    }
+  ],
   "source_entries": [
     {
       "entry": "phone",
@@ -29,7 +157,508 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F OW1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 54,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "device": [
+        "device"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "speak": [
+        "speak"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "who": [
+        "who"
+      ],
+      "is": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "another": [
+        "another"
+      ],
+      "place": [
+        "place"
+      ],
+      "and": [
+        "and"
+      ],
+      "often": [
+        "often"
+      ],
+      "for": [
+        "for"
+      ],
+      "other": [
+        "other"
+      ],
+      "kinds": [
+        "kind"
+      ],
+      "of": [
+        "of"
+      ],
+      "communication": [
+        "communication"
+      ],
+      "I": [
+        "i"
+      ],
+      "left": [
+        "left"
+      ],
+      "my": [
+        "my"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "Her": [
+        "her"
+      ],
+      "on": [
+        "on"
+      ],
+      "the": [
+        "the"
+      ],
+      "desk": [
+        "desk"
+      ],
+      "Can": [
+        "can"
+      ],
+      "use": [
+        "use"
+      ],
+      "your": [
+        "your"
+      ],
+      "He": [
+        "he"
+      ],
+      "talking": [
+        "talk"
+      ],
+      "need": [
+        "need"
+      ],
+      "a": [
+        "a"
+      ],
+      "new": [
+        "new"
+      ],
+      "cell": [
+        "cell"
+      ],
+      "To": [
+        "to"
+      ],
+      "call": [
+        "call"
+      ],
+      "using": [
+        "use"
+      ],
+      "Please": [
+        "please"
+      ],
+      "me": [
+        "me"
+      ],
+      "later": [
+        "later"
+      ],
+      "She": [
+        "she"
+      ],
+      "phoned": [
+        "phone"
+      ],
+      "her": [
+        "her"
+      ],
+      "mother": [
+        "mother"
+      ],
+      "will": [
+        "will"
+      ],
+      "hotel": [
+        "hotel"
+      ],
+      "help": [
+        "help"
+      ],
+      "They": [
+        "they"
+      ],
+      "us": [
+        "us"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"phone\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "phone",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I left my phone at home.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -20.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Her phone is on the desk.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -17.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Can I use your phone?",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -20.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He is talking on the phone.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I need a new cell phone.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.56,
+        "rms_dbfs": -20.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please phone me later.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.29,
+        "rms_dbfs": -21.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She phoned her mother.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "I will phone the hotel.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -4.31,
+        "rms_dbfs": -20.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He phoned for help.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -17.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "They phoned us last night.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/phone/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 50372,
+          "original_sha256": "2f14027232b793153987afdc4d683cfb2538d9213a2eacffaa0ddc3f69abba6e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 59.8193,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 35631,
+          "new_sha256": "c9210e7be735e62f5cd51475839a585d3f28b7b1fc6c335819aea6be85f0ea3e",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "6ce325ad37fa7a6d32364d45ade8f6957be8e1616dea0a1571b0e7f8170a60c8",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7039,
+          "correlation": 0.997515,
+          "rms_delta_db": -0.4527,
+          "peak": 0.71123,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "72f98b866eef9df90b826d1a34b13ce931efa9d7a5d2fb641e5e945075fe65b3",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "4de32cb69431ee7d015ceb1c36a06c3f630ab6c928f66f754af2478b073c36a5",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0789,
+          "correlation": 0.996885,
+          "rms_delta_db": -0.4458,
+          "peak": 0.69913,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "69a7b6f074ae10b2ea1c3a3ccce65b89bd745212ffc8bb88355eed6dd9cad1d8",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "cc5809361cc5e09e42a774528c9366db6636594fea7bd6a249505a90db209976",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3529,
+          "correlation": 0.997015,
+          "rms_delta_db": -0.423,
+          "peak": 0.70005,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "69b2aba6425d0cd7e05b11b152140e924b4e65a2b17abadb3c7f8307f44276b8",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "c629bd09e739ca053d5bf3973ea6c739671733bb4fe0a6b8f9736454cfc48632",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4147,
+          "correlation": 0.994832,
+          "rms_delta_db": -0.4572,
+          "peak": 0.68765,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "8fbe36053267a42478f7ea8bfc9877b96a04f43869abf8eda9fadd29039ad699",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "8e6efd5fad197f326bca580895468304982893aba49e3a825a42f542113f7e09",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8247,
+          "correlation": 0.993884,
+          "rms_delta_db": -0.4632,
+          "peak": 0.66371,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "d4bd52bdd7da852d7df1365ce759c838fa69f5172298434af993302856bb793e",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 96820,
+          "original_sha256": "84b67f5d68f46625814a9f2842eb5592f5f91b8e7cb18cba9fefe909caab9b94",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.4228,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 46708,
+          "new_sha256": "1078f9f71d39ce3ead0ea185e98365c1b96b56097cfbce887e96f87ea31cbead",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "d9198bd10c0c183483076dd83b5175424994af86a8ab0e42e23bf9dc5c19bf75",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1283,
+          "correlation": 0.996009,
+          "rms_delta_db": -0.4791,
+          "peak": 0.6845,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "5765a382369960d8dd37100ac97c443f94a3d651fb609261295509b6dc9aad70",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 12524,
+          "original_sha256": "5524eafcbdae8d7f4cf62150ce6cf5756cca27969f53cac914a24dbd737f4e1f",
+          "duration_ms": 1481.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2514,
+          "correlation": 0.995913,
+          "rms_delta_db": -0.4352,
+          "peak": 0.70748,
+          "method": "mp3_48",
+          "new_bytes": 9452,
+          "new_sha256": "0334751ee8dfdc7569c0124401ac6c36a3886ff44ac547b0e1553acdc4447ee1",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "f8d3e6dd36e559b831bdf01e86b38d17a1e5a7988738edd1cd1129ec69cc55e1",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.0128,
+          "correlation": 0.997809,
+          "rms_delta_db": -0.4493,
+          "peak": 0.60862,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "b9142cbe2c3af0d3e0e9cd9649cce2e0cdd3b8646d876bdbc224f8e873d2e2ce",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 12524,
+          "original_sha256": "4f191b4a0c6d7b814d8f02a529b4a6d07f286d85e04252a872d89b5af0c2fa17",
+          "duration_ms": 1481.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3215,
+          "correlation": 0.99735,
+          "rms_delta_db": -0.4712,
+          "peak": 0.68995,
+          "method": "mp3_48",
+          "new_bytes": 9452,
+          "new_sha256": "224df810ba0782746b01a88ec81d2b137c6c2bb768d2b9e5433256278a011708",
+          "changed": true
+        },
+        {
+          "path": "words/p/phone/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "d2b41be4941c8eff1f18085adfae7f5d0ac7fd7f251d7137e43d650f1a615250",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1312,
+          "correlation": 0.996907,
+          "rms_delta_db": -0.436,
+          "peak": 0.7181,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "db8d4675f07605da631d7921c701df7c10ab2351b7cd444cae1c6140087ab906",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

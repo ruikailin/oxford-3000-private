@@ -2,26 +2,117 @@
   "word_id": "ox3000-photo",
   "word": "photo",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈfoʊtoʊ/",
+  "syllables": [
+    "pho",
+    "to"
+  ],
+  "display_word": "photo",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "clipping",
+    "parts": [
+      {
+        "part": "photograph",
+        "type_en": "Full word",
+        "type_zh": "完整词",
+        "meaning_en": "picture made with a camera",
+        "meaning_zh": "照片"
+      },
+      {
+        "part": "photo",
+        "type_en": "Short form",
+        "type_zh": "简称",
+        "meaning_en": "photograph",
+        "meaning_zh": "照片"
+      }
+    ],
+    "combined_meaning_zh": "照片",
+    "note_zh": "photo 是 photograph 的简称，不应拆成 ph + oto 等无意义部分。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "photo-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A picture made using a camera.",
+      "definition_zh": "照片；相片",
+      "grammar_zh": "take a photo；a photo of something。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "手拿一张蓝色边框的原创山景照片。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you take a photo of us?",
+          "zh": "你能给我们拍张照片吗？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "take a photo",
+              "phrase": "take a photo",
+              "zh": "拍照"
+            }
+          ]
+        },
+        {
+          "en": "She showed me a photo of her family.",
+          "zh": "她给我看了她家人的照片。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I saved the photos on my phone.",
+          "zh": "我把照片保存到手机里。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The photo is on the wall.",
+          "zh": "照片在墙上。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We took a photo at the beach.",
+          "zh": "我们在海滩拍了一张照片。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "photo",
+      "photos"
+    ],
+    "note_zh": "可数名词，是 photograph 的常用简称，表示照片。复数 photos。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "picture",
+      "meaning_zh": "图片"
+    },
+    {
+      "word": "camera",
+      "meaning_zh": "相机"
+    }
+  ],
   "source_entries": [
     {
       "entry": "photo",
@@ -29,7 +120,290 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F OW1 T OW2. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "made": [
+        "make"
+      ],
+      "using": [
+        "use"
+      ],
+      "a": [
+        "a"
+      ],
+      "camera": [
+        "camera"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "take": [
+        "take"
+      ],
+      "photo": [
+        "photo"
+      ],
+      "of": [
+        "of"
+      ],
+      "us": [
+        "us"
+      ],
+      "She": [
+        "she"
+      ],
+      "showed": [
+        "show"
+      ],
+      "me": [
+        "me"
+      ],
+      "her": [
+        "her"
+      ],
+      "family": [
+        "family"
+      ],
+      "I": [
+        "i"
+      ],
+      "saved": [
+        "save"
+      ],
+      "the": [
+        "the"
+      ],
+      "photos": [
+        "photo"
+      ],
+      "on": [
+        "on"
+      ],
+      "my": [
+        "my"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "The": [
+        "the"
+      ],
+      "is": [
+        "be"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "We": [
+        "we"
+      ],
+      "took": [
+        "take"
+      ],
+      "at": [
+        "at"
+      ],
+      "beach": [
+        "beach"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"photo\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "photo",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Can you take a photo of us?",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She showed me a photo of her family.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I saved the photos on my phone.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -21.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The photo is on the wall.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We took a photo at the beach.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/photo/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 143247,
+          "original_sha256": "de00ee74cce231f6fa00ce21d9d829bfbff8ea898cd5faa7853cbbdd8eab1c9e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.3195,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 69048,
+          "new_sha256": "346a286dca645b0eb9f1d1a5b3550a3840de0061e976705ddb62c470e69a1af1",
+          "changed": true
+        },
+        {
+          "path": "words/p/photo/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "ff0a550cceea8125f9eb09c8961547827a8f40d59cd289c76581e4bddfc50d70",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2222,
+          "correlation": 0.997048,
+          "rms_delta_db": -0.4418,
+          "peak": 0.7055,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "eb14ebc3e865c75c47a3d72b185090d11ec33ec4ca03dd1dd01cf12b20c3ac9d",
+          "changed": true
+        },
+        {
+          "path": "words/p/photo/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "2eac62f5e4aec28de3706e2531d77fbf579dd13e41472323d894f763082b7ff2",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3604,
+          "correlation": 0.996024,
+          "rms_delta_db": -0.4467,
+          "peak": 0.71093,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "4f038148b5d90beea16db4fdeaa4f2fa353df12b1b256a3c549ba3ca4159a3c8",
+          "changed": true
+        },
+        {
+          "path": "words/p/photo/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "a416c9997e3ab7516933b97764777937f41388b98b7ff9effe02831b089a3ecd",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.3901,
+          "correlation": 0.993119,
+          "rms_delta_db": -0.4905,
+          "peak": 0.68366,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "3cb09f57b70496e1e3d6526a2221e48315a2c709f8e3743e1793ba8da52709a4",
+          "changed": true
+        },
+        {
+          "path": "words/p/photo/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "04c702d1139dc6c911ed6be225d84f8512c36975b511783db5fc1bc590caaa97",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0158,
+          "correlation": 0.995661,
+          "rms_delta_db": -0.4648,
+          "peak": 0.69341,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "f696776967637a1f628ec2f5bd81cdc42ee95b17ea6996bb6563e658cde3f1e7",
+          "changed": true
+        },
+        {
+          "path": "words/p/photo/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "163161c0ff37a2f2e9be6a07c09e6fe4777b760af4d276abce1f66821bfc6599",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5919,
+          "correlation": 0.996349,
+          "rms_delta_db": -0.4409,
+          "peak": 0.70151,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "e0408f7c3589541297f98582ac1f17616136e7a848b33703ae0e09ae51bbbd65",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

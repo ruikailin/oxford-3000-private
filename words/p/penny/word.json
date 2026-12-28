@@ -2,26 +2,154 @@
   "word_id": "ox3000-penny",
   "word": "penny",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈpɛni/",
+  "syllables": [
+    "pen",
+    "ny"
+  ],
+  "display_word": "penny",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "penny-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A coin worth one cent, or the money value of that coin.",
+      "definition_zh": "一美分硬币；（英式）一便士",
+      "grammar_zh": "a penny；two pennies；five pence（英式金额）。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一枚铜色一美分硬币的正反面示意图，反面标有 ONE CENT。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I found a penny on the ground.",
+          "zh": "我在地上找到一枚一美分硬币。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Two pennies are in my pocket.",
+          "zh": "我口袋里有两枚一美分硬币。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She put a penny in the box.",
+          "zh": "她把一枚一美分硬币放进盒子。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A penny is worth one cent.",
+          "zh": "一枚一美分硬币值一美分。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worth one cent",
+              "phrase": "worth one cent",
+              "zh": "值一美分"
+            }
+          ]
+        },
+        {
+          "en": "He has a box full of pennies.",
+          "zh": "他有一盒一美分硬币。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "penny-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A very small amount of money, often used to mean any money at all.",
+      "definition_zh": "一点钱；极少的钱",
+      "grammar_zh": "not a penny；every penny；worth every penny。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人拿着近乎空荡的钱包里仅剩的一枚小铜币。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I do not have a penny left.",
+          "zh": "我一点钱也不剩了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "do not have a penny",
+              "phrase": "do not have a penny",
+              "zh": "一分钱也没有"
+            }
+          ]
+        },
+        {
+          "en": "The trip was worth every penny.",
+          "zh": "这次旅行花的每一分钱都值得。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She saved every penny she could.",
+          "zh": "她尽可能地节省每一分钱。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It did not cost me a penny.",
+          "zh": "这没有花我一分钱。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He spent every penny on the car.",
+          "zh": "他把所有的钱都花在车上了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "penny",
+      "pennies",
+      "pence"
+    ],
+    "note_zh": "可数名词，美式英语指一美分硬币，复数 pennies；英式金额复数常用 pence，表示便士。也可表示极少的钱。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "coin",
+      "meaning_zh": "硬币"
+    },
+    {
+      "word": "cent",
+      "meaning_zh": "分"
+    }
+  ],
   "source_entries": [
     {
       "entry": "penny",
@@ -29,7 +157,517 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P EH1 N IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 57,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "coin": [
+        "coin"
+      ],
+      "worth": [
+        "worth"
+      ],
+      "one": [
+        "one"
+      ],
+      "cent": [
+        "cent"
+      ],
+      "or": [
+        "or"
+      ],
+      "the": [
+        "the"
+      ],
+      "money": [
+        "money"
+      ],
+      "value": [
+        "value"
+      ],
+      "of": [
+        "of"
+      ],
+      "that": [
+        "that"
+      ],
+      "I": [
+        "i"
+      ],
+      "found": [
+        "found"
+      ],
+      "a": [
+        "a"
+      ],
+      "penny": [
+        "penny"
+      ],
+      "on": [
+        "on"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "Two": [
+        "two"
+      ],
+      "pennies": [
+        "penny"
+      ],
+      "are": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "my": [
+        "my"
+      ],
+      "pocket": [
+        "pocket"
+      ],
+      "She": [
+        "she"
+      ],
+      "put": [
+        "put"
+      ],
+      "box": [
+        "box"
+      ],
+      "is": [
+        "be"
+      ],
+      "He": [
+        "he"
+      ],
+      "has": [
+        "have"
+      ],
+      "full": [
+        "full"
+      ],
+      "very": [
+        "very"
+      ],
+      "small": [
+        "small"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "often": [
+        "often"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "any": [
+        "any"
+      ],
+      "at": [
+        "at"
+      ],
+      "all": [
+        "all"
+      ],
+      "do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "have": [
+        "have"
+      ],
+      "left": [
+        "left"
+      ],
+      "The": [
+        "the"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "was": [
+        "be"
+      ],
+      "every": [
+        "every"
+      ],
+      "saved": [
+        "save"
+      ],
+      "she": [
+        "she"
+      ],
+      "could": [
+        "could"
+      ],
+      "It": [
+        "it"
+      ],
+      "did": [
+        "do"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "me": [
+        "me"
+      ],
+      "spent": [
+        "spend"
+      ],
+      "car": [
+        "car"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"penny\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "penny",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -15.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I found a penny on the ground.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -20.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Two pennies are in my pocket.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She put a penny in the box.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "A penny is worth one cent.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -21.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He has a box full of pennies.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -21.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I do not have a penny left.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The trip was worth every penny.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -19.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She saved every penny she could.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -22.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "It did not cost me a penny.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He spent every penny on the car.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -20.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/penny/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 246562,
+          "original_sha256": "6c74933d522d694a2d20f976a6bbe4100f65ffc489374b704f9816479fa3ec1d",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 45.8233,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 138844,
+          "new_sha256": "d652a752b69bbb8e1c93bb7e68dde63f7e72b013aa2b54677207eb61a32f5401",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "5e557799495b0339e93a704f3c96e16cd546b7a429fba7f4e31110419654584b",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.8157,
+          "correlation": 0.997562,
+          "rms_delta_db": -0.449,
+          "peak": 0.70142,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "d13825efb80a23695204c1aecc721f54450dca2035be48a5732a7091e99726d1",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "62178aa658e2159ed8a7ae18a88c4837795b09b81d62b32407cc466682598742",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8344,
+          "correlation": 0.996624,
+          "rms_delta_db": -0.4496,
+          "peak": 0.73402,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "c5a591bb0311846990e808ca74d79635a1b324cf08b9b549bc5ac70570024fe8",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "180b44634eb9fe9c9cb7de7b871618a9111f2775e7b9d9e83b044fb7a055722e",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4222,
+          "correlation": 0.996199,
+          "rms_delta_db": -0.4504,
+          "peak": 0.70516,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "7884b65d9d9780beafc20fcfa4975a9b7e5d11202c6618831608cd843f44a144",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "8b4e9e3ba42cbb0e26422d65c63d7c9f49bcf2a5df5dbf2c631f3152a49e227c",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.489,
+          "correlation": 0.995296,
+          "rms_delta_db": -0.5168,
+          "peak": 0.70384,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "34d032d11fbbb8bcc482fad9d6e04dec48f4b5e2a778d32005eb074ae21a99ed",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "7a7cf78032192ca24bdb2c17b891209171173cb0fd0b5dbe19072480d28ae66e",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1018,
+          "correlation": 0.997144,
+          "rms_delta_db": -0.4781,
+          "peak": 0.69077,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "f94ed7a753cc228e91386d0def9bd8f53f6191e4d0e3aac774557853ab4a7a5e",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 122223,
+          "original_sha256": "cc75604f76b775748211b5a582b5de3b58f5c0ac2ce3d238d05aca75ed08e469",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.0345,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 56966,
+          "new_sha256": "2daefc82887f5101d8e057600fd57b155671be3c091a84b8627558b1b5224eaf",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "5e448d2809767bf84df082a22b8f1f43fd2e2b23913ac07be3c2deb449eeeb29",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9368,
+          "correlation": 0.996804,
+          "rms_delta_db": -0.4644,
+          "peak": 0.70571,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "f44d5560d3ce55c837dda6a157a7d3ec7dfa25a50f122fed07ae271b481bbf1b",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "ffcb0f00d3740ed23ce2f1a1d08a0817ab709438039053266986c8e954af827a",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9281,
+          "correlation": 0.995542,
+          "rms_delta_db": -0.4527,
+          "peak": 0.69092,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "3741261d0d8430d4468a238df2708da5e7ac519c7d0b8271d404a54d8fad406d",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "6dc33c10c12d41fc44925970021c465927fc4a3cb97b4831e60c0db46215b8ad",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2153,
+          "correlation": 0.994626,
+          "rms_delta_db": -0.4725,
+          "peak": 0.70731,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "140f5f8a8865ca21738c98196d3f6adbeece526fe50eda7a0b93b0d8fadde212",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "c55b582b6db9feca167a1e2a5ecc01d9ee21fee7c8037f8da4ebe2993169314d",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7704,
+          "correlation": 0.996465,
+          "rms_delta_db": -0.4305,
+          "peak": 0.71933,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "6669d649271f926787a01c5f11adcec1b15749c6e98c476ceb02730bfe6b5aa3",
+          "changed": true
+        },
+        {
+          "path": "words/p/penny/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "7aeca33cbef35b64552126f81b57c5cd43b0ded314c610db321949aec5654142",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.652,
+          "correlation": 0.993445,
+          "rms_delta_db": -0.4503,
+          "peak": 0.69702,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "91ca0cdd3364857505c7c90c84a32f3e25fa6de551573a3ded0458e0481c4f1a",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
