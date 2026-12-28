@@ -2,26 +2,101 @@
   "word_id": "ox3000-horse",
   "word": "horse",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/hɔrs/",
+  "syllables": [
+    "horse"
+  ],
+  "display_word": "horse",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "horse-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A large animal with four legs that people can ride.",
+      "definition_zh": "马",
+      "grammar_zh": "ride a horse；on horseback 可表示骑马。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一匹带蓝色马鞍的马站在田野里。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She rides a horse every week.",
+          "zh": "她每周都骑马。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "rides a horse",
+              "phrase": "rides a horse",
+              "zh": "骑马"
+            }
+          ]
+        },
+        {
+          "en": "The horse is running across the field.",
+          "zh": "马正在跑过田野。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He gave the horse some water.",
+          "zh": "他给马喝了些水。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We saw two horses on the farm.",
+          "zh": "我们在农场看见了两匹马。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The horse stood by the gate.",
+          "zh": "马站在大门旁。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "horse",
+      "horses"
+    ],
+    "note_zh": "可数名词，指马；常与 ride、feed 等动词搭配。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "animal",
+      "meaning_zh": "动物"
+    },
+    {
+      "word": "ride",
+      "meaning_zh": "骑"
+    }
+  ],
   "source_entries": [
     {
       "entry": "horse",
@@ -29,7 +104,302 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH AO1 R S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 35,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "large": [
+        "large"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "with": [
+        "with"
+      ],
+      "four": [
+        "four"
+      ],
+      "legs": [
+        "leg"
+      ],
+      "that": [
+        "that"
+      ],
+      "people": [
+        "people"
+      ],
+      "can": [
+        "can"
+      ],
+      "ride": [
+        "ride"
+      ],
+      "She": [
+        "she"
+      ],
+      "rides": [
+        "ride"
+      ],
+      "a": [
+        "a"
+      ],
+      "horse": [
+        "horse"
+      ],
+      "every": [
+        "every"
+      ],
+      "week": [
+        "week"
+      ],
+      "The": [
+        "the"
+      ],
+      "is": [
+        "be"
+      ],
+      "running": [
+        "running"
+      ],
+      "across": [
+        "across"
+      ],
+      "the": [
+        "the"
+      ],
+      "field": [
+        "field"
+      ],
+      "He": [
+        "he"
+      ],
+      "gave": [
+        "give"
+      ],
+      "some": [
+        "some"
+      ],
+      "water": [
+        "water"
+      ],
+      "We": [
+        "we"
+      ],
+      "saw": [
+        "see"
+      ],
+      "two": [
+        "two"
+      ],
+      "horses": [
+        "horse"
+      ],
+      "on": [
+        "on"
+      ],
+      "farm": [
+        "farm"
+      ],
+      "stood": [
+        "stand"
+      ],
+      "by": [
+        "by"
+      ],
+      "gate": [
+        "gate"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"horse\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "horse",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She rides a horse every week.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -19.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The horse is running across the field.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He gave the horse some water.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -18.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We saw two horses on the farm.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The horse stood by the gate.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -21.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/h/horse/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 195284,
+          "original_sha256": "5f7b273bb9dc957d862c7ad06fac89ad39d56c91051f6b38c527dac2cdf8f7a9",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.8411,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 100276,
+          "new_sha256": "b293651cab9aa1c233ebbb1748cc5c75987a0ce974a6845d649e3a0d48ad7b48",
+          "changed": true
+        },
+        {
+          "path": "words/h/horse/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "d61931dce50fd6a7f20eecb216a9089e4e58e3ae2aed88998a4814deeddf63fa",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9237,
+          "correlation": 0.995262,
+          "rms_delta_db": -0.4045,
+          "peak": 0.70052,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "1aa712692ad43995e162d1247eb8a3ee71d96b3dc39336f144e3843e4748ca92",
+          "changed": true
+        },
+        {
+          "path": "words/h/horse/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "6d65e4e2cdde7f5052e37c6a203af9b8fea5e3164d3c3ce7441dea032fb168cb",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8007,
+          "correlation": 0.996683,
+          "rms_delta_db": -0.4615,
+          "peak": 0.69567,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "c8818f950d6a8cf837dc27a0824dde6025e91f1d944886e872b07bb0ce57df52",
+          "changed": true
+        },
+        {
+          "path": "words/h/horse/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "9f9ae9ccbe173127154db307ee933cfc78f91bc76832c6a96c39ae174478d68b",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1271,
+          "correlation": 0.994373,
+          "rms_delta_db": -0.4603,
+          "peak": 0.71532,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "fe85d2302bbbe7a0bfd9dfe47b9c98ca1fe0eff6519f6ba6770a8d4e2ce159bd",
+          "changed": true
+        },
+        {
+          "path": "words/h/horse/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "9df01b27bae8e47c7b87e52c6dac4368fe44a6dcbbae985a7ee307a710a3449f",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.503,
+          "correlation": 0.996256,
+          "rms_delta_db": -0.4488,
+          "peak": 0.70124,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "0580f6f9cc80accb1c2a6ac4fb133a98110c5efa64d32c164b74fe1bf7194900",
+          "changed": true
+        },
+        {
+          "path": "words/h/horse/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "69d0aed469115ba13217dc08d0240659ca206df1a8986bcea7976193d87d8146",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.437,
+          "correlation": 0.994703,
+          "rms_delta_db": -0.4246,
+          "peak": 0.68768,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "e2554430b598fe4f590b4c9423c1d0851c70cd0a721a8793cf25814ce3e44ebf",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

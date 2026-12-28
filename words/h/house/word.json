@@ -2,27 +2,252 @@
   "word_id": "ox3000-house",
   "word": "house",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/haʊs/",
+  "syllables": [
+    "house"
+  ],
+  "display_word": "house",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "house-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A building where people live, usually one family.",
+      "definition_zh": "房屋；住宅",
+      "grammar_zh": "a house；move house；buy a house。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "带蓝色前门的独立住宅。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They live in a small house.",
+          "zh": "他们住在一栋小房子里。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Our house has a garden.",
+          "zh": "我们的房子有一个花园。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She bought a new house.",
+          "zh": "她买了一栋新房子。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bought a new house",
+              "phrase": "bought a new house",
+              "zh": "买新房子"
+            }
+          ]
+        },
+        {
+          "en": "We painted the house white.",
+          "zh": "我们把房子漆成白色。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His house is near the school.",
+          "zh": "他的房子在学校附近。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "house-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "One of the groups of people that make laws in a country.",
+      "definition_zh": "议院；立法机构的一院",
+      "grammar_zh": "the upper house；the lower house；美国国会中的 House 常指众议院。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "立法机构会议厅内议员坐在席位上，蓝色突出主席台。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The house voted on the new law.",
+          "zh": "议院就新法律进行了表决。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Both houses must agree.",
+          "zh": "两院必须达成一致。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The lower house approved the plan.",
+          "zh": "下议院批准了该计划。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lower house",
+              "phrase": "lower house",
+              "zh": "下议院"
+            }
+          ]
+        },
+        {
+          "en": "Members of the house met today.",
+          "zh": "议院成员今天开会了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She spoke to the whole house.",
+          "zh": "她向整个议院发表了讲话。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "house-03",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To provide a place for people or animals to live.",
+      "definition_zh": "为……提供住处；安置",
+      "grammar_zh": "house people；house families。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "志愿者通过蓝色大门迎接需要临时住处的人。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The city will house the families.",
+          "zh": "这座城市将为这些家庭提供住处。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This building can house fifty people.",
+          "zh": "这栋建筑可以安置五十人。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They house workers near the factory.",
+          "zh": "他们在工厂附近为工人提供住所。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The center helps house people in need.",
+          "zh": "该中心帮助有需要的人解决住房问题。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The farm can house many animals.",
+          "zh": "这个农场可以安置很多动物。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "house-04",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To contain something or provide a place for it to be kept.",
+      "definition_zh": "容纳；收藏；存放",
+      "grammar_zh": "house a collection；house equipment。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "蓝色博物馆展柜存放贵重物品。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The museum will house the art collection.",
+          "zh": "博物馆将收藏这批艺术品。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "house the art collection",
+              "phrase": "house the art collection",
+              "zh": "收藏艺术品"
+            }
+          ]
+        },
+        {
+          "en": "The box can house all the equipment.",
+          "zh": "这个箱子可以容纳所有设备。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This room will house the computers.",
+          "zh": "这个房间将存放电脑。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The building houses our records.",
+          "zh": "这栋建筑保存着我们的记录。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A glass case houses the old clock.",
+          "zh": "一个玻璃柜里存放着那口老钟。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "house",
+      "houses",
+      "housed",
+      "housing"
+    ],
+    "note_zh": "名词读 /haʊs/，指房屋或议院；动词读 /haʊz/，表示提供住处或容纳。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "home",
+      "meaning_zh": "家"
+    },
+    {
+      "word": "building",
+      "meaning_zh": "建筑物"
+    }
+  ],
   "source_entries": [
     {
       "entry": "house",
@@ -35,11 +260,981 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH AW1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 89,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "building": [
+        "building"
+      ],
+      "where": [
+        "where"
+      ],
+      "people": [
+        "people"
+      ],
+      "live": [
+        "live"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "one": [
+        "one"
+      ],
+      "family": [
+        "family"
+      ],
+      "They": [
+        "they"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "small": [
+        "small"
+      ],
+      "house": [
+        "house"
+      ],
+      "Our": [
+        "our"
+      ],
+      "has": [
+        "have"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "new": [
+        "new"
+      ],
+      "We": [
+        "we"
+      ],
+      "painted": [
+        "paint"
+      ],
+      "the": [
+        "the"
+      ],
+      "white": [
+        "white"
+      ],
+      "His": [
+        "his"
+      ],
+      "is": [
+        "be"
+      ],
+      "near": [
+        "near"
+      ],
+      "school": [
+        "school"
+      ],
+      "One": [
+        "one"
+      ],
+      "of": [
+        "of"
+      ],
+      "groups": [
+        "group"
+      ],
+      "that": [
+        "that"
+      ],
+      "make": [
+        "make"
+      ],
+      "laws": [
+        "law"
+      ],
+      "country": [
+        "country"
+      ],
+      "The": [
+        "the"
+      ],
+      "voted": [
+        "vote"
+      ],
+      "on": [
+        "on"
+      ],
+      "law": [
+        "law"
+      ],
+      "Both": [
+        "both"
+      ],
+      "houses": [
+        "house"
+      ],
+      "must": [
+        "must"
+      ],
+      "agree": [
+        "agree"
+      ],
+      "lower": [
+        "lower"
+      ],
+      "approved": [
+        "approve"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "Members": [
+        "member"
+      ],
+      "met": [
+        "meet"
+      ],
+      "today": [
+        "today"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "to": [
+        "to"
+      ],
+      "whole": [
+        "whole"
+      ],
+      "To": [
+        "to"
+      ],
+      "provide": [
+        "provide"
+      ],
+      "place": [
+        "place"
+      ],
+      "for": [
+        "for"
+      ],
+      "or": [
+        "or"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "city": [
+        "city"
+      ],
+      "will": [
+        "will"
+      ],
+      "families": [
+        "family"
+      ],
+      "This": [
+        "this"
+      ],
+      "can": [
+        "can"
+      ],
+      "fifty": [
+        "fifty"
+      ],
+      "workers": [
+        "worker"
+      ],
+      "factory": [
+        "factory"
+      ],
+      "center": [
+        "center"
+      ],
+      "helps": [
+        "help"
+      ],
+      "need": [
+        "need"
+      ],
+      "farm": [
+        "farm"
+      ],
+      "many": [
+        "many"
+      ],
+      "contain": [
+        "contain"
+      ],
+      "something": [
+        "something"
+      ],
+      "it": [
+        "it"
+      ],
+      "be": [
+        "be"
+      ],
+      "kept": [
+        "keep"
+      ],
+      "museum": [
+        "museum"
+      ],
+      "art": [
+        "art"
+      ],
+      "collection": [
+        "collection"
+      ],
+      "box": [
+        "box"
+      ],
+      "all": [
+        "all"
+      ],
+      "equipment": [
+        "equipment"
+      ],
+      "room": [
+        "room"
+      ],
+      "computers": [
+        "computer"
+      ],
+      "our": [
+        "our"
+      ],
+      "records": [
+        "record"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "case": [
+        "case"
+      ],
+      "old": [
+        "old"
+      ],
+      "clock": [
+        "clock"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 22,
+    "audio_present": 22,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"house\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played; verb variant played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "house",
+        "phonemes": "hˈaʊs",
+        "pronunciation_pos": "n.",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.95,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hˈaʊs",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "house",
+        "phonemes": "hˈaʊz",
+        "pronunciation_pos": "v.",
+        "duration_sec": 1.14,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hˈaʊz",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word_verb.mp3"
+      },
+      {
+        "text": "They live in a small house.",
+        "phonemes": "ðeɪ lˈɪv ɪn ɐ smˈɔːl hˈaʊs.",
+        "pronunciation_pos": "n.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -18.13,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðeɪ lˈɪv ɪn ɐ smˈɔːl hˈaʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Our house has a garden.",
+        "phonemes": "ˌaʊɚ hˈaʊs hɐz ɐ ɡˈɑːɹdən.",
+        "pronunciation_pos": "n.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ˌaʊɚ hˈaʊs hɐz ɐ ɡˈɑːɹdən.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She bought a new house.",
+        "phonemes": "ʃiː bˈɔːt ɐ nˈuː hˈaʊs.",
+        "pronunciation_pos": "n.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -19.58,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː bˈɔːt ɐ nˈuː hˈaʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We painted the house white.",
+        "phonemes": "wiː pˈeɪntᵻd ðə hˈaʊs wˈaɪt.",
+        "pronunciation_pos": "n.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -21.45,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wiː pˈeɪntᵻd ðə hˈaʊs wˈaɪt.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "His house is near the school.",
+        "phonemes": "hɪz hˈaʊs ɪz nˌɪɹ ðə skˈuːl.",
+        "pronunciation_pos": "n.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hɪz hˈaʊs ɪz nˌɪɹ ðə skˈuːl.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The house voted on the new law.",
+        "phonemes": "ðə hˈaʊs vˈoʊɾᵻd ɔnðə nˈuː lˈɔː.",
+        "pronunciation_pos": "n.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -19.47,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə hˈaʊs vˈoʊɾᵻd ɔnðə nˈuː lˈɔː.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Both houses must agree.",
+        "phonemes": "bˈoʊθ hˈaʊzᵻz mˈʌst ɐɡɹˈiː.",
+        "pronunciation_pos": "n.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -20.08,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes bˈoʊθ hˈaʊzᵻz mˈʌst ɐɡɹˈiː.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The lower house approved the plan.",
+        "phonemes": "ðə lˈoʊɚ hˈaʊs ɐpɹˈuːvd ðə plˈæn.",
+        "pronunciation_pos": "n.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə lˈoʊɚ hˈaʊs ɐpɹˈuːvd ðə plˈæn.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Members of the house met today.",
+        "phonemes": "mˈɛmbɚz ʌvðə hˈaʊs mˈɛt tədˈeɪ.",
+        "pronunciation_pos": "n.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes mˈɛmbɚz ʌvðə hˈaʊs mˈɛt tədˈeɪ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She spoke to the whole house.",
+        "phonemes": "ʃiː spˈoʊk tə ðə hˈoʊl hˈaʊs.",
+        "pronunciation_pos": "n.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -18.18,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː spˈoʊk tə ðə hˈoʊl hˈaʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The city will house the families.",
+        "phonemes": "ðə sˈɪɾi wɪl hˈaʊz ðə fˈæmɪliz.",
+        "pronunciation_pos": "v.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -20.6,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə sˈɪɾi wɪl hˈaʊz ðə fˈæmɪliz.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "This building can house fifty people.",
+        "phonemes": "ðɪs bˈɪldɪŋ kæn hˈaʊz fˈɪfti pˈiːpəl.",
+        "pronunciation_pos": "v.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðɪs bˈɪldɪŋ kæn hˈaʊz fˈɪfti pˈiːpəl.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "They house workers near the factory.",
+        "phonemes": "ðeɪ hˈaʊz wˈɜːkɚz nˌɪɹ ðə fˈæktɚɹi.",
+        "pronunciation_pos": "v.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðeɪ hˈaʊz wˈɜːkɚz nˌɪɹ ðə fˈæktɚɹi.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The center helps house people in need.",
+        "phonemes": "ðə sˈɛntɚ hˈɛlps hˈaʊz pˈiːpəl ɪn nˈiːd.",
+        "pronunciation_pos": "v.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə sˈɛntɚ hˈɛlps hˈaʊz pˈiːpəl ɪn nˈiːd.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The farm can house many animals.",
+        "phonemes": "ðə fˈɑːɹm kæn hˈaʊz mˈɛni ˈænɪməlz.",
+        "pronunciation_pos": "v.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -21.12,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə fˈɑːɹm kæn hˈaʊz mˈɛni ˈænɪməlz.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The museum will house the art collection.",
+        "phonemes": "ðə mjuːzˈiəm wɪl hˈaʊz ðɪ ˈɑːɹt kəlˈɛkʃən.",
+        "pronunciation_pos": "v.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə mjuːzˈiəm wɪl hˈaʊz ðɪ ˈɑːɹt kəlˈɛkʃən.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The box can house all the equipment.",
+        "phonemes": "ðə bˈɑːks kæn hˈaʊz ˈɔːl ðɪ ɪkwˈɪpmənt.",
+        "pronunciation_pos": "v.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.87,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə bˈɑːks kæn hˈaʊz ˈɔːl ðɪ ɪkwˈɪpmənt.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "This room will house the computers.",
+        "phonemes": "ðɪs ɹˈuːm wɪl hˈaʊz ðə kəmpjˈuːɾɚz.",
+        "pronunciation_pos": "v.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -20.32,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðɪs ɹˈuːm wɪl hˈaʊz ðə kəmpjˈuːɾɚz.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The building houses our records.",
+        "phonemes": "ðə bˈɪldɪŋ hˈaʊzᵻz ˌaʊɚ ɹˈɛkɚdz.",
+        "pronunciation_pos": "v.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə bˈɪldɪŋ hˈaʊzᵻz ˌaʊɚ ɹˈɛkɚdz.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "A glass case houses the old clock.",
+        "phonemes": "ɐ ɡlˈæs kˈeɪs hˈaʊzᵻz ðɪ ˈoʊld klˈɑːk.",
+        "pronunciation_pos": "v.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -21.07,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ɐ ɡlˈæs kˈeɪs hˈaʊzᵻz ðɪ ˈoʊld klˈɑːk.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/h/house/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 181427,
+          "original_sha256": "8f4e2f1939d85def99590444e7d33ab99c5cd4c2ee0b5efabd10af3e88792de9",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.1208,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 99427,
+          "new_sha256": "51b0b256e909c684a6c2fbf882bdc69c2db7282a78fd78303b76ec05bd7ec378",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "2a3a5832b4eeb7fc27a6d7055d464af4b6d77383ccd9b3c35735a33e02ef14be",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7903,
+          "correlation": 0.996524,
+          "rms_delta_db": -0.4389,
+          "peak": 0.69698,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "106d8851ab3a78200443cf0ec84e2bc04519200f92d5a894258c7f9957756380",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "e3dbd13d81e75a33b9d81546c9ecb45dbeddba9967876a758c3275322de4bcd8",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3324,
+          "correlation": 0.994519,
+          "rms_delta_db": -0.4358,
+          "peak": 0.71819,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "4a54e70bc629c046697e3e4ff9c82018f483baf8b65c2fdec04eba04601491d5",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 12716,
+          "original_sha256": "0a2dabdd1f7e41968be5ae400a9703757b9ee6575f3fbf4c78aebc0a9e5828be",
+          "duration_ms": 1502.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6086,
+          "correlation": 0.996454,
+          "rms_delta_db": -0.4529,
+          "peak": 0.69776,
+          "method": "mp3_48",
+          "new_bytes": 9596,
+          "new_sha256": "17e38061504009ccf69fb16910ca6bc7a4812930309119c7b36eed97de791321",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "75c603bf22582d63417711e69c52680ff072047ba1467bc39a57289609612946",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.568,
+          "correlation": 0.996378,
+          "rms_delta_db": -0.4569,
+          "peak": 0.69498,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "a3b020782da7b327a008053b28a874b8ae2eb828ae78dabdd2932a7d8da7e6f1",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "9d673136be98bfc97c8cf7a8f61f9b5f97f98e9919baaa78fa41ca4130a097a5",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6536,
+          "correlation": 0.995194,
+          "rms_delta_db": -0.4585,
+          "peak": 0.71689,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "0f4ee69c1d40a6cf868b6125dad790c05886752fc56c88cb5be8838f4fca3702",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 207249,
+          "original_sha256": "c8627a21dc2b874faad407b6e61ab220645e8a388d855d134a86a04ec3067ff4",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.8591,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 104737,
+          "new_sha256": "fda91665fcacd06aafbfadbc45e15268228370c97db03d3306f3fe05397f827a",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "52e12c0ac8b275a3b3d8f56039946a7df894f62de03d880507a6d3b086fbe4e9",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3201,
+          "correlation": 0.996993,
+          "rms_delta_db": -0.4312,
+          "peak": 0.70604,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "f260f02bfedf5adda82861345de7101f7d7c1a92b510d9ad4c4dc28cace74577",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "bcb75faaa48da7ff0328f638ce91d117a4e346551a3e963c128cc42ec858b92d",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5968,
+          "correlation": 0.996256,
+          "rms_delta_db": -0.4294,
+          "peak": 0.72194,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "f50675fb0afefca40541761616db499dedac862e92d347b310940b1bbea16448",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "e59280651396163c03e0ddfc7687611a39c62968714c6aecbdfc721dc50b71b7",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2775,
+          "correlation": 0.99703,
+          "rms_delta_db": -0.4351,
+          "peak": 0.71093,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "d54d5d409724ad19a542fd60a8aea209abee46eea00da64db328c0666a9640b7",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "5c3c38ae757269df3d65ef23207e45482987358f2ea319f3ee8cf0a81c4b771c",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0309,
+          "correlation": 0.996987,
+          "rms_delta_db": -0.4724,
+          "peak": 0.73209,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "9d5204451197df19207d287ee8d18c293979a0fe975e4758e05d14650a13d3e0",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "92e2fb9ccf94af0c53c6b5b97e8474dbcc0ba9412444eb708fa7ca88c7958ab3",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0383,
+          "correlation": 0.995725,
+          "rms_delta_db": -0.4504,
+          "peak": 0.7019,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "b266d3e0a1175e043d11b6afb05bb337e225b39d24fe5baa14989b18d75c8cbf",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 185365,
+          "original_sha256": "50ceeffa74faa45c9da53584a9763a72b57b9078b2c0f9d5d76ea593f39cc9ae",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.6913,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 101460,
+          "new_sha256": "37892a9ae2a941445f6eeec949d0a0d64a4cb422d3e402564fbe4d1b9e643a30",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "484f8fcfaa729c6ea5f67e8c9700f09eddef54ca98cc18456dbe1078a92cc844",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1076,
+          "correlation": 0.994299,
+          "rms_delta_db": -0.4625,
+          "peak": 0.69169,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "bc6f80e804cc7aa7ebb66206f0a2dce688f9b74ad6ac20f2e22c3752a474ce76",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "096a503873049e4694aac266a60f4f0325bacaa3af2139c158cd43d2d82c1adb",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6236,
+          "correlation": 0.995229,
+          "rms_delta_db": -0.4753,
+          "peak": 0.68652,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "6a84ac7178afbacd30132c365369ffb32e80a01aa57384b0a4682a10ed08ca03",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "513fcdbf298e722a237cbcabf10b45884cb87d662250cdc6a8b568c83afbe0c2",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3907,
+          "correlation": 0.996028,
+          "rms_delta_db": -0.4421,
+          "peak": 0.70187,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "b6f3beac28a3e17ed67e0a2ecf42e4a60551beda875f67950550cace91af1702",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "57b8033ff846c3e5be7af9fb07326af6aad3fa67cf09fe134f0bb280a4f3114a",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.7737,
+          "correlation": 0.993793,
+          "rms_delta_db": -0.4771,
+          "peak": 0.71161,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "989e19d4613f3e2c5b1f36842516585b031b02b1e684d104876d5a6c2e0eb386",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "a07ef7ddb78802a941f1a98b1eb906938428965a3c1a074011e98ef822a9ede3",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.835,
+          "correlation": 0.996416,
+          "rms_delta_db": -0.4272,
+          "peak": 0.70339,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "5595b1b58a364d2b3896a50057ff23a52727c8b73c6a0bfc998788ed800b000e",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 182176,
+          "original_sha256": "06b880eb8f389ee3f299711f8cf927072cd92ce28af40112a9e1eedc904f0585",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.5692,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 96552,
+          "new_sha256": "750dfdc8a0398d5efbca1dc4f331e6cf891b2666b33976425206306fcd396e7a",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 20780,
+          "original_sha256": "23d51673f66a23ab86b5e219708f04e3c1dd618962fcec1e2c3dbfcdc0bc648e",
+          "duration_ms": 2505.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8689,
+          "correlation": 0.996654,
+          "rms_delta_db": -0.4436,
+          "peak": 0.69233,
+          "method": "mp3_48",
+          "new_bytes": 15644,
+          "new_sha256": "a300a519c96e4227afeebf06e30753e6bf984c99c8e11c8fda2e28183de9419c",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "21fbc5cf1f750fae6fc23984316af6a19d5cf82596f85e45ac59addfcdba8779",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2896,
+          "correlation": 0.996214,
+          "rms_delta_db": -0.4881,
+          "peak": 0.6985,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "7e355e448b9e5bbb9ed52c449672f9c2469eb384b0c2006b1c6cfba12b0c3590",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "e78c6fce16f70cf393ff02867bd4516f3273d5edabb15437498d42c2f74ae1a4",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9663,
+          "correlation": 0.995588,
+          "rms_delta_db": -0.4509,
+          "peak": 0.71238,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "fe811b5f7f9cde9b4d91f4c2f963b5ba9b20d113169c1f4a40da8dac994dbc4c",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "fd9ef630af9eb3d0d163d21b482040a21669a98eaa98102b96c1b83580f3a466",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0811,
+          "correlation": 0.996879,
+          "rms_delta_db": -0.4485,
+          "peak": 0.70008,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "2b6fbb989ac22717fb7b496f7d0de0e66385b5d8988871b754e2c6caefc2e812",
+          "changed": true
+        },
+        {
+          "path": "words/h/house/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20012,
+          "original_sha256": "fd3b5169072a84ce87cc03f25f149b57240a4081af61ef883f5a67d2e08470fc",
+          "duration_ms": 2420.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1154,
+          "correlation": 0.996765,
+          "rms_delta_db": -0.419,
+          "peak": 0.70868,
+          "method": "mp3_48",
+          "new_bytes": 15068,
+          "new_sha256": "9fde786f412f9a44e71d8855bc5591a5f55d8f64207b4cadc7936311a1763e4b",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "pronunciations": [
+    {
+      "pos": "n.",
+      "ipa": "/haʊs/",
+      "audio": "audio/word.mp3"
+    },
+    {
+      "pos": "v.",
+      "ipa": "/haʊz/",
+      "audio": "audio/word_verb.mp3"
+    }
+  ]
 }
