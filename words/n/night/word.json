@@ -2,26 +2,152 @@
   "word_id": "ox3000-night",
   "word": "night",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/naɪt/",
+  "syllables": [
+    "night"
+  ],
+  "display_word": "night",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "night-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The part of the day when it is dark and people usually sleep.",
+      "definition_zh": "夜晚；夜间",
+      "grammar_zh": "at night；last night；all night。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "安静的房屋在月亮和星星下，蓝色月光突出夜晚。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I usually sleep well at night.",
+          "zh": "我通常晚上睡得很好。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "at night",
+              "phrase": "at night",
+              "zh": "在夜间"
+            }
+          ]
+        },
+        {
+          "en": "The stars were bright last night.",
+          "zh": "昨晚星星很亮。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She works at night.",
+          "zh": "她夜间工作。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It rained all night.",
+          "zh": "雨下了一整夜。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The street is quiet at night.",
+          "zh": "夜间街道很安静。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "night-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "An evening when people do a particular activity or go out.",
+      "definition_zh": "（有特定活动的）夜晚；一晚的活动",
+      "grammar_zh": "a night out；movie night。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "朋友们在餐厅度过愉快的一晚，蓝色台灯和窗外夜色相映。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We had a great night out.",
+          "zh": "我们外出度过了非常愉快的一晚。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "night out",
+              "phrase": "night out",
+              "zh": "夜晚外出活动"
+            }
+          ]
+        },
+        {
+          "en": "Friday is our movie night.",
+          "zh": "星期五是我们的电影之夜。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They planned a game night.",
+          "zh": "他们计划安排一个游戏之夜。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It was a fun night with friends.",
+          "zh": "那是与朋友共度的有趣夜晚。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We enjoyed a quiet night at home.",
+          "zh": "我们在家享受了一个安静的夜晚。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "night",
+      "nights"
+    ],
+    "note_zh": "名词，指夜晚、夜间或特定晚上的活动；gh 在此不发音。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "day",
+      "meaning_zh": "白天"
+    },
+    {
+      "word": "evening",
+      "meaning_zh": "晚上"
+    }
+  ],
   "source_entries": [
     {
       "entry": "night",
@@ -29,7 +155,502 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): N AY1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 52,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "day": [
+        "day"
+      ],
+      "when": [
+        "when"
+      ],
+      "it": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "and": [
+        "and"
+      ],
+      "people": [
+        "people"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "I": [
+        "i"
+      ],
+      "well": [
+        "well"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ],
+      "stars": [
+        "star"
+      ],
+      "were": [
+        "be"
+      ],
+      "bright": [
+        "bright"
+      ],
+      "last": [
+        "last"
+      ],
+      "She": [
+        "she"
+      ],
+      "works": [
+        "work"
+      ],
+      "It": [
+        "it"
+      ],
+      "rained": [
+        "rain"
+      ],
+      "all": [
+        "all"
+      ],
+      "street": [
+        "street"
+      ],
+      "quiet": [
+        "quiet"
+      ],
+      "An": [
+        "an"
+      ],
+      "evening": [
+        "evening"
+      ],
+      "do": [
+        "do"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "or": [
+        "or"
+      ],
+      "go": [
+        "go"
+      ],
+      "out": [
+        "out"
+      ],
+      "We": [
+        "we"
+      ],
+      "had": [
+        "have"
+      ],
+      "great": [
+        "great"
+      ],
+      "Friday": [
+        "friday"
+      ],
+      "our": [
+        "our"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "They": [
+        "they"
+      ],
+      "planned": [
+        "plan"
+      ],
+      "game": [
+        "game"
+      ],
+      "was": [
+        "be"
+      ],
+      "fun": [
+        "fun"
+      ],
+      "with": [
+        "with"
+      ],
+      "friends": [
+        "friend"
+      ],
+      "enjoyed": [
+        "enjoy"
+      ],
+      "home": [
+        "home"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"night\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "night",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.33,
+        "rms_dbfs": -16.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I usually sleep well at night.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The stars were bright last night.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.28,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She works at night.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -20.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "It rained all night.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.37,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The street is quiet at night.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -20.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We had a great night out.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Friday is our movie night.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -19.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "They planned a game night.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "It was a fun night with friends.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We enjoyed a quiet night at home.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -17.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/n/night/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 170113,
+          "original_sha256": "050d2ae133ccfad5379bb1fd9e099666e8ba1adf34d020abb5c5302266ef9ac7",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.788,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 99048,
+          "new_sha256": "8a0319e1c004791477440334443fa4758d2177f748d39b3000de90e08685504a",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "0059fa197f83398ccb62b948e7831fbd306260edf1dcaedc55affddf975a9fe7",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8227,
+          "correlation": 0.993618,
+          "rms_delta_db": -0.431,
+          "peak": 0.71725,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "223c3511098d59637bb6e8ac7808e2f6c657c86a0e9c4c0ec5ebc7257bff6a3f",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "09c8227227c077e5f17e7e0e5d9e6b1354ed98f3efc5afed1fc237505f864d6a",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0373,
+          "correlation": 0.994052,
+          "rms_delta_db": -0.4385,
+          "peak": 0.68582,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "64908809f755f6a31e093f043dc6bf368689e40cb54c5160e93274f5a8d13c25",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 12140,
+          "original_sha256": "ef36ae7da29f1ad51dba7e4df1206e78397c486243b3a320efb2f3e3e93fe3de",
+          "duration_ms": 1438.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3557,
+          "correlation": 0.996109,
+          "rms_delta_db": -0.4391,
+          "peak": 0.71078,
+          "method": "mp3_48",
+          "new_bytes": 9164,
+          "new_sha256": "f0c1107f03ca538ff8b7f9dce9dbf2c092fa0d7ed6602f9db4d4bb1b58ef83a1",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "f5c1372e3fd178ca4350226d132dd22cde7d65f9b16f0f38f1a3f114a59a0a95",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4492,
+          "correlation": 0.997419,
+          "rms_delta_db": -0.4774,
+          "peak": 0.67836,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "8f3c112b3a2862e072eb85e3c2230f569cc41d82b40f29ee82eb6de222feea06",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "20b7fc85d5548f89edc26d0d24cd039b9c5c92a7cc3f1a110995122d232eb2ec",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5905,
+          "correlation": 0.995149,
+          "rms_delta_db": -0.4686,
+          "peak": 0.69945,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "8c44240e3219377c5026de6a8e85f5129329d658aa2c6f440ffa1c3e24262fc5",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 222506,
+          "original_sha256": "01ab5f226f5d80b40167ca2885721c2790cd5b368d7f53d4e70c8e2c3b4ca8fb",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.1847,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 109407,
+          "new_sha256": "2c942b28fecc85050db69bbb55d9a9035b7c94099fee34fc2fbc74f7116c4226",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "0654f21b5a4499d1f9d1b3aec5940c81a272a28cb1f87f210f856b04703d5e46",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8386,
+          "correlation": 0.996689,
+          "rms_delta_db": -0.4661,
+          "peak": 0.73757,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "979b27565b311edcf114bdf8fc02896cfee54c2c89461f6d46587a3512a4b3b6",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "59195745d1d78493ca674e6e16fc5250abbd10e61170f312a866a791f47ea579",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8517,
+          "correlation": 0.996639,
+          "rms_delta_db": -0.4564,
+          "peak": 0.72762,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "d6c37e5cbf90bc38ff27dd8fc48a164c6204f15e7f637189f917d787fa4d4b19",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "7334c50da6e9e2f73eb2afb4f5ae2da4b0a89457c9a381da211d967ee92edc56",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7048,
+          "correlation": 0.996561,
+          "rms_delta_db": -0.4671,
+          "peak": 0.69577,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "98bcb0720c7859f5a3fbfc0a705b3600f3200f82fd664503e89656c5041eac49",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "5da161732ead3d77a0925a62e888c296608a860aab1281f2f3ed02e4ef8e76f4",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1704,
+          "correlation": 0.995985,
+          "rms_delta_db": -0.468,
+          "peak": 0.69991,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "dfa56893d6b7f15aeac5a2887af2f9e92ebcec76cff89d282a2a31bfd09435a6",
+          "changed": true
+        },
+        {
+          "path": "words/n/night/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "d95647ae61cdae454a78be21523904c12211f6fccc0b267b838afa0bc87d681f",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1443,
+          "correlation": 0.99686,
+          "rms_delta_db": -0.4346,
+          "peak": 0.71676,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "46d6f05e4e200661527e64942e6b13df363b540c3a2076f330b74bf54a8696a7",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

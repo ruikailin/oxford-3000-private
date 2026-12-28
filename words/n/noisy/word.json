@@ -2,26 +2,118 @@
   "word_id": "ox3000-noisy",
   "word": "noisy",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈnɔɪzi/",
+  "syllables": [
+    "nois",
+    "y"
+  ],
+  "display_word": "noisy",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "derivational",
+    "parts": [
+      {
+        "part": "noise",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "unwanted sound",
+        "meaning_zh": "噪音"
+      },
+      {
+        "part": "-y",
+        "type_en": "Adjective-forming suffix",
+        "type_zh": "形容词后缀",
+        "meaning_en": "full of",
+        "meaning_zh": "充满……的"
+      }
+    ],
+    "combined_meaning_zh": "吵闹的",
+    "note_zh": "noise 去掉末尾不发音的 e，再加 -y，构成 noisy（吵闹的）。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "noisy-01",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Making a lot of sound, especially sound that people do not want to hear.",
+      "definition_zh": "吵闹的；嘈杂的",
+      "grammar_zh": "a noisy room；a noisy street。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "教室里许多学生兴奋交谈，蓝色声波突出嘈杂。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The classroom is very noisy.",
+          "zh": "教室非常吵闹。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They live on a noisy street.",
+          "zh": "他们住在一条嘈杂的街道上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "noisy street",
+              "phrase": "noisy street",
+              "zh": "嘈杂的街道"
+            }
+          ]
+        },
+        {
+          "en": "The machine is too noisy.",
+          "zh": "机器太吵了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children became noisy.",
+          "zh": "孩子们变得吵闹起来。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The restaurant gets noisy at night.",
+          "zh": "餐厅晚上变得很嘈杂。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "noisy",
+      "noisier",
+      "noisiest"
+    ],
+    "note_zh": "形容词，表示吵闹的、声音大的；由 noise 去掉末尾 e 再加 -y 构成。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "noise",
+      "meaning_zh": "噪音"
+    },
+    {
+      "word": "quiet",
+      "meaning_zh": "安静的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "noisy",
@@ -29,7 +121,287 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): N OY1 Z IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 30,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Making": [
+        "make"
+      ],
+      "a": [
+        "a"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "that": [
+        "that"
+      ],
+      "people": [
+        "people"
+      ],
+      "do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "want": [
+        "want"
+      ],
+      "to": [
+        "to"
+      ],
+      "hear": [
+        "hear"
+      ],
+      "The": [
+        "the"
+      ],
+      "classroom": [
+        "classroom"
+      ],
+      "is": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "noisy": [
+        "noisy"
+      ],
+      "They": [
+        "they"
+      ],
+      "live": [
+        "live"
+      ],
+      "on": [
+        "on"
+      ],
+      "street": [
+        "street"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "too": [
+        "too"
+      ],
+      "children": [
+        "child"
+      ],
+      "became": [
+        "become"
+      ],
+      "restaurant": [
+        "restaurant"
+      ],
+      "gets": [
+        "get"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"noisy\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "noisy",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -16.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The classroom is very noisy.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "They live on a noisy street.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The machine is too noisy.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The children became noisy.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The restaurant gets noisy at night.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -20.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/n/noisy/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 291187,
+          "original_sha256": "cf52f365b5493870a613258a4a5f4cee7f56c6fbc9dcf2a4f1972859d95c3cca",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.4409,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 146809,
+          "new_sha256": "1d4b468b92789f5b1030af024c609513529c9b0ee91fe70998328d6492eedf75",
+          "changed": true
+        },
+        {
+          "path": "words/n/noisy/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "d6433aed7a9ad42a4c61b86c5394a0582f72d2d52c921fb309c3550f7bf09829",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9226,
+          "correlation": 0.996646,
+          "rms_delta_db": -0.4439,
+          "peak": 0.69443,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "a8c77526a4dcbe81540403f45417bc3c2d9c30ff1c107a3fd5401360c0a55dcb",
+          "changed": true
+        },
+        {
+          "path": "words/n/noisy/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "69dd475215190b3f3960290eec0de399992188465cddb5c088007cc38c47aad9",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1194,
+          "correlation": 0.995857,
+          "rms_delta_db": -0.4666,
+          "peak": 0.70023,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "2c936a39dbfafe997bc7ba20d700808da9934d35f590328140419f6f8dc8e1dd",
+          "changed": true
+        },
+        {
+          "path": "words/n/noisy/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "2e7c21d31c89763d38a4843ebc79ad3d2e29ff515aca8ea87630822cf63259fd",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9649,
+          "correlation": 0.995477,
+          "rms_delta_db": -0.4353,
+          "peak": 0.70497,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "222f707c23b2edc3f30dca6969dc529b6dad64daf69e1016f3923106cde1b379",
+          "changed": true
+        },
+        {
+          "path": "words/n/noisy/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "af98123fe1a1dd31f762d54a5f95bd2e135fe75f576e1ebaaf06094990d455e3",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7188,
+          "correlation": 0.995005,
+          "rms_delta_db": -0.4214,
+          "peak": 0.71515,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "ed1e4b2dbc00b8d85900cfc4bd9471f27f0d8187eb96ab00b66458aa2b75409a",
+          "changed": true
+        },
+        {
+          "path": "words/n/noisy/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "d8d993afa199511c658b6d57a4536163bcd5cc8a00dbe6c7e8fddbccdd1a98aa",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.6393,
+          "correlation": 0.993477,
+          "rms_delta_db": -0.4609,
+          "peak": 0.70168,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "456aaef439004fc1c3a5609556b6bc1b53e496fb6ca728ab8f840e681eead37f",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

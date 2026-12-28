@@ -2,26 +2,116 @@
   "word_id": "ox3000-no-one",
   "word": "no one",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "pron."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈnoʊ wʌn/",
+  "syllables": [
+    "no",
+    "one"
+  ],
+  "display_word": "no one",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "indefinite_pronoun_phrase",
+    "parts": [
+      {
+        "part": "no",
+        "type_en": "Negative determiner",
+        "type_zh": "否定限定词",
+        "meaning_en": "not any",
+        "meaning_zh": "没有"
+      },
+      {
+        "part": "one",
+        "type_en": "Pronoun",
+        "type_zh": "代词",
+        "meaning_en": "a person",
+        "meaning_zh": "一个人"
+      }
+    ],
+    "combined_meaning_zh": "没有人",
+    "note_zh": "no + one 为不定代词短语，通常分开拼写。虽然由两个单词组成，本项目按字母总数 5 归类。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "no-one-01",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "Not any person.",
+      "definition_zh": "没有人；无人",
+      "grammar_zh": "no one knows；no one else。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "房间内所有椅子都空着，蓝色椅面突出无人出现。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "No one is in the room.",
+          "zh": "房间里没有人。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "No one knows the answer.",
+          "zh": "没有人知道答案。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "No one knows",
+              "phrase": "No one knows",
+              "zh": "没有人知道"
+            }
+          ]
+        },
+        {
+          "en": "I saw no one outside.",
+          "zh": "我在外面没看到任何人。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "No one came to the door.",
+          "zh": "没有人来到门口。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is no one else here.",
+          "zh": "这里没有其他人了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "no one"
+    ],
+    "note_zh": "不定代词，表示没有人，后接单数谓语；美式通常写 no one（两个单词）；与 nobody 同义。项目稳定 ID 为 no-one。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "nobody",
+      "meaning_zh": "没有人"
+    },
+    {
+      "word": "anyone",
+      "meaning_zh": "任何人"
+    }
+  ],
   "source_entries": [
     {
       "entry": "no one",
@@ -29,7 +119,261 @@
       "pos": "pron."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): N OW1 W AH0 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 21,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Not": [
+        "not"
+      ],
+      "any": [
+        "any"
+      ],
+      "person": [
+        "person"
+      ],
+      "No": [
+        "no"
+      ],
+      "one": [
+        "one"
+      ],
+      "is": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "room": [
+        "room"
+      ],
+      "knows": [
+        "know"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "I": [
+        "i"
+      ],
+      "saw": [
+        "see"
+      ],
+      "no": [
+        "no"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "came": [
+        "come"
+      ],
+      "to": [
+        "to"
+      ],
+      "door": [
+        "door"
+      ],
+      "There": [
+        "there"
+      ],
+      "else": [
+        "else"
+      ],
+      "here": [
+        "here"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"no-one\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "no-one",
+        "phonemes": "nˈoʊ wʌn",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -16.97,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes nˈoʊ wʌn",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "No one is in the room.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.46,
+        "rms_dbfs": -17.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "No one knows the answer.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I saw no one outside.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -19.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "No one came to the door.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -16.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There is no one else here.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -16.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/n/no-one/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 158365,
+          "original_sha256": "25a4eb98d36eb2407e24e1250909c90426bcb2bb611a1005e3d4f57c2ede35e4",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.448,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 100440,
+          "new_sha256": "a7d0b0a5fd0a00a2289410ca9d06d65c6f0f3af72908d5ae29f3a266743340be",
+          "changed": true
+        },
+        {
+          "path": "words/n/no-one/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "f93b08f126739f5571aac616e036122b94c758c7246ce4dfdc038ba6d9994470",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.995,
+          "correlation": 0.994229,
+          "rms_delta_db": -0.4968,
+          "peak": 0.67124,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "28fd5953a841400fd77b6a886917a69484e1f18f32194b8527385d25fbecfdb1",
+          "changed": true
+        },
+        {
+          "path": "words/n/no-one/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "27b97e360a3d27c971983fcc5bf53efb43c2a6123062defa1a827b71299c268a",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5079,
+          "correlation": 0.996278,
+          "rms_delta_db": -0.4622,
+          "peak": 0.71616,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "a8afab43d17323bc9ba556fdbf674074090fa1bb2e0fcfa8363b1a0ee1f3734d",
+          "changed": true
+        },
+        {
+          "path": "words/n/no-one/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "4d6980e0f0edc1e112048475e6394c4139d251c6a9837b4fccf2a3179b0b4df1",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1282,
+          "correlation": 0.995751,
+          "rms_delta_db": -0.446,
+          "peak": 0.6915,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "761437045eaa14dda5b807ac7ffd8f635940ff82a2310f15fb9fc50cbdc33177",
+          "changed": true
+        },
+        {
+          "path": "words/n/no-one/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "dad6dcfbc42eeb88824d917795e5068ad2266ad2bf507ad42e91492045b65271",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.1473,
+          "correlation": 0.997809,
+          "rms_delta_db": -0.4375,
+          "peak": 0.70461,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "dd426bfb7463cb2e7db897b128a19f9df16017a24c5035d0e66de73b6b62fc5f",
+          "changed": true
+        },
+        {
+          "path": "words/n/no-one/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "e7315eb2d03c72c7ea302a5776175e39d946b1c0cbd93f5d1043c1a639f3c3a3",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7417,
+          "correlation": 0.996479,
+          "rms_delta_db": -0.4389,
+          "peak": 0.7078,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "3dd33616af6a27c4603430ebb796117611b94eb3c932690f1d56e1c24d031043",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

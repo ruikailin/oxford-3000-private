@@ -2,26 +2,152 @@
   "word_id": "ox3000-noise",
   "word": "noise",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/nɔɪz/",
+  "syllables": [
+    "noise"
+  ],
+  "display_word": "noise",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "noise-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A sound that you hear, especially one that is sudden or difficult to recognize.",
+      "definition_zh": "声音；响声",
+      "grammar_zh": "hear a noise；a strange noise。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色锅掉落发出响声，人正在听见这个声音。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I heard a noise outside.",
+          "zh": "我听见外面有响声。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "What was that noise?",
+          "zh": "那是什么声音？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The machine made a strange noise.",
+          "zh": "机器发出了奇怪的声音。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "strange noise",
+              "phrase": "strange noise",
+              "zh": "奇怪的响声"
+            }
+          ]
+        },
+        {
+          "en": "A loud noise woke me up.",
+          "zh": "一声巨响把我吵醒了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There was a noise behind the door.",
+          "zh": "门后传来了一阵响声。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "noise-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Sound that people do not want to hear, especially when it is loud or continues for a long time.",
+      "definition_zh": "噪音；喧闹声",
+      "grammar_zh": "make noise；traffic noise；reduce noise。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人捂住耳朵，蓝色声波表示道路施工的持续噪音。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There is too much noise here.",
+          "zh": "这里噪音太大了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please do not make noise.",
+          "zh": "请不要制造噪音。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "make noise",
+              "phrase": "make noise",
+              "zh": "制造噪音"
+            }
+          ]
+        },
+        {
+          "en": "Traffic noise keeps us from sleeping.",
+          "zh": "交通噪音让我们无法入睡。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to reduce the noise.",
+          "zh": "我们需要减少噪音。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children were making a lot of noise.",
+          "zh": "孩子们正在制造很大的噪音。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "noise",
+      "noises"
+    ],
+    "note_zh": "名词，可以指声音，尤其是令人不快或干扰人的噪声；可数时指某种声音，不可数时指整体噪声。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "sound",
+      "meaning_zh": "声音"
+    },
+    {
+      "word": "quiet",
+      "meaning_zh": "安静的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "noise",
@@ -29,7 +155,529 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): N OY1 Z. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 61,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "that": [
+        "that"
+      ],
+      "you": [
+        "you"
+      ],
+      "hear": [
+        "hear"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "one": [
+        "one"
+      ],
+      "is": [
+        "be"
+      ],
+      "sudden": [
+        "sudden"
+      ],
+      "or": [
+        "or"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "to": [
+        "to"
+      ],
+      "recognize": [
+        "recognize"
+      ],
+      "I": [
+        "i"
+      ],
+      "heard": [
+        "hear"
+      ],
+      "a": [
+        "a"
+      ],
+      "noise": [
+        "noise"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "What": [
+        "what"
+      ],
+      "was": [
+        "be"
+      ],
+      "The": [
+        "the"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "made": [
+        "make"
+      ],
+      "strange": [
+        "strange"
+      ],
+      "loud": [
+        "loud"
+      ],
+      "woke": [
+        "wake"
+      ],
+      "me": [
+        "me"
+      ],
+      "up": [
+        "up"
+      ],
+      "There": [
+        "there"
+      ],
+      "behind": [
+        "behind"
+      ],
+      "the": [
+        "the"
+      ],
+      "door": [
+        "door"
+      ],
+      "Sound": [
+        "sound"
+      ],
+      "people": [
+        "people"
+      ],
+      "do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "want": [
+        "want"
+      ],
+      "when": [
+        "when"
+      ],
+      "it": [
+        "it"
+      ],
+      "continues": [
+        "continue"
+      ],
+      "for": [
+        "for"
+      ],
+      "long": [
+        "long"
+      ],
+      "time": [
+        "time"
+      ],
+      "too": [
+        "too"
+      ],
+      "much": [
+        "much"
+      ],
+      "here": [
+        "here"
+      ],
+      "Please": [
+        "please"
+      ],
+      "make": [
+        "make"
+      ],
+      "Traffic": [
+        "traffic"
+      ],
+      "keeps": [
+        "keep"
+      ],
+      "us": [
+        "us"
+      ],
+      "from": [
+        "from"
+      ],
+      "sleeping": [
+        "sleep"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "reduce": [
+        "reduce"
+      ],
+      "children": [
+        "child"
+      ],
+      "were": [
+        "be"
+      ],
+      "making": [
+        "make"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"noise\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "noise",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -16.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I heard a noise outside.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -20.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "What was that noise?",
+        "duration_sec": 1.439,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -20.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The machine made a strange noise.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "A loud noise woke me up.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -20.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There was a noise behind the door.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -17.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "There is too much noise here.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -17.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Please do not make noise.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -20.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Traffic noise keeps us from sleeping.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -20.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We need to reduce the noise.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -16.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The children were making a lot of noise.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/n/noise/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 203882,
+          "original_sha256": "f7f363b55ac3619ce22a0d60670618cad5a12702e745404a7dfb3aa9e0511450",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.9094,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 114895,
+          "new_sha256": "0f1d000313c3a34cca73729d9e06f70b8585f13d3fc21f66e8f70d3dcb537ffb",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "5cd76d6a3d10897c11315c35404e867f94d009a22013263e1eec82c0f67e2f67",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4113,
+          "correlation": 0.996067,
+          "rms_delta_db": -0.4397,
+          "peak": 0.72988,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "ede3af49397ff01c391734f982d79616325642fd9587a27263f0a4c3c8e62a68",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 12140,
+          "original_sha256": "64654834e5adb048ef0abf8417a94cc67f2b7f960ddf38c8060ed2ad9d389523",
+          "duration_ms": 1438.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7287,
+          "correlation": 0.996559,
+          "rms_delta_db": -0.4501,
+          "peak": 0.7001,
+          "method": "mp3_48",
+          "new_bytes": 9164,
+          "new_sha256": "fa30fc80b1d7a1dcb5f2899cbad70b7f330108e5ed065c66e0bbc0b03ec4fb4a",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "27878e2090e2357a712ab504101bc8837be9de2756cce6ca34f51bc9dd50eefb",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5933,
+          "correlation": 0.996431,
+          "rms_delta_db": -0.4653,
+          "peak": 0.70918,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "81ce86f2b533efcb5a3ae82c1e565a00481095533b4027ce2e30a0a3892b03a0",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "9cc0476e28305d2dc23669066b4c06f5c54f84023b6c95196feaa780360be286",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3837,
+          "correlation": 0.995952,
+          "rms_delta_db": -0.4372,
+          "peak": 0.70041,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "ad93bf80af0145172d16ae997e51fa613f0c21e999c75ed7e8a1430bfc46724c",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "1f2eb42b248cc1b6b20d67c4d487dac3c297b787837900414767577729775530",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2306,
+          "correlation": 0.995902,
+          "rms_delta_db": -0.4579,
+          "peak": 0.73012,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "3ea7920e85fe63bdb4730444bf25f4a257533521dcb0d44542add8028a542313",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 261801,
+          "original_sha256": "3dd17a5bc1a987360a637d0b19108a0ed0d30ebea1e1e573c3f0dff81bb8a60f",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.1329,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 137859,
+          "new_sha256": "da20eb3216df7a78dd1dceaba28cdec7008d8bb3d352ce129878928b32660833",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "5a2d2f85bcf7050f2e97774f9cde5619658504e1cf088790b9d17671f34c18df",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.365,
+          "correlation": 0.997225,
+          "rms_delta_db": -0.4496,
+          "peak": 0.71444,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "1b07ba24c9b771acdb5a857763df499e8b05aecd698c1a926fa93f3932ebb6fd",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "5248ccfbdbcb2b8fbb87cd13d65b79ac8132185809e52cdea5dc138ad874dfb7",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2185,
+          "correlation": 0.996886,
+          "rms_delta_db": -0.4228,
+          "peak": 0.7,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "adbc9e095695daa78b04769664a3af7ce21dc904cb1d05926e2c80082efda337",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "a5c04a29a1b2ea2138d91dcd3b345bacc6970049400b2b1ad080ef9f0f3f7d49",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1597,
+          "correlation": 0.996955,
+          "rms_delta_db": -0.439,
+          "peak": 0.71376,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "e3bac70b3fcc75cb98ad9adfbcde16ad59c6376f34d9ce35d1c5a26bd1b8b68f",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "e1ec2f734956b664ce4360a8c2f6e9203a4e593a2e0048cb8c493faaf6713522",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7362,
+          "correlation": 0.996289,
+          "rms_delta_db": -0.4054,
+          "peak": 0.68635,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "a5b62d27c747bdfea832cbf2324fb8bc1d4ad59ceabb8ee2ec3acf752a135bea",
+          "changed": true
+        },
+        {
+          "path": "words/n/noise/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20396,
+          "original_sha256": "1bdefb387a12d73a6a36c8a5bf8145babc26dea1cef217fb3741867a3f9c705f",
+          "duration_ms": 2462.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0623,
+          "correlation": 0.995566,
+          "rms_delta_db": -0.4366,
+          "peak": 0.70694,
+          "method": "mp3_48",
+          "new_bytes": 15356,
+          "new_sha256": "39fef829a4d0890eb3a932743d98e0461dbc8cd53e8b3dd7ed5a805dc06ff53e",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
