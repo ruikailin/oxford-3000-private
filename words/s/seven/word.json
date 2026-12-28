@@ -2,26 +2,101 @@
   "word_id": "ox3000-seven",
   "word": "seven",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "number"
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈsɛvən/",
+  "syllables": [
+    "sev",
+    "en"
+  ],
+  "display_word": "seven",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "seven-01",
+      "pos": "number",
+      "level": "A1",
+      "pos_zh": "数词",
+      "definition_en": "The number after six and before eight.",
+      "definition_zh": "七；七个",
+      "grammar_zh": "seven days；seven years。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "恰好七个蓝色苹果和数字 7。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I have seven apples.",
+          "zh": "我有七个苹果。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There are seven days in a week.",
+          "zh": "一周有七天。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "seven days",
+              "phrase": "seven days",
+              "zh": "七天"
+            }
+          ]
+        },
+        {
+          "en": "She is seven years old.",
+          "zh": "她七岁了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need seven chairs.",
+          "zh": "我们需要七把椅子。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The class starts at seven.",
+          "zh": "课程七点开始。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "seven"
+    ],
+    "note_zh": "基数词，表示 7；序数词 seventh 表示第七。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "six",
+      "meaning_zh": "六"
+    },
+    {
+      "word": "eight",
+      "meaning_zh": "八"
+    }
+  ],
   "source_entries": [
     {
       "entry": "seven",
@@ -29,7 +104,278 @@
       "pos": "number"
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S EH1 V AH0 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 27,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "number": [
+        "number"
+      ],
+      "after": [
+        "after"
+      ],
+      "six": [
+        "six"
+      ],
+      "and": [
+        "and"
+      ],
+      "before": [
+        "before"
+      ],
+      "eight": [
+        "eight"
+      ],
+      "I": [
+        "i"
+      ],
+      "have": [
+        "have"
+      ],
+      "seven": [
+        "seven"
+      ],
+      "apples": [
+        "apple"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "days": [
+        "day"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "week": [
+        "week"
+      ],
+      "She": [
+        "she"
+      ],
+      "is": [
+        "be"
+      ],
+      "years": [
+        "year"
+      ],
+      "old": [
+        "old"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "chairs": [
+        "chair"
+      ],
+      "class": [
+        "class"
+      ],
+      "starts": [
+        "start"
+      ],
+      "at": [
+        "at"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"seven\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "seven",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I have seven apples.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -20.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "There are seven days in a week.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She is seven years old.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We need seven chairs.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.33,
+        "rms_dbfs": -19.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The class starts at seven.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -21.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/seven/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 98728,
+          "original_sha256": "5337f7e196d670badbd7f4cfac1f7cb1f8c63fb5855d351bf22baffc74998bf0",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.9883,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 57538,
+          "new_sha256": "8f2a3881ffec15eb33edd57988ee4404973dc834ba648bc0b3a1c502d12b43d7",
+          "changed": true
+        },
+        {
+          "path": "words/s/seven/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "e53bcae07c9f9828d234e3b4d49e8ae17f6dfb7d9dc392ba39dfc2bd37ef4bc8",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7989,
+          "correlation": 0.995399,
+          "rms_delta_db": -0.4598,
+          "peak": 0.69548,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "2c050a288d367b89d6e5939df9c6f852b9025c6de8a4d9e6bcb40e0503c62fa0",
+          "changed": true
+        },
+        {
+          "path": "words/s/seven/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "a9c1ab05438c0a97aa368d0e2aa571b3d8461ffc78fee0ee84fe366a2abb53d2",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8428,
+          "correlation": 0.995224,
+          "rms_delta_db": -0.4251,
+          "peak": 0.69854,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "09195a2eb60c3b195137783e76864adab56e65e876ee1c8ddea78acfa0b5e237",
+          "changed": true
+        },
+        {
+          "path": "words/s/seven/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "69151d842102d12c91cb39db9ccd54ef898a28785c2f7196c617cd3282303eb8",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4685,
+          "correlation": 0.997314,
+          "rms_delta_db": -0.45,
+          "peak": 0.70844,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "1931929e5f853fedc6b38deeab98a6f1b606c9462dfc1904c6316ca4887eddf2",
+          "changed": true
+        },
+        {
+          "path": "words/s/seven/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "20d697dff78a58994ac029de645a7041eaccf2f9fad6e76d96609304b6c63858",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5099,
+          "correlation": 0.996365,
+          "rms_delta_db": -0.4585,
+          "peak": 0.68181,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "1610954661844fca5cdfa81478d8d2245f5e55092e027556d03cf26998db4ded",
+          "changed": true
+        },
+        {
+          "path": "words/s/seven/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "2eade5b73b90c984bd40f0c199aef73bd9f67edc970f2983e3ae323e99f650f6",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2237,
+          "correlation": 0.995886,
+          "rms_delta_db": -0.438,
+          "peak": 0.71235,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "ab068ce3c2531e372d6c99f9332cf00f5fa60dca1705043519733110b41bee1c",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
