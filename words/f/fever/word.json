@@ -2,26 +2,153 @@
   "word_id": "ox3000-fever",
   "word": "fever",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈfivər/",
+  "syllables": [
+    "fe",
+    "ver"
+  ],
+  "display_word": "fever",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "fever-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A body temperature that is higher than normal, often because of illness.",
+      "definition_zh": "发热；发烧",
+      "grammar_zh": "have a fever；a high fever。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人躺在床上，蓝色温度计显示偏高的温度，用抽象刻度。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She has a fever.",
+          "zh": "她发烧了。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "has a fever",
+              "phrase": "has a fever",
+              "zh": "发烧"
+            }
+          ]
+        },
+        {
+          "en": "The child had a high fever last night.",
+          "zh": "孩子昨晚发高烧。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He stayed home because of a fever.",
+          "zh": "他因为发烧待在家里。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His fever lasted two days.",
+          "zh": "他发烧持续了两天。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her fever went down in the morning.",
+          "zh": "她的烧在早上退了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fever-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A state of very strong excitement about something.",
+      "definition_zh": "狂热；热潮（引申）",
+      "grammar_zh": "sports fever；a fever of excitement。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一群球迷兴奋挥舞蓝色旗帜。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Soccer fever spread through the town.",
+          "zh": "足球热潮席卷全镇。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The country was caught up in sports fever.",
+          "zh": "全国都陷入体育热潮。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sports fever",
+              "phrase": "sports fever",
+              "zh": "体育热潮"
+            }
+          ]
+        },
+        {
+          "en": "There was a fever of excitement before the game.",
+          "zh": "比赛前人们兴奋不已。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Shopping fever filled the city before the new year.",
+          "zh": "新年前全城掀起购物热潮。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The music festival created a fever of interest.",
+          "zh": "音乐节引发了一阵关注热潮。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "fever",
+      "fevers"
+    ],
+    "note_zh": "名词，表示体温升高、发热；也可比喻对某活动的狂热。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "ill",
+      "meaning_zh": "生病的"
+    },
+    {
+      "word": "temperature",
+      "meaning_zh": "体温"
+    }
+  ],
   "source_entries": [
     {
       "entry": "fever",
@@ -29,7 +156,532 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F IY1 V ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 62,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "body": [
+        "body"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "higher": [
+        "high"
+      ],
+      "than": [
+        "than"
+      ],
+      "normal": [
+        "normal"
+      ],
+      "often": [
+        "often"
+      ],
+      "because": [
+        "because"
+      ],
+      "of": [
+        "of"
+      ],
+      "illness": [
+        "illness"
+      ],
+      "She": [
+        "she"
+      ],
+      "has": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "fever": [
+        "fever"
+      ],
+      "The": [
+        "the"
+      ],
+      "child": [
+        "child"
+      ],
+      "had": [
+        "have"
+      ],
+      "high": [
+        "high"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ],
+      "He": [
+        "he"
+      ],
+      "stayed": [
+        "stay"
+      ],
+      "home": [
+        "home"
+      ],
+      "His": [
+        "his"
+      ],
+      "lasted": [
+        "last"
+      ],
+      "two": [
+        "two"
+      ],
+      "days": [
+        "day"
+      ],
+      "Her": [
+        "her"
+      ],
+      "went": [
+        "go"
+      ],
+      "down": [
+        "down"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "state": [
+        "state"
+      ],
+      "very": [
+        "very"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "excitement": [
+        "excitement"
+      ],
+      "about": [
+        "about"
+      ],
+      "something": [
+        "something"
+      ],
+      "Soccer": [
+        "soccer"
+      ],
+      "spread": [
+        "spread"
+      ],
+      "through": [
+        "through"
+      ],
+      "town": [
+        "town"
+      ],
+      "country": [
+        "country"
+      ],
+      "was": [
+        "be"
+      ],
+      "caught": [
+        "catch"
+      ],
+      "up": [
+        "up"
+      ],
+      "sports": [
+        "sport"
+      ],
+      "There": [
+        "there"
+      ],
+      "before": [
+        "before"
+      ],
+      "game": [
+        "game"
+      ],
+      "Shopping": [
+        "shopping"
+      ],
+      "filled": [
+        "fill"
+      ],
+      "city": [
+        "city"
+      ],
+      "new": [
+        "new"
+      ],
+      "year": [
+        "year"
+      ],
+      "music": [
+        "music"
+      ],
+      "festival": [
+        "festival"
+      ],
+      "created": [
+        "create"
+      ],
+      "interest": [
+        "interest"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"fever\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "fever",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She has a fever.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The child had a high fever last night.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -20.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He stayed home because of a fever.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "His fever lasted two days.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Her fever went down in the morning.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Soccer fever spread through the town.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -21.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The country was caught up in sports fever.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "There was a fever of excitement before the game.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Shopping fever filled the city before the new year.",
+        "duration_sec": 2.975,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -20.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The music festival created a fever of interest.",
+        "duration_sec": 3.103,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -21.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/f/fever/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 142969,
+          "original_sha256": "d008cac9b62fe13620bdc43f60de3c010343ec2a31a407bfff1fa955fa4a8ea8",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.5022,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 82819,
+          "new_sha256": "41f5e46c7622e6ca11aefcc955e735122a73b8af5ced5a9017a044a7c81afafb",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12140,
+          "original_sha256": "804eb63a8c41ca33b6c1f8fb15d0ffd62efae1480c5b033522b2c57e419a8c74",
+          "duration_ms": 1417.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5444,
+          "correlation": 0.995093,
+          "rms_delta_db": -0.4536,
+          "peak": 0.7056,
+          "method": "mp3_48",
+          "new_bytes": 9164,
+          "new_sha256": "aee873ed1a9f1be9cdea7bb77a73d61a91cdc1888bb1ac5f246f28cb8e0074fb",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "91b8b7a3d1b79d0a571dc0fc4e31ceb5d799e20d8b6c94e6af317364522ba04f",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0798,
+          "correlation": 0.994158,
+          "rms_delta_db": -0.456,
+          "peak": 0.70575,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "2be7e48997eb5bfe2af20058b0d7745c9a246c9ebdb4652bee1d1ce7d0338a0f",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "c5bd8cbb4b76ad6e2b6b86a1d394823c351f6172dac11b448573c5ef35156d32",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6154,
+          "correlation": 0.995061,
+          "rms_delta_db": -0.4482,
+          "peak": 0.71248,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "ed36192fcd2f61b2043949fc3cd3ef533e7808bf269e686700004769d9943ded",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "69ce9bf5599e5651ee204c471405186615d1c0ab87b9b88288a88dcdc293a767",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7874,
+          "correlation": 0.996474,
+          "rms_delta_db": -0.4231,
+          "peak": 0.71679,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "483b47045a988d64aaed1d21d4602586acc9b22a8a2dc146a448b4fe7b63eb7e",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "c66ed3e29c72371bdad02358e180ba9d472d0fa88a50c10edeb00e8bbbba4923",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8102,
+          "correlation": 0.996473,
+          "rms_delta_db": -0.4403,
+          "peak": 0.704,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "6a343103bdef10b6a4a50003d37adc4ece810dd1129f59fc01f2ff8409459273",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 187003,
+          "original_sha256": "3493795ec531cd6f0354936344139c020e7ae5b888732014cb336dc6f3a17542",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.7636,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 102181,
+          "new_sha256": "07433f526f65d639c633484fecd7ec9f5fee2005f5b54ecdedab79d3a76effaf",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "756e53f8250966e722b3748467c48298a6ad1ae699ecd0b92960a4a19587220b",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7921,
+          "correlation": 0.995477,
+          "rms_delta_db": -0.4696,
+          "peak": 0.69622,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "759cef381477e813a6766aed8f1395b7045f543c2761bc085b90f5df949e447e",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "fff979e4a72c7cf5e9968caaf6913493ab150ba668b4bd4e1b5f65e5fb35c41b",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7031,
+          "correlation": 0.995408,
+          "rms_delta_db": -0.4803,
+          "peak": 0.69384,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "51cac423a3c45bb99f68eb1e7b7fa00537f67e7fe11ca3e0d61324541bcf62ef",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 22700,
+          "original_sha256": "2e7970259f56a04c944677f11507fc40e1838d4e55b2497755c625baeebe9261",
+          "duration_ms": 2740.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6009,
+          "correlation": 0.99505,
+          "rms_delta_db": -0.4618,
+          "peak": 0.70945,
+          "method": "mp3_48",
+          "new_bytes": 17084,
+          "new_sha256": "841185bd2db52d41d6a24cbf683087f9e73ac3797d170fec0597666e1ebde585",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 24428,
+          "original_sha256": "1bc010dc05249fd3f601b5ef0ecc888cb9802a91c11ad5b98eb116c6b3532a38",
+          "duration_ms": 2974.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7989,
+          "correlation": 0.99528,
+          "rms_delta_db": -0.4455,
+          "peak": 0.71477,
+          "method": "mp3_48",
+          "new_bytes": 18380,
+          "new_sha256": "04853bc30e3a2275c8b6ad240b24afa4e8ec9e08698b6feef8d6f6ac3ebdb2b1",
+          "changed": true
+        },
+        {
+          "path": "words/f/fever/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 25580,
+          "original_sha256": "09901920bd048b9dcb77723d67ae56c35efeb17c4e27412a1efb42949413b7f1",
+          "duration_ms": 3102.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9358,
+          "correlation": 0.997555,
+          "rms_delta_db": -0.4183,
+          "peak": 0.71984,
+          "method": "mp3_48",
+          "new_bytes": 19244,
+          "new_sha256": "e8b116d172f759ba3bf803f12db7c961c7b31e70c96ac752a2c72228866b3e1a",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

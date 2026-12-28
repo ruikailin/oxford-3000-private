@@ -2,26 +2,358 @@
   "word_id": "ox3000-fight",
   "word": "fight",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/faɪt/",
+  "syllables": [
+    "fight"
+  ],
+  "display_word": "fight",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "fight-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To use physical force against another person or animal.",
+      "definition_zh": "打斗；搏斗",
+      "grammar_zh": "fight with someone；fight each other。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个戴拳套的运动员在受控比赛中对峙，无伤害细节。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The two boys started to fight.",
+          "zh": "两个男孩开始打架。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do not fight with your brother.",
+          "zh": "不要跟你哥哥打架。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fight with",
+              "phrase": "fight with",
+              "zh": "和……打斗"
+            }
+          ]
+        },
+        {
+          "en": "The dogs fought over the food.",
+          "zh": "两条狗为了食物打了起来。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He refused to fight.",
+          "zh": "他拒绝打斗。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The players should not fight on the field.",
+          "zh": "球员不应该在球场上打架。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fight-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A situation in which people use physical force against each other.",
+      "definition_zh": "打斗；搏斗；斗殴",
+      "grammar_zh": "have a fight；stop a fight。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两人争斗被第三人分开，蓝色停止手势，非血腥。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There was a fight outside the school.",
+          "zh": "学校外发生了一场打斗。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The teacher stopped the fight.",
+          "zh": "老师制止了打斗。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stopped the fight",
+              "phrase": "stopped the fight",
+              "zh": "制止打斗"
+            }
+          ]
+        },
+        {
+          "en": "They had a fight in the park.",
+          "zh": "他们在公园打了一架。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Nobody was hurt in the fight.",
+          "zh": "打斗中无人受伤。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He walked away from the fight.",
+          "zh": "他离开了打斗现场。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fight-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To argue strongly with someone because you disagree.",
+      "definition_zh": "争吵；争论",
+      "grammar_zh": "fight about something；fight over something。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "两个人在桌边意见不合，蓝色对话气泡相对，无暴力。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They fight about money.",
+          "zh": "他们为钱争吵。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We should not fight over small things.",
+          "zh": "我们不应为小事争吵。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fight over",
+              "phrase": "fight over",
+              "zh": "为……争吵"
+            }
+          ]
+        },
+        {
+          "en": "The children fought over a toy.",
+          "zh": "孩子们为一个玩具争吵。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I do not want to fight with you.",
+          "zh": "我不想和你吵架。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They often fight about who should do the work.",
+          "zh": "他们经常争论谁该做这项工作。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fight-04",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A strong argument between people who disagree.",
+      "definition_zh": "争吵；争执",
+      "grammar_zh": "a fight about；get into a fight。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "两人各持不同蓝框想法，表情争执。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "They had a fight about the plan.",
+          "zh": "他们为这个计划争吵。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "had a fight about",
+              "phrase": "had a fight about",
+              "zh": "为……争吵"
+            }
+          ]
+        },
+        {
+          "en": "The fight was about money.",
+          "zh": "争执是关于钱的。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She did not want another fight.",
+          "zh": "她不想再发生一次争吵。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We had a small fight yesterday.",
+          "zh": "我们昨天发生了一点争执。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The fight ended after they talked.",
+          "zh": "他们交谈后，争执平息了。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fight-05",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To try hard to achieve something or stop something harmful.",
+      "definition_zh": "奋斗；努力争取；对抗",
+      "grammar_zh": "fight for；fight against。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "人向蓝色目标旗努力攀登，象征奋斗。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We must fight for a better future.",
+          "zh": "我们必须为更好的未来奋斗。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fight for",
+              "phrase": "fight for",
+              "zh": "为……奋斗"
+            }
+          ]
+        },
+        {
+          "en": "They fight against poverty.",
+          "zh": "他们致力于消除贫困。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She fought for her rights.",
+          "zh": "她为自己的权利而奋斗。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The doctors fight disease every day.",
+          "zh": "医生们每天与疾病斗争。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He fought to keep his job.",
+          "zh": "他努力保住自己的工作。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fight-06",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A strong effort to achieve or prevent something.",
+      "definition_zh": "斗争；奋斗；抗争",
+      "grammar_zh": "the fight against；the fight for。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "志愿者共同搬动蓝色障碍物，表现努力克服困难。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The fight against disease continues.",
+          "zh": "对抗疾病的斗争仍在继续。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fight against disease",
+              "phrase": "fight against disease",
+              "zh": "对抗疾病"
+            }
+          ]
+        },
+        {
+          "en": "They joined the fight for equal rights.",
+          "zh": "他们加入了争取平等权利的斗争。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It was a long fight for a better life.",
+          "zh": "为更好的生活奋斗了很久。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We are winning the fight against waste.",
+          "zh": "我们在减少浪费的斗争中取得成效。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The group started a fight for change.",
+          "zh": "这个团体开始为改变而奋斗。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "fight",
+      "fights",
+      "fought",
+      "fighting"
+    ],
+    "note_zh": "不规则动词，过去式、过去分词均为 fought；名词表示打斗、争论或奋斗。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "argue",
+      "meaning_zh": "争论"
+    },
+    {
+      "word": "struggle",
+      "meaning_zh": "斗争"
+    }
+  ],
   "source_entries": [
     {
       "entry": "fight",
@@ -29,7 +361,1290 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F AY1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 116,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "use": [
+        "use"
+      ],
+      "physical": [
+        "physical"
+      ],
+      "force": [
+        "force"
+      ],
+      "against": [
+        "against"
+      ],
+      "another": [
+        "another"
+      ],
+      "person": [
+        "person"
+      ],
+      "or": [
+        "or"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "The": [
+        "the"
+      ],
+      "two": [
+        "two"
+      ],
+      "boys": [
+        "boy"
+      ],
+      "started": [
+        "start"
+      ],
+      "to": [
+        "to"
+      ],
+      "fight": [
+        "fight"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "with": [
+        "with"
+      ],
+      "your": [
+        "your"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "dogs": [
+        "dog"
+      ],
+      "fought": [
+        "fight"
+      ],
+      "over": [
+        "over"
+      ],
+      "the": [
+        "the"
+      ],
+      "food": [
+        "food"
+      ],
+      "He": [
+        "he"
+      ],
+      "refused": [
+        "refuse"
+      ],
+      "players": [
+        "player"
+      ],
+      "should": [
+        "should"
+      ],
+      "on": [
+        "on"
+      ],
+      "field": [
+        "field"
+      ],
+      "A": [
+        "a"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "in": [
+        "in"
+      ],
+      "which": [
+        "which"
+      ],
+      "people": [
+        "people"
+      ],
+      "each": [
+        "each"
+      ],
+      "other": [
+        "other"
+      ],
+      "There": [
+        "there"
+      ],
+      "was": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "school": [
+        "school"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "They": [
+        "they"
+      ],
+      "had": [
+        "have"
+      ],
+      "park": [
+        "park"
+      ],
+      "Nobody": [
+        "nobody"
+      ],
+      "hurt": [
+        "hurt"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "away": [
+        "away"
+      ],
+      "from": [
+        "from"
+      ],
+      "argue": [
+        "argue"
+      ],
+      "strongly": [
+        "strongly"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "because": [
+        "because"
+      ],
+      "you": [
+        "you"
+      ],
+      "disagree": [
+        "disagree"
+      ],
+      "about": [
+        "about"
+      ],
+      "money": [
+        "money"
+      ],
+      "We": [
+        "we"
+      ],
+      "small": [
+        "small"
+      ],
+      "things": [
+        "thing"
+      ],
+      "children": [
+        "child"
+      ],
+      "toy": [
+        "toy"
+      ],
+      "I": [
+        "i"
+      ],
+      "do": [
+        "do"
+      ],
+      "want": [
+        "want"
+      ],
+      "often": [
+        "often"
+      ],
+      "who": [
+        "who"
+      ],
+      "work": [
+        "work"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "argument": [
+        "argument"
+      ],
+      "between": [
+        "between"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "She": [
+        "she"
+      ],
+      "did": [
+        "do"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "ended": [
+        "end"
+      ],
+      "after": [
+        "after"
+      ],
+      "they": [
+        "they"
+      ],
+      "talked": [
+        "talk"
+      ],
+      "try": [
+        "try"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "achieve": [
+        "achieve"
+      ],
+      "something": [
+        "something"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "harmful": [
+        "harmful"
+      ],
+      "must": [
+        "must"
+      ],
+      "for": [
+        "for"
+      ],
+      "better": [
+        "better"
+      ],
+      "future": [
+        "future"
+      ],
+      "poverty": [
+        "poverty"
+      ],
+      "her": [
+        "her"
+      ],
+      "rights": [
+        "right"
+      ],
+      "doctors": [
+        "doctor"
+      ],
+      "disease": [
+        "disease"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "keep": [
+        "keep"
+      ],
+      "his": [
+        "his"
+      ],
+      "job": [
+        "job"
+      ],
+      "effort": [
+        "effort"
+      ],
+      "prevent": [
+        "prevent"
+      ],
+      "continues": [
+        "continue"
+      ],
+      "joined": [
+        "join"
+      ],
+      "equal": [
+        "equal"
+      ],
+      "It": [
+        "it"
+      ],
+      "long": [
+        "long"
+      ],
+      "life": [
+        "life"
+      ],
+      "are": [
+        "be"
+      ],
+      "winning": [
+        "win"
+      ],
+      "waste": [
+        "waste"
+      ],
+      "group": [
+        "group"
+      ],
+      "change": [
+        "change"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"fight\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "fight",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -21.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The two boys started to fight.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -20.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Do not fight with your brother.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The dogs fought over the food.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.35,
+        "rms_dbfs": -20.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He refused to fight.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -20.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The players should not fight on the field.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "There was a fight outside the school.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.94,
+        "rms_dbfs": -21.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The teacher stopped the fight.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -21.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "They had a fight in the park.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Nobody was hurt in the fight.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -17.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He walked away from the fight.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "They fight about money.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -19.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "We should not fight over small things.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The children fought over a toy.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "I do not want to fight with you.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.28,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "They often fight about who should do the work.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "They had a fight about the plan.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The fight was about money.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -19.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She did not want another fight.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -16.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We had a small fight yesterday.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The fight ended after they talked.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "We must fight for a better future.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "They fight against poverty.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -18.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "She fought for her rights.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The doctors fight disease every day.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "He fought to keep his job.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -19.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "The fight against disease continues.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -20.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "They joined the fight for equal rights.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "It was a long fight for a better life.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -20.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "We are winning the fight against waste.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The group started a fight for change.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -20.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/f/fight/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 161675,
+          "original_sha256": "74260a53c1f97edb6a78174bd8d6f44d7cd3ca3416704c41aec76f4d69f1d49e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.8271,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 93817,
+          "new_sha256": "37373f34e3403c5a976285b6bdf63dd9ae66587ac942e9443f66897760bdce8e",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "3c805a84ba67161f4e894367375d58ea246c82894d35f90413c01892170ede02",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9513,
+          "correlation": 0.995542,
+          "rms_delta_db": -0.4392,
+          "peak": 0.73275,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "5106c7d46e978150e8fb7133bf3981816c3380926a8c6f87df3e596124d50947",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "9d57f70e34554621bdf7e2ccb00661df2d547efc72b8fb380d4694b6ebccb95a",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4431,
+          "correlation": 0.994949,
+          "rms_delta_db": -0.4653,
+          "peak": 0.7073,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "f6766182d38f4af9e53deed1818773a451a1b5ca7c62bb0fa12c2646092c90f0",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "96467d6c6811dd52e622a653d0a5f6e90d588672b2f99550b7c1f6dcdb22c7a1",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.145,
+          "correlation": 0.995999,
+          "rms_delta_db": -0.4784,
+          "peak": 0.68024,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "3014c98a82773720bf31eef02b14a547317c5f5dcc915910f94cb22dfd81ffdb",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "dac9df9bcb78e4ee9f4316a16ff655c0357ad470602c11f7c6c2c3af1da8685a",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1202,
+          "correlation": 0.997134,
+          "rms_delta_db": -0.4671,
+          "peak": 0.70983,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "7d8ab446590a05bb7306bad8aa2c8b3a569d67359f6c310bda4d2c42cfb195b7",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "d4d4c81abd407fa2c2a32a9dcaaf0d66d409f171343ca4dd7f31219ec26d6237",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1083,
+          "correlation": 0.996904,
+          "rms_delta_db": -0.4481,
+          "peak": 0.71865,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "11d27d3b6c2b97cd1205715905ff9065813b072c197db22ec82dc8741f7b6742",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 145867,
+          "original_sha256": "cf1c4a6ee10408da2825463a1de1b533cc298f9ab3a096fac2fb363647e9dd20",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.7272,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 82632,
+          "new_sha256": "a6659a55861200d2a4e0f4fc93b7c3be0e56af9cc3a1d321f8506976f098b0b5",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "f9699c4db5899fcf5aee4ecf9a17b11f018e1cf20c22250686fe4855d928cda7",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8099,
+          "correlation": 0.99517,
+          "rms_delta_db": -0.417,
+          "peak": 0.63509,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "1aa692726a8fb96e3f8c3f765b903797e95ee97b5569ea12b9d0132718a78208",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "64567922656aee95ef4665d12dd826494cdb0a675ed12b8e346f34a837024bbf",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.256,
+          "correlation": 0.99605,
+          "rms_delta_db": -0.4507,
+          "peak": 0.70163,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "740d2fae7ad194f6da8eb597c0bb7a6f4da614d1487aca67fd3786ce51efd576",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "262e9f61a7c53f626f01877f525ce175b754ea8c7c4ff8755090f8ca61fd286e",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3727,
+          "correlation": 0.997246,
+          "rms_delta_db": -0.454,
+          "peak": 0.70105,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "0e645ff83b018fe5ca433cd81f48ceb53c021017cb75308337d637e534922aea",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "3720f149a6257d62d3b9ea8b5f04302b4d50f0aa500f4d984fadf1306f5176fc",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9471,
+          "correlation": 0.995492,
+          "rms_delta_db": -0.4396,
+          "peak": 0.71268,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "899ef678bd0b92567ed1dda595db8893286e03805aa7bd951b3d8418acf61c2b",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "975524295dd94a4fca98aed5ada5094bf847e8824e464d18937e5fb6191248c3",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.0378,
+          "correlation": 0.997714,
+          "rms_delta_db": -0.4289,
+          "peak": 0.70764,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "8e7b89f0ec8ecf21d736d93c56f4a5ff295f03310fa396dafb39bf9cfbaa4b67",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 149870,
+          "original_sha256": "1d34cf5fa962412e210264940321e99c938e76f400277c23227ea7275750c27e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.8774,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 90079,
+          "new_sha256": "192f86d63fede5436b6ab57badb89f717b38f9797001361da464e30e3022eb70",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "63fb1335f207d94b228ccdac7f591df8b0e5659a30b590827a947f4b9fa6f059",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.105,
+          "correlation": 0.997065,
+          "rms_delta_db": -0.4751,
+          "peak": 0.69339,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "2d71e8b158fbc0f502169699084d40dde657abefd5ffa72f91cfdbf42518a0f5",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "ece643832d309f775337da0c738514b55cce4932274c5f7b86b30e31eeb99a93",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0898,
+          "correlation": 0.99568,
+          "rms_delta_db": -0.4414,
+          "peak": 0.7003,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "c314ebe3fd11ad3bdc21e862fcaebf8e39a88095699da038cc3b6fcaf48a7fd0",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "a5005f2d4ad3c8c5a83ac1a6365270b9d71c12c86569459c50e8574bc48fcfa3",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0817,
+          "correlation": 0.995747,
+          "rms_delta_db": -0.4517,
+          "peak": 0.69941,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "2b728f7d26bcfaca85a2e1f79a7fa533ba1656210ffc548c12d745dea0f004da",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "a0f959525f0788eba63625057df538e9ef54daecf87a66c41de35bad1a4dc6d0",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2368,
+          "correlation": 0.997019,
+          "rms_delta_db": -0.4423,
+          "peak": 0.68579,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "095734f8856deb0b2a4dc0dc792038f34b2e820c40637e1b46df9235fe8a09ec",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20204,
+          "original_sha256": "c078d2eda082904cb0af37f6c689b6bbab4b4d9200b56705d685a91017bbfbe7",
+          "duration_ms": 2441.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7156,
+          "correlation": 0.996502,
+          "rms_delta_db": -0.4525,
+          "peak": 0.70731,
+          "method": "mp3_48",
+          "new_bytes": 15212,
+          "new_sha256": "9c333108ed9310c8dafce1af27c0a372dc6f7a81fb14b1089e2368c85788a4ef",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 160935,
+          "original_sha256": "66eda7760f1934dd730fc7b61a9745c1dc0939d126e8c2045a01f508f8d167cf",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.5518,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 94467,
+          "new_sha256": "bac54edd8b826589c9cdf6567cfb59d743da962d5f9d056d430ac878dbee5b01",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "067dec60e95ee09d2c0045a662cb527a2d872f8bb2868289120dcbc7de5fe8d2",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9076,
+          "correlation": 0.99752,
+          "rms_delta_db": -0.4217,
+          "peak": 0.70512,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "bb97e28b84968f2e8a434981b6f967ebd672a0df97c72aad5a777536db26ea37",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "dd59c7994cf4920d63f71e3dec76360cfd342a1a56321500ce032c69d16081c8",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.808,
+          "correlation": 0.996868,
+          "rms_delta_db": -0.4912,
+          "peak": 0.7044,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "6a0e6d9278e0f259205518f67740fd28a540b2cdac9324d3c53645fcae0bd878",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "65d53e5a8584e9110e77bfe9659e00026a26637d1d0b076f5f86e52cc529414a",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6968,
+          "correlation": 0.996372,
+          "rms_delta_db": -0.4377,
+          "peak": 0.71236,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "a73b002b8f0c6abfe5518501f7a238c160268e2fd7a18e3447f2e69313fb47d5",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "776e592e4c84ef93c366058bb2ee51d030bdde5600d200e8df383f243312739b",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3046,
+          "correlation": 0.997123,
+          "rms_delta_db": -0.447,
+          "peak": 0.70502,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "0e47fe59306127d94628f976102c49d37f270b835ac04c963e7306219a2a75df",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "f0f87eaf5b8cf83980e4de914b90b2dc3fe4c7698481c38b5744c693410b1650",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9826,
+          "correlation": 0.996804,
+          "rms_delta_db": -0.4469,
+          "peak": 0.70058,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "9655c87ca58dd62a92d8b141b600c727ae547fef1220238275f44cab98029dbf",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/illustrations/sense_05.png",
+          "type": "image",
+          "original_bytes": 150238,
+          "original_sha256": "06d06a98697bf50cd8616d6543d41caf37cdfa165b5076b225eb85a2f75bba1d",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.4253,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 84845,
+          "new_sha256": "5a5776035b5724d7eeb87fcc7e5db9cf9c0b302ca6f577fc40a274e1fea52065",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_05_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "f6327651241e17bfe9ed53c4b63984f9921201a8699e68865947fa5adb1ab0e1",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0095,
+          "correlation": 0.996908,
+          "rms_delta_db": -0.4552,
+          "peak": 0.70685,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "7674055c2f3bb9192d093a0b6ee15886557ec3ff72168dbd67598bc2ce09463d",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_05_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "5ebc556f06d0f6123236f54bc51a84681885a6cd421889a0146129726114cd08",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5285,
+          "correlation": 0.994847,
+          "rms_delta_db": -0.4333,
+          "peak": 0.71519,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "4e9254757a015735dfa55030ae79de4854e6a0fa5753ed4471fab6e670b667e0",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_05_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "7b57db18e148c982df9b099eea5a06fc8ea019da5c942b4bbdcd4c6ef0c540af",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.178,
+          "correlation": 0.995831,
+          "rms_delta_db": -0.4335,
+          "peak": 0.7033,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "0b87fd505231e2fdf2ac00dd463ab767eb236f0427abeb979ddb2ac0df7e8be2",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_05_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20588,
+          "original_sha256": "6cdfdb57ad19fee1521b0a9dfb6b0cfefe9a42539da6a69fc3536a7921d6d955",
+          "duration_ms": 2484.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6228,
+          "correlation": 0.996434,
+          "rms_delta_db": -0.4578,
+          "peak": 0.70134,
+          "method": "mp3_48",
+          "new_bytes": 15500,
+          "new_sha256": "cccd3eabf829529ac34ac0c8f8af0d326467ac4c8aee73b23ba4462d6ca8740e",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_05_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "c1ec7216ae743d0d2af8f3d98d7ed006bf6e79beccec66b33e44ead7c1919487",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6488,
+          "correlation": 0.997585,
+          "rms_delta_db": -0.4602,
+          "peak": 0.69959,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "87eaec4744d5adbe7cfd5b54e1b480de92c92a9f89aa4b5a045d87256e3dc52f",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/illustrations/sense_06.png",
+          "type": "image",
+          "original_bytes": 173626,
+          "original_sha256": "d803bfb3a891c5ddfffb9c16444da726975a3fae66987659cfd9329958bd6234",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.9127,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 95997,
+          "new_sha256": "7803f9957118c97562ac37948beb8a7a2f5d5850ffe2caf415f204bf7d069c5b",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_06_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "c56b02ef74e92f2a0e39ba068db9fec89e054aedfb5ab0a7853e1877ea33b073",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1154,
+          "correlation": 0.996962,
+          "rms_delta_db": -0.4496,
+          "peak": 0.70717,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "23bdc5feec0eac22b1e94b2bdbacf7917d0b317df215513534c5f340bc959a7f",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_06_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "4b16730e2b044cce1eb6c27c0ed885f188e6827449b4994e92ad6a0f1ca1ed5b",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5825,
+          "correlation": 0.995019,
+          "rms_delta_db": -0.4489,
+          "peak": 0.71093,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "cc15076ae3cef45c7f9d24b7e7d62b7cc588d42d3e789d05691ce5f1f95ef34e",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_06_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "f29653852a025c41d637259561881ce04081cd2491ef85279155a995f23b77c2",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.281,
+          "correlation": 0.99499,
+          "rms_delta_db": -0.5326,
+          "peak": 0.69423,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "68cf1a35265c10bf8f3ac6bb93b12e1bea8fa5f3bbe2270a9120763b54175956",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_06_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "6fe266ed275b1d8e276c07426a518368746da2aa642fa40ef35b21fd46eb3e09",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.475,
+          "correlation": 0.997369,
+          "rms_delta_db": -0.4592,
+          "peak": 0.68929,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "f21c79b097cf86fadd8b9d86df5205320bb9ad584d2cf4ba6f44d57e52ca7b7a",
+          "changed": true
+        },
+        {
+          "path": "words/f/fight/audio/examples/sense_06_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "943338935f7f8864e5febf6a3c60fb3de96462254833da345b640af4af13071e",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5409,
+          "correlation": 0.996326,
+          "rms_delta_db": -0.4443,
+          "peak": 0.70924,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "dc667cf965c3ffea7452f229d5241d24ea937dbff4252d90f804c521bac24df8",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,101 @@
   "word_id": "ox3000-flame",
   "word": "flame",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/fleɪm/",
+  "syllables": [
+    "flame"
+  ],
+  "display_word": "flame",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "flame-01",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A bright, burning part of a fire.",
+      "definition_zh": "火焰；火苗",
+      "grammar_zh": "a small flame；in flames。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蜡烛上有蓝边火苗，背景黑白。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The fire has a small flame.",
+          "zh": "火堆上有一小簇火苗。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "small flame",
+              "phrase": "small flame",
+              "zh": "小火苗"
+            }
+          ]
+        },
+        {
+          "en": "The flames grew higher.",
+          "zh": "火焰越来越高。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He watched the flame move in the wind.",
+          "zh": "他看着火苗在风中摇动。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Keep paper away from the flame.",
+          "zh": "让纸远离火焰。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The flame went out.",
+          "zh": "火苗熄灭了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "flame",
+      "flames"
+    ],
+    "note_zh": "可数名词，指火焰，也可用于比喻强烈感情。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "fire",
+      "meaning_zh": "火"
+    },
+    {
+      "word": "burn",
+      "meaning_zh": "燃烧"
+    }
+  ],
   "source_entries": [
     {
       "entry": "flame",
@@ -29,7 +104,275 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F L EY1 M. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 26,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "bright": [
+        "bright"
+      ],
+      "burning": [
+        "burn"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "a": [
+        "a"
+      ],
+      "fire": [
+        "fire"
+      ],
+      "The": [
+        "the"
+      ],
+      "has": [
+        "have"
+      ],
+      "small": [
+        "small"
+      ],
+      "flame": [
+        "flame"
+      ],
+      "flames": [
+        "flame"
+      ],
+      "grew": [
+        "grow"
+      ],
+      "higher": [
+        "high"
+      ],
+      "He": [
+        "he"
+      ],
+      "watched": [
+        "watch"
+      ],
+      "the": [
+        "the"
+      ],
+      "move": [
+        "move"
+      ],
+      "in": [
+        "in"
+      ],
+      "wind": [
+        "wind"
+      ],
+      "Keep": [
+        "keep"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "away": [
+        "away"
+      ],
+      "from": [
+        "from"
+      ],
+      "went": [
+        "go"
+      ],
+      "out": [
+        "out"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"flame\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "flame",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The fire has a small flame.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -21.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The flames grew higher.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He watched the flame move in the wind.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Keep paper away from the flame.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The flame went out.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/f/flame/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 110036,
+          "original_sha256": "98673c8d1cf08c6783c0484c5592f9d2dda08d12bf09dc6e6c91c8349ed7e001",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.3273,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 62212,
+          "new_sha256": "a144d361876ed1b47c7c968c1cae36a01c14d034cbc38aaa33139175351fa20d",
+          "changed": true
+        },
+        {
+          "path": "words/f/flame/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "2e13f37f6d75ea0c8a110f1b09b76daa27e746e3c2c2d001f0cd2f7e65e32ac9",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8837,
+          "correlation": 0.996648,
+          "rms_delta_db": -0.4467,
+          "peak": 0.70284,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "81a9467d7fccb382d5d4009a1e9ddf4e00a8788e9b89752d291e0396285df772",
+          "changed": true
+        },
+        {
+          "path": "words/f/flame/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "10aa781cb2ab7cf2b0ab18b9388f87c235f6df5bafef1e48e9ddd3b37b0bc659",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.698,
+          "correlation": 0.995348,
+          "rms_delta_db": -0.4728,
+          "peak": 0.68951,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "e3ae90de92f076844eba2f53c178d4f7ca570862828ac8d8372e66f468532b10",
+          "changed": true
+        },
+        {
+          "path": "words/f/flame/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "a227df4bd93e88081bb7b42efca15d015cdd21c521f85ae653a226dfcf2243e1",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6893,
+          "correlation": 0.996613,
+          "rms_delta_db": -0.4743,
+          "peak": 0.70541,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "2ee74f492702628b707d4e57cab5324d20bd182ba94373c5a903982742514d72",
+          "changed": true
+        },
+        {
+          "path": "words/f/flame/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "a7e23ba97680df8b06940235e1a29cfa7ed4cf883a911def470e3008898f6c88",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9125,
+          "correlation": 0.997633,
+          "rms_delta_db": -0.4423,
+          "peak": 0.69395,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "f8d640bc9f5de3ba6ab8e7c6e7853a0535d07ff2f97e3567118270e29864d548",
+          "changed": true
+        },
+        {
+          "path": "words/f/flame/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 12524,
+          "original_sha256": "19cd3c504b8d3a5d009f61e8d141f2312b9ede6d2cd1b017b75bcf0dbfeb4b1b",
+          "duration_ms": 1481.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2679,
+          "correlation": 0.997181,
+          "rms_delta_db": -0.462,
+          "peak": 0.69599,
+          "method": "mp3_48",
+          "new_bytes": 9452,
+          "new_sha256": "8233c28c7e11bc61ae09d93f70f09402fd90a2a81e30aa098bfface40a435484",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

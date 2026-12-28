@@ -2,26 +2,107 @@
   "word_id": "ox3000-fifty",
   "word": "fifty",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "number"
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈfɪfti/",
+  "syllables": [
+    "fif",
+    "ty"
+  ],
+  "display_word": "fifty",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "fifty-01",
+      "pos": "number",
+      "level": "A1",
+      "pos_zh": "数词",
+      "definition_en": "The number that is five times ten.",
+      "definition_zh": "五十；50",
+      "grammar_zh": "fifty people；fifty percent。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色数字50和五组十个单位的抽象表示，数字是主要识别符号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There are fifty students in the room.",
+          "zh": "房间里有五十名学生。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bag costs fifty dollars.",
+          "zh": "这个包五十美元。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is fifty years old.",
+          "zh": "她五十岁。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The price went down by fifty percent.",
+          "zh": "价格下降了百分之五十。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fifty percent",
+              "phrase": "fifty percent",
+              "zh": "百分之五十"
+            }
+          ]
+        },
+        {
+          "en": "We drove fifty miles.",
+          "zh": "我们开了五十英里。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "fifty",
+      "fiftieth",
+      "fifties"
+    ],
+    "note_zh": "基数词表示五十；序数词是 fiftieth（第五十）；in her fifties 表示五十多岁。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "five",
+      "meaning_zh": "五"
+    },
+    {
+      "word": "forty",
+      "meaning_zh": "四十"
+    },
+    {
+      "word": "sixty",
+      "meaning_zh": "六十"
+    }
+  ],
   "source_entries": [
     {
       "entry": "fifty",
@@ -29,7 +110,281 @@
       "pos": "number"
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F IH1 F T IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 28,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "number": [
+        "number"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "five": [
+        "five"
+      ],
+      "times": [
+        "time"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "fifty": [
+        "fifty"
+      ],
+      "students": [
+        "student"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "room": [
+        "room"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "costs": [
+        "cost"
+      ],
+      "dollars": [
+        "dollar"
+      ],
+      "She": [
+        "she"
+      ],
+      "years": [
+        "year"
+      ],
+      "old": [
+        "old"
+      ],
+      "price": [
+        "price"
+      ],
+      "went": [
+        "go"
+      ],
+      "down": [
+        "down"
+      ],
+      "by": [
+        "by"
+      ],
+      "percent": [
+        "percent"
+      ],
+      "We": [
+        "we"
+      ],
+      "drove": [
+        "drive"
+      ],
+      "miles": [
+        "mile"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"fifty\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "fifty",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "There are fifty students in the room.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The bag costs fifty dollars.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.24,
+        "rms_dbfs": -20.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She is fifty years old.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -19.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The price went down by fifty percent.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -19.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We drove fifty miles.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/f/fifty/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 70778,
+          "original_sha256": "2b1ed913cf783b113a7d6742356e80601a00950c7d7dfa3059a83ac12ab55f3b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 59.7347,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 56058,
+          "new_sha256": "f7ef1b814d2a1a20b6f808f37fe81a988afcf3d0e90ddf6596604d5018b18413",
+          "changed": true
+        },
+        {
+          "path": "words/f/fifty/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "9a0bfb53ac4c3b18a367c21517f5da879d47434a10f4c50adcf5e08307aad630",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8992,
+          "correlation": 0.995673,
+          "rms_delta_db": -0.4813,
+          "peak": 0.70124,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "97d0f53b9f117899c5a1a5a1ed146801ed55b6585e7d27311f83bd7340114e5b",
+          "changed": true
+        },
+        {
+          "path": "words/f/fifty/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "7de5dbae2df401dbca9d7f854967dc28ada0e5d40449d4b338213c12ec7d98d3",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1135,
+          "correlation": 0.996858,
+          "rms_delta_db": -0.4339,
+          "peak": 0.68901,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "f6423331a259d01e8b176d99241f7da26dcecd3cc318903a70964ecc718965e9",
+          "changed": true
+        },
+        {
+          "path": "words/f/fifty/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "0ae9890338460af706f58bfb80490815f77f6d1f705f59b6b0a5472ed8451b6c",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2704,
+          "correlation": 0.994622,
+          "rms_delta_db": -0.456,
+          "peak": 0.69736,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "fe1515dfcc0125a6fc774ddba7adf3ab8c4764c94b4aee9e3816cb82dd2b9f53",
+          "changed": true
+        },
+        {
+          "path": "words/f/fifty/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "09b10834c2511986e18bf9487f4bbdab68630700cbda146e6619863143214609",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9585,
+          "correlation": 0.995507,
+          "rms_delta_db": -0.4448,
+          "peak": 0.71616,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "146412c8b1db88442bfd8d37259302455bf991de00ec4741f282de922fa099d6",
+          "changed": true
+        },
+        {
+          "path": "words/f/fifty/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "a03166d11546798d0bdcfc5401c6b1ccbce7673c1c9f201d9a20596565d2fac6",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1765,
+          "correlation": 0.9971,
+          "rms_delta_db": -0.4585,
+          "peak": 0.71187,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "839ba6feca58343f554975217c6d41bc867c4fdb863eeb874bd2c56920d99ef0",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
