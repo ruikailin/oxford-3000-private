@@ -2,26 +2,147 @@
   "word_id": "ox3000-audio",
   "word": "audio",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n., adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈɔdiˌoʊ/",
+  "syllables": [
+    "au",
+    "di",
+    "o"
+  ],
+  "display_word": "audio",
+  "syllable_count": 3,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "audio-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Sound that has been recorded or can be played through a device.",
+      "definition_zh": "音频；录音",
+      "grammar_zh": "listen to the audio，audio file。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "播放器屏幕显示蓝色声波，旁边一只扬声器。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Listen to the audio again.",
+          "zh": "再听一遍录音。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The audio is very clear.",
+          "zh": "音频很清晰。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can you hear the audio?",
+          "zh": "你能听到音频吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Save the audio on your computer.",
+          "zh": "把音频保存在你的电脑里。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is no audio in this video.",
+          "zh": "这个视频没有音频。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "audio-02",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Related to sound or recorded sound.",
+      "definition_zh": "音频的；声音的",
+      "grammar_zh": "audio + 名词，例如 audio file、audio book。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一部播放器连接蓝色耳机和声音波形文件。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Open the audio file.",
+          "zh": "打开音频文件。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "audio file",
+              "phrase": "audio file",
+              "zh": "音频文件"
+            }
+          ]
+        },
+        {
+          "en": "She bought an audio book.",
+          "zh": "她买了一本有声书。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need new audio equipment.",
+          "zh": "我们需要新的音频设备。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The audio message is short.",
+          "zh": "这段语音消息很短。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Check the audio part of the video.",
+          "zh": "检查视频中的音频部分。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "audio"
+    ],
+    "note_zh": "名词表示音频；形容词用于修饰声音或录音设备。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "sound",
+      "meaning_zh": "声音"
+    },
+    {
+      "word": "video",
+      "meaning_zh": "视频"
+    }
+  ],
   "source_entries": [
     {
       "entry": "audio",
@@ -29,7 +150,496 @@
       "pos": "n., adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AA1 D IY0 OW2. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 50,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Sound": [
+        "sound"
+      ],
+      "that": [
+        "that"
+      ],
+      "has": [
+        "have"
+      ],
+      "been": [
+        "be"
+      ],
+      "recorded": [
+        "record"
+      ],
+      "or": [
+        "or"
+      ],
+      "can": [
+        "can"
+      ],
+      "be": [
+        "be"
+      ],
+      "played": [
+        "play"
+      ],
+      "through": [
+        "through"
+      ],
+      "a": [
+        "a"
+      ],
+      "device": [
+        "device"
+      ],
+      "Listen": [
+        "listen"
+      ],
+      "to": [
+        "to"
+      ],
+      "the": [
+        "the"
+      ],
+      "audio": [
+        "audio"
+      ],
+      "again": [
+        "again"
+      ],
+      "The": [
+        "the"
+      ],
+      "is": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "clear": [
+        "clear"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "hear": [
+        "hear"
+      ],
+      "Save": [
+        "save"
+      ],
+      "on": [
+        "on"
+      ],
+      "your": [
+        "your"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "There": [
+        "there"
+      ],
+      "no": [
+        "no"
+      ],
+      "in": [
+        "in"
+      ],
+      "this": [
+        "this"
+      ],
+      "video": [
+        "video"
+      ],
+      "Related": [
+        "related"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "Open": [
+        "open"
+      ],
+      "file": [
+        "file"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "an": [
+        "an"
+      ],
+      "book": [
+        "book"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "new": [
+        "new"
+      ],
+      "equipment": [
+        "equipment"
+      ],
+      "message": [
+        "message"
+      ],
+      "short": [
+        "short"
+      ],
+      "Check": [
+        "check"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"audio\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "audio",
+        "duration_sec": 1.161,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -17.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Listen to the audio again.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The audio is very clear.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Can you hear the audio?",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Save the audio on your computer.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There is no audio in this video.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -17.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Open the audio file.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She bought an audio book.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We need new audio equipment.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -20.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The audio message is short.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Check the audio part of the video.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/audio/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 71185,
+          "original_sha256": "0915370dea2475feb7103916d933da5627248b5f4337e40856f9cb4c88eb3669",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.8882,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 46012,
+          "new_sha256": "fdfeffbd2ab424144250acf46d81ebf58b3fcff29372e1dce66141e64f4b40ad",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "475e618c22833fd085fc7665c6f202104f0fa561bed451694b3b897bd634fb06",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.3933,
+          "correlation": 0.992692,
+          "rms_delta_db": -0.4194,
+          "peak": 0.7057,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "797be86694066f4b78e7e3ed66c6bc937a64fc67e98f9d8d4ddb99d1946aa701",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "71310865abe158bb141f011fd434a7bdcd18f5d672fb31c10c2222dccb21c783",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8846,
+          "correlation": 0.995285,
+          "rms_delta_db": -0.4226,
+          "peak": 0.74493,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "2da2ac4a2e32a823c842f08bdc780e9e2f83109c9a3a1aaeabf3a17adf935cda",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13292,
+          "original_sha256": "1981c1f0481f1742312079bc79f6c7df85bf7485cdc9a49d931d16a3fcb6fda8",
+          "duration_ms": 1566.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.1404,
+          "correlation": 0.99785,
+          "rms_delta_db": -0.4421,
+          "peak": 0.73288,
+          "method": "mp3_48",
+          "new_bytes": 10028,
+          "new_sha256": "f4a280b124d942b274a11cb89b4bfb4d64989a78ebc5a5d025c4f9e28b9860a2",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "2ef7ea5986eae5d843a52e2b9947898205c9bef810c9f0f63e826fc65fd67d5c",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2928,
+          "correlation": 0.994416,
+          "rms_delta_db": -0.4364,
+          "peak": 0.71797,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "6e8cb6ce27b63ab24d73a2d56135d8b5e9df769c1bcdc0fe8679a4d38ff02bbc",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "1de93f8029f2a27bc8e48efd881edb16f9912dfe4a32f852a571ee739beb15b8",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3257,
+          "correlation": 0.995917,
+          "rms_delta_db": -0.4416,
+          "peak": 0.69991,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "4330d083374d30184420071130638e32a6117bd6684a859b4cde8f25a4a8a051",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 81994,
+          "original_sha256": "63461d20b49e6d72547eada2d7cfde3bd696ce48a846b22085fb0cb4683f82a5",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 56.0494,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 48538,
+          "new_sha256": "ea3f872fcd246a62d22843f1de0bcedc319a99fee32dbfbb820fb4ab1f60cdba",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "87d8f82d15b98b4d084713bcb045f1bd69ffc7ddb3cee1bd8cd9714d819bf9b5",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.8393,
+          "correlation": 0.998302,
+          "rms_delta_db": -0.4293,
+          "peak": 0.71994,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "8a68764700896b9ab1f4661f57d565221b663a80efc9a655b29d81f8684e932f",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "966402bd2b76b14e168d5739440fa5145e63a7af026c6c9028b70d3e198d7223",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.068,
+          "correlation": 0.995727,
+          "rms_delta_db": -0.4555,
+          "peak": 0.70728,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "2e8f78b1f54ecda2b464a29b520aba6c1458bf707a855cc1f1f66b133ff812e2",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "7dfb24e891662b73395b2e446f53e2cdc88088730cbf5fe454bd5a31732e0194",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.5299,
+          "correlation": 0.99742,
+          "rms_delta_db": -0.4647,
+          "peak": 0.70601,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "bdc16849cd2aa6427cafadee0386c72b64cf9647e1cc9d06b950ad8c450549fd",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "ab131b41062fbac6619ceed4308b836a2145c9e7b48f1ab34594f0974aaef0b6",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4666,
+          "correlation": 0.996164,
+          "rms_delta_db": -0.4409,
+          "peak": 0.72181,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "094e05a02f909a84361ffd9210a65e868dfbc19d84ba7b6ec2fb14c1dfbf149b",
+          "changed": true
+        },
+        {
+          "path": "words/a/audio/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "e6f656944791ec92d4acef2e03e496e6ee4058ad1c67bd6baf416093222eabfa",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0494,
+          "correlation": 0.995496,
+          "rms_delta_db": -0.4242,
+          "peak": 0.7027,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "fd46563e61811854643236f0a3ed700324e2a2add259ce1c892a0f5c421c606f",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

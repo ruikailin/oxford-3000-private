@@ -2,26 +2,166 @@
   "word_id": "ox3000-armed",
   "word": "armed",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ɑrmd/",
+  "syllables": [
+    "armed"
+  ],
+  "display_word": "armed",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "base_and_suffix",
+    "parts": [
+      {
+        "part": "arm",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "arm",
+        "meaning_zh": "武装"
+      },
+      {
+        "part": "-ed",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "forms an adjective or adverb",
+        "meaning_zh": "构成形容词或副词"
+      }
+    ],
+    "combined_meaning_zh": "武装的",
+    "note_zh": "arm + -ed = 武装的",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "armed-01",
+      "pos": "adj.",
+      "level": "B2",
+      "pos_zh": "形容词",
+      "definition_en": "Having a weapon or weapons.",
+      "definition_zh": "武装的；携带武器的",
+      "grammar_zh": "armed guard 指武装警卫；与 unarmed 相对。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一幅简单非暴力的历史守卫插画，守卫带盾牌及收在鞘中的一般武器。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "An armed guard stood by the gate.",
+          "zh": "一名武装警卫站在大门旁。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "armed guard",
+              "phrase": "armed guard",
+              "zh": "武装警卫"
+            }
+          ]
+        },
+        {
+          "en": "The police officers were armed.",
+          "zh": "警察配有武器。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The soldiers were armed.",
+          "zh": "士兵们携带武器。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The building had armed guards.",
+          "zh": "大楼有武装警卫。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The report said the man was armed.",
+          "zh": "报告说那名男子携带武器。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "armed-02",
+      "pos": "adj.",
+      "level": "B2",
+      "pos_zh": "形容词",
+      "definition_en": "Having something useful that helps you deal with a situation.",
+      "definition_zh": "有充分准备的；具备有用材料的",
+      "grammar_zh": "armed with information/facts：带着信息或事实，作比喻用法。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一位准备充分的人手持蓝色文件夹走进会议室。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She arrived armed with facts.",
+          "zh": "她带着充分的事实依据到场。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "armed with facts",
+              "phrase": "armed with facts",
+              "zh": "掌握着事实"
+            }
+          ]
+        },
+        {
+          "en": "He was armed with a list of questions.",
+          "zh": "他准备好了一份问题清单。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We went to the meeting armed with information.",
+          "zh": "我们带着资料参加会议。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The students came armed with ideas.",
+          "zh": "学生们带着自己的想法而来。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She felt ready, armed with a clear plan.",
+          "zh": "她有了明确计划，感觉准备就绪。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "armed"
+    ],
+    "note_zh": "形容词；armed with 后可接武器或比喻性的准备材料。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "arm",
+      "meaning_zh": "武装"
+    },
+    {
+      "word": "prepared",
+      "meaning_zh": "有准备的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "armed",
@@ -29,7 +169,499 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AA1 R M D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 51,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Having": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "weapon": [
+        "weapon"
+      ],
+      "or": [
+        "or"
+      ],
+      "weapons": [
+        "weapon"
+      ],
+      "An": [
+        "an"
+      ],
+      "armed": [
+        "armed"
+      ],
+      "guard": [
+        "guard"
+      ],
+      "stood": [
+        "stand"
+      ],
+      "by": [
+        "by"
+      ],
+      "the": [
+        "the"
+      ],
+      "gate": [
+        "gate"
+      ],
+      "The": [
+        "the"
+      ],
+      "police": [
+        "police"
+      ],
+      "officers": [
+        "officer"
+      ],
+      "were": [
+        "be"
+      ],
+      "soldiers": [
+        "soldier"
+      ],
+      "building": [
+        "building"
+      ],
+      "had": [
+        "have"
+      ],
+      "guards": [
+        "guard"
+      ],
+      "report": [
+        "report"
+      ],
+      "said": [
+        "say"
+      ],
+      "man": [
+        "man"
+      ],
+      "was": [
+        "be"
+      ],
+      "something": [
+        "something"
+      ],
+      "useful": [
+        "useful"
+      ],
+      "that": [
+        "that"
+      ],
+      "helps": [
+        "help"
+      ],
+      "you": [
+        "you"
+      ],
+      "deal": [
+        "deal"
+      ],
+      "with": [
+        "with"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "She": [
+        "she"
+      ],
+      "arrived": [
+        "arrive"
+      ],
+      "facts": [
+        "fact"
+      ],
+      "He": [
+        "he"
+      ],
+      "list": [
+        "list"
+      ],
+      "of": [
+        "of"
+      ],
+      "questions": [
+        "question"
+      ],
+      "We": [
+        "we"
+      ],
+      "went": [
+        "go"
+      ],
+      "to": [
+        "to"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "information": [
+        "information"
+      ],
+      "students": [
+        "student"
+      ],
+      "came": [
+        "come"
+      ],
+      "ideas": [
+        "idea"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "clear": [
+        "clear"
+      ],
+      "plan": [
+        "plan"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"armed\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "armed",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "An armed guard stood by the gate.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The police officers were armed.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -21.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The soldiers were armed.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -20.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The building had armed guards.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The report said the man was armed.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "She arrived armed with facts.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "He was armed with a list of questions.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We went to the meeting armed with information.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -3.35,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The students came armed with ideas.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She felt ready, armed with a clear plan.",
+        "duration_sec": 2.719,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/armed/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 121358,
+          "original_sha256": "e30d725ca5f209095063cb0295722e1426e3cf46f6b23b4b7032dd44d4cc7bab",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.1066,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 70368,
+          "new_sha256": "66ed4dd0882e14d86f0b4e99dca3aabf2bd93b50a740d47afb2a4b16ecceb184",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "ad73c16edc3321b1d7dfc56c39906ad2ff8dbbf34a59ec6ac5e091a991691139",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3673,
+          "correlation": 0.996136,
+          "rms_delta_db": -0.4588,
+          "peak": 0.70083,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "457abff4b67ecabcf1b92c70b2af8edd9fcb8f136a5869f894030a450f7bb143",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "04699673eeced910ebc8c84e4a91ce250c08fc6d2c98cc0c400fa0f58693fefc",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3567,
+          "correlation": 0.995871,
+          "rms_delta_db": -0.4186,
+          "peak": 0.72178,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "dc286df223873b4b3b351f166f084301f93499e3ac73ef698d3743aeec690f91",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "84e84386b19c4a75cc68e7fcfeb9c90dcb32983628481b26fc3186de6e4e3ae2",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.0867,
+          "correlation": 0.992507,
+          "rms_delta_db": -0.4719,
+          "peak": 0.70204,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "57a053d0e10b96b2c0c51c44bdf269598febe0c8cf051b49c987b3d3101e8338",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "7434a7515a018b3a041211448f139b8a7bc566e18d316414ecea489c96bde61d",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4246,
+          "correlation": 0.99623,
+          "rms_delta_db": -0.464,
+          "peak": 0.70013,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "73dd6981bd8f5d082d1dd6a59deb8290fba0e5e411e4dee8b5d503de59991cec",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "6cfeb6b42a9de2d0cf1fcd3cf855f6c5caec34b69986b92fb9f1247058be8592",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4726,
+          "correlation": 0.99616,
+          "rms_delta_db": -0.4451,
+          "peak": 0.69622,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "87cfad1f5c75aa29611858a79edce63ad3eec043cb1bdc30bea6c448224ca68d",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 126958,
+          "original_sha256": "bb4202ff9320435f9f2dafe02dc1f4a53f74cef5b7429e706e3f77990ef18c29",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.2863,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 69546,
+          "new_sha256": "b7766fb1d4ce0fd6b9e12740b2cc638a11a17fb395995369853c140a52d5d486",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "5f53b2befaad37e2b5a54e34e0b138907a4b97a4a3d8dcfac01a6e0619f827a1",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9017,
+          "correlation": 0.996531,
+          "rms_delta_db": -0.4151,
+          "peak": 0.70751,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "d23a8eb6756087a10d0c75cd747e7e350815fae797d07f37cb30c21dacf15630",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "3caf566907392c8839ad014b2e99a3c805c7d1549bca9b86a83d7e255d549c68",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4837,
+          "correlation": 0.996182,
+          "rms_delta_db": -0.4373,
+          "peak": 0.70339,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "a57d128a18659e9d78fedcf9d052922a9f9f54b3c4b32a7aeb91eac3b6ceae4b",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 22316,
+          "original_sha256": "fd2f27d246f9c7f7cad9db59ec7d23f8d06e717b7d12db3cbef2a8dcc710e13b",
+          "duration_ms": 2697.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4185,
+          "correlation": 0.997071,
+          "rms_delta_db": -0.4267,
+          "peak": 0.68033,
+          "method": "mp3_48",
+          "new_bytes": 16796,
+          "new_sha256": "9bc6946dc70ad0ec0473ff2d01d09d92b941cabdd4e621e613beff8b46473ccc",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "f69a0fbae012479a6bc7856f157b447518ab2a44a92cc115a0d97a9c536601ed",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6178,
+          "correlation": 0.994972,
+          "rms_delta_db": -0.4424,
+          "peak": 0.70367,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "ed1d723622c993d747b1b551cbf6fc65f86707259b203bb7ffeabeaf79a13215",
+          "changed": true
+        },
+        {
+          "path": "words/a/armed/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 22508,
+          "original_sha256": "d436c33e5e504254c011bcdb1fe24658be59a9b193f9b69684c04ca8d0412082",
+          "duration_ms": 2718.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0294,
+          "correlation": 0.996784,
+          "rms_delta_db": -0.439,
+          "peak": 0.70775,
+          "method": "mp3_48",
+          "new_bytes": 16940,
+          "new_sha256": "04b836aac171a820e0d4aa7b4c54f9341b57e2315e0d4c0785a12392034bf078",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

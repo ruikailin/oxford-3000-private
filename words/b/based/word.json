@@ -2,26 +2,166 @@
   "word_id": "ox3000-based",
   "word": "based",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/beɪst/",
+  "syllables": [
+    "based"
+  ],
+  "display_word": "based",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "base_and_suffix",
+    "parts": [
+      {
+        "part": "base",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "base",
+        "meaning_zh": "基础；基地"
+      },
+      {
+        "part": "-d",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "forms an adjective or adverb",
+        "meaning_zh": "构成形容词或副词"
+      }
+    ],
+    "combined_meaning_zh": "以……为基础或基地",
+    "note_zh": "base + -d = 以……为基础或基地",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "based-01",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Having a particular place as the main place where someone or something works.",
+      "definition_zh": "以……为基地；设在……",
+      "grammar_zh": "be based in + 地点。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "地图上一栋蓝色公司办公楼作为主要所在地，其他地点黑白。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The company is based in a small town.",
+          "zh": "这家公司总部设在一个小镇。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "based in",
+              "phrase": "based in",
+              "zh": "设在"
+            }
+          ]
+        },
+        {
+          "en": "Our team is based in the city.",
+          "zh": "我们团队驻扎在这座城市。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is based at the main office.",
+          "zh": "她在总部办公。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The group is based near the station.",
+          "zh": "该团体设在车站附近。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They are based in the same building.",
+          "zh": "他们在同一栋楼办公。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "based-02",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Using something as the main fact, idea, or material for something else.",
+      "definition_zh": "以……为基础；基于",
+      "grammar_zh": "be based on + 事实、故事、方法。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一本蓝色书作为电影创作的来源，箭头从书指向电影。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The movie is based on a true story.",
+          "zh": "这部电影是根据真实故事改编的。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "based on",
+              "phrase": "based on",
+              "zh": "基于"
+            }
+          ]
+        },
+        {
+          "en": "The plan is based on our needs.",
+          "zh": "计划以我们的需求为基础。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her answer is based on facts.",
+          "zh": "她的答案是以事实为依据的。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The report is based on the data.",
+          "zh": "报告基于这些数据。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Our decision is based on the information.",
+          "zh": "我们的决定基于这些信息。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "based"
+    ],
+    "note_zh": "be based in 表示设在某地；be based on 表示以……为基础。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "base",
+      "meaning_zh": "基础"
+    },
+    {
+      "word": "location",
+      "meaning_zh": "地点"
+    }
+  ],
   "source_entries": [
     {
       "entry": "based",
@@ -29,7 +169,502 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B EY1 S T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 52,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Having": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "place": [
+        "place"
+      ],
+      "as": [
+        "as"
+      ],
+      "the": [
+        "the"
+      ],
+      "main": [
+        "main"
+      ],
+      "where": [
+        "where"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "or": [
+        "or"
+      ],
+      "something": [
+        "something"
+      ],
+      "works": [
+        "work"
+      ],
+      "The": [
+        "the"
+      ],
+      "company": [
+        "company"
+      ],
+      "is": [
+        "be"
+      ],
+      "based": [
+        "based"
+      ],
+      "in": [
+        "in"
+      ],
+      "small": [
+        "small"
+      ],
+      "town": [
+        "town"
+      ],
+      "Our": [
+        "our"
+      ],
+      "team": [
+        "team"
+      ],
+      "city": [
+        "city"
+      ],
+      "She": [
+        "she"
+      ],
+      "at": [
+        "at"
+      ],
+      "office": [
+        "office"
+      ],
+      "group": [
+        "group"
+      ],
+      "near": [
+        "near"
+      ],
+      "station": [
+        "station"
+      ],
+      "They": [
+        "they"
+      ],
+      "are": [
+        "be"
+      ],
+      "same": [
+        "same"
+      ],
+      "building": [
+        "building"
+      ],
+      "Using": [
+        "use"
+      ],
+      "fact": [
+        "fact"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "material": [
+        "material"
+      ],
+      "for": [
+        "for"
+      ],
+      "else": [
+        "else"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "on": [
+        "on"
+      ],
+      "true": [
+        "true"
+      ],
+      "story": [
+        "story"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "our": [
+        "our"
+      ],
+      "needs": [
+        "need"
+      ],
+      "Her": [
+        "her"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "facts": [
+        "fact"
+      ],
+      "report": [
+        "report"
+      ],
+      "data": [
+        "data"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "information": [
+        "information"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"based\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "based",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -20.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The company is based in a small town.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Our team is based in the city.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -22.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She is based at the main office.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The group is based near the station.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "They are based in the same building.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The movie is based on a true story.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -17.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The plan is based on our needs.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -20.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Her answer is based on facts.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.26,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The report is based on the data.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Our decision is based on the information.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -22.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/b/based/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 154586,
+          "original_sha256": "46740b848a84c6667fd93d62d2147b319e7f0fc33a36aa1fc31cf0a7063aafca",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.1333,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 90685,
+          "new_sha256": "ccc1843ec6dccf8a9b8e2adaa3955e2adb5819f83872219b05ca7a7ded69061d",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "be47ea65bc438e55144ec9bc7d65999b0f999f045953ee855fcefcfe2fba24c2",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0284,
+          "correlation": 0.995616,
+          "rms_delta_db": -0.4484,
+          "peak": 0.70227,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "f8ce4de2e812a60c50c55153fea6d13100d46d4d6ff35e899fc216b2b64f876c",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "6495d0a01a9426e115e2b7c2eced955733175538a75f83c0db747bc81dc468c0",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9584,
+          "correlation": 0.996707,
+          "rms_delta_db": -0.4371,
+          "peak": 0.686,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "89dfae1c855f9609cef4e1fceea6b370a8f15d0c447503343f17fec9d39b1a28",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "76d61b369ffb966077cbaedbbed852567036b3fe7d9694630eabad47ad96f470",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2753,
+          "correlation": 0.996979,
+          "rms_delta_db": -0.4297,
+          "peak": 0.71809,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "e470d6a3d2580a4bdbdaf379ce714eb58f3cdc373ada4a515494557130587854",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "1a44ff1e2c3e561e45621d0864ef4b3bd91e61a8e1f2f1ce15003854796dd0d7",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4177,
+          "correlation": 0.996203,
+          "rms_delta_db": -0.4545,
+          "peak": 0.71473,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "4e64f66ed52a7c6d7ab52ed9584ea3ba356b8819d51017858eeb2129cd5ccb66",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "d7cdb84ece0e3e6f2319703ac13b7f3e74746b95cb5004d3787545a935c4069c",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4169,
+          "correlation": 0.996002,
+          "rms_delta_db": -0.4303,
+          "peak": 0.71885,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "05c14e8d778dc21a50410c88f195bf3f0b6300c0ce4134519891f662d2d23a80",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 109279,
+          "original_sha256": "4c8e80c187a508969d0576dc81220b33397a93ec752ac585812857118f6579b6",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.9007,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 68889,
+          "new_sha256": "bc1c94910e25ab8d485199681b0732438fb58c5165ffbda6bf248dcf7f0e90de",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "45d89559f13736e6d8688585c0cf3d49b80b4da6c5b6b3d9ab16740a407e9c8e",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2173,
+          "correlation": 0.997209,
+          "rms_delta_db": -0.4702,
+          "peak": 0.702,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "6115618182bb7f7d68995b632be7ec9c1a5d7f5bb98139f22365b8ab7cbddc32",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "1ef52c29a377de40a3ca7fbadc6d0c4d9636e88a8c8caf8c8b16be25f07ad09d",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6452,
+          "correlation": 0.996237,
+          "rms_delta_db": -0.4317,
+          "peak": 0.69228,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "2314ffa3aebc03375de1d94ea526a9ee746c71c7a2c80e15d85699f7a1571bda",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "c4e5b7e979cb130095bde08b94f104b1ff7f486ca5b6645bf3d02574e32df70c",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0429,
+          "correlation": 0.996731,
+          "rms_delta_db": -0.4248,
+          "peak": 0.68717,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "82c6724399f681787f0216bcb85aca8f1a651171fd71d3790ff091ccc19c96af",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "ef1f49f19dd64cf7aff336e96a41985afe35751f5803f6eff363f1057bf504a7",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1905,
+          "correlation": 0.995989,
+          "rms_delta_db": -0.4705,
+          "peak": 0.70739,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "5a99bcafe5712d6c39d67a68971bd75ccf4d134e4cadd723f97e9d86bbdfbc3a",
+          "changed": true
+        },
+        {
+          "path": "words/b/based/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 22892,
+          "original_sha256": "0a22538914dbd4e2e3621433b5b01f8bcd85991a849a58fad0feedb419f40f8d",
+          "duration_ms": 2782.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6507,
+          "correlation": 0.995025,
+          "rms_delta_db": -0.4387,
+          "peak": 0.71042,
+          "method": "mp3_48",
+          "new_bytes": 17228,
+          "new_sha256": "5086357d40abeee87d42ccb5f5a69c46b83de20bb7f6a524e11426d5406b2519",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

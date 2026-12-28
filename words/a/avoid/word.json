@@ -2,26 +2,149 @@
   "word_id": "ox3000-avoid",
   "word": "avoid",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/əˈvɔɪd/",
+  "syllables": [
+    "a",
+    "void"
+  ],
+  "display_word": "avoid",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 2,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "avoid-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To stay away from someone or something, or not do something.",
+      "definition_zh": "避开；避免做",
+      "grammar_zh": "avoid doing something。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人绕开路中积水，蓝色绕行箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Avoid the busy road.",
+          "zh": "避开那条繁忙的路。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I try to avoid eating too much sugar.",
+          "zh": "我尽量避免吃太多糖。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She avoids going out at night.",
+          "zh": "她避免晚上外出。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We should avoid this area.",
+          "zh": "我们应该避开这个区域。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He wants to avoid a long wait.",
+          "zh": "他想避免长时间等待。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "avoid-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To prevent something bad from happening.",
+      "definition_zh": "防止；避免发生",
+      "grammar_zh": "avoid mistakes/problems，强调尽量不让问题发生。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人认真检查答案，蓝色对勾阻止错误。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Check your work to avoid mistakes.",
+          "zh": "检查作业以避免错误。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "avoid mistakes",
+              "phrase": "avoid mistakes",
+              "zh": "避免错误"
+            }
+          ]
+        },
+        {
+          "en": "Leave early to avoid being late.",
+          "zh": "早点出发以免迟到。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Follow the rules to avoid problems.",
+          "zh": "遵守规则以避免问题。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Wash your hands to avoid getting sick.",
+          "zh": "洗手以避免生病。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Plan ahead to avoid trouble.",
+          "zh": "提前计划以避免麻烦。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "avoid",
+      "avoids",
+      "avoided",
+      "avoiding"
+    ],
+    "note_zh": "avoid + 名词或动名词；通常不接 to do。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "prevent",
+      "meaning_zh": "防止"
+    },
+    {
+      "word": "escape",
+      "meaning_zh": "逃离"
+    }
+  ],
   "source_entries": [
     {
       "entry": "avoid",
@@ -29,7 +152,517 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AH0 V OY1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 57,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "away": [
+        "away"
+      ],
+      "from": [
+        "from"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "or": [
+        "or"
+      ],
+      "something": [
+        "something"
+      ],
+      "not": [
+        "not"
+      ],
+      "do": [
+        "do"
+      ],
+      "Avoid": [
+        "avoid"
+      ],
+      "the": [
+        "the"
+      ],
+      "busy": [
+        "busy"
+      ],
+      "road": [
+        "road"
+      ],
+      "I": [
+        "i"
+      ],
+      "try": [
+        "try"
+      ],
+      "to": [
+        "to"
+      ],
+      "avoid": [
+        "avoid"
+      ],
+      "eating": [
+        "eat"
+      ],
+      "too": [
+        "too"
+      ],
+      "much": [
+        "much"
+      ],
+      "sugar": [
+        "sugar"
+      ],
+      "She": [
+        "she"
+      ],
+      "avoids": [
+        "avoid"
+      ],
+      "going": [
+        "go"
+      ],
+      "out": [
+        "out"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ],
+      "We": [
+        "we"
+      ],
+      "should": [
+        "should"
+      ],
+      "this": [
+        "this"
+      ],
+      "area": [
+        "area"
+      ],
+      "He": [
+        "he"
+      ],
+      "wants": [
+        "want"
+      ],
+      "a": [
+        "a"
+      ],
+      "long": [
+        "long"
+      ],
+      "wait": [
+        "wait"
+      ],
+      "prevent": [
+        "prevent"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "happening": [
+        "happen"
+      ],
+      "Check": [
+        "check"
+      ],
+      "your": [
+        "your"
+      ],
+      "work": [
+        "work"
+      ],
+      "mistakes": [
+        "mistake"
+      ],
+      "Leave": [
+        "leave"
+      ],
+      "early": [
+        "early"
+      ],
+      "being": [
+        "being"
+      ],
+      "late": [
+        "late"
+      ],
+      "Follow": [
+        "follow"
+      ],
+      "rules": [
+        "rule"
+      ],
+      "problems": [
+        "problem"
+      ],
+      "Wash": [
+        "wash"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "getting": [
+        "get"
+      ],
+      "sick": [
+        "sick"
+      ],
+      "Plan": [
+        "plan"
+      ],
+      "ahead": [
+        "ahead"
+      ],
+      "trouble": [
+        "trouble"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"avoid\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "avoid",
+        "duration_sec": 1.161,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Avoid the busy road.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I try to avoid eating too much sugar.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She avoids going out at night.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -19.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We should avoid this area.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He wants to avoid a long wait.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -17.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Check your work to avoid mistakes.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Leave early to avoid being late.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Follow the rules to avoid problems.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -20.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Wash your hands to avoid getting sick.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Plan ahead to avoid trouble.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/avoid/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 106362,
+          "original_sha256": "f07c2d58a8f00f0b5da65e80bf58b7830ebcab3833697b66de53e8737cd4d7ff",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.8629,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 59518,
+          "new_sha256": "0d2da2da57daef0609c471878e783dc02b13e88527abd7a023bd3c33544ff595",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "29c2837370d72f15ae55c30d7841e881228efbe71a0b287185c249085712409b",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7897,
+          "correlation": 0.996479,
+          "rms_delta_db": -0.4315,
+          "peak": 0.69806,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "6c044c40195ffe96c1fe73b002475d808f3c4831ffd9d0f5837bc8c26cc924a9",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 20588,
+          "original_sha256": "7de7192073899ad7ee875db4a3f55f4632a9976a51cc05d44dc09f5206a8c5f9",
+          "duration_ms": 2484.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.5,
+          "correlation": 0.99728,
+          "rms_delta_db": -0.4448,
+          "peak": 0.70202,
+          "method": "mp3_48",
+          "new_bytes": 15500,
+          "new_sha256": "6fbfce02f6ab3654b24230ef7070e03f2c1b29df444bf4a79dfea3c15df030b8",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "9c268540e55543f34d6c8d89916f25e2294fdde36e88c61a26220dc9962e02f1",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8925,
+          "correlation": 0.995464,
+          "rms_delta_db": -0.4621,
+          "peak": 0.72355,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "3f881b31a6f74426954a3e6fd8b7c469de071c5b0b50ad27344e41f758585407",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "78fc33f1909f3016b748f4442bc9ce732274909449fe5eeeb1f125e2dc68c1d6",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5765,
+          "correlation": 0.996231,
+          "rms_delta_db": -0.4306,
+          "peak": 0.70709,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "2b6dd58f126320c6b38a728202ed30a22e1558dea6f4cb4d6f312b29e164e9c1",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "a4e4b3f46b921986e6878a3c5f17acd2261728d7ccf7dea401cbef9ddf56f22a",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.467,
+          "correlation": 0.997218,
+          "rms_delta_db": -0.4468,
+          "peak": 0.70824,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "e4ca6748bf058837b43939fc4831be8cad7ae27566dd27666b0039c812dbfcf0",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 116420,
+          "original_sha256": "7dfa3b6e4ed4cbcf330d138d44cef5a901396f174ff103e7157725d6f77509e4",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.8415,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 65468,
+          "new_sha256": "d241774dc99aca17ed03ca3ddbd2cf1ea046fb378f959a220bf8938c9ee8ff1a",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "a1791f196fc1a44f8057ed1b222c074e445c836e7f611b60199831265e52bfaf",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1152,
+          "correlation": 0.996966,
+          "rms_delta_db": -0.4513,
+          "peak": 0.7335,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "d9a6aaf3304372c2efe65fdbaf6703c9b916cd40cf99f3f4da282ebe9d422d12",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "55ee14ee45e540db34d02ccc3bce57468723daad7f5fde8c7d8c30eb7650373b",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6582,
+          "correlation": 0.997253,
+          "rms_delta_db": -0.4237,
+          "peak": 0.70245,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "74b7aa0ff4611f9d8f2d66bd5edf8588c82238fc5d0580ade729ae314fc38f8e",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "dad9417f1b4d9ed6525d2781b084dc0c5e2eb7e94413367d7f06edd6a14d8f2b",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0237,
+          "correlation": 0.996793,
+          "rms_delta_db": -0.4459,
+          "peak": 0.70159,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "e05ae0fd354c2544dcafad899aaeb0d801565764ed9f6652ce1ca2a3db51df80",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "74c84bf3160e1377c54b3390bb859923ea0bf4908f196df8797156083a05d3b2",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.558,
+          "correlation": 0.994905,
+          "rms_delta_db": -0.4478,
+          "peak": 0.71925,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "06daeaff25e52d153c3cc706f3a6ab2dc3b02ee7d052f35b1aa4d9d6a3991b2e",
+          "changed": true
+        },
+        {
+          "path": "words/a/avoid/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "346a0e8913723d7f49f3b044ca11bc5c56f1365c73a8408ce8fdb10aec0d2f57",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0803,
+          "correlation": 0.996726,
+          "rms_delta_db": -0.4248,
+          "peak": 0.70888,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "6b82432cf7b69980c7d791dc6ac27b308021d3eefb2210677c58c3aba0923523",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
