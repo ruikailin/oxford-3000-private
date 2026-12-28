@@ -2,26 +2,354 @@
   "word_id": "ox3000-year",
   "word": "year",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/jɪr/",
+  "syllables": [
+    "year"
+  ],
+  "display_word": "year",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "year-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A period of twelve months.",
+      "definition_zh": "一年；十二个月",
+      "grammar_zh": "for a year；two years；a year ago。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色时间轴含十二个等间距月格，准确 12 格。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I lived there for a year.",
+          "zh": "我在那里住了一年。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "for a year",
+              "phrase": "for a year",
+              "zh": "一年时间"
+            }
+          ]
+        },
+        {
+          "en": "We will return in two years.",
+          "zh": "我们两年后会回来。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in two years",
+              "phrase": "in two years",
+              "zh": "两年后"
+            }
+          ]
+        },
+        {
+          "en": "She started this job a year ago.",
+          "zh": "她一年前开始这份工作。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a year ago",
+              "phrase": "a year ago",
+              "zh": "一年前"
+            }
+          ]
+        },
+        {
+          "en": "The course lasts one year.",
+          "zh": "课程持续一年。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lasts one year",
+              "phrase": "lasts one year",
+              "zh": "持续一年"
+            }
+          ]
+        },
+        {
+          "en": "It took three years to build the house.",
+          "zh": "建房花了三年。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "took three years",
+              "phrase": "took three years",
+              "zh": "花了三年"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "year-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The period from January to December.",
+      "definition_zh": "日历年；年份",
+      "grammar_zh": "this/last/next year；the new year 新年；年份用 in。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "简洁年历封面显示蓝色年份数字 2027。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We moved here last year.",
+          "zh": "我们去年搬到这里。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "last year",
+              "phrase": "last year",
+              "zh": "去年"
+            }
+          ]
+        },
+        {
+          "en": "This year is going well.",
+          "zh": "今年进展顺利。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "This year",
+              "phrase": "this year",
+              "zh": "今年"
+            }
+          ]
+        },
+        {
+          "en": "They plan to visit next year.",
+          "zh": "他们计划明年来访。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "next year",
+              "phrase": "next year",
+              "zh": "明年"
+            }
+          ]
+        },
+        {
+          "en": "Happy New Year!",
+          "zh": "新年快乐！",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "New Year",
+              "phrase": "new year",
+              "zh": "新年"
+            }
+          ]
+        },
+        {
+          "en": "January is the first month of the year.",
+          "zh": "一月是一年的第一个月。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "first month of the year",
+              "phrase": "first month of the year",
+              "zh": "一年中的第一个月"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "year-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A period of twelve months used to measure how old someone or something is.",
+      "definition_zh": "岁；年（年龄、存在时长）",
+      "grammar_zh": "be + 数字 + years old；a one-year-old child（作定语需连字符且 year 单数）。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "孩子旁蓝色生日数字 7，表示七岁。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My son is seven years old.",
+          "zh": "我儿子七岁了。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "seven years old",
+              "phrase": "seven years old",
+              "zh": "七岁"
+            }
+          ]
+        },
+        {
+          "en": "The tree is fifty years old.",
+          "zh": "这棵树有五十年树龄。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fifty years old",
+              "phrase": "fifty years old",
+              "zh": "五十年树龄"
+            }
+          ]
+        },
+        {
+          "en": "She is ten years older than me.",
+          "zh": "她比我大十岁。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ten years older",
+              "phrase": "ten years older",
+              "zh": "大十岁"
+            }
+          ]
+        },
+        {
+          "en": "The baby is one year old.",
+          "zh": "宝宝一岁了。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "one year old",
+              "phrase": "one year old",
+              "zh": "一岁"
+            }
+          ]
+        },
+        {
+          "en": "How many years old is this building?",
+          "zh": "这栋楼有多少年历史？",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "How many years old",
+              "phrase": "how many years old",
+              "zh": "有多少年"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "year-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A period in which a school, college, or other organization has its regular work or study.",
+      "definition_zh": "学年；年度（特定制度）",
+      "grammar_zh": "school year 学年；first year 第一年；a year of study。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "学生拿蓝色课本，旁边日历显示一段学期。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The school year starts in August.",
+          "zh": "学年从八月开始。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "school year",
+              "phrase": "school year",
+              "zh": "学年"
+            }
+          ]
+        },
+        {
+          "en": "She is in her first year of college.",
+          "zh": "她上大学一年级。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "first year of college",
+              "phrase": "first year of college",
+              "zh": "大学第一年"
+            }
+          ]
+        },
+        {
+          "en": "We have a test at the end of the school year.",
+          "zh": "学年结束时我们有一次测验。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "end of the school year",
+              "phrase": "end of the school year",
+              "zh": "学年结束"
+            }
+          ]
+        },
+        {
+          "en": "This is his second year at the school.",
+          "zh": "这是他在该校的第二年。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "second year",
+              "phrase": "second year",
+              "zh": "第二年"
+            }
+          ]
+        },
+        {
+          "en": "It was a difficult year for the team.",
+          "zh": "那是团队艰难的一年。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "difficult year",
+              "phrase": "difficult year",
+              "zh": "艰难的一年"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "year",
+      "years"
+    ],
+    "note_zh": "可数名词，十二个月的一段时间、日历年、年龄单位；引申为学年等。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "month",
+      "meaning_zh": "月"
+    },
+    {
+      "word": "day",
+      "meaning_zh": "天"
+    },
+    {
+      "word": "age",
+      "meaning_zh": "年龄"
+    }
+  ],
   "source_entries": [
     {
       "entry": "year",
@@ -29,7 +357,528 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): Y IH1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 95,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "period": [
+        "period"
+      ],
+      "of": [
+        "of"
+      ],
+      "twelve": [
+        "twelve"
+      ],
+      "months": [
+        "month"
+      ],
+      "I": [
+        "i"
+      ],
+      "lived": [
+        "live"
+      ],
+      "there": [
+        "there"
+      ],
+      "for": [
+        "for"
+      ],
+      "a": [
+        "a"
+      ],
+      "year": [
+        "year"
+      ],
+      "We": [
+        "we"
+      ],
+      "will": [
+        "will"
+      ],
+      "return": [
+        "return"
+      ],
+      "in": [
+        "in"
+      ],
+      "two": [
+        "two"
+      ],
+      "years": [
+        "year"
+      ],
+      "She": [
+        "she"
+      ],
+      "started": [
+        "start"
+      ],
+      "this": [
+        "this"
+      ],
+      "job": [
+        "job"
+      ],
+      "ago": [
+        "ago"
+      ],
+      "The": [
+        "the"
+      ],
+      "course": [
+        "course"
+      ],
+      "lasts": [
+        "last"
+      ],
+      "one": [
+        "one"
+      ],
+      "It": [
+        "it"
+      ],
+      "took": [
+        "take"
+      ],
+      "three": [
+        "three"
+      ],
+      "to": [
+        "to"
+      ],
+      "build": [
+        "build"
+      ],
+      "the": [
+        "the"
+      ],
+      "house": [
+        "house"
+      ],
+      "from": [
+        "from"
+      ],
+      "January": [
+        "january"
+      ],
+      "December": [
+        "december"
+      ],
+      "moved": [
+        "move"
+      ],
+      "here": [
+        "here"
+      ],
+      "last": [
+        "last"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "going": [
+        "go"
+      ],
+      "well": [
+        "well"
+      ],
+      "They": [
+        "they"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "visit": [
+        "visit"
+      ],
+      "next": [
+        "next"
+      ],
+      "Happy": [
+        "happy"
+      ],
+      "New": [
+        "new"
+      ],
+      "Year": [
+        "year"
+      ],
+      "new": [
+        "new"
+      ],
+      "first": [
+        "first"
+      ],
+      "month": [
+        "month"
+      ],
+      "used": [
+        "used"
+      ],
+      "measure": [
+        "measure"
+      ],
+      "how": [
+        "how"
+      ],
+      "old": [
+        "old"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "or": [
+        "or"
+      ],
+      "something": [
+        "something"
+      ],
+      "My": [
+        "my"
+      ],
+      "son": [
+        "son"
+      ],
+      "seven": [
+        "seven"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "fifty": [
+        "fifty"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "older": [
+        "old"
+      ],
+      "than": [
+        "than"
+      ],
+      "me": [
+        "me"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "How": [
+        "how"
+      ],
+      "many": [
+        "many"
+      ],
+      "building": [
+        "building"
+      ],
+      "which": [
+        "which"
+      ],
+      "school": [
+        "school"
+      ],
+      "college": [
+        "college"
+      ],
+      "other": [
+        "other"
+      ],
+      "organization": [
+        "organization"
+      ],
+      "has": [
+        "have"
+      ],
+      "its": [
+        "its"
+      ],
+      "regular": [
+        "regular"
+      ],
+      "work": [
+        "work"
+      ],
+      "study": [
+        "study"
+      ],
+      "starts": [
+        "start"
+      ],
+      "August": [
+        "august"
+      ],
+      "her": [
+        "her"
+      ],
+      "have": [
+        "have"
+      ],
+      "test": [
+        "test"
+      ],
+      "at": [
+        "at"
+      ],
+      "end": [
+        "end"
+      ],
+      "his": [
+        "his"
+      ],
+      "second": [
+        "second"
+      ],
+      "was": [
+        "be"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "team": [
+        "team"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"year\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "year",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.39,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I lived there for a year.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -21.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We will return in two years.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She started this job a year ago.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The course lasts one year.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "It took three years to build the house.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We moved here last year.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "This year is going well.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "They plan to visit next year.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Happy New Year!",
+        "duration_sec": 1.396,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "January is the first month of the year.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "My son is seven years old.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.31,
+        "rms_dbfs": -17.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The tree is fifty years old.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She is ten years older than me.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The baby is one year old.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -20.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "How many years old is this building?",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The school year starts in August.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "She is in her first year of college.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "We have a test at the end of the school year.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "This is his second year at the school.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "It was a difficult year for the team.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

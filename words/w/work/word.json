@@ -2,26 +2,881 @@
   "word_id": "ox3000-work",
   "word": "work",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/wɝk/",
+  "syllables": [
+    "work"
+  ],
+  "display_word": "work",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "work-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To do something that needs effort, often as part of a job.",
+      "definition_zh": "工作；劳动；努力做事",
+      "grammar_zh": "work hard；work on a task；可指有报酬或无报酬的活动。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物在工作台整理蓝色材料。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She works hard every day.",
+          "zh": "她每天努力工作。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works hard",
+              "phrase": "works hard",
+              "zh": "努力工作"
+            }
+          ]
+        },
+        {
+          "en": "I worked all morning.",
+          "zh": "我整个上午都在工作。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worked all morning",
+              "phrase": "worked all morning",
+              "zh": "工作了一上午"
+            }
+          ]
+        },
+        {
+          "en": "We need to work together.",
+          "zh": "我们需要一起工作。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work together",
+              "phrase": "work together",
+              "zh": "一起工作"
+            }
+          ]
+        },
+        {
+          "en": "He is working in the garden.",
+          "zh": "他正在花园里干活。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "working in the garden",
+              "phrase": "working in the garden",
+              "zh": "在花园里干活"
+            }
+          ]
+        },
+        {
+          "en": "Do not work too late.",
+          "zh": "不要工作得太晚。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work too late",
+              "phrase": "work too late",
+              "zh": "工作到太晚"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "work-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To have a job in a particular place or for a person or organization.",
+      "definition_zh": "任职；受雇；从事职业",
+      "grammar_zh": "work at/in + 场所；work for + 雇主；work as + 职业。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人物在办公室蓝色工牌旁工作，表示职业。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I work at a school.",
+          "zh": "我在学校工作。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work at a school",
+              "phrase": "work at a school",
+              "zh": "在学校工作"
+            }
+          ]
+        },
+        {
+          "en": "She works for a small company.",
+          "zh": "她在一家小公司任职。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works for",
+              "phrase": "works for",
+              "zh": "为……工作"
+            }
+          ]
+        },
+        {
+          "en": "He works as a driver.",
+          "zh": "他从事驾驶员工作。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works as a driver",
+              "phrase": "works as a driver",
+              "zh": "担任驾驶员"
+            }
+          ]
+        },
+        {
+          "en": "My sister works in a hospital.",
+          "zh": "我的姐姐在医院工作。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works in a hospital",
+              "phrase": "works in a hospital",
+              "zh": "在医院工作"
+            }
+          ]
+        },
+        {
+          "en": "Where do you work?",
+          "zh": "你在哪里工作？",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Where do you work",
+              "phrase": "where do you work",
+              "zh": "你在哪里工作"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "work-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "An activity that needs effort, or tasks that need to be done.",
+      "definition_zh": "工作；任务；劳动",
+      "grammar_zh": "不可数；do work、a lot of work；不能说 a work 指一项普通任务。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "蓝色任务清单与待整理的文件。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I have a lot of work today.",
+          "zh": "我今天有许多工作。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a lot of work",
+              "phrase": "a lot of work",
+              "zh": "许多工作"
+            }
+          ]
+        },
+        {
+          "en": "This work is not easy.",
+          "zh": "这项工作不容易。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "This work",
+              "phrase": "this work",
+              "zh": "这项工作"
+            }
+          ]
+        },
+        {
+          "en": "Please finish your work.",
+          "zh": "请完成你的工作。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "finish your work",
+              "phrase": "finish your work",
+              "zh": "完成工作"
+            }
+          ]
+        },
+        {
+          "en": "The teacher checked my work.",
+          "zh": "老师检查了我的作业。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "checked my work",
+              "phrase": "checked my work",
+              "zh": "检查作业"
+            }
+          ]
+        },
+        {
+          "en": "We shared the work.",
+          "zh": "我们分担了工作。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "shared the work",
+              "phrase": "shared the work",
+              "zh": "分担工作"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "work-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A job or the place where you do your job.",
+      "definition_zh": "职业；工作场所",
+      "grammar_zh": "find work 找工作；at work 在上班；go to work 去上班。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "人物拿蓝色工作包走向办公室。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He is looking for work.",
+          "zh": "他正在找工作。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "looking for work",
+              "phrase": "looking for work",
+              "zh": "找工作"
+            }
+          ]
+        },
+        {
+          "en": "I am at work now.",
+          "zh": "我现在在上班。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "at work",
+              "phrase": "at work",
+              "zh": "在工作"
+            }
+          ]
+        },
+        {
+          "en": "She goes to work by bus.",
+          "zh": "她坐公交车去上班。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "goes to work",
+              "phrase": "goes to work",
+              "zh": "去上班"
+            }
+          ]
+        },
+        {
+          "en": "What time do you get off work?",
+          "zh": "你几点下班？",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get off work",
+              "phrase": "get off work",
+              "zh": "下班"
+            }
+          ]
+        },
+        {
+          "en": "He could not find work after the store closed.",
+          "zh": "商店关闭后他找不到工作。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "find work",
+              "phrase": "find work",
+              "zh": "找工作"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "work-05",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Something that a person creates, such as a picture, book, or other piece of art.",
+      "definition_zh": "作品；著作",
+      "grammar_zh": "可数；a work of art；the works of an artist。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "画家完成的蓝色画作放在画框里。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This is a work of art.",
+          "zh": "这是一件艺术作品。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work of art",
+              "phrase": "work of art",
+              "zh": "艺术作品"
+            }
+          ]
+        },
+        {
+          "en": "We saw the works of a local artist.",
+          "zh": "我们看了当地艺术家的作品。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works of a local artist",
+              "phrase": "works of a local artist",
+              "zh": "当地艺术家的作品"
+            }
+          ]
+        },
+        {
+          "en": "Her latest work is a book.",
+          "zh": "她的最新作品是一本书。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "latest work",
+              "phrase": "latest work",
+              "zh": "最新作品"
+            }
+          ]
+        },
+        {
+          "en": "The artist showed us his work.",
+          "zh": "艺术家向我们展示了他的作品。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "showed us his work",
+              "phrase": "showed us his work",
+              "zh": "展示作品"
+            }
+          ]
+        },
+        {
+          "en": "The museum has many important works.",
+          "zh": "博物馆里有许多重要作品。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "important works",
+              "phrase": "important works",
+              "zh": "重要作品"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "work-06",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To operate or function in the way that something should.",
+      "definition_zh": "运作；正常运行",
+      "grammar_zh": "a machine works；not working 不运作；也可指身体部位功能正常。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "蓝色启动指示灯亮起，机器运行正常。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The phone is working again.",
+          "zh": "手机又能用了。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "is working again",
+              "phrase": "is working again",
+              "zh": "又能用了"
+            }
+          ]
+        },
+        {
+          "en": "Does this clock work?",
+          "zh": "这个钟能用吗？",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "clock work",
+              "phrase": "clock work",
+              "zh": "钟能用"
+            }
+          ]
+        },
+        {
+          "en": "The machine does not work.",
+          "zh": "机器不能正常运作。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "does not work",
+              "phrase": "does not work",
+              "zh": "不能运作"
+            }
+          ]
+        },
+        {
+          "en": "My computer works well.",
+          "zh": "我的电脑运行良好。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works well",
+              "phrase": "works well",
+              "zh": "运行良好"
+            }
+          ]
+        },
+        {
+          "en": "How does this system work?",
+          "zh": "这个系统是怎样运作的？",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "system work",
+              "phrase": "system work",
+              "zh": "系统运作"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "work-07",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To produce the result that you want.",
+      "definition_zh": "奏效；有效；起作用",
+      "grammar_zh": "a plan works；medicine works；由机器正常运作引申至策略有效。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "人物用蓝色解决方案成功完成任务，出现正确勾。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Your plan worked.",
+          "zh": "你的计划奏效了。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "plan worked",
+              "phrase": "plan worked",
+              "zh": "计划奏效"
+            }
+          ]
+        },
+        {
+          "en": "This way of learning works for me.",
+          "zh": "这种学习方式对我有效。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works for me",
+              "phrase": "works for me",
+              "zh": "对我有效"
+            }
+          ]
+        },
+        {
+          "en": "The medicine is working.",
+          "zh": "药物正在起作用。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "is working",
+              "phrase": "is working",
+              "zh": "正在起效"
+            }
+          ]
+        },
+        {
+          "en": "Try again if it does not work.",
+          "zh": "如果无效，就再试一次。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "does not work",
+              "phrase": "does not work",
+              "zh": "不起作用"
+            }
+          ]
+        },
+        {
+          "en": "The new idea worked well.",
+          "zh": "新想法效果很好。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worked well",
+              "phrase": "worked well",
+              "zh": "效果很好"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "work-08",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used with on to spend time trying to improve, finish, or develop something.",
+      "definition_zh": "致力于；从事；努力改进（work on）",
+      "grammar_zh": "work on a project/problem/skill；持续投入精力。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "人物在桌上编辑蓝色项目文件。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We are working on a new project.",
+          "zh": "我们正在做一个新项目。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "working on a new project",
+              "phrase": "working on a new project",
+              "zh": "正在做新项目"
+            }
+          ]
+        },
+        {
+          "en": "She works on her writing every day.",
+          "zh": "她每天练习提高写作能力。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works on her writing",
+              "phrase": "works on her writing",
+              "zh": "努力提高写作"
+            }
+          ]
+        },
+        {
+          "en": "I need to work on this problem.",
+          "zh": "我需要努力解决这个问题。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work on this problem",
+              "phrase": "work on this problem",
+              "zh": "解决这个问题"
+            }
+          ]
+        },
+        {
+          "en": "He is working on a report.",
+          "zh": "他正在写一份报告。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "working on a report",
+              "phrase": "working on a report",
+              "zh": "正在写报告"
+            }
+          ]
+        },
+        {
+          "en": "Let us work on our plan.",
+          "zh": "让我们继续研究我们的计划。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work on our plan",
+              "phrase": "work on our plan",
+              "zh": "研究计划"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "work-09",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used with out to find an answer by thinking or doing math.",
+      "definition_zh": "计算出；想出；解决（work out）",
+      "grammar_zh": "work out an answer；work out how...；代词居中 work it out。",
+      "illustration": "illustrations/sense_09.png",
+      "illustration_alt_zh": "学生解决蓝色算式 2 + 3 = 5，准确无多余数字。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you work out the answer?",
+          "zh": "你能算出答案吗？",
+          "audio": "audio/examples/sense_09_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work out the answer",
+              "phrase": "work out the answer",
+              "zh": "算出答案"
+            }
+          ]
+        },
+        {
+          "en": "I worked out the total cost.",
+          "zh": "我算出了总费用。",
+          "audio": "audio/examples/sense_09_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worked out the total cost",
+              "phrase": "worked out the total cost",
+              "zh": "算出总费用"
+            }
+          ]
+        },
+        {
+          "en": "We need to work out how to get there.",
+          "zh": "我们需要想出怎么到那里。",
+          "audio": "audio/examples/sense_09_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work out how",
+              "phrase": "work out how",
+              "zh": "想出如何"
+            }
+          ]
+        },
+        {
+          "en": "She worked out the problem.",
+          "zh": "她解出了问题。",
+          "audio": "audio/examples/sense_09_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worked out the problem",
+              "phrase": "worked out the problem",
+              "zh": "解决问题"
+            }
+          ]
+        },
+        {
+          "en": "Try to work it out on your own.",
+          "zh": "试着自己解决。",
+          "audio": "audio/examples/sense_09_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work it out",
+              "phrase": "work it out",
+              "zh": "解决它"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "work-10",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used with out to do physical exercise to improve your health or strength.",
+      "definition_zh": "锻炼；健身（work out）",
+      "grammar_zh": "work out at the gym；常不及物；与解题的 work out 区分。",
+      "illustration": "illustrations/sense_10.png",
+      "illustration_alt_zh": "人物在健身房举蓝色轻哑铃，姿态自然。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I work out three times a week.",
+          "zh": "我每周锻炼三次。",
+          "audio": "audio/examples/sense_10_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work out",
+              "phrase": "work out",
+              "zh": "锻炼"
+            }
+          ]
+        },
+        {
+          "en": "She works out at the gym.",
+          "zh": "她在健身房锻炼。",
+          "audio": "audio/examples/sense_10_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "works out",
+              "phrase": "works out",
+              "zh": "锻炼"
+            }
+          ]
+        },
+        {
+          "en": "He worked out this morning.",
+          "zh": "他今天早上锻炼了。",
+          "audio": "audio/examples/sense_10_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worked out",
+              "phrase": "worked out",
+              "zh": "锻炼了"
+            }
+          ]
+        },
+        {
+          "en": "We like to work out together.",
+          "zh": "我们喜欢一起健身。",
+          "audio": "audio/examples/sense_10_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work out together",
+              "phrase": "work out together",
+              "zh": "一起锻炼"
+            }
+          ]
+        },
+        {
+          "en": "Do you work out every day?",
+          "zh": "你每天锻炼吗？",
+          "audio": "audio/examples/sense_10_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "work out every day",
+              "phrase": "work out every day",
+              "zh": "每天锻炼"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "work-11",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used with out when a situation develops or ends in a particular way.",
+      "definition_zh": "发展顺利；最终解决（work out）",
+      "grammar_zh": "things work out；work out well；与计算和锻炼区别。",
+      "illustration": "illustrations/sense_11.png",
+      "illustration_alt_zh": "两人面对问题，蓝色路径最终到达正确结果。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I hope things work out.",
+          "zh": "我希望事情能顺利解决。",
+          "audio": "audio/examples/sense_11_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "things work out",
+              "phrase": "things work out",
+              "zh": "事情顺利解决"
+            }
+          ]
+        },
+        {
+          "en": "Everything worked out well.",
+          "zh": "一切进展顺利。",
+          "audio": "audio/examples/sense_11_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worked out well",
+              "phrase": "worked out well",
+              "zh": "进展顺利"
+            }
+          ]
+        },
+        {
+          "en": "The plan did not work out.",
+          "zh": "这个计划最终没有成功。",
+          "audio": "audio/examples/sense_11_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "did not work out",
+              "phrase": "did not work out",
+              "zh": "最终没有成功"
+            }
+          ]
+        },
+        {
+          "en": "We are glad it worked out.",
+          "zh": "我们很高兴事情有了好结果。",
+          "audio": "audio/examples/sense_11_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "it worked out",
+              "phrase": "it worked out",
+              "zh": "事情成功了"
+            }
+          ]
+        },
+        {
+          "en": "How did things work out?",
+          "zh": "事情最后怎么样了？",
+          "audio": "audio/examples/sense_11_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "did things work out",
+              "phrase": "did things work out",
+              "zh": "事情最终怎么样"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "work",
+      "works",
+      "worked",
+      "working"
+    ],
+    "note_zh": "动词或名词；基本义劳动及其成果，引申为运作、奏效、解决问题等。work 指工作时通常不可数，job 指具体职位可数。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "job",
+      "meaning_zh": "工作职位"
+    },
+    {
+      "word": "study",
+      "meaning_zh": "学习"
+    },
+    {
+      "word": "labor",
+      "meaning_zh": "劳动"
+    }
+  ],
   "source_entries": [
     {
       "entry": "work",
@@ -29,7 +884,1133 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W ER1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 180,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "do": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "that": [
+        "that"
+      ],
+      "needs": [
+        "need"
+      ],
+      "effort": [
+        "effort"
+      ],
+      "often": [
+        "often"
+      ],
+      "as": [
+        "as"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "a": [
+        "a"
+      ],
+      "job": [
+        "job"
+      ],
+      "She": [
+        "she"
+      ],
+      "works": [
+        "work"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "I": [
+        "i"
+      ],
+      "worked": [
+        "work"
+      ],
+      "all": [
+        "all"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "work": [
+        "work"
+      ],
+      "together": [
+        "together"
+      ],
+      "He": [
+        "he"
+      ],
+      "is": [
+        "be"
+      ],
+      "working": [
+        "working"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "too": [
+        "too"
+      ],
+      "late": [
+        "late"
+      ],
+      "have": [
+        "have"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "place": [
+        "place"
+      ],
+      "or": [
+        "or"
+      ],
+      "for": [
+        "for"
+      ],
+      "person": [
+        "person"
+      ],
+      "organization": [
+        "organization"
+      ],
+      "at": [
+        "at"
+      ],
+      "school": [
+        "school"
+      ],
+      "small": [
+        "small"
+      ],
+      "company": [
+        "company"
+      ],
+      "driver": [
+        "driver"
+      ],
+      "My": [
+        "my"
+      ],
+      "sister": [
+        "sister"
+      ],
+      "hospital": [
+        "hospital"
+      ],
+      "Where": [
+        "where"
+      ],
+      "you": [
+        "you"
+      ],
+      "where": [
+        "where"
+      ],
+      "An": [
+        "an"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "tasks": [
+        "task"
+      ],
+      "be": [
+        "be"
+      ],
+      "done": [
+        "do"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "today": [
+        "today"
+      ],
+      "This": [
+        "this"
+      ],
+      "easy": [
+        "easy"
+      ],
+      "this": [
+        "this"
+      ],
+      "Please": [
+        "please"
+      ],
+      "finish": [
+        "finish"
+      ],
+      "your": [
+        "your"
+      ],
+      "The": [
+        "the"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "checked": [
+        "check"
+      ],
+      "my": [
+        "my"
+      ],
+      "shared": [
+        "share"
+      ],
+      "A": [
+        "a"
+      ],
+      "looking": [
+        "look"
+      ],
+      "am": [
+        "be"
+      ],
+      "now": [
+        "now"
+      ],
+      "goes": [
+        "go"
+      ],
+      "by": [
+        "by"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "What": [
+        "what"
+      ],
+      "time": [
+        "time"
+      ],
+      "get": [
+        "get"
+      ],
+      "off": [
+        "off"
+      ],
+      "could": [
+        "could"
+      ],
+      "find": [
+        "find"
+      ],
+      "after": [
+        "after"
+      ],
+      "store": [
+        "store"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "Something": [
+        "something"
+      ],
+      "creates": [
+        "create"
+      ],
+      "such": [
+        "such"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "book": [
+        "book"
+      ],
+      "other": [
+        "other"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "art": [
+        "art"
+      ],
+      "saw": [
+        "see"
+      ],
+      "local": [
+        "local"
+      ],
+      "artist": [
+        "artist"
+      ],
+      "Her": [
+        "her"
+      ],
+      "latest": [
+        "latest"
+      ],
+      "showed": [
+        "show"
+      ],
+      "us": [
+        "us"
+      ],
+      "his": [
+        "his"
+      ],
+      "museum": [
+        "museum"
+      ],
+      "has": [
+        "have"
+      ],
+      "many": [
+        "many"
+      ],
+      "important": [
+        "important"
+      ],
+      "operate": [
+        "operate"
+      ],
+      "function": [
+        "function"
+      ],
+      "way": [
+        "way"
+      ],
+      "should": [
+        "should"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "again": [
+        "again"
+      ],
+      "Does": [
+        "do"
+      ],
+      "clock": [
+        "clock"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "does": [
+        "do"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "well": [
+        "well"
+      ],
+      "How": [
+        "how"
+      ],
+      "system": [
+        "system"
+      ],
+      "produce": [
+        "produce"
+      ],
+      "result": [
+        "result"
+      ],
+      "want": [
+        "want"
+      ],
+      "Your": [
+        "your"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "learning": [
+        "learning"
+      ],
+      "me": [
+        "me"
+      ],
+      "medicine": [
+        "medicine"
+      ],
+      "Try": [
+        "try"
+      ],
+      "if": [
+        "if"
+      ],
+      "it": [
+        "it"
+      ],
+      "new": [
+        "new"
+      ],
+      "idea": [
+        "idea"
+      ],
+      "Used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "on": [
+        "on"
+      ],
+      "spend": [
+        "spend"
+      ],
+      "trying": [
+        "try"
+      ],
+      "improve": [
+        "improve"
+      ],
+      "develop": [
+        "develop"
+      ],
+      "are": [
+        "be"
+      ],
+      "project": [
+        "project"
+      ],
+      "her": [
+        "her"
+      ],
+      "writing": [
+        "writing"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "report": [
+        "report"
+      ],
+      "Let": [
+        "let"
+      ],
+      "our": [
+        "our"
+      ],
+      "out": [
+        "out"
+      ],
+      "an": [
+        "an"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "thinking": [
+        "thinking"
+      ],
+      "doing": [
+        "do"
+      ],
+      "math": [
+        "math"
+      ],
+      "Can": [
+        "can"
+      ],
+      "total": [
+        "total"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "how": [
+        "how"
+      ],
+      "there": [
+        "there"
+      ],
+      "own": [
+        "own"
+      ],
+      "physical": [
+        "physical"
+      ],
+      "exercise": [
+        "exercise"
+      ],
+      "health": [
+        "health"
+      ],
+      "strength": [
+        "strength"
+      ],
+      "three": [
+        "three"
+      ],
+      "times": [
+        "time"
+      ],
+      "week": [
+        "week"
+      ],
+      "gym": [
+        "gym"
+      ],
+      "like": [
+        "like"
+      ],
+      "when": [
+        "when"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "develops": [
+        "develop"
+      ],
+      "ends": [
+        "end"
+      ],
+      "hope": [
+        "hope"
+      ],
+      "things": [
+        "thing"
+      ],
+      "Everything": [
+        "everything"
+      ],
+      "did": [
+        "do"
+      ],
+      "glad": [
+        "glad"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 11,
+    "illustrations_present": 11,
+    "audio_expected": 56,
+    "audio_present": 56,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"work\", \"sense_count\": 11, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "work",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She works hard every day.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I worked all morning.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We need to work together.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He is working in the garden.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Do not work too late.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -16.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I work at a school.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -17.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She works for a small company.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He works as a driver.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "My sister works in a hospital.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Where do you work?",
+        "duration_sec": 1.332,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I have a lot of work today.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -17.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "This work is not easy.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Please finish your work.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The teacher checked my work.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We shared the work.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "He is looking for work.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "I am at work now.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She goes to work by bus.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "What time do you get off work?",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -18.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He could not find work after the store closed.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -21.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "This is a work of art.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "We saw the works of a local artist.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -16.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Her latest work is a book.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -16.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The artist showed us his work.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The museum has many important works.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "The phone is working again.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "Does this clock work?",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "The machine does not work.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -16.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "My computer works well.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "How does this system work?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "Your plan worked.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "This way of learning works for me.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "The medicine is working.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "Try again if it does not work.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "The new idea worked well.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "We are working on a new project.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "She works on her writing every day.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "I need to work on this problem.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -22.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "He is working on a report.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "Let us work on our plan.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      },
+      {
+        "text": "Can you work out the answer?",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_01.mp3"
+      },
+      {
+        "text": "I worked out the total cost.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_02.mp3"
+      },
+      {
+        "text": "We need to work out how to get there.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.91,
+        "rms_dbfs": -21.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_03.mp3"
+      },
+      {
+        "text": "She worked out the problem.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_04.mp3"
+      },
+      {
+        "text": "Try to work it out on your own.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_09_example_05.mp3"
+      },
+      {
+        "text": "I work out three times a week.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -19.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_01.mp3"
+      },
+      {
+        "text": "She works out at the gym.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -19.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_02.mp3"
+      },
+      {
+        "text": "He worked out this morning.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_03.mp3"
+      },
+      {
+        "text": "We like to work out together.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_04.mp3"
+      },
+      {
+        "text": "Do you work out every day?",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_10_example_05.mp3"
+      },
+      {
+        "text": "I hope things work out.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_01.mp3"
+      },
+      {
+        "text": "Everything worked out well.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_02.mp3"
+      },
+      {
+        "text": "The plan did not work out.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_03.mp3"
+      },
+      {
+        "text": "We are glad it worked out.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_04.mp3"
+      },
+      {
+        "text": "How did things work out?",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_11_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
