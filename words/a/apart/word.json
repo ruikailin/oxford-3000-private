@@ -2,26 +2,203 @@
   "word_id": "ox3000-apart",
   "word": "apart",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/əˈpɑrt/",
+  "syllables": [
+    "a",
+    "part"
+  ],
+  "display_word": "apart",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 2,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "apart-01",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "With some space between two people or things.",
+      "definition_zh": "相隔；分开地",
+      "grammar_zh": "stand apart；数词 + 距离 + apart。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个人分站两侧，中间蓝色双向箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Stand a little farther apart.",
+          "zh": "站得再分开一点。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The two houses are far apart.",
+          "zh": "两座房子相距很远。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Keep the chairs two feet apart.",
+          "zh": "让椅子间隔两英尺。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We live miles apart.",
+          "zh": "我们相隔数英里。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children sat apart.",
+          "zh": "孩子们分开坐着。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "apart-02",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "Into separate pieces or parts.",
+      "definition_zh": "分成零件；拆开",
+      "grammar_zh": "take apart 表示拆开；fall apart 表示散开或崩溃。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "玩具汽车被拆成几件零件，蓝色拆解箭头。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He took the toy apart.",
+          "zh": "他把玩具拆开了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "took the toy apart",
+              "phrase": "took the toy apart",
+              "zh": "拆开玩具"
+            }
+          ]
+        },
+        {
+          "en": "The old chair fell apart.",
+          "zh": "那把旧椅子散架了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fell apart",
+              "phrase": "fell apart",
+              "zh": "散架"
+            }
+          ]
+        },
+        {
+          "en": "Pull the two parts apart.",
+          "zh": "把两个部件拉开。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She took the clock apart.",
+          "zh": "她把钟拆开了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The box came apart in my hands.",
+          "zh": "盒子在我手里散开了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "apart-03",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "Used in apart from to mean not including or in addition to someone or something.",
+      "definition_zh": "除……之外；此外",
+      "grammar_zh": "apart from 可表示排除或包括，依语境判断。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一组苹果中一个被放到蓝色分隔线之外。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Everyone was there apart from me.",
+          "zh": "除了我，大家都到了。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "apart from",
+              "phrase": "apart from",
+              "zh": "除……之外"
+            }
+          ]
+        },
+        {
+          "en": "Apart from the rain, it was a good day.",
+          "zh": "除了下雨，今天是美好的一天。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Apart from school, she has a part-time job.",
+          "zh": "除了上学，她还有一份兼职工作。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The room is empty apart from a chair.",
+          "zh": "房间里除了椅子什么都没有。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Apart from his job, he also looks after the children.",
+          "zh": "除了工作，他还照顾孩子。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "apart"
+    ],
+    "note_zh": "副词常跟在动词之后；apart from 可作介词短语。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "separate",
+      "meaning_zh": "分开的"
+    },
+    {
+      "word": "together",
+      "meaning_zh": "一起"
+    }
+  ],
   "source_entries": [
     {
       "entry": "apart",
@@ -29,7 +206,723 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AH0 P AA1 R T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 76,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "With": [
+        "with"
+      ],
+      "some": [
+        "some"
+      ],
+      "space": [
+        "space"
+      ],
+      "between": [
+        "between"
+      ],
+      "two": [
+        "two"
+      ],
+      "people": [
+        "people"
+      ],
+      "or": [
+        "or"
+      ],
+      "things": [
+        "thing"
+      ],
+      "Stand": [
+        "stand"
+      ],
+      "a": [
+        "a"
+      ],
+      "little": [
+        "little"
+      ],
+      "farther": [
+        "far"
+      ],
+      "apart": [
+        "apart"
+      ],
+      "The": [
+        "the"
+      ],
+      "houses": [
+        "house"
+      ],
+      "are": [
+        "be"
+      ],
+      "far": [
+        "far"
+      ],
+      "Keep": [
+        "keep"
+      ],
+      "the": [
+        "the"
+      ],
+      "chairs": [
+        "chair"
+      ],
+      "feet": [
+        "foot"
+      ],
+      "We": [
+        "we"
+      ],
+      "live": [
+        "live"
+      ],
+      "miles": [
+        "mile"
+      ],
+      "children": [
+        "child"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "Into": [
+        "into"
+      ],
+      "separate": [
+        "separate"
+      ],
+      "pieces": [
+        "piece"
+      ],
+      "parts": [
+        "part"
+      ],
+      "He": [
+        "he"
+      ],
+      "took": [
+        "take"
+      ],
+      "toy": [
+        "toy"
+      ],
+      "old": [
+        "old"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "fell": [
+        "fall"
+      ],
+      "Pull": [
+        "pull"
+      ],
+      "She": [
+        "she"
+      ],
+      "clock": [
+        "clock"
+      ],
+      "box": [
+        "box"
+      ],
+      "came": [
+        "come"
+      ],
+      "in": [
+        "in"
+      ],
+      "my": [
+        "my"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "Used": [
+        "used"
+      ],
+      "from": [
+        "from"
+      ],
+      "to": [
+        "to"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "not": [
+        "not"
+      ],
+      "including": [
+        "including"
+      ],
+      "addition": [
+        "addition"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "something": [
+        "something"
+      ],
+      "Everyone": [
+        "everyone"
+      ],
+      "was": [
+        "be"
+      ],
+      "there": [
+        "there"
+      ],
+      "me": [
+        "me"
+      ],
+      "Apart": [
+        "apart"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "it": [
+        "it"
+      ],
+      "good": [
+        "good"
+      ],
+      "day": [
+        "day"
+      ],
+      "school": [
+        "school"
+      ],
+      "she": [
+        "she"
+      ],
+      "has": [
+        "have"
+      ],
+      "part": [
+        "part"
+      ],
+      "time": [
+        "time"
+      ],
+      "job": [
+        "job"
+      ],
+      "room": [
+        "room"
+      ],
+      "is": [
+        "be"
+      ],
+      "empty": [
+        "empty"
+      ],
+      "his": [
+        "his"
+      ],
+      "he": [
+        "he"
+      ],
+      "also": [
+        "also"
+      ],
+      "looks": [
+        "look"
+      ],
+      "after": [
+        "after"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"apart\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "apart",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Stand a little farther apart.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -18.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The two houses are far apart.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -20.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Keep the chairs two feet apart.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We live miles apart.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The children sat apart.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -20.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "He took the toy apart.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The old chair fell apart.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Pull the two parts apart.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She took the clock apart.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The box came apart in my hands.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.29,
+        "rms_dbfs": -20.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Everyone was there apart from me.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Apart from the rain, it was a good day.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -20.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Apart from school, she has a part-time job.",
+        "duration_sec": 2.911,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The room is empty apart from a chair.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Apart from his job, he also looks after the children.",
+        "duration_sec": 3.444,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/apart/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 65163,
+          "original_sha256": "cf897dfc156e19857b90f731fd618c484343c4f63b51ccf78767771b31abd13e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 55.7378,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 34764,
+          "new_sha256": "98a3dbcefdd93bd13e879701ecf195b598b5ca5ecc9a76f55b8dfd0f9315d04c",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "108987fee5deb18bd6ceec6f4730458c99a6813068ded132227c5dd58b01e152",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2118,
+          "correlation": 0.99566,
+          "rms_delta_db": -0.4084,
+          "peak": 0.70166,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "5636ff1bcaf02714a61c6db3f0056df5e45c29f5f81ef59be5c888ec1a2daf28",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "90592a0251e80fb373aadac156b17281aa0fae6fa5482d07f905b7643250c942",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9535,
+          "correlation": 0.995695,
+          "rms_delta_db": -0.4735,
+          "peak": 0.70543,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "250ccead6e48643d5b891e4e3106a953a2b0dab19c1a526daa646c99cb8ee50a",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "a6d73640b5cd20ca99b58c79fa331ff237758370a5768f06ea0e03754e119603",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0059,
+          "correlation": 0.996813,
+          "rms_delta_db": -0.4386,
+          "peak": 0.69854,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "a54790da60bc2d0718e9dba84acd5b8691a4617291ccf7c82f92ada826316074",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "8057c33d0990ecd85187a3c72b356f2aacb4d94d676d338da299c27844fcd1ba",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.029,
+          "correlation": 0.99702,
+          "rms_delta_db": -0.4726,
+          "peak": 0.7054,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "447b39f3b54b9f04f8a07ea5d0c72c21312d9d9acadc422b91b1d492e0f16258",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "e387b10dc875109de9e2c122d5265c92d93921d66b8f96007d9b8c4ec236d074",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0825,
+          "correlation": 0.995817,
+          "rms_delta_db": -0.4547,
+          "peak": 0.71057,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "e8f210bf1f037cc733dcc36d6bbccb2ae54cae72fa8c714114414d7161c88603",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 101686,
+          "original_sha256": "3f4562f059efbead8f43560724ae20e7f21590bb59ed558a759c4bda874448d5",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.0302,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 47526,
+          "new_sha256": "21f6279b8cef3463a87ca9a981425ce9b38117cb2f38e3fbf82f84dbc7e4c6ed",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "c8e54618464c61d5a9c7fa2ed642d9c237a1def1c3e1f36e795701482aa96680",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3591,
+          "correlation": 0.99617,
+          "rms_delta_db": -0.4496,
+          "peak": 0.72137,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "74682a714f9a7eab998c3a1a39d7af0db8388a257b83c78cfd11b0af1baf86d8",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "89ca9a4f17919f867ab906537b22db608283a3b5c97e519f97de115c83590989",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.5283,
+          "correlation": 0.997145,
+          "rms_delta_db": -0.4115,
+          "peak": 0.71626,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "3ee884b1f700951e1cb506301f17d283d45054f1c7fcae947fa03ff536dd2220",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "c0fe4c16742d5f51fc724d154966d05750aae6b983ba4e8f5a57ddf83eacc878",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8362,
+          "correlation": 0.996567,
+          "rms_delta_db": -0.4294,
+          "peak": 0.72243,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "4f553b7994080ae22273392d922068d9d953977454f3fca519e6dfcc0ae55920",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "4357e6ef13f50771f14bc087973ad3293659561db7f0f78130307d64d58ee255",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8063,
+          "correlation": 0.996509,
+          "rms_delta_db": -0.4201,
+          "peak": 0.70141,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "8be55f79653003bce552d9ab84e61df420e1a2f2a9e15e5871d1d9707ad8ba20",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "91427e55fc82010de0e89ac25a34cd0086dae3c5a63da32df05d24f4a0e9b427",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1723,
+          "correlation": 0.996227,
+          "rms_delta_db": -0.5119,
+          "peak": 0.68457,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "cddb826dc3ec3296db04b6f2bd8201d375fe75109076bdc48649a45af88159b1",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 112393,
+          "original_sha256": "9938ea88aa936011df7db17581439f5ed0c667c21a9163678b9d2cd9bc0d2940",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.9822,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 63871,
+          "new_sha256": "5968243780c65d46063553438bef95b2b95b3e5a4a4f62c81cc0b20ebea2667e",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "0a6f2af06f2603676b128cae32c6e5cd91f438c64a6e987358190a20794fd3f5",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8655,
+          "correlation": 0.996492,
+          "rms_delta_db": -0.4216,
+          "peak": 0.69798,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "7b6438c20c128be51be10907fc0db3d74946cb1a05d5270e058d90fd70be1f88",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 20972,
+          "original_sha256": "cc2bca424cb8ed97fb2f0f9d7db385f035003d775146a326e036d271459ae7d4",
+          "duration_ms": 2526.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.5129,
+          "correlation": 0.993544,
+          "rms_delta_db": -0.5068,
+          "peak": 0.71203,
+          "method": "mp3_48",
+          "new_bytes": 15788,
+          "new_sha256": "e58fa3a3880ab6ae5d8eff7e9a570ac85ce8f7b6b3b851782b3d7be3183b9867",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 24044,
+          "original_sha256": "5341355615d73b69bbe6220da0ad35717d78fd93fca8394dd9b9be10b544e0e1",
+          "duration_ms": 2910.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6811,
+          "correlation": 0.995347,
+          "rms_delta_db": -0.4776,
+          "peak": 0.72446,
+          "method": "mp3_48",
+          "new_bytes": 18092,
+          "new_sha256": "37d2a7f48312d4cfa33a1227b7d5923467b86ef7c3105601f74ad72fb9fc8dd5",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "23b032a49963ba42768bf198d989d8a583cbb9981d9927702c5575f273a52781",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7892,
+          "correlation": 0.995404,
+          "rms_delta_db": -0.4598,
+          "peak": 0.71161,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "c91fe84e8369e51e518608cfacc696694aa155e8d38d3edb84ec73caece6b987",
+          "changed": true
+        },
+        {
+          "path": "words/a/apart/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 28268,
+          "original_sha256": "7b5ff5939a397951d3e8f391775a75a7b9c6f9d803fefcec93de83df85786bd6",
+          "duration_ms": 3444.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3748,
+          "correlation": 0.996154,
+          "rms_delta_db": -0.4585,
+          "peak": 0.69602,
+          "method": "mp3_48",
+          "new_bytes": 21260,
+          "new_sha256": "e8e8bda4b4e8624ed1cc3594f3ffc6a9b8951724406d36dc34f9fbe3f177a34a",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

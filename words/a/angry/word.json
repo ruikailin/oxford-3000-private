@@ -2,26 +2,103 @@
   "word_id": "ox3000-angry",
   "word": "angry",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/ˈæŋɡri/",
+  "syllables": [
+    "an",
+    "gry"
+  ],
+  "display_word": "angry",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": "AI-generated American English",
+  "audio_type": "Existing project en-US word recording; Kokoro v1.0 neural TTS for examples, af_heart, en-us.",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "angry-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "Feeling strong anger because of something bad or unfair.",
+      "definition_zh": "生气的；愤怒的",
+      "grammar_zh": "be angry with/about/at；比 mad 更中性。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人看到被打翻的杯子，皱眉生气，蓝色情绪线。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He is angry with his brother.",
+          "zh": "他生哥哥的气。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "angry with",
+              "phrase": "angry with",
+              "zh": "生……的气"
+            }
+          ]
+        },
+        {
+          "en": "Do not be angry with me.",
+          "zh": "别生我的气。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She was angry about the news.",
+          "zh": "她对这个消息感到愤怒。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The teacher looked angry.",
+          "zh": "老师看起来很生气。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I get angry when people are unfair.",
+          "zh": "当别人不公平时，我会生气。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "angry",
+      "angrier",
+      "angriest"
+    ],
+    "note_zh": "be angry with 人、about 事情、at 行为。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "anger",
+      "meaning_zh": "愤怒"
+    },
+    {
+      "word": "upset",
+      "meaning_zh": "难过的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "angry",
@@ -29,7 +106,293 @@
       "pos": "adj."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AE1 NG G R IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 32,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Feeling": [
+        "feeling"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "anger": [
+        "anger"
+      ],
+      "because": [
+        "because"
+      ],
+      "of": [
+        "of"
+      ],
+      "something": [
+        "something"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "or": [
+        "or"
+      ],
+      "unfair": [
+        "unfair"
+      ],
+      "He": [
+        "he"
+      ],
+      "is": [
+        "be"
+      ],
+      "angry": [
+        "angry"
+      ],
+      "with": [
+        "with"
+      ],
+      "his": [
+        "his"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "be": [
+        "be"
+      ],
+      "me": [
+        "me"
+      ],
+      "She": [
+        "she"
+      ],
+      "was": [
+        "be"
+      ],
+      "about": [
+        "about"
+      ],
+      "the": [
+        "the"
+      ],
+      "news": [
+        "news"
+      ],
+      "The": [
+        "the"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "looked": [
+        "look"
+      ],
+      "I": [
+        "i"
+      ],
+      "get": [
+        "get"
+      ],
+      "when": [
+        "when"
+      ],
+      "people": [
+        "people"
+      ],
+      "are": [
+        "be"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"angry\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "angry",
+        "duration_sec": 1.53,
+        "peak_dbfs": -7.97,
+        "rms_dbfs": -21.06,
+        "source": "existing project en-US word recording",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "He is angry with his brother.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -19.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Do not be angry with me.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -16.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She was angry about the news.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -21.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The teacher looked angry.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I get angry when people are unfair.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/angry/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 102589,
+          "original_sha256": "286720c7292e935af0764d8656ae88f185a8ce7e639e3add25ad8ca435daf2c4",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.9832,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 50471,
+          "new_sha256": "5c0faaa78fd3bf2ce7963621bb4d4824a1575066c1bbf14c19fe84a114304721",
+          "changed": true
+        },
+        {
+          "path": "words/a/angry/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "36114dce85f09557d6cd708d0cdbe5dea8aab96e1ba67a6d43828b1a1d37fffe",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1786,
+          "correlation": 0.99586,
+          "rms_delta_db": -0.4487,
+          "peak": 0.69518,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "7e2a257cfc925cc10b6673bf7c47e3b8c3014b29847d55e852ca2e326e539134",
+          "changed": true
+        },
+        {
+          "path": "words/a/angry/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "25be6490c21f11779f0c4806990d21e3ecc190db4b65219dd5e92287178a70d6",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9712,
+          "correlation": 0.997698,
+          "rms_delta_db": -0.4401,
+          "peak": 0.70845,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "65ebb81c3307d5bf0b0566335b4a564282f661788bf5cb45069fbbd71e09ed9a",
+          "changed": true
+        },
+        {
+          "path": "words/a/angry/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "5badadeb4c6f2e0276b8c5efab6edf255cc6c4cda8028cbf9382ada78090e77f",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8957,
+          "correlation": 0.995523,
+          "rms_delta_db": -0.4613,
+          "peak": 0.70745,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "58463640464d0daf65f4f3eeef22b5fc53ce521139d2ed3510b8580666a58a2f",
+          "changed": true
+        },
+        {
+          "path": "words/a/angry/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "cf3275bee38695e1e51647d1632b87b14120337cefc21eed3982a76283435663",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.1506,
+          "correlation": 0.992419,
+          "rms_delta_db": -0.4221,
+          "peak": 0.70494,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "ae821839eda54b87e7db2c52fed172e1e9fb41934b5d79aa68130e91902344d1",
+          "changed": true
+        },
+        {
+          "path": "words/a/angry/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "410f6b05dcdd4a84d9c8c65752c1ec5b4dcdc2914627356f206781d1cbd38c43",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.6009,
+          "correlation": 0.998038,
+          "rms_delta_db": -0.4182,
+          "peak": 0.69171,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "24483eb288a38e15df0e0cf9244dab1b24dd4412c31637a7b4d1fb8c55d5ff4a",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

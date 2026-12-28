@@ -1,27 +1,102 @@
 {
   "word_id": "ox3000-april",
-  "word": "April",
+  "word": "april",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈeɪprəl/",
+  "syllables": [
+    "A",
+    "pril"
+  ],
+  "display_word": "April",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "april-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The fourth month of the year.",
+      "definition_zh": "四月",
+      "grammar_zh": "April 首字母必须大写。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "十二个小日历格按四行三列排列，第四格蓝色，表示第四个月。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My birthday is in April.",
+          "zh": "我的生日在四月。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in April",
+              "phrase": "in April",
+              "zh": "在四月"
+            }
+          ]
+        },
+        {
+          "en": "The class starts in April.",
+          "zh": "课程在四月开始。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We will visit them in April.",
+          "zh": "我们将在四月拜访他们。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It often rains in April.",
+          "zh": "四月经常下雨。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "April comes after March.",
+          "zh": "四月紧接在三月之后。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "April"
+    ],
+    "note_zh": "专有名词，月份首字母大写；in April 表示在四月。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "March",
+      "meaning_zh": "三月"
+    },
+    {
+      "word": "May",
+      "meaning_zh": "五月"
+    }
+  ],
   "source_entries": [
     {
       "entry": "April",
@@ -29,7 +104,266 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): EY1 P R AH0 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 23,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "fourth": [
+        "fourth"
+      ],
+      "month": [
+        "month"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "year": [
+        "year"
+      ],
+      "My": [
+        "my"
+      ],
+      "birthday": [
+        "birthday"
+      ],
+      "is": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "April": [
+        "april"
+      ],
+      "class": [
+        "class"
+      ],
+      "starts": [
+        "start"
+      ],
+      "We": [
+        "we"
+      ],
+      "will": [
+        "will"
+      ],
+      "visit": [
+        "visit"
+      ],
+      "them": [
+        "them"
+      ],
+      "It": [
+        "it"
+      ],
+      "often": [
+        "often"
+      ],
+      "rains": [
+        "rain"
+      ],
+      "comes": [
+        "come"
+      ],
+      "after": [
+        "after"
+      ],
+      "March": [
+        "march"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"april\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "april",
+        "duration_sec": 1.14,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "My birthday is in April.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The class starts in April.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.26,
+        "rms_dbfs": -21.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We will visit them in April.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "It often rains in April.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -20.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "April comes after March.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -22.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/april/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 137771,
+          "original_sha256": "4915b4c8ba32e24059f31a82abf84510a4f456a31f10fa209a240b3f141fe8ff",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 45.9002,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 83539,
+          "new_sha256": "b624735b0a252b9f4f5b5a17c95ae20a95b79d23d6fe56332b50c6ad150c4294",
+          "changed": true
+        },
+        {
+          "path": "words/a/april/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "ff6f7542204ab05e4521d7b78ccdae2757e1f9556829dcf86b115a088296bfff",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1219,
+          "correlation": 0.995643,
+          "rms_delta_db": -0.4341,
+          "peak": 0.7235,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "428f6953058f0798dc4ee1de1974d663f5eac442f3d064b72f8204f77e469ce9",
+          "changed": true
+        },
+        {
+          "path": "words/a/april/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "a0620925b1554fd837e9e51232fd28eaa7fe9cda99c2f8b088aae0eee7e215ee",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0935,
+          "correlation": 0.995911,
+          "rms_delta_db": -0.4741,
+          "peak": 0.68742,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "07bb4352b31e78914ca257ed436738456bb4f4b3cc96d242a9772bf07c9f0556",
+          "changed": true
+        },
+        {
+          "path": "words/a/april/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "5d1180315f7f5b8bca1ce17971446e6c800814bd6cffee0e518ac16fbe32b4bb",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3166,
+          "correlation": 0.995861,
+          "rms_delta_db": -0.4236,
+          "peak": 0.68666,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "4a11716de841a6844f90fe1fd1470c94752fbe3dac0ef9d284d0122394cfa604",
+          "changed": true
+        },
+        {
+          "path": "words/a/april/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "1b648363c28ef206b347eed6cc0e4b9ffd5530fd859098ac777e23c7bcfaebed",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1477,
+          "correlation": 0.9942,
+          "rms_delta_db": -0.4393,
+          "peak": 0.70192,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "2aca41c3f2765660079ca3b4f1d6e45df3ff1c1c29dec4bced7ede0cdb928c80",
+          "changed": true
+        },
+        {
+          "path": "words/a/april/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "f60d49c4d27e1fbb549c604b21c33063a1e962813aa90f68c1b7f256665393bc",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1133,
+          "correlation": 0.996826,
+          "rms_delta_db": -0.4312,
+          "peak": 0.70362,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "1b60fb48509da60a73af9609eba398fc3aab56542d14bf539e02d4e615d5d9f3",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

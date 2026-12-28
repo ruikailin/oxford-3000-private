@@ -2,26 +2,102 @@
   "word_id": "ox3000-ankle",
   "word": "ankle",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈæŋkəl/",
+  "syllables": [
+    "an",
+    "kle"
+  ],
+  "display_word": "ankle",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "ankle-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The part of the body where the foot joins the leg.",
+      "definition_zh": "脚踝；踝关节",
+      "grammar_zh": "hurt one's ankle：伤到脚踝。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "侧面小腿与脚，脚踝关节蓝圈突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I hurt my ankle.",
+          "zh": "我伤到了脚踝。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hurt my ankle",
+              "phrase": "hurt my ankle",
+              "zh": "伤到脚踝"
+            }
+          ]
+        },
+        {
+          "en": "Her ankle was in pain.",
+          "zh": "她的脚踝疼。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The water came up to my ankles.",
+          "zh": "水到了我的脚踝。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He fell and hurt his ankle.",
+          "zh": "他摔倒了，伤到了脚踝。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Move your ankle slowly.",
+          "zh": "慢慢活动你的脚踝。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "ankle",
+      "ankles"
+    ],
+    "note_zh": "可数名词，连接小腿和脚的关节。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "foot",
+      "meaning_zh": "脚"
+    },
+    {
+      "word": "knee",
+      "meaning_zh": "膝盖"
+    }
+  ],
   "source_entries": [
     {
       "entry": "ankle",
@@ -29,7 +105,284 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AE1 NG K AH0 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 29,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "body": [
+        "body"
+      ],
+      "where": [
+        "where"
+      ],
+      "foot": [
+        "foot"
+      ],
+      "joins": [
+        "join"
+      ],
+      "leg": [
+        "leg"
+      ],
+      "I": [
+        "i"
+      ],
+      "hurt": [
+        "hurt"
+      ],
+      "my": [
+        "my"
+      ],
+      "ankle": [
+        "ankle"
+      ],
+      "Her": [
+        "her"
+      ],
+      "was": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "pain": [
+        "pain"
+      ],
+      "water": [
+        "water"
+      ],
+      "came": [
+        "come"
+      ],
+      "up": [
+        "up"
+      ],
+      "to": [
+        "to"
+      ],
+      "ankles": [
+        "ankle"
+      ],
+      "He": [
+        "he"
+      ],
+      "fell": [
+        "fall"
+      ],
+      "and": [
+        "and"
+      ],
+      "his": [
+        "his"
+      ],
+      "Move": [
+        "move"
+      ],
+      "your": [
+        "your"
+      ],
+      "slowly": [
+        "slowly"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"ankle\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "ankle",
+        "duration_sec": 1.14,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I hurt my ankle.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -20.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Her ankle was in pain.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The water came up to my ankles.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He fell and hurt his ankle.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Move your ankle slowly.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/ankle/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 59122,
+          "original_sha256": "d50111669ba5b33cedeae0b0dab3d5c761d9aaaa09ffe28051c27d9371237d67",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.6356,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 30936,
+          "new_sha256": "7376c55c72591dee7adbe7527b9fe576b0f605b09d10af74f479b886868735ca",
+          "changed": true
+        },
+        {
+          "path": "words/a/ankle/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12716,
+          "original_sha256": "fc917bb8f9a2efeb65a781eadaac2382eb0b1d1b5650ffa97ef52a1a5fc9e248",
+          "duration_ms": 1502.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.5059,
+          "correlation": 0.998072,
+          "rms_delta_db": -0.4355,
+          "peak": 0.71065,
+          "method": "mp3_48",
+          "new_bytes": 9596,
+          "new_sha256": "ade350dcbc12f44e3b6f6bacff1dc6f15f1b1b2a19e5483af77bfda9065fca4b",
+          "changed": true
+        },
+        {
+          "path": "words/a/ankle/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "e8427ee1835ee8335dcfcc05a9ca830c0f4e74a6f04da884d38d83cb6081d7e4",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4753,
+          "correlation": 0.996355,
+          "rms_delta_db": -0.4753,
+          "peak": 0.73454,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "60fc14a1b2eb50cc3175f87a47231f97acc6523e58b4a76002172fc4cbbafef7",
+          "changed": true
+        },
+        {
+          "path": "words/a/ankle/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "c9585601db2a62bfbdf7ef150679235dfbea30693438f2346de4b55f31399e1e",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6037,
+          "correlation": 0.994986,
+          "rms_delta_db": -0.4426,
+          "peak": 0.70178,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "b3fce5d61347c5b217e8be284e46f28efc1601a82809587a5e2a98ccf2bb6d94",
+          "changed": true
+        },
+        {
+          "path": "words/a/ankle/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "610952f845722c4d33330c2c163d6864527692d327e6883d3774b4f22de2350f",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5275,
+          "correlation": 0.996238,
+          "rms_delta_db": -0.4414,
+          "peak": 0.70734,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "8c4d3c09c21b6b21d58824d59dcf1438d312000b858684b3968db11a022d77ff",
+          "changed": true
+        },
+        {
+          "path": "words/a/ankle/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "ed4e9c0998c88a27c47911af3e4768ee253dc8a800f18af6b1029ddb623bc849",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0989,
+          "correlation": 0.99579,
+          "rms_delta_db": -0.4508,
+          "peak": 0.69838,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "99d22c35bad4ee346b55d6cf6c6a71ade8706b208db7052fabbb1abb97d0a581",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
