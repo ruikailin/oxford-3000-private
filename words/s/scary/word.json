@@ -2,26 +2,118 @@
   "word_id": "ox3000-scary",
   "word": "scary",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈskɛri/",
+  "syllables": [
+    "scar",
+    "y"
+  ],
+  "display_word": "scary",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "transparent_derivation",
+    "parts": [
+      {
+        "part": "scare",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "make afraid",
+        "meaning_zh": "使害怕"
+      },
+      {
+        "part": "-y",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "having the quality",
+        "meaning_zh": "具有……性质"
+      }
+    ],
+    "combined_meaning_zh": "吓人的",
+    "note_zh": "scare（使害怕）去掉末尾不发音的 e，再加 -y（形容词后缀）形成 scary。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "scary-01",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Making someone feel afraid.",
+      "definition_zh": "吓人的；令人害怕的",
+      "grammar_zh": "scary movie；scary story。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "夜里树影吓到孩子，蓝色月亮突出夜晚场景。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "That was a scary movie.",
+          "zh": "那是一部吓人的电影。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "scary movie",
+              "phrase": "scary movie",
+              "zh": "恐怖电影"
+            }
+          ]
+        },
+        {
+          "en": "The loud noise was scary.",
+          "zh": "那个很响的声音令人害怕。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She told us a scary story.",
+          "zh": "她给我们讲了一个吓人的故事。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It is scary to walk alone at night.",
+          "zh": "夜晚独自走路让人害怕。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The ride was scary but fun.",
+          "zh": "那次乘坐体验让人害怕，但也很有趣。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "scary",
+      "scarier",
+      "scariest"
+    ],
+    "note_zh": "形容词，表示使人害怕的；scared 表示人感到害怕。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "fear",
+      "meaning_zh": "害怕"
+    },
+    {
+      "word": "scared",
+      "meaning_zh": "害怕的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "scary",
@@ -29,7 +121,275 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S K EH1 R IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 26,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Making": [
+        "make"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "afraid": [
+        "afraid"
+      ],
+      "That": [
+        "that"
+      ],
+      "was": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "scary": [
+        "scary"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "The": [
+        "the"
+      ],
+      "loud": [
+        "loud"
+      ],
+      "noise": [
+        "noise"
+      ],
+      "She": [
+        "she"
+      ],
+      "told": [
+        "tell"
+      ],
+      "us": [
+        "us"
+      ],
+      "story": [
+        "story"
+      ],
+      "It": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "to": [
+        "to"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "alone": [
+        "alone"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ],
+      "ride": [
+        "ride"
+      ],
+      "but": [
+        "but"
+      ],
+      "fun": [
+        "fun"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"scary\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "scary",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "That was a scary movie.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -18.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The loud noise was scary.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She told us a scary story.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "It is scary to walk alone at night.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The ride was scary but fun.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/scary/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 214228,
+          "original_sha256": "8383e64230dc51c1f1b9eef8cf9a58f7ef80297d002571731e09018d32af869e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.2629,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 120939,
+          "new_sha256": "369c7cd56cc1184d5c678a259ce201f6acaf2668925c8f689e84dee8fc33a5de",
+          "changed": true
+        },
+        {
+          "path": "words/s/scary/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "2b10a25cf2d70bbe8bce14c0fa5b5b23121c060cb385c51a35058167525dff14",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.043,
+          "correlation": 0.994079,
+          "rms_delta_db": -0.4359,
+          "peak": 0.69393,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "2bca3b4088bec4babf7a82c4d240037b56bec1042693add0a9dd7a924bf0ccc4",
+          "changed": true
+        },
+        {
+          "path": "words/s/scary/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "39e0c808fccfba063bf25ebc3d321f874528cf1c1c55857b33e316bdb9b32b5a",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8384,
+          "correlation": 0.996554,
+          "rms_delta_db": -0.4374,
+          "peak": 0.72125,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "833ca1189b39181e352978861d3f3896e37fa50f62045a6672206c908e008c68",
+          "changed": true
+        },
+        {
+          "path": "words/s/scary/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "e7b1c8e55218f28cebbfc37dd6d3456eaf2f644ff398c85b3bd4dec273709261",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5158,
+          "correlation": 0.996219,
+          "rms_delta_db": -0.4397,
+          "peak": 0.69937,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "ffd5f509058f367fcba6f902d4a0bffa743aecbd6392c739803810116b263161",
+          "changed": true
+        },
+        {
+          "path": "words/s/scary/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "c459907c7852a88499adc7ebb6c64267dddd24e2b7599e8ec09385cd20346d60",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.2997,
+          "correlation": 0.992749,
+          "rms_delta_db": -0.4632,
+          "peak": 0.71292,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "c9e1cce9641a9e9087cd30f96c9ba8b031ab342115463df91d62ec8d269a42ce",
+          "changed": true
+        },
+        {
+          "path": "words/s/scary/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "2270353a08e7d7759898e8a192c1d4b8e12f4dd4b0ed22beb4d48e6e5152f995",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2603,
+          "correlation": 0.994576,
+          "rms_delta_db": -0.461,
+          "peak": 0.70223,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "a267f86a5400f8aa2b8754d55a5583114e7b8b8fdeaf541fa801e4f4cb4ca47d",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,155 @@
   "word_id": "ox3000-sadly",
   "word": "sadly",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈsædli/",
+  "syllables": [
+    "sad",
+    "ly"
+  ],
+  "display_word": "sadly",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "transparent_derivation",
+    "parts": [
+      {
+        "part": "sad",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "unhappy",
+        "meaning_zh": "伤心的"
+      },
+      {
+        "part": "-ly",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "in that way",
+        "meaning_zh": "以……方式"
+      }
+    ],
+    "combined_meaning_zh": "悲伤地；遗憾的是",
+    "note_zh": "sad（伤心的）＋ -ly（副词后缀）＝ sadly（悲伤地）；也用于评价令人遗憾的事情。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "sadly-01",
+      "pos": "adv.",
+      "level": "A2",
+      "pos_zh": "副词",
+      "definition_en": "In a way that shows that someone is unhappy or sad.",
+      "definition_zh": "悲伤地；伤心地",
+      "grammar_zh": "look sadly；smile sadly。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人伤心地望着坏掉的玩具，蓝色泪滴突出悲伤。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She looked sadly at the broken toy.",
+          "zh": "她悲伤地看着坏掉的玩具。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He smiled sadly and walked away.",
+          "zh": "他伤心地笑了笑，走开了。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The child sadly said goodbye.",
+          "zh": "孩子伤心地道别。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She shook her head sadly.",
+          "zh": "她难过地摇了摇头。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He spoke sadly about his lost dog.",
+          "zh": "他伤心地谈起走失的狗。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sadly-02",
+      "pos": "adv.",
+      "level": "A2",
+      "pos_zh": "副词",
+      "definition_en": "Used to show that you are sorry about something that happened.",
+      "definition_zh": "遗憾的是；不幸的是",
+      "grammar_zh": "Sadly, ... 表示说话人对事实的遗憾。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一家人因蓝色雨云和关闭的公园门感到遗憾。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Sadly, the park was closed.",
+          "zh": "遗憾的是，公园关闭了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Sadly, we missed the train.",
+          "zh": "遗憾的是，我们错过了火车。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Sadly, the old tree died.",
+          "zh": "不幸的是，那棵老树死了。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Sadly, she could not come to the party.",
+          "zh": "遗憾的是，她没能来参加聚会。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Sadly, the store will close next month.",
+          "zh": "遗憾的是，这家店下个月将关闭。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "sadly"
+    ],
+    "note_zh": "副词，可修饰动作表示悲伤地；也可置于句首评价不幸的情况。由 sad + -ly 构成。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "sad",
+      "meaning_zh": "伤心的"
+    },
+    {
+      "word": "unfortunately",
+      "meaning_zh": "不幸地"
+    }
+  ],
   "source_entries": [
     {
       "entry": "sadly",
@@ -29,7 +158,532 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S AE1 D L IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 62,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "In": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "way": [
+        "way"
+      ],
+      "that": [
+        "that"
+      ],
+      "shows": [
+        "show"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "is": [
+        "be"
+      ],
+      "unhappy": [
+        "unhappy"
+      ],
+      "or": [
+        "or"
+      ],
+      "sad": [
+        "sad"
+      ],
+      "She": [
+        "she"
+      ],
+      "looked": [
+        "look"
+      ],
+      "sadly": [
+        "sadly"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "broken": [
+        "broken"
+      ],
+      "toy": [
+        "toy"
+      ],
+      "He": [
+        "he"
+      ],
+      "smiled": [
+        "smile"
+      ],
+      "and": [
+        "and"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "away": [
+        "away"
+      ],
+      "The": [
+        "the"
+      ],
+      "child": [
+        "child"
+      ],
+      "said": [
+        "say"
+      ],
+      "goodbye": [
+        "goodbye"
+      ],
+      "shook": [
+        "shake"
+      ],
+      "her": [
+        "her"
+      ],
+      "head": [
+        "head"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "about": [
+        "about"
+      ],
+      "his": [
+        "his"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "Used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "show": [
+        "show"
+      ],
+      "you": [
+        "you"
+      ],
+      "are": [
+        "be"
+      ],
+      "sorry": [
+        "sorry"
+      ],
+      "something": [
+        "something"
+      ],
+      "happened": [
+        "happen"
+      ],
+      "Sadly": [
+        "sadly"
+      ],
+      "park": [
+        "park"
+      ],
+      "was": [
+        "be"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "we": [
+        "we"
+      ],
+      "missed": [
+        "miss"
+      ],
+      "train": [
+        "train"
+      ],
+      "old": [
+        "old"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "died": [
+        "die"
+      ],
+      "she": [
+        "she"
+      ],
+      "could": [
+        "could"
+      ],
+      "not": [
+        "not"
+      ],
+      "come": [
+        "come"
+      ],
+      "party": [
+        "party"
+      ],
+      "store": [
+        "store"
+      ],
+      "will": [
+        "will"
+      ],
+      "close": [
+        "close"
+      ],
+      "next": [
+        "next"
+      ],
+      "month": [
+        "month"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"sadly\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "sadly",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She looked sadly at the broken toy.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "He smiled sadly and walked away.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -17.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The child sadly said goodbye.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -20.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She shook her head sadly.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He spoke sadly about his lost dog.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -19.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Sadly, the park was closed.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Sadly, we missed the train.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Sadly, the old tree died.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Sadly, she could not come to the party.",
+        "duration_sec": 2.451,
+        "peak_dbfs": -3.36,
+        "rms_dbfs": -20.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Sadly, the store will close next month.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/sadly/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 162490,
+          "original_sha256": "90c8d23fcb70086a7e988895cca90721b7bb1d710592964b518e2adc3e7b2773",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.5727,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 95324,
+          "new_sha256": "40317a27766433cf4ddcfd6f7b1898b1be1893ee548c8003ff9c69f2b2c3fdec",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "66efe238d9c6aa05de18f1e472a0731463616937da005771f9cdae6c4d62a0a3",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9418,
+          "correlation": 0.994225,
+          "rms_delta_db": -0.4903,
+          "peak": 0.71882,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "e5780f637bf3328ad3eda61f66f6c3e2d1389d66269317b75c2f6d6817a0b2ed",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "80da3313217446d05d825cd220e3c5598519c0e80926eac7b62c3d9f296be107",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9421,
+          "correlation": 0.993943,
+          "rms_delta_db": -0.4549,
+          "peak": 0.70445,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "e18b7863020fc1aea15b824154c05cc15e50ff04eb535c0db8463231b7dae227",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "1b9254430ddb21de51308aa9c7a8a5c9bdaed7f8c2e1ca8117936783d9cf1797",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1121,
+          "correlation": 0.994349,
+          "rms_delta_db": -0.4634,
+          "peak": 0.69641,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "18c3fba46608ed331b2be5c7cee5528ebe2f72e5190c6f63a2bca83efddd7b4d",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "e71aa34513df52069aec6631e07800cee91d8787484138e52140fc9bc614e0f2",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7098,
+          "correlation": 0.995048,
+          "rms_delta_db": -0.4148,
+          "peak": 0.70286,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "84658425be62c7a8972600cb3b82f3604b7b1619fe86951b959e4e3bd4ae46ad",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20396,
+          "original_sha256": "23c1837b2d966a8fdfdc0c16081d701a802a842069674bbb3a7300ff18f71b5a",
+          "duration_ms": 2462.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9887,
+          "correlation": 0.995663,
+          "rms_delta_db": -0.4633,
+          "peak": 0.69234,
+          "method": "mp3_48",
+          "new_bytes": 15356,
+          "new_sha256": "21ce7411e17e89768cd9db625aeb568bbc32d17305a90c546952281afd0554b9",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 263195,
+          "original_sha256": "419fda51c9f579b06e123d5a6c2932296ebcf57682526ceecd0a143a53c481a8",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.052,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 142055,
+          "new_sha256": "d1e648842c33d97db0c3a51891618b4ce0dafe2fdd8f9b4a67020d61a79db7c7",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "a19367af288d476a9a1507ea6bfe4f576269dfbf1ed5611324eec9328a29ee5d",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2123,
+          "correlation": 0.99595,
+          "rms_delta_db": -0.4568,
+          "peak": 0.70392,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "a34191d959dbe4108910c8e3e824c4664aaf038ee9a2da4530857d655551fb6c",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "252c2846fc2d19dfe476a0d79ce7d37035155ce9ea418bdebd9dfb1e34010409",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8128,
+          "correlation": 0.996546,
+          "rms_delta_db": -0.4355,
+          "peak": 0.70996,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "af529d5273a1966655396a17bd8f7abe37ff848d9f2ff671e15bfa15217f1a02",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "af44380a4cbb4639f759d72fac217346b2599989dbf0cf41c5d76405e2d79c8f",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.511,
+          "correlation": 0.994777,
+          "rms_delta_db": -0.4306,
+          "peak": 0.69316,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "daff427f0c5ea5a165e0ca35430896235d0b395993bbdfd224ba2f4cf9d33226",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20396,
+          "original_sha256": "7e231b7d8b7b6f4eccb2700561689c7da9e5a84eed720c60945c7191e7fd2249",
+          "duration_ms": 2451.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0882,
+          "correlation": 0.994191,
+          "rms_delta_db": -0.4408,
+          "peak": 0.67899,
+          "method": "mp3_48",
+          "new_bytes": 15356,
+          "new_sha256": "1497002a0484b2f018b4cebc65e8fc7db460a5fa72f6b41fe16f87f6e4cfcceb",
+          "changed": true
+        },
+        {
+          "path": "words/s/sadly/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20396,
+          "original_sha256": "6b310e22eb556802ae3fbc57d8c6c8f9b748631143ffc3a5d2b1b1373e8de6e9",
+          "duration_ms": 2462.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8673,
+          "correlation": 0.996537,
+          "rms_delta_db": -0.4248,
+          "peak": 0.70208,
+          "method": "mp3_48",
+          "new_bytes": 15356,
+          "new_sha256": "6e68feda3d2bff7b8c2cdaf28a1450775ac3b43a48d1f1ab083bfb092032c9da",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,101 @@
   "word_id": "ox3000-royal",
   "word": "royal",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈrɔɪəl/",
+  "syllables": [
+    "roy",
+    "al"
+  ],
+  "display_word": "royal",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "royal-01",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "Belonging to or connected with a king, queen, or their family.",
+      "definition_zh": "王室的；皇家的",
+      "grammar_zh": "royal family；royal palace。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "国王和女王戴着蓝色王冠坐在王座上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The royal family lives in a palace.",
+          "zh": "王室住在宫殿里。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "royal family",
+              "phrase": "royal family",
+              "zh": "王室"
+            }
+          ]
+        },
+        {
+          "en": "We visited the royal palace.",
+          "zh": "我们参观了皇家宫殿。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The queen attended a royal wedding.",
+          "zh": "女王出席了一场王室婚礼。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The royal garden is open to visitors.",
+          "zh": "皇家花园对游客开放。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The city prepared for a royal visit.",
+          "zh": "城市为王室成员的访问作准备。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "royal"
+    ],
+    "note_zh": "形容词，修饰 family、palace、visit 等，表示与王室有关。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "king",
+      "meaning_zh": "国王"
+    },
+    {
+      "word": "queen",
+      "meaning_zh": "女王"
+    }
+  ],
   "source_entries": [
     {
       "entry": "royal",
@@ -29,7 +104,281 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): R OY1 AH0 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 28,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Belonging": [
+        "belong"
+      ],
+      "to": [
+        "to"
+      ],
+      "or": [
+        "or"
+      ],
+      "connected": [
+        "connected"
+      ],
+      "with": [
+        "with"
+      ],
+      "a": [
+        "a"
+      ],
+      "king": [
+        "king"
+      ],
+      "queen": [
+        "queen"
+      ],
+      "their": [
+        "their"
+      ],
+      "family": [
+        "family"
+      ],
+      "The": [
+        "the"
+      ],
+      "royal": [
+        "royal"
+      ],
+      "lives": [
+        "live"
+      ],
+      "in": [
+        "in"
+      ],
+      "palace": [
+        "palace"
+      ],
+      "We": [
+        "we"
+      ],
+      "visited": [
+        "visit"
+      ],
+      "the": [
+        "the"
+      ],
+      "attended": [
+        "attend"
+      ],
+      "wedding": [
+        "wedding"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "is": [
+        "be"
+      ],
+      "open": [
+        "open"
+      ],
+      "visitors": [
+        "visitor"
+      ],
+      "city": [
+        "city"
+      ],
+      "prepared": [
+        "prepared"
+      ],
+      "for": [
+        "for"
+      ],
+      "visit": [
+        "visit"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"royal\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "royal",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The royal family lives in a palace.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We visited the royal palace.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -18.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The queen attended a royal wedding.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -1.38,
+        "rms_dbfs": -19.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The royal garden is open to visitors.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The city prepared for a royal visit.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -18.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/r/royal/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 209777,
+          "original_sha256": "434fcdbe9a5b6a9653e0683ec63cbc75aeb2ec2140b5ce75123fcb7af2981e64",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.1748,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 116004,
+          "new_sha256": "407f0bc929678838dd8a6f01e0c04cafe9a564dfc9f82b085b4de8462e10deed",
+          "changed": true
+        },
+        {
+          "path": "words/r/royal/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 20012,
+          "original_sha256": "0d8db3a1d91209c50f56319b342f96541152fa2b83b5e5f0aa16c4928896ae2e",
+          "duration_ms": 2420.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8931,
+          "correlation": 0.99669,
+          "rms_delta_db": -0.4604,
+          "peak": 0.72131,
+          "method": "mp3_48",
+          "new_bytes": 15068,
+          "new_sha256": "2c8b3dc50092c5c07276b4017ff061f877eb9994abfe5b9ca92cad556ac33a6e",
+          "changed": true
+        },
+        {
+          "path": "words/r/royal/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "e25ec97f95a17f6dbc3dbf35787ef958ab317b989a294f84ded8799aee056392",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6134,
+          "correlation": 0.996627,
+          "rms_delta_db": -0.4883,
+          "peak": 0.68423,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "3da85d2fbcd4ac2adb1e866716b6732be015ce9cf23984f098a5d12d58f5f227",
+          "changed": true
+        },
+        {
+          "path": "words/r/royal/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "f52dc75e95ffaea7f5a46a6b0c984414b696902e1beb1164ed57068a237df50b",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7287,
+          "correlation": 0.997185,
+          "rms_delta_db": -0.4001,
+          "peak": 0.85299,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "f8401855340320cfe9d1328d60ceef07d8480b4a0cd89cf22c4827f404140ce3",
+          "changed": true
+        },
+        {
+          "path": "words/r/royal/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "4d0bff5aa9e4d220d297033fb9acca6b3dd9bea2beca41f26f4bf9d5816e03ab",
+          "duration_ms": 2548.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0091,
+          "correlation": 0.996627,
+          "rms_delta_db": -0.4225,
+          "peak": 0.69457,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "cacf55de8000a13a8d6d7ee0d059ed0c533702436416f6af3a623ca55e092a64",
+          "changed": true
+        },
+        {
+          "path": "words/r/royal/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "75a0ae3f98b5751cd47f4d8a4c2822403c0ec18846440cc57b7002205086b833",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.052,
+          "correlation": 0.994042,
+          "rms_delta_db": -0.4417,
+          "peak": 0.68971,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "13fa6d0c800b8225c1943810778ac541c5328aa7f71ab665414ba219efa70b7e",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
