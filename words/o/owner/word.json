@@ -2,26 +2,117 @@
   "word_id": "ox3000-owner",
   "word": "owner",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈoʊnər/",
+  "syllables": [
+    "own",
+    "er"
+  ],
+  "display_word": "owner",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "derivational",
+    "parts": [
+      {
+        "part": "own",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "possess",
+        "meaning_zh": "拥有"
+      },
+      {
+        "part": "-er",
+        "type_en": "Agent suffix",
+        "type_zh": "表示人的后缀",
+        "meaning_en": "person who does",
+        "meaning_zh": "做……的人"
+      }
+    ],
+    "combined_meaning_zh": "拥有者",
+    "note_zh": "own（拥有）＋ -er（做某事的人）＝ owner（拥有者）。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "owner-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A person who owns something.",
+      "definition_zh": "所有者；主人；物主",
+      "grammar_zh": "a shop owner；the owner of something。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "店主拿着蓝色钥匙站在自己的商店外。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The shop owner is very friendly.",
+          "zh": "店主很友善。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "shop owner",
+              "phrase": "shop owner",
+              "zh": "店主"
+            }
+          ]
+        },
+        {
+          "en": "Who is the owner of this car?",
+          "zh": "谁是这辆车的车主？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The dog ran back to its owner.",
+          "zh": "狗跑回了主人身边。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is the owner of a small business.",
+          "zh": "她是一家小企业的所有者。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The house has a new owner.",
+          "zh": "这栋房子有了新主人。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "owner",
+      "owners"
+    ],
+    "note_zh": "可数名词，表示拥有某物的人、物主或店主；由 own + -er 构成。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "own",
+      "meaning_zh": "拥有"
+    },
+    {
+      "word": "property",
+      "meaning_zh": "财产"
+    }
+  ],
   "source_entries": [
     {
       "entry": "owner",
@@ -29,7 +120,281 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): OW1 N ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 28,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "who": [
+        "who"
+      ],
+      "owns": [
+        "own"
+      ],
+      "something": [
+        "something"
+      ],
+      "The": [
+        "the"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "owner": [
+        "owner"
+      ],
+      "is": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "friendly": [
+        "friendly"
+      ],
+      "Who": [
+        "who"
+      ],
+      "the": [
+        "the"
+      ],
+      "of": [
+        "of"
+      ],
+      "this": [
+        "this"
+      ],
+      "car": [
+        "car"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "ran": [
+        "run"
+      ],
+      "back": [
+        "back"
+      ],
+      "to": [
+        "to"
+      ],
+      "its": [
+        "its"
+      ],
+      "She": [
+        "she"
+      ],
+      "a": [
+        "a"
+      ],
+      "small": [
+        "small"
+      ],
+      "business": [
+        "business"
+      ],
+      "house": [
+        "house"
+      ],
+      "has": [
+        "have"
+      ],
+      "new": [
+        "new"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"owner\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "owner",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The shop owner is very friendly.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -18.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Who is the owner of this car?",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The dog ran back to its owner.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -20.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She is the owner of a small business.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -18.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The house has a new owner.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -17.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/o/owner/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 210601,
+          "original_sha256": "6cc60706c4d68a21bbc3060314429578a130b5a15131ff1b555ff0b01f6990d5",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.8574,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 114132,
+          "new_sha256": "20c9d187915d3b2f9fd88e6de08922d9a2554a50248d065dbadacd95d28e891f",
+          "changed": true
+        },
+        {
+          "path": "words/o/owner/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "036598ec3226ed696dc826df04aab1aadc70379707ba4e4b5a6afc266954b6d3",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5435,
+          "correlation": 0.994925,
+          "rms_delta_db": -0.4534,
+          "peak": 0.69295,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "e66cd3aff007f5a287e1aff9bdf5b4482473bf2bcd3b3936f0cc7441ab4d0b0a",
+          "changed": true
+        },
+        {
+          "path": "words/o/owner/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "b0e1551c09f7fd7e317e3cf38c044a4c5057867636b11b071826a2874ca6dbb8",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7506,
+          "correlation": 0.996641,
+          "rms_delta_db": -0.4625,
+          "peak": 0.70463,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "f683af7c8f012b14b727261e6a920d33f265c9709345bfde99fa21ed7d77d6e5",
+          "changed": true
+        },
+        {
+          "path": "words/o/owner/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "354aa272588424ae06332ec0fb7cfe607333dd69fe5cf0a281f4742b79958c2f",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1785,
+          "correlation": 0.996205,
+          "rms_delta_db": -0.5086,
+          "peak": 0.70313,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "507c08cbee6a7e3d48abfaae8ea1df809c510d8c391850001316ab292280b0d7",
+          "changed": true
+        },
+        {
+          "path": "words/o/owner/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "58f7ed5cff173ca86c2abd5a3fc3c8942250d83431e376d37ce5d91d7bcdbcf0",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9514,
+          "correlation": 0.996718,
+          "rms_delta_db": -0.4428,
+          "peak": 0.71304,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "61cb3430e8155c1353e7021d3864976c4066aa5131e49f8411291f0c0fd574d0",
+          "changed": true
+        },
+        {
+          "path": "words/o/owner/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "66d76fcfe57afcf3fece4815e79c557e716085dac6d7c1e181a4a8489a66a3ba",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3276,
+          "correlation": 0.995886,
+          "rms_delta_db": -0.4272,
+          "peak": 0.70414,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "7685cb20c56b886ad832b308e18003c60c6466d3ca48186b13bc4ecf01daf886",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

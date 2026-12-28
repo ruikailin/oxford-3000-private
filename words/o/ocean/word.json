@@ -2,26 +2,102 @@
   "word_id": "ox3000-ocean",
   "word": "ocean",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈoʊʃən/",
+  "syllables": [
+    "o",
+    "cean"
+  ],
+  "display_word": "ocean",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "ocean-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The large area of salt water that covers much of the earth, or one of its main parts.",
+      "definition_zh": "海洋；大洋",
+      "grammar_zh": "the ocean；across the ocean。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "辽阔蓝色海浪和地平线，远处小船突出了海洋的广阔。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We live near the ocean.",
+          "zh": "我们住在海洋附近。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The ship crossed the ocean.",
+          "zh": "船横渡了海洋。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "crossed the ocean",
+              "phrase": "crossed the ocean",
+              "zh": "横渡海洋"
+            }
+          ]
+        },
+        {
+          "en": "The ocean is deep here.",
+          "zh": "这里的海洋很深。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Many animals live in the ocean.",
+          "zh": "很多动物生活在海洋中。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The earth has five oceans.",
+          "zh": "地球有五大洋。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "ocean",
+      "oceans"
+    ],
+    "note_zh": "名词，指辽阔的海洋或地球上主要的大洋；常用 the ocean。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "sea",
+      "meaning_zh": "海"
+    },
+    {
+      "word": "water",
+      "meaning_zh": "水"
+    }
+  ],
   "source_entries": [
     {
       "entry": "ocean",
@@ -29,7 +105,290 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): OW1 SH AH0 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "large": [
+        "large"
+      ],
+      "area": [
+        "area"
+      ],
+      "of": [
+        "of"
+      ],
+      "salt": [
+        "salt"
+      ],
+      "water": [
+        "water"
+      ],
+      "that": [
+        "that"
+      ],
+      "covers": [
+        "cover"
+      ],
+      "much": [
+        "much"
+      ],
+      "the": [
+        "the"
+      ],
+      "earth": [
+        "earth"
+      ],
+      "or": [
+        "or"
+      ],
+      "one": [
+        "one"
+      ],
+      "its": [
+        "its"
+      ],
+      "main": [
+        "main"
+      ],
+      "parts": [
+        "part"
+      ],
+      "We": [
+        "we"
+      ],
+      "live": [
+        "live"
+      ],
+      "near": [
+        "near"
+      ],
+      "ocean": [
+        "ocean"
+      ],
+      "ship": [
+        "ship"
+      ],
+      "crossed": [
+        "cross"
+      ],
+      "is": [
+        "be"
+      ],
+      "deep": [
+        "deep"
+      ],
+      "here": [
+        "here"
+      ],
+      "Many": [
+        "many"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "in": [
+        "in"
+      ],
+      "has": [
+        "have"
+      ],
+      "five": [
+        "five"
+      ],
+      "oceans": [
+        "ocean"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"ocean\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "ocean",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -21.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We live near the ocean.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The ship crossed the ocean.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -20.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The ocean is deep here.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -21.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Many animals live in the ocean.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The earth has five oceans.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.34,
+        "rms_dbfs": -20.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/o/ocean/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 120142,
+          "original_sha256": "c8bd0c257442066f80c9cfd3736bf548eb811a1720bbf7105bfc9de93f0de61b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.1847,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 75560,
+          "new_sha256": "4d1bb817c0438dacb96cf6cc55ae72140f4650157856dfb9d421a99fa773e4e5",
+          "changed": true
+        },
+        {
+          "path": "words/o/ocean/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "687ca621e6f1c7c5780d1c1a0920ab1d427e1d9737457e8118d39a5f47edd134",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1581,
+          "correlation": 0.997003,
+          "rms_delta_db": -0.4546,
+          "peak": 0.69573,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "d29c7f4bb885a4f7a2655f122511a95c63687e218e54d63d04c315539734e809",
+          "changed": true
+        },
+        {
+          "path": "words/o/ocean/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "f0fe78ab579a187286954793f17f690c78a54e080cfc725972deea559252f8bf",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8943,
+          "correlation": 0.995341,
+          "rms_delta_db": -0.4113,
+          "peak": 0.71023,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "11939e3a75964283689bbc58040762409a70435d7b8332d7121f844a5fc070ab",
+          "changed": true
+        },
+        {
+          "path": "words/o/ocean/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "f0dd2514ef2b076895748502d4b66f44df02c92aa55c0543df2fce782dbd1bcb",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6686,
+          "correlation": 0.996584,
+          "rms_delta_db": -0.4649,
+          "peak": 0.71273,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "3ca8e66f88fb047723808d58a59a9a80d8193bff3b7af2563f1a3c6bc55d5f46",
+          "changed": true
+        },
+        {
+          "path": "words/o/ocean/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "004bce1b92211bd8908c2d83d5a42833a0b8b9a87df93d69e02b6409a76dcc48",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7949,
+          "correlation": 0.995361,
+          "rms_delta_db": -0.4724,
+          "peak": 0.69094,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "8734bce1dc65bbfe2ff162b27f227128003ffc1604ab5c218045a010304be6ca",
+          "changed": true
+        },
+        {
+          "path": "words/o/ocean/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "2da994a062c62b7645f4a42cba651071fb8b5adc22a6c871e3b687fc2bd72eaf",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3191,
+          "correlation": 0.9972,
+          "rms_delta_db": -0.4548,
+          "peak": 0.68076,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "046e6d6e01cb6d407a1e557670d17f347e57249a5f3074dfdcef403d8e083a63",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
