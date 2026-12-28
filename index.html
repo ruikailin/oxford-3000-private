@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Oxford 3000 Words</title><meta name="description" content="American English · Oxford 3000 vocabulary study"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/study.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Oxford 3000 Words</title><meta name="description" content="American English · Oxford 3000 vocabulary study"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/study.css"><link rel="stylesheet" href="assets/feedback.css"></head>
 <body>
 <header class="masthead"><div class="wrap top"><div class="brand"><span class="brand-mark" aria-hidden="true">O</span><div><span class="brand-name">Oxford 3000</span><span class="brand-sub">AMERICAN ENGLISH</span></div></div><div class="top-right"><details class="download" id="download"><summary>下载词库</summary><div class="download-menu"><a href="downloads/oxford-3000-folders.zip" download>全部单词文件夹 <small>2,980 个词条，含现有录音和漫画</small></a><a href="downloads/change.zip" download>change <small>3 个词义 · 15 句例句</small></a><a href="downloads/remember.zip" download>remember <small>2 个词义 · 10 句例句</small></a></div></details><span class="divider"></span><span class="progress-top"><span id="readyCount">2</span> / <span id="totalCount">2980</span> 完整词条</span></div></div></header>
 <main class="wrap">
@@ -69,5 +69,58 @@
 <div class="main-list"><div class="list-header"><div><h2 id="listTitle">全部单词</h2><p id="listNote">先按字母数量，再按字母顺序排列。</p></div><span id="resultCount" role="status"></span></div><div id="results"></div></div>
 </div>
 </section>
+<section class="feedback-panel" id="feedback" aria-labelledby="feedbackTitle">
+  <div class="feedback-intro">
+    <h2 id="feedbackTitle"><span lang="en">Feedback &amp; Suggestions</span><small>留言与反馈</small></h2>
+    <p lang="en">Help make this project better. Report a mistake or share your ideas.</p>
+    <p>欢迎纠正错误、提出建议，或分享学习体验。</p>
+    <p class="feedback-private"><span lang="en">Private feedback. No account required.</span><br>无需注册，留言仅供项目管理者查看，不会公开展示。</p>
+  </div>
+  <form id="feedbackForm" class="feedback-form" autocomplete="off">
+    <div class="feedback-grid">
+      <label for="feedbackCategory"><span><span lang="en">Feedback type</span> / 反馈类型 <span aria-hidden="true">*</span></span>
+        <select id="feedbackCategory" name="category" required>
+          <option value="">Select a type / 请选择</option>
+          <option value="error">Report an error / 错误纠正</option>
+          <option value="suggestion">Suggestion / 改进建议</option>
+          <option value="technical">Technical issue / 技术问题</option>
+          <option value="experience">Learning experience / 学习体验</option>
+          <option value="other">Other / 其他</option>
+        </select>
+      </label>
+      <label for="feedbackWord"><span><span lang="en">Related word</span> / 相关单词（选填）</span>
+        <input id="feedbackWord" name="word" type="text" maxlength="80" placeholder="e.g. apple">
+      </label>
+      <label class="feedback-full" id="feedbackErrorWrap" for="feedbackErrorType" hidden><span><span lang="en">Error type</span> / 错误类型 <span aria-hidden="true">*</span></span>
+        <select id="feedbackErrorType" name="errorType" disabled>
+          <option value="">Select an error / 请选择</option>
+          <option value="spelling">Spelling / 拼写</option>
+          <option value="definition">Definition or translation / 词义或翻译</option>
+          <option value="pronunciation">Pronunciation / 发音</option>
+          <option value="example">Example or grammar / 例句或语法</option>
+          <option value="illustration">Illustration / 情景漫画</option>
+          <option value="level">Vocabulary level / 词汇级别</option>
+          <option value="audio">Audio playback / 音频播放</option>
+          <option value="page">Page or link / 网页或链接</option>
+          <option value="other">Other / 其他</option>
+        </select>
+      </label>
+      <label for="feedbackName"><span><span lang="en">Name or nickname</span> / 昵称（选填）</span>
+        <input id="feedbackName" name="name" type="text" maxlength="80" placeholder="Your nickname">
+      </label>
+      <label for="feedbackEmail"><span><span lang="en">Email</span> / 邮箱（选填）</span>
+        <input id="feedbackEmail" name="email" type="email" maxlength="254" placeholder="you@example.com">
+      </label>
+      <label class="feedback-full" for="feedbackMessage"><span><span lang="en">Your feedback</span> / 留言内容 <span aria-hidden="true">*</span></span>
+        <textarea id="feedbackMessage" name="message" required maxlength="2000" rows="5" aria-describedby="feedbackCount feedbackPrivacy" placeholder="Please describe your feedback... / 请填写您的留言"></textarea>
+        <span id="feedbackCount" class="feedback-count">0 / 2000</span>
+      </label>
+    </div>
+    <div class="feedback-trap" aria-hidden="true"><label for="feedbackWebsite">Leave this field empty</label><input id="feedbackWebsite" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+    <p id="feedbackPrivacy" class="feedback-note"><span lang="en">Please do not include passwords, financial or other sensitive personal information.</span><br>请勿填写密码、财务信息或其他敏感个人信息；邮箱仅用于回复。</p>
+    <div class="feedback-actions"><button id="feedbackSubmit" type="submit" disabled><span lang="en">Submit Feedback</span> / 提交反馈</button><p id="feedbackStatus" role="status" aria-live="polite" aria-atomic="true"></p></div>
+    <noscript><p>请在浏览器中启用 JavaScript 后提交反馈。Enable JavaScript to submit feedback.</p></noscript>
+  </form>
+</section>
 <footer class="footer"><span>词表来源：用户提供的 American Oxford 3000 by CEFR level。</span><span>同一拼写的不同词性及级别合并为一个独立页面；空格、连字符和撇号不计入字母数。</span></footer>
-</main><script src="assets/data.js"></script><script src="assets/app.js"></script><script src="assets/study.js"></script><script src="assets/dashboard.js"></script></body></html>
+</main><script src="assets/data.js"></script><script src="assets/app.js"></script><script src="assets/study.js"></script><script src="assets/dashboard.js"></script><script src="assets/feedback.js" defer></script></body></html>

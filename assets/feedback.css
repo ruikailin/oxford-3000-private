@@ -1,0 +1,25 @@
+/* Private feedback — scoped to avoid affecting the vocabulary dashboard. */
+.feedback-panel{margin:28px 0 0;padding:28px;display:grid;grid-template-columns:minmax(230px,.75fr) minmax(0,1.35fr);gap:32px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.feedback-intro h2{margin:0 0 13px;font-size:26px;line-height:1.2;color:var(--ink);letter-spacing:-.025em}
+.feedback-intro h2 small{display:block;margin-top:8px;font-size:15px;letter-spacing:0;color:var(--green);font-weight:650}
+.feedback-intro p{margin:7px 0;color:var(--muted);font-size:14px}
+.feedback-intro .feedback-private{padding:15px 16px;margin-top:23px;border-left:3px solid var(--green);border-radius:5px;background:var(--tint);color:var(--green-dark);line-height:1.7}
+.feedback-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}
+.feedback-grid label{display:flex;flex-direction:column;gap:7px;color:var(--ink);font-size:14px;font-weight:630;min-width:0}
+.feedback-grid label[hidden]{display:none}
+.feedback-grid .feedback-full{grid-column:1/-1}
+.feedback-form input,.feedback-form select,.feedback-form textarea{min-width:0;width:100%;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:11px 12px;font:inherit;font-weight:400}
+.feedback-form textarea{resize:vertical;min-height:124px;line-height:1.55}
+.feedback-form input:focus-visible,.feedback-form select:focus-visible,.feedback-form textarea:focus-visible,.feedback-form button:focus-visible{outline:3px solid #65a995;outline-offset:2px}
+.feedback-count{align-self:flex-end;color:var(--muted);font-size:12px;font-weight:400}
+.feedback-note{font-size:12px;line-height:1.6;color:var(--muted);margin:12px 0 15px}
+.feedback-actions{display:flex;align-items:flex-start;flex-wrap:wrap;gap:10px 16px}
+.feedback-actions button{border:1px solid var(--green-dark);border-radius:8px;background:var(--green-dark);color:white;padding:11px 18px;font-weight:700;min-height:44px}
+.feedback-actions button:hover:not(:disabled){background:var(--green)}
+.feedback-actions button:disabled{opacity:.55;cursor:not-allowed}
+#feedbackStatus{margin:0;font-size:14px;line-height:1.6;flex:1 1 200px;overflow-wrap:anywhere}
+#feedbackStatus[data-kind="success"]{color:var(--green-dark)}
+#feedbackStatus[data-kind="error"]{color:#a52424}
+.feedback-trap{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:800px){.feedback-panel{grid-template-columns:1fr;gap:18px;padding:22px}.feedback-intro .feedback-private{margin-top:13px}}
+@media(max-width:520px){.feedback-panel{padding:16px}.feedback-grid{grid-template-columns:1fr}.feedback-actions button{width:100%}.feedback-intro h2{font-size:23px}}
