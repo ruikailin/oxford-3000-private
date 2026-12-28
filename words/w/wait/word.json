@@ -2,27 +2,358 @@
   "word_id": "ox3000-wait",
   "word": "wait",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/weɪt/",
+  "syllables": [
+    "wait"
+  ],
+  "display_word": "wait",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "wait-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To stay somewhere or not act until someone comes or something happens.",
+      "definition_zh": "等候；等待",
+      "grammar_zh": "wait for + 人/物；wait until + 从句；wait to do。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物坐在公交站，蓝色时钟表示等待。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Wait here for me.",
+          "zh": "在这里等我。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Wait here",
+              "phrase": "wait here",
+              "zh": "在这里等"
+            }
+          ]
+        },
+        {
+          "en": "We are waiting for the bus.",
+          "zh": "我们正在等公交车。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "waiting for the bus",
+              "phrase": "waiting for the bus",
+              "zh": "等公交车"
+            }
+          ]
+        },
+        {
+          "en": "She waited outside the room.",
+          "zh": "她在房间外等候。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "waited outside",
+              "phrase": "waited outside",
+              "zh": "在外面等待"
+            }
+          ]
+        },
+        {
+          "en": "Wait until the light turns green.",
+          "zh": "等到绿灯亮起。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Wait until",
+              "phrase": "wait until",
+              "zh": "等到"
+            }
+          ]
+        },
+        {
+          "en": "I will wait to hear from you.",
+          "zh": "我会等你的消息。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wait to hear",
+              "phrase": "wait to hear",
+              "zh": "等待消息"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "wait-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To be able to be done later without causing a problem.",
+      "definition_zh": "可以等；可以推迟",
+      "grammar_zh": "something can wait；cannot wait to do 是迫不及待想做，不是此义。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "任务清单中蓝色任务被移到稍后时间的日历处。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The work can wait until tomorrow.",
+          "zh": "工作可以等到明天。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "can wait until tomorrow",
+              "phrase": "can wait until tomorrow",
+              "zh": "可以等到明天"
+            }
+          ]
+        },
+        {
+          "en": "This decision can wait.",
+          "zh": "这个决定可以稍后再作。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "can wait",
+              "phrase": "can wait",
+              "zh": "可以稍后"
+            }
+          ]
+        },
+        {
+          "en": "The other jobs can wait.",
+          "zh": "其他工作可以稍后再做。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "jobs can wait",
+              "phrase": "jobs can wait",
+              "zh": "工作可以等"
+            }
+          ]
+        },
+        {
+          "en": "The question cannot wait.",
+          "zh": "这个问题不能再等了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cannot wait",
+              "phrase": "cannot wait",
+              "zh": "不能再等"
+            }
+          ]
+        },
+        {
+          "en": "The meeting can wait until next week.",
+          "zh": "会议可以推迟到下周。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wait until next week",
+              "phrase": "wait until next week",
+              "zh": "等到下周"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "wait-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used with cannot and to to show that you are very excited about a future event.",
+      "definition_zh": "迫不及待（cannot wait）",
+      "grammar_zh": "cannot wait to do；cannot wait for something；表示热切期待。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "孩子兴奋地看着蓝色生日礼物和日历。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I cannot wait to see you.",
+          "zh": "我迫不及待想见到你。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cannot wait to see",
+              "phrase": "cannot wait to see",
+              "zh": "迫不及待想见"
+            }
+          ]
+        },
+        {
+          "en": "She cannot wait for the trip.",
+          "zh": "她迫不及待想去旅行。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cannot wait for the trip",
+              "phrase": "cannot wait for the trip",
+              "zh": "迫不及待期待旅行"
+            }
+          ]
+        },
+        {
+          "en": "We cannot wait to get started.",
+          "zh": "我们迫不及待想开始。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cannot wait to get started",
+              "phrase": "cannot wait to get started",
+              "zh": "迫不及待想开始"
+            }
+          ]
+        },
+        {
+          "en": "He cannot wait to open his gift.",
+          "zh": "他迫不及待想打开礼物。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cannot wait to open",
+              "phrase": "cannot wait to open",
+              "zh": "迫不及待想打开"
+            }
+          ]
+        },
+        {
+          "en": "The children cannot wait for summer.",
+          "zh": "孩子们迫不及待地盼望夏天。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cannot wait for summer",
+              "phrase": "cannot wait for summer",
+              "zh": "迫不及待盼望夏天"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "wait-04",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A period of time when you have to wait.",
+      "definition_zh": "等待；等候时间",
+      "grammar_zh": "a long/short wait；a wait of...；可数名词。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一排人安静等候，蓝色沙漏突出等候时长。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We had a long wait.",
+          "zh": "我们等了很久。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long wait",
+              "phrase": "long wait",
+              "zh": "漫长的等待"
+            }
+          ]
+        },
+        {
+          "en": "It was worth the wait.",
+          "zh": "这值得等待。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worth the wait",
+              "phrase": "worth the wait",
+              "zh": "值得等待"
+            }
+          ]
+        },
+        {
+          "en": "There is a wait of ten minutes.",
+          "zh": "需要等待十分钟。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wait of ten minutes",
+              "phrase": "wait of ten minutes",
+              "zh": "十分钟的等待"
+            }
+          ]
+        },
+        {
+          "en": "The wait was not too bad.",
+          "zh": "等候并不太难熬。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "The wait",
+              "phrase": "the wait",
+              "zh": "等待时间"
+            }
+          ]
+        },
+        {
+          "en": "After a short wait, we went inside.",
+          "zh": "短暂等待后，我们进去了。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "short wait",
+              "phrase": "short wait",
+              "zh": "短暂等待"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "wait",
+      "waits",
+      "waited",
+      "waiting"
+    ],
+    "note_zh": "动词 wait for + 对象，wait to do 等待做某事；名词 a wait 一段等待时间。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "stay",
+      "meaning_zh": "停留"
+    },
+    {
+      "word": "delay",
+      "meaning_zh": "延迟"
+    },
+    {
+      "word": "time",
+      "meaning_zh": "时间"
+    }
+  ],
   "source_entries": [
     {
       "entry": "wait",
@@ -35,7 +366,534 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W EY1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 97,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "somewhere": [
+        "somewhere"
+      ],
+      "or": [
+        "or"
+      ],
+      "not": [
+        "not"
+      ],
+      "act": [
+        "act"
+      ],
+      "until": [
+        "until"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "comes": [
+        "come"
+      ],
+      "something": [
+        "something"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "Wait": [
+        "wait"
+      ],
+      "here": [
+        "here"
+      ],
+      "for": [
+        "for"
+      ],
+      "me": [
+        "me"
+      ],
+      "wait": [
+        "wait"
+      ],
+      "We": [
+        "we"
+      ],
+      "are": [
+        "be"
+      ],
+      "waiting": [
+        "wait"
+      ],
+      "the": [
+        "the"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "She": [
+        "she"
+      ],
+      "waited": [
+        "wait"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "room": [
+        "room"
+      ],
+      "light": [
+        "light"
+      ],
+      "turns": [
+        "turn"
+      ],
+      "green": [
+        "green"
+      ],
+      "I": [
+        "i"
+      ],
+      "will": [
+        "will"
+      ],
+      "to": [
+        "to"
+      ],
+      "hear": [
+        "hear"
+      ],
+      "from": [
+        "from"
+      ],
+      "you": [
+        "you"
+      ],
+      "be": [
+        "be"
+      ],
+      "able": [
+        "able"
+      ],
+      "done": [
+        "do"
+      ],
+      "later": [
+        "later"
+      ],
+      "without": [
+        "without"
+      ],
+      "causing": [
+        "cause"
+      ],
+      "a": [
+        "a"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "The": [
+        "the"
+      ],
+      "work": [
+        "work"
+      ],
+      "can": [
+        "can"
+      ],
+      "tomorrow": [
+        "tomorrow"
+      ],
+      "This": [
+        "this"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "other": [
+        "other"
+      ],
+      "jobs": [
+        "job"
+      ],
+      "question": [
+        "question"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "next": [
+        "next"
+      ],
+      "week": [
+        "week"
+      ],
+      "Used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "and": [
+        "and"
+      ],
+      "show": [
+        "show"
+      ],
+      "that": [
+        "that"
+      ],
+      "very": [
+        "very"
+      ],
+      "excited": [
+        "excited"
+      ],
+      "about": [
+        "about"
+      ],
+      "future": [
+        "future"
+      ],
+      "event": [
+        "event"
+      ],
+      "see": [
+        "see"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "get": [
+        "get"
+      ],
+      "started": [
+        "start"
+      ],
+      "He": [
+        "he"
+      ],
+      "open": [
+        "open"
+      ],
+      "his": [
+        "his"
+      ],
+      "gift": [
+        "gift"
+      ],
+      "children": [
+        "child"
+      ],
+      "summer": [
+        "summer"
+      ],
+      "A": [
+        "a"
+      ],
+      "period": [
+        "period"
+      ],
+      "of": [
+        "of"
+      ],
+      "time": [
+        "time"
+      ],
+      "when": [
+        "when"
+      ],
+      "have": [
+        "have"
+      ],
+      "had": [
+        "have"
+      ],
+      "long": [
+        "long"
+      ],
+      "It": [
+        "it"
+      ],
+      "was": [
+        "be"
+      ],
+      "worth": [
+        "worth"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "minutes": [
+        "minute"
+      ],
+      "too": [
+        "too"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "After": [
+        "after"
+      ],
+      "short": [
+        "short"
+      ],
+      "we": [
+        "we"
+      ],
+      "went": [
+        "go"
+      ],
+      "inside": [
+        "inside"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"wait\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "wait",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -20.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Wait here for me.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -21.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We are waiting for the bus.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She waited outside the room.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -22.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Wait until the light turns green.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I will wait to hear from you.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -20.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The work can wait until tomorrow.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "This decision can wait.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The other jobs can wait.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The question cannot wait.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The meeting can wait until next week.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I cannot wait to see you.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She cannot wait for the trip.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "We cannot wait to get started.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He cannot wait to open his gift.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The children cannot wait for summer.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "We had a long wait.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "It was worth the wait.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "There is a wait of ten minutes.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The wait was not too bad.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "After a short wait, we went inside.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -19.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
