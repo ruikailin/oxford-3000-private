@@ -2,26 +2,102 @@
   "word_id": "ox3000-river",
   "word": "river",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈrɪvər/",
+  "syllables": [
+    "riv",
+    "er"
+  ],
+  "display_word": "river",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "river-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A large natural flow of water that moves across land toward a lake, sea, or another river.",
+      "definition_zh": "河；江",
+      "grammar_zh": "cross a river；by the river。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两岸之间流淌蜿蜒蓝色河流，河上有桥。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We walked by the river.",
+          "zh": "我们沿河边散步。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "by the river",
+              "phrase": "by the river",
+              "zh": "在河边"
+            }
+          ]
+        },
+        {
+          "en": "The river flows into the sea.",
+          "zh": "这条河流入大海。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They built a bridge over the river.",
+          "zh": "他们在河上建了一座桥。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children played near the river.",
+          "zh": "孩子们在河边玩耍。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A small boat was on the river.",
+          "zh": "一艘小船在河上。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "river",
+      "rivers"
+    ],
+    "note_zh": "可数名词；on the river 在河上；by the river 在河边；across the river 到河对岸。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "water",
+      "meaning_zh": "水"
+    },
+    {
+      "word": "stream",
+      "meaning_zh": "小溪"
+    }
+  ],
   "source_entries": [
     {
       "entry": "river",
@@ -29,7 +105,302 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): R IH1 V ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 35,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "large": [
+        "large"
+      ],
+      "natural": [
+        "natural"
+      ],
+      "flow": [
+        "flow"
+      ],
+      "of": [
+        "of"
+      ],
+      "water": [
+        "water"
+      ],
+      "that": [
+        "that"
+      ],
+      "moves": [
+        "move"
+      ],
+      "across": [
+        "across"
+      ],
+      "land": [
+        "land"
+      ],
+      "toward": [
+        "toward"
+      ],
+      "a": [
+        "a"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "or": [
+        "or"
+      ],
+      "another": [
+        "another"
+      ],
+      "river": [
+        "river"
+      ],
+      "We": [
+        "we"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "by": [
+        "by"
+      ],
+      "the": [
+        "the"
+      ],
+      "The": [
+        "the"
+      ],
+      "flows": [
+        "flow"
+      ],
+      "into": [
+        "into"
+      ],
+      "They": [
+        "they"
+      ],
+      "built": [
+        "build"
+      ],
+      "bridge": [
+        "bridge"
+      ],
+      "over": [
+        "over"
+      ],
+      "children": [
+        "child"
+      ],
+      "played": [
+        "play"
+      ],
+      "near": [
+        "near"
+      ],
+      "small": [
+        "small"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "was": [
+        "be"
+      ],
+      "on": [
+        "on"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"river\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "river",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -19.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We walked by the river.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -18.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The river flows into the sea.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "They built a bridge over the river.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -20.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The children played near the river.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "A small boat was on the river.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/r/river/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 196756,
+          "original_sha256": "7917c1c13f1ace6f8b8e319b4a10a3424689439e724b6026e6b8c43f999b0693",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.2229,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 115108,
+          "new_sha256": "490927d83a68e479616ef0ec12f321f0cd1f378e05b832a2dbe72de03d7751f6",
+          "changed": true
+        },
+        {
+          "path": "words/r/river/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13292,
+          "original_sha256": "62b29ddb2afb579768707ebcdb4c3cbf26207a54351fb150de9754a7c30e2cef",
+          "duration_ms": 1566.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.3596,
+          "correlation": 0.993122,
+          "rms_delta_db": -0.4745,
+          "peak": 0.71755,
+          "method": "mp3_48",
+          "new_bytes": 10028,
+          "new_sha256": "030b2668b885bf031caf245df9f84f7206ca61e8dcdaba43b8a7add2970d51db",
+          "changed": true
+        },
+        {
+          "path": "words/r/river/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "bbe859ccedf57edac1928f4883107226b7b3c187de75dbc2b284489a69ac0683",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3884,
+          "correlation": 0.996078,
+          "rms_delta_db": -0.4416,
+          "peak": 0.69008,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "69f4fc3fc248f900a2ea0b77351956bbd06ec9156f2209a32e4d226be35f096b",
+          "changed": true
+        },
+        {
+          "path": "words/r/river/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "2f2f7b5683b47f0aa430776503da74e0755bed72cb04377f9537487276bd6925",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.275,
+          "correlation": 0.994643,
+          "rms_delta_db": -0.474,
+          "peak": 0.7136,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "a0293b931e4fc8d8cdcd652b40c0b75657bba67495d82985ff33530b1201f7c5",
+          "changed": true
+        },
+        {
+          "path": "words/r/river/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "cbc1cb5774df493ba10bbf22607da68bd7cac04525f2b2d0e03be859ce57d3ae",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9166,
+          "correlation": 0.993729,
+          "rms_delta_db": -0.4197,
+          "peak": 0.68907,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "c83188ed4b8e419378dc67b83f621f018e2c87272b81934678ec1718596f141d",
+          "changed": true
+        },
+        {
+          "path": "words/r/river/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "29429d8825a937f4b4de3003058d12d85c2bec6cceaf5d89ee018f1d98345737",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.1449,
+          "correlation": 0.992361,
+          "rms_delta_db": -0.434,
+          "peak": 0.7265,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "82dda56251b81676381ffa91c2b9f3e2987de1c09635292d8ec99efc820330b2",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
