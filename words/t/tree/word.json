@@ -2,26 +2,204 @@
   "word_id": "ox3000-tree",
   "word": "tree",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/triː/",
+  "syllables": [
+    "tree"
+  ],
+  "display_word": "tree",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "tree-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A tall plant with a strong main part made of wood and many branches.",
+      "definition_zh": "树；树木",
+      "grammar_zh": "plant a tree 种树；climb a tree 爬树。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一棵有树干和树枝的大树，少数蓝色叶子突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There is a big tree in our garden.",
+          "zh": "我们的花园里有一棵大树。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "big tree",
+              "phrase": "big tree",
+              "zh": "大树"
+            }
+          ]
+        },
+        {
+          "en": "We planted a tree last year.",
+          "zh": "我们去年种了一棵树。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "planted a tree",
+              "phrase": "planted a tree",
+              "zh": "种了一棵树"
+            }
+          ]
+        },
+        {
+          "en": "The children climbed the tree.",
+          "zh": "孩子们爬上了树。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "climbed the tree",
+              "phrase": "climbed the tree",
+              "zh": "爬上树"
+            }
+          ]
+        },
+        {
+          "en": "Birds live in the trees near my house.",
+          "zh": "鸟儿住在我家附近的树上。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live in the trees",
+              "phrase": "live in the trees",
+              "zh": "住在树上"
+            }
+          ]
+        },
+        {
+          "en": "I sat under a tree to rest.",
+          "zh": "我坐在树下休息。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "under a tree",
+              "phrase": "under a tree",
+              "zh": "在树下"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "tree-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A picture or plan with lines that spread out like the branches of a tree to show family or other relationships.",
+      "definition_zh": "树状图；家谱树",
+      "grammar_zh": "family tree 家谱；tree diagram 树状图。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色线条从祖父母分支至父母和孩子的小头像，结构清楚。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We made a family tree at school.",
+          "zh": "我们在学校制作了家谱。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "family tree",
+              "phrase": "family tree",
+              "zh": "家谱"
+            }
+          ]
+        },
+        {
+          "en": "My name is at the bottom of the family tree.",
+          "zh": "我的名字位于家谱的底部。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "family tree",
+              "phrase": "family tree",
+              "zh": "家谱"
+            }
+          ]
+        },
+        {
+          "en": "The tree shows how the people are related.",
+          "zh": "家谱树显示这些人的亲属关系。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "how the people are related",
+              "phrase": "how the people are related",
+              "zh": "这些人的亲属关系"
+            }
+          ]
+        },
+        {
+          "en": "Draw a tree to show the different choices.",
+          "zh": "画一张树状图表示不同选择。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "different choices",
+              "phrase": "different choices",
+              "zh": "不同选择"
+            }
+          ]
+        },
+        {
+          "en": "The top of the tree shows the main group.",
+          "zh": "树状图顶部显示主要组别。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "top of the tree",
+              "phrase": "top of the tree",
+              "zh": "树状图顶部"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "tree",
+      "trees"
+    ],
+    "note_zh": "可数名词，基本义是树；引申为树状结构。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "plant",
+      "meaning_zh": "植物"
+    },
+    {
+      "word": "leaf",
+      "meaning_zh": "叶子"
+    },
+    {
+      "word": "branch",
+      "meaning_zh": "树枝"
+    }
+  ],
   "source_entries": [
     {
       "entry": "tree",
@@ -29,7 +207,344 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): T R IY1. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 67,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "tall": [
+        "tall"
+      ],
+      "plant": [
+        "plant"
+      ],
+      "with": [
+        "with"
+      ],
+      "a": [
+        "a"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "main": [
+        "main"
+      ],
+      "part": [
+        "part"
+      ],
+      "made": [
+        "make"
+      ],
+      "of": [
+        "of"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "and": [
+        "and"
+      ],
+      "many": [
+        "many"
+      ],
+      "branches": [
+        "branch"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "big": [
+        "big"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "in": [
+        "in"
+      ],
+      "our": [
+        "our"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "We": [
+        "we"
+      ],
+      "planted": [
+        "plant"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "The": [
+        "the"
+      ],
+      "children": [
+        "child"
+      ],
+      "climbed": [
+        "climb"
+      ],
+      "the": [
+        "the"
+      ],
+      "Birds": [
+        "bird"
+      ],
+      "live": [
+        "live"
+      ],
+      "trees": [
+        "tree"
+      ],
+      "near": [
+        "near"
+      ],
+      "my": [
+        "my"
+      ],
+      "house": [
+        "house"
+      ],
+      "I": [
+        "i"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "under": [
+        "under"
+      ],
+      "to": [
+        "to"
+      ],
+      "rest": [
+        "rest"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "or": [
+        "or"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "lines": [
+        "line"
+      ],
+      "that": [
+        "that"
+      ],
+      "spread": [
+        "spread"
+      ],
+      "out": [
+        "out"
+      ],
+      "like": [
+        "like"
+      ],
+      "show": [
+        "show"
+      ],
+      "family": [
+        "family"
+      ],
+      "other": [
+        "other"
+      ],
+      "relationships": [
+        "relationship"
+      ],
+      "at": [
+        "at"
+      ],
+      "school": [
+        "school"
+      ],
+      "My": [
+        "my"
+      ],
+      "name": [
+        "name"
+      ],
+      "bottom": [
+        "bottom"
+      ],
+      "shows": [
+        "show"
+      ],
+      "how": [
+        "how"
+      ],
+      "people": [
+        "people"
+      ],
+      "are": [
+        "be"
+      ],
+      "related": [
+        "related"
+      ],
+      "Draw": [
+        "draw"
+      ],
+      "different": [
+        "different"
+      ],
+      "choices": [
+        "choice"
+      ],
+      "top": [
+        "top"
+      ],
+      "group": [
+        "group"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"tree\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "tree",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "There is a big tree in our garden.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We planted a tree last year.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The children climbed the tree.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.42,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Birds live in the trees near my house.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "I sat under a tree to rest.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We made a family tree at school.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "My name is at the bottom of the family tree.",
+        "duration_sec": 2.719,
+        "peak_dbfs": -4.02,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The tree shows how the people are related.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Draw a tree to show the different choices.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The top of the tree shows the main group.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

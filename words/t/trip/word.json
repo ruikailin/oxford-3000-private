@@ -2,27 +2,283 @@
   "word_id": "ox3000-trip",
   "word": "trip",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/trɪp/",
+  "syllables": [
+    "trip"
+  ],
+  "display_word": "trip",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "trip-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A journey to a place and often back again.",
+      "definition_zh": "旅行；出行",
+      "grammar_zh": "go on a trip 去旅行；a trip to... 去……的旅行；business trip 出差。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一人携蓝色旅行箱到车站准备短途旅行。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We went on a trip to the beach.",
+          "zh": "我们去了海滩旅行。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "trip to the beach",
+              "phrase": "trip to the beach",
+              "zh": "去海滩的旅行"
+            }
+          ]
+        },
+        {
+          "en": "Have a good trip.",
+          "zh": "祝你旅途愉快。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good trip",
+              "phrase": "good trip",
+              "zh": "愉快的旅行"
+            }
+          ]
+        },
+        {
+          "en": "He is on a business trip.",
+          "zh": "他正在出差。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "business trip",
+              "phrase": "business trip",
+              "zh": "出差"
+            }
+          ]
+        },
+        {
+          "en": "Our school trip is next week.",
+          "zh": "我们学校的旅行是下周。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "school trip",
+              "phrase": "school trip",
+              "zh": "学校旅行"
+            }
+          ]
+        },
+        {
+          "en": "The trip took three hours.",
+          "zh": "这趟行程花了三个小时。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "trip took three hours",
+              "phrase": "trip took three hours",
+              "zh": "行程花了三小时"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "trip-02",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To catch your foot on something and almost fall or fall down.",
+      "definition_zh": "绊倒；绊了一下",
+      "grammar_zh": "trip over/on something；不及物，指脚被障碍物绊住。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "行人脚碰到蓝色小石块，身体略失平衡，没有受伤。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I tripped over a stone.",
+          "zh": "我被一块石头绊倒了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tripped over",
+              "phrase": "tripped over",
+              "zh": "被……绊倒"
+            }
+          ]
+        },
+        {
+          "en": "She tripped on the step.",
+          "zh": "她在台阶上绊了一下。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tripped on the step",
+              "phrase": "tripped on the step",
+              "zh": "被台阶绊了一下"
+            }
+          ]
+        },
+        {
+          "en": "Be careful not to trip.",
+          "zh": "小心别绊倒。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "not to trip",
+              "phrase": "not to trip",
+              "zh": "不要绊倒"
+            }
+          ]
+        },
+        {
+          "en": "He tripped and fell down.",
+          "zh": "他绊了一下，摔倒了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tripped and fell down",
+              "phrase": "tripped and fell down",
+              "zh": "绊倒并摔下"
+            }
+          ]
+        },
+        {
+          "en": "The child tripped over his own feet.",
+          "zh": "孩子被自己的脚绊了一下。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tripped over his own feet",
+              "phrase": "tripped over his own feet",
+              "zh": "被自己的脚绊倒"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "trip-03",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To make someone catch their foot and fall or almost fall.",
+      "definition_zh": "使……绊倒",
+      "grammar_zh": "trip someone、trip someone up；及物用法，注意与自身绊倒区分。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一只蓝色拖在走道上的绳子绊住行人的脚，人物保持平衡。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The long rope could trip someone.",
+          "zh": "长绳可能绊倒人。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "trip someone",
+              "phrase": "trip someone",
+              "zh": "绊倒某人"
+            }
+          ]
+        },
+        {
+          "en": "Do not leave your bag where it can trip people.",
+          "zh": "不要把包放在可能绊倒人的地方。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "trip people",
+              "phrase": "trip people",
+              "zh": "绊倒人"
+            }
+          ]
+        },
+        {
+          "en": "The toy nearly tripped me.",
+          "zh": "那个玩具差点绊倒我。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "nearly tripped me",
+              "phrase": "nearly tripped me",
+              "zh": "差点绊倒我"
+            }
+          ]
+        },
+        {
+          "en": "The loose piece of wood tripped him.",
+          "zh": "那块松动的木头绊倒了他。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tripped him",
+              "phrase": "tripped him",
+              "zh": "绊倒他"
+            }
+          ]
+        },
+        {
+          "en": "Move those boxes so they do not trip anyone.",
+          "zh": "把那些盒子移开，以免绊倒任何人。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "trip anyone",
+              "phrase": "trip anyone",
+              "zh": "绊倒任何人"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "trip",
+      "trips",
+      "tripped",
+      "tripping"
+    ],
+    "note_zh": "名词表示旅行；动词表示绊倒或使人绊倒；过去式双写 p。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "journey",
+      "meaning_zh": "旅程"
+    },
+    {
+      "word": "travel",
+      "meaning_zh": "旅行"
+    },
+    {
+      "word": "fall",
+      "meaning_zh": "跌倒"
+    }
+  ],
   "source_entries": [
     {
       "entry": "trip",
@@ -35,7 +291,430 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): T R IH1 P. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 79,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "journey": [
+        "journey"
+      ],
+      "to": [
+        "to"
+      ],
+      "a": [
+        "a"
+      ],
+      "place": [
+        "place"
+      ],
+      "and": [
+        "and"
+      ],
+      "often": [
+        "often"
+      ],
+      "back": [
+        "back"
+      ],
+      "again": [
+        "again"
+      ],
+      "We": [
+        "we"
+      ],
+      "went": [
+        "go"
+      ],
+      "on": [
+        "on"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "the": [
+        "the"
+      ],
+      "beach": [
+        "beach"
+      ],
+      "Have": [
+        "have"
+      ],
+      "good": [
+        "good"
+      ],
+      "He": [
+        "he"
+      ],
+      "is": [
+        "be"
+      ],
+      "business": [
+        "business"
+      ],
+      "Our": [
+        "our"
+      ],
+      "school": [
+        "school"
+      ],
+      "next": [
+        "next"
+      ],
+      "week": [
+        "week"
+      ],
+      "The": [
+        "the"
+      ],
+      "took": [
+        "take"
+      ],
+      "three": [
+        "three"
+      ],
+      "hours": [
+        "hour"
+      ],
+      "To": [
+        "to"
+      ],
+      "catch": [
+        "catch"
+      ],
+      "your": [
+        "your"
+      ],
+      "foot": [
+        "foot"
+      ],
+      "something": [
+        "something"
+      ],
+      "almost": [
+        "almost"
+      ],
+      "fall": [
+        "fall"
+      ],
+      "or": [
+        "or"
+      ],
+      "down": [
+        "down"
+      ],
+      "I": [
+        "i"
+      ],
+      "tripped": [
+        "trip"
+      ],
+      "over": [
+        "over"
+      ],
+      "stone": [
+        "stone"
+      ],
+      "She": [
+        "she"
+      ],
+      "step": [
+        "step"
+      ],
+      "Be": [
+        "be"
+      ],
+      "careful": [
+        "careful"
+      ],
+      "not": [
+        "not"
+      ],
+      "fell": [
+        "fall"
+      ],
+      "child": [
+        "child"
+      ],
+      "his": [
+        "his"
+      ],
+      "own": [
+        "own"
+      ],
+      "feet": [
+        "foot"
+      ],
+      "make": [
+        "make"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "their": [
+        "their"
+      ],
+      "long": [
+        "long"
+      ],
+      "rope": [
+        "rope"
+      ],
+      "could": [
+        "could"
+      ],
+      "Do": [
+        "do"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "where": [
+        "where"
+      ],
+      "it": [
+        "it"
+      ],
+      "can": [
+        "can"
+      ],
+      "people": [
+        "people"
+      ],
+      "toy": [
+        "toy"
+      ],
+      "nearly": [
+        "nearly"
+      ],
+      "me": [
+        "me"
+      ],
+      "loose": [
+        "loose"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "him": [
+        "him"
+      ],
+      "Move": [
+        "move"
+      ],
+      "those": [
+        "that"
+      ],
+      "boxes": [
+        "box"
+      ],
+      "so": [
+        "so"
+      ],
+      "they": [
+        "they"
+      ],
+      "do": [
+        "do"
+      ],
+      "anyone": [
+        "anyone"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"trip\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "trip",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We went on a trip to the beach.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Have a good trip.",
+        "duration_sec": 1.396,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He is on a business trip.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -16.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Our school trip is next week.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -20.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The trip took three hours.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I tripped over a stone.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -21.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She tripped on the step.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Be careful not to trip.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He tripped and fell down.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The child tripped over his own feet.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The long rope could trip someone.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Do not leave your bag where it can trip people.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The toy nearly tripped me.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The loose piece of wood tripped him.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Move those boxes so they do not trip anyone.",
+        "duration_sec": 2.954,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
