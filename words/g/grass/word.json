@@ -2,26 +2,101 @@
   "word_id": "ox3000-grass",
   "word": "grass",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ɡræs/",
+  "syllables": [
+    "grass"
+  ],
+  "display_word": "grass",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "grass-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A common plant with many thin green leaves that covers the ground.",
+      "definition_zh": "草；草类",
+      "grammar_zh": "on the grass；cut the grass。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "草地上绿色草叶被突出，其他物体黑白。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The children played on the grass.",
+          "zh": "孩子们在草地上玩耍。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the grass",
+              "phrase": "on the grass",
+              "zh": "在草地上"
+            }
+          ]
+        },
+        {
+          "en": "We need to cut the grass.",
+          "zh": "我们需要割草。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The grass is wet this morning.",
+          "zh": "今天早上草是湿的。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Cows eat grass.",
+          "zh": "奶牛吃草。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She sat on the grass by the tree.",
+          "zh": "她坐在树旁的草地上。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "grass",
+      "grasses"
+    ],
+    "note_zh": "名词，通常不可数，指草或草地上的草；grasses 可表示不同种类的草。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "plant",
+      "meaning_zh": "植物"
+    },
+    {
+      "word": "field",
+      "meaning_zh": "田野"
+    }
+  ],
   "source_entries": [
     {
       "entry": "grass",
@@ -29,7 +104,290 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): G R AE1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "common": [
+        "common"
+      ],
+      "plant": [
+        "plant"
+      ],
+      "with": [
+        "with"
+      ],
+      "many": [
+        "many"
+      ],
+      "thin": [
+        "thin"
+      ],
+      "green": [
+        "green"
+      ],
+      "leaves": [
+        "leave"
+      ],
+      "that": [
+        "that"
+      ],
+      "covers": [
+        "cover"
+      ],
+      "the": [
+        "the"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "The": [
+        "the"
+      ],
+      "children": [
+        "child"
+      ],
+      "played": [
+        "play"
+      ],
+      "on": [
+        "on"
+      ],
+      "grass": [
+        "grass"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "cut": [
+        "cut"
+      ],
+      "is": [
+        "be"
+      ],
+      "wet": [
+        "wet"
+      ],
+      "this": [
+        "this"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "Cows": [
+        "cow"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "She": [
+        "she"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "by": [
+        "by"
+      ],
+      "tree": [
+        "tree"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"grass\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "grass",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The children played on the grass.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We need to cut the grass.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -17.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The grass is wet this morning.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -21.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Cows eat grass.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She sat on the grass by the tree.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -17.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/g/grass/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 128776,
+          "original_sha256": "b2f01f682df48580165191d1fc6f8140e3b916658ac66ebb8aa43b68cc931a93",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.2414,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 66814,
+          "new_sha256": "c9c54cc37e3d6bea58694f7808d208a0e3520652ba646d261603a948cc2f9df3",
+          "changed": true
+        },
+        {
+          "path": "words/g/grass/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "9fc6556a35723598d3ec9f6376577d40af50d5779c2e7c7cbecc5527d36c3f2e",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7314,
+          "correlation": 0.995274,
+          "rms_delta_db": -0.4559,
+          "peak": 0.72889,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "4e038bce19f28558fc7baf32a223ca61307e3bd05fe3dca8ea6fda15aaa7925a",
+          "changed": true
+        },
+        {
+          "path": "words/g/grass/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "cebc352649a0cbc27013810f196991197139a5f478d4199e7421c2c2d1f2c732",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5646,
+          "correlation": 0.996252,
+          "rms_delta_db": -0.4206,
+          "peak": 0.69677,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "bd198036768594df0c146696490207cd7db497381e0b3c016b8db8f157ed8853",
+          "changed": true
+        },
+        {
+          "path": "words/g/grass/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "959dc293a6fc6cc7fd7cfe80ce45cef69f04655ec0e0eb0874b24f27e00baff7",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9078,
+          "correlation": 0.996767,
+          "rms_delta_db": -0.4554,
+          "peak": 0.6976,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "9d56d00e849e15c6e0569219680fa505e547da4612cb70042f84f0425ea02b38",
+          "changed": true
+        },
+        {
+          "path": "words/g/grass/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 12716,
+          "original_sha256": "4a63482dbfda8b4d7a2fd01565a9466b85abf573803516b1e8acf76216b5363c",
+          "duration_ms": 1502.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8201,
+          "correlation": 0.996612,
+          "rms_delta_db": -0.4388,
+          "peak": 0.70569,
+          "method": "mp3_48",
+          "new_bytes": 9596,
+          "new_sha256": "c56fc210b27fc240574e13524a273c2bf38740461db806d05050023083975acf",
+          "changed": true
+        },
+        {
+          "path": "words/g/grass/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "060cd97c6cc667a1c263c6feaad3c6d2f9a02154331f56793ca11b598790cfec",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6763,
+          "correlation": 0.99522,
+          "rms_delta_db": -0.4619,
+          "peak": 0.71065,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "bd96a8f218a2b9858024ad2bfefdb32eee572f07271a8a3b84cf6e4b0884f4bf",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

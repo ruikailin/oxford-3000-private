@@ -2,26 +2,151 @@
   "word_id": "ox3000-goods",
   "word": "goods",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ɡʊdz/",
+  "syllables": [
+    "goods"
+  ],
+  "display_word": "goods",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "goods-01",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "Things that are made, bought, or sold.",
+      "definition_zh": "商品；货品",
+      "grammar_zh": "consumer goods；goods for sale。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "商店货架上各种物品用蓝色边框突出待售商品。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The store sells many different goods.",
+          "zh": "这家商店出售许多不同的商品。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "These goods are made in the city.",
+          "zh": "这些商品在该城市制造。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The price of goods went up.",
+          "zh": "商品价格上涨了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We bought some household goods.",
+          "zh": "我们买了一些家居用品。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "household goods",
+              "phrase": "household goods",
+              "zh": "家居用品"
+            }
+          ]
+        },
+        {
+          "en": "These goods are ready for sale.",
+          "zh": "这些商品已经准备好出售。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "goods-02",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "Things carried from one place to another, especially for trade.",
+      "definition_zh": "货物；运输物资",
+      "grammar_zh": "carry goods；transport goods。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色货箱由卡车运送到仓库。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The truck carries goods to the store.",
+          "zh": "卡车把货物运到商店。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "carries goods",
+              "phrase": "carries goods",
+              "zh": "运输货物"
+            }
+          ]
+        },
+        {
+          "en": "The ship is full of goods.",
+          "zh": "船上装满了货物。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They sent the goods by train.",
+          "zh": "他们用火车运输货物。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The workers moved the goods into the building.",
+          "zh": "工人把货物搬进大楼。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We received the goods yesterday.",
+          "zh": "我们昨天收到了货物。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "goods"
+    ],
+    "note_zh": "复数名词，表示可买卖商品或运输的货物；一般不用 a goods；与 good（好的）区分。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "product",
+      "meaning_zh": "产品"
+    },
+    {
+      "word": "item",
+      "meaning_zh": "物品"
+    }
+  ],
   "source_entries": [
     {
       "entry": "goods",
@@ -29,7 +154,496 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): G UH1 D Z. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 50,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Things": [
+        "thing"
+      ],
+      "that": [
+        "that"
+      ],
+      "are": [
+        "be"
+      ],
+      "made": [
+        "make"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "or": [
+        "or"
+      ],
+      "sold": [
+        "sell"
+      ],
+      "The": [
+        "the"
+      ],
+      "store": [
+        "store"
+      ],
+      "sells": [
+        "sell"
+      ],
+      "many": [
+        "many"
+      ],
+      "different": [
+        "different"
+      ],
+      "goods": [
+        "goods"
+      ],
+      "These": [
+        "this"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "city": [
+        "city"
+      ],
+      "price": [
+        "price"
+      ],
+      "of": [
+        "of"
+      ],
+      "went": [
+        "go"
+      ],
+      "up": [
+        "up"
+      ],
+      "We": [
+        "we"
+      ],
+      "some": [
+        "some"
+      ],
+      "household": [
+        "household"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "for": [
+        "for"
+      ],
+      "sale": [
+        "sale"
+      ],
+      "carried": [
+        "carry"
+      ],
+      "from": [
+        "from"
+      ],
+      "one": [
+        "one"
+      ],
+      "place": [
+        "place"
+      ],
+      "to": [
+        "to"
+      ],
+      "another": [
+        "another"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "trade": [
+        "trade"
+      ],
+      "truck": [
+        "truck"
+      ],
+      "carries": [
+        "carry"
+      ],
+      "ship": [
+        "ship"
+      ],
+      "is": [
+        "be"
+      ],
+      "full": [
+        "full"
+      ],
+      "They": [
+        "they"
+      ],
+      "sent": [
+        "send"
+      ],
+      "by": [
+        "by"
+      ],
+      "train": [
+        "train"
+      ],
+      "workers": [
+        "worker"
+      ],
+      "moved": [
+        "move"
+      ],
+      "into": [
+        "into"
+      ],
+      "building": [
+        "building"
+      ],
+      "received": [
+        "receive"
+      ],
+      "yesterday": [
+        "yesterday"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"goods\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "goods",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The store sells many different goods.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -18.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "These goods are made in the city.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The price of goods went up.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We bought some household goods.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "These goods are ready for sale.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The truck carries goods to the store.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The ship is full of goods.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "They sent the goods by train.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The workers moved the goods into the building.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We received the goods yesterday.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/g/goods/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 153935,
+          "original_sha256": "060466d787ddea040eefe74c9fd4af647e742ff498b17d3894c9d1b8067c7b5a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.0529,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 89071,
+          "new_sha256": "133cd60cc7896b77fa576c949c19e09329ffa6be0179aa8b826db348ef26373d",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "07688ed518a32e1350d52a18fb6a398e0b57bb292b1dc3bf26ec6c565289c79c",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6715,
+          "correlation": 0.996459,
+          "rms_delta_db": -0.454,
+          "peak": 0.68933,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "e650c99856d171760eebf502f8cda1d7f3b79ecd1bc6ae0f3aecfe766634b86e",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "22fa5a7051b1703c5318b3648dda652447a273a4f99779c0385cdbd09eaefa35",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3879,
+          "correlation": 0.99595,
+          "rms_delta_db": -0.4282,
+          "peak": 0.70136,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "6e9b3757d722af34333dc3c80479b7595ce941c925634466af0e0c4937100604",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "c89b005fdcf57a9d55e80aaa39e4b88158f848a420f4f9419788010007ecc0c8",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.7579,
+          "correlation": 0.993851,
+          "rms_delta_db": -0.4738,
+          "peak": 0.69685,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "a131f8fd35314f03ededcdfda5661244f279049956e41a676238bb7957c05889",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "968903fc3927534b9a3895ecb6c90b538d72779705d1895db016cd338e295938",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0547,
+          "correlation": 0.995525,
+          "rms_delta_db": -0.4148,
+          "peak": 0.7124,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "85be7e15d8eee133b9c5a094e3e4ff9536f8623be3fe731b7606d0a3d62f4b54",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "d1b90b97b8b53e4dd9858b5272dd36f7546df21e8d4f604833d5f91d50e1b570",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8478,
+          "correlation": 0.995564,
+          "rms_delta_db": -0.4744,
+          "peak": 0.70898,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "648c9b5bf3b191e952bae55a27d20fa3e40d20a7f869829baac1c5ff954e7521",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 116878,
+          "original_sha256": "fbf1ea8486fa398020704e0867dae94daafbeea399f2655486da0da1c4d9be00",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.5243,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 75627,
+          "new_sha256": "222cf60528efda69b0f85fa0410df8acc9b26da557bd894215d20ea88633eb50",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "d47dbddffb13e4f92214ccaa7b9c282e2d22a65b5d0cf19c70f19dedab27b4be",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1076,
+          "correlation": 0.995959,
+          "rms_delta_db": -0.4732,
+          "peak": 0.70741,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "4aa930b3a11053e924db222f82d4982ce72ca2a3cfdca18fd8902db655140f67",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "3573eff3023af4f4b036bb9994e45c1aef05f7bb49dd4457d77e6bda717c45c5",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8403,
+          "correlation": 0.995422,
+          "rms_delta_db": -0.4441,
+          "peak": 0.69567,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "cd2ebd0ccf171c3ad45c3b94fbb0f80edf987ab4f5db5a253b3a2da6f3637108",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "1d0f0667fcf465141e4da1468be8f2325212fb12cbf88bed3ddb8b4c15e2cc5f",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.0067,
+          "correlation": 0.992529,
+          "rms_delta_db": -0.5016,
+          "peak": 0.68804,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "c8f1bf27175900b57daa8b8791943c7091acd03e7663ef518f86be0d476174dd",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20972,
+          "original_sha256": "c6e9b4e5792077cac32ffaca4716dac762a514da14d06a73cead1f027f2a1161",
+          "duration_ms": 2526.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5756,
+          "correlation": 0.99644,
+          "rms_delta_db": -0.4683,
+          "peak": 0.70423,
+          "method": "mp3_48",
+          "new_bytes": 15788,
+          "new_sha256": "fe5fe1a1d6ecd6ce632671623eeeddf0fc71f2d4c79eba9d1ae4388f82c946b4",
+          "changed": true
+        },
+        {
+          "path": "words/g/goods/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "ce22e7f0833fd32015fc655899c46d900ddd417fa14ea299176445ab6a2522be",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7116,
+          "correlation": 0.995076,
+          "rms_delta_db": -0.4202,
+          "peak": 0.70169,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "282c17441d601867ccc1629e5c70104719ac8065533ac9be49efe56098d9461e",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
