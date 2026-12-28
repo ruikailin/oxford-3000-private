@@ -2,26 +2,505 @@
   "word_id": "ox3000-weak",
   "word": "weak",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/wiːk/",
+  "syllables": [
+    "weak"
+  ],
+  "display_word": "weak",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "weak-01",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Not having much physical strength or energy.",
+      "definition_zh": "虚弱的；无力的",
+      "grammar_zh": "feel weak；a weak person；生病、疲劳等导致力量不足。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物尝试提小箱子却感到无力，蓝色箱子突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I felt weak after being sick.",
+          "zh": "生病后我感到虚弱。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "felt weak",
+              "phrase": "felt weak",
+              "zh": "感到虚弱"
+            }
+          ]
+        },
+        {
+          "en": "His legs were weak.",
+          "zh": "他的双腿无力。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "legs were weak",
+              "phrase": "legs were weak",
+              "zh": "双腿无力"
+            }
+          ]
+        },
+        {
+          "en": "She is too weak to walk far.",
+          "zh": "她太虚弱，不能走远。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too weak",
+              "phrase": "too weak",
+              "zh": "太虚弱"
+            }
+          ]
+        },
+        {
+          "en": "The baby was weak at first.",
+          "zh": "宝宝起初很虚弱。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak at first",
+              "phrase": "weak at first",
+              "zh": "起初虚弱"
+            }
+          ]
+        },
+        {
+          "en": "He became weak after a long day.",
+          "zh": "漫长的一天后他变得无力。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "became weak",
+              "phrase": "became weak",
+              "zh": "变得无力"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "weak-02",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Not strong enough to support weight or resist pressure.",
+      "definition_zh": "不牢固的；薄弱的（结构）",
+      "grammar_zh": "a weak wall/bridge；可能容易损坏。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一把旧椅子有蓝色裂纹标出结构薄弱处，无人坐在上面。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This old chair is weak.",
+          "zh": "这把旧椅子不牢固。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "chair is weak",
+              "phrase": "chair is weak",
+              "zh": "椅子不牢固"
+            }
+          ]
+        },
+        {
+          "en": "The wall is too weak to hold the shelf.",
+          "zh": "墙太不牢固，撑不起架子。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too weak to hold",
+              "phrase": "too weak to hold",
+              "zh": "太不牢固而无法支撑"
+            }
+          ]
+        },
+        {
+          "en": "The bridge has a weak part.",
+          "zh": "桥有一处薄弱部位。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak part",
+              "phrase": "weak part",
+              "zh": "薄弱部位"
+            }
+          ]
+        },
+        {
+          "en": "The thin wood is weak.",
+          "zh": "薄木板不结实。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wood is weak",
+              "phrase": "wood is weak",
+              "zh": "木板不结实"
+            }
+          ]
+        },
+        {
+          "en": "The legs of the table are weak.",
+          "zh": "桌腿不结实。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "legs of the table",
+              "phrase": "legs of the table",
+              "zh": "桌腿"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "weak-03",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Not strong or clear, when talking about light, sound, or a signal.",
+      "definition_zh": "微弱的；弱的（信号、光、声音）",
+      "grammar_zh": "weak signal/light/voice；与 strong 相对。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "手机信号图标仅一格蓝色，表示信号微弱。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The phone has a weak signal.",
+          "zh": "手机信号很弱。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak signal",
+              "phrase": "weak signal",
+              "zh": "微弱信号"
+            }
+          ]
+        },
+        {
+          "en": "There was a weak light in the room.",
+          "zh": "房间里有一道微弱的光。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak light",
+              "phrase": "weak light",
+              "zh": "微弱的光"
+            }
+          ]
+        },
+        {
+          "en": "He spoke in a weak voice.",
+          "zh": "他说话声音微弱。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak voice",
+              "phrase": "weak voice",
+              "zh": "微弱的声音"
+            }
+          ]
+        },
+        {
+          "en": "The radio signal became weak.",
+          "zh": "无线电信号变弱了。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "signal became weak",
+              "phrase": "signal became weak",
+              "zh": "信号变弱"
+            }
+          ]
+        },
+        {
+          "en": "I could hear a weak sound.",
+          "zh": "我能听到一个微弱的声音。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak sound",
+              "phrase": "weak sound",
+              "zh": "微弱的声音"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "weak-04",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Not good at a skill, subject, or activity.",
+      "definition_zh": "不擅长的；能力较弱的",
+      "grammar_zh": "be weak in/at something；weak point 薄弱点。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "学生面对数学作业，蓝色问号代表薄弱学科。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I am weak in math.",
+          "zh": "我数学比较薄弱。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak in math",
+              "phrase": "weak in math",
+              "zh": "数学薄弱"
+            }
+          ]
+        },
+        {
+          "en": "He is weak at spelling.",
+          "zh": "他不擅长拼写。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak at spelling",
+              "phrase": "weak at spelling",
+              "zh": "拼写较弱"
+            }
+          ]
+        },
+        {
+          "en": "She is weak at swimming.",
+          "zh": "她不太擅长游泳。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak at swimming",
+              "phrase": "weak at swimming",
+              "zh": "不擅长游泳"
+            }
+          ]
+        },
+        {
+          "en": "We need to work on our weak points.",
+          "zh": "我们需要加强薄弱环节。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak points",
+              "phrase": "weak points",
+              "zh": "薄弱环节"
+            }
+          ]
+        },
+        {
+          "en": "My writing skills are weak.",
+          "zh": "我的写作能力比较弱。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "writing skills are weak",
+              "phrase": "writing skills are weak",
+              "zh": "写作能力较弱"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "weak-05",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Not effective or not giving enough good reasons or support.",
+      "definition_zh": "无力的；不充分的；说服力弱的",
+      "grammar_zh": "weak argument/evidence；引申至论证或效果。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "两份论据文件，一份蓝色仅少量内容，表示论据不足。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "That is a weak argument.",
+          "zh": "那个论点缺乏说服力。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak argument",
+              "phrase": "weak argument",
+              "zh": "说服力弱的论点"
+            }
+          ]
+        },
+        {
+          "en": "The evidence is weak.",
+          "zh": "证据不充分。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "evidence is weak",
+              "phrase": "evidence is weak",
+              "zh": "证据薄弱"
+            }
+          ]
+        },
+        {
+          "en": "He gave a weak reason for leaving.",
+          "zh": "他给出的离开理由不充分。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak reason",
+              "phrase": "weak reason",
+              "zh": "不充分的理由"
+            }
+          ]
+        },
+        {
+          "en": "The plan has a weak point.",
+          "zh": "这个计划有一个弱点。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak point",
+              "phrase": "weak point",
+              "zh": "薄弱点"
+            }
+          ]
+        },
+        {
+          "en": "Her excuse sounded weak.",
+          "zh": "她的借口听起来没什么说服力。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "excuse sounded weak",
+              "phrase": "excuse sounded weak",
+              "zh": "借口缺乏说服力"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "weak-06",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Not strong in taste because there is a small amount of a substance in a drink or other liquid.",
+      "definition_zh": "淡的；不浓的（液体）",
+      "grammar_zh": "weak tea/coffee；与 strong tea 浓茶相对。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "两杯茶，一杯颜色很淡，蓝色箭头指出淡茶；自然茶色表示浓淡。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I like weak tea.",
+          "zh": "我喜欢淡茶。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak tea",
+              "phrase": "weak tea",
+              "zh": "淡茶"
+            }
+          ]
+        },
+        {
+          "en": "This coffee is too weak.",
+          "zh": "这咖啡太淡了。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too weak",
+              "phrase": "too weak",
+              "zh": "太淡"
+            }
+          ]
+        },
+        {
+          "en": "She made a weak cup of coffee.",
+          "zh": "她冲了一杯很淡的咖啡。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "weak cup of coffee",
+              "phrase": "weak cup of coffee",
+              "zh": "淡咖啡"
+            }
+          ]
+        },
+        {
+          "en": "The tea tastes weak.",
+          "zh": "茶尝起来很淡。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "tastes weak",
+              "phrase": "tastes weak",
+              "zh": "尝起来淡"
+            }
+          ]
+        },
+        {
+          "en": "Add less water if the coffee is weak.",
+          "zh": "如果咖啡太淡，就少加水。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "coffee is weak",
+              "phrase": "coffee is weak",
+              "zh": "咖啡淡"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "weak",
+      "weaker",
+      "weakest"
+    ],
+    "note_zh": "形容词；从体力或结构不强引申为信号弱、能力弱、论据不足或液体不浓。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "strong",
+      "meaning_zh": "强的"
+    },
+    {
+      "word": "strength",
+      "meaning_zh": "力量"
+    },
+    {
+      "word": "poor",
+      "meaning_zh": "差的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "weak",
@@ -29,7 +508,706 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W IY1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 121,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Not": [
+        "not"
+      ],
+      "having": [
+        "have"
+      ],
+      "much": [
+        "much"
+      ],
+      "physical": [
+        "physical"
+      ],
+      "strength": [
+        "strength"
+      ],
+      "or": [
+        "or"
+      ],
+      "energy": [
+        "energy"
+      ],
+      "I": [
+        "i"
+      ],
+      "felt": [
+        "feel"
+      ],
+      "weak": [
+        "weak"
+      ],
+      "after": [
+        "after"
+      ],
+      "being": [
+        "being"
+      ],
+      "sick": [
+        "sick"
+      ],
+      "His": [
+        "his"
+      ],
+      "legs": [
+        "leg"
+      ],
+      "were": [
+        "be"
+      ],
+      "She": [
+        "she"
+      ],
+      "is": [
+        "be"
+      ],
+      "too": [
+        "too"
+      ],
+      "to": [
+        "to"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "far": [
+        "far"
+      ],
+      "The": [
+        "the"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "was": [
+        "be"
+      ],
+      "at": [
+        "at"
+      ],
+      "first": [
+        "first"
+      ],
+      "He": [
+        "he"
+      ],
+      "became": [
+        "become"
+      ],
+      "a": [
+        "a"
+      ],
+      "long": [
+        "long"
+      ],
+      "day": [
+        "day"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "support": [
+        "support"
+      ],
+      "weight": [
+        "weight"
+      ],
+      "resist": [
+        "resist"
+      ],
+      "pressure": [
+        "pressure"
+      ],
+      "This": [
+        "this"
+      ],
+      "old": [
+        "old"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "hold": [
+        "hold"
+      ],
+      "the": [
+        "the"
+      ],
+      "shelf": [
+        "shelf"
+      ],
+      "bridge": [
+        "bridge"
+      ],
+      "has": [
+        "have"
+      ],
+      "part": [
+        "part"
+      ],
+      "thin": [
+        "thin"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "of": [
+        "of"
+      ],
+      "table": [
+        "table"
+      ],
+      "are": [
+        "be"
+      ],
+      "clear": [
+        "clear"
+      ],
+      "when": [
+        "when"
+      ],
+      "talking": [
+        "talk"
+      ],
+      "about": [
+        "about"
+      ],
+      "light": [
+        "light"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "signal": [
+        "signal"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "There": [
+        "there"
+      ],
+      "in": [
+        "in"
+      ],
+      "room": [
+        "room"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "voice": [
+        "voice"
+      ],
+      "radio": [
+        "radio"
+      ],
+      "could": [
+        "could"
+      ],
+      "hear": [
+        "hear"
+      ],
+      "good": [
+        "good"
+      ],
+      "skill": [
+        "skill"
+      ],
+      "subject": [
+        "subject"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "am": [
+        "be"
+      ],
+      "math": [
+        "math"
+      ],
+      "spelling": [
+        "spelling"
+      ],
+      "swimming": [
+        "swimming"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "work": [
+        "work"
+      ],
+      "on": [
+        "on"
+      ],
+      "our": [
+        "our"
+      ],
+      "points": [
+        "point"
+      ],
+      "My": [
+        "my"
+      ],
+      "writing": [
+        "writing"
+      ],
+      "skills": [
+        "skill"
+      ],
+      "effective": [
+        "effective"
+      ],
+      "not": [
+        "not"
+      ],
+      "giving": [
+        "give"
+      ],
+      "reasons": [
+        "reason"
+      ],
+      "That": [
+        "that"
+      ],
+      "argument": [
+        "argument"
+      ],
+      "evidence": [
+        "evidence"
+      ],
+      "gave": [
+        "give"
+      ],
+      "reason": [
+        "reason"
+      ],
+      "for": [
+        "for"
+      ],
+      "leaving": [
+        "leave"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "point": [
+        "point"
+      ],
+      "Her": [
+        "her"
+      ],
+      "excuse": [
+        "excuse"
+      ],
+      "sounded": [
+        "sound"
+      ],
+      "taste": [
+        "taste"
+      ],
+      "because": [
+        "because"
+      ],
+      "there": [
+        "there"
+      ],
+      "small": [
+        "small"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "substance": [
+        "substance"
+      ],
+      "drink": [
+        "drink"
+      ],
+      "other": [
+        "other"
+      ],
+      "liquid": [
+        "liquid"
+      ],
+      "like": [
+        "like"
+      ],
+      "tea": [
+        "tea"
+      ],
+      "coffee": [
+        "coffee"
+      ],
+      "made": [
+        "make"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "tastes": [
+        "taste"
+      ],
+      "Add": [
+        "add"
+      ],
+      "less": [
+        "less"
+      ],
+      "water": [
+        "water"
+      ],
+      "if": [
+        "if"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"weak\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "weak",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I felt weak after being sick.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "His legs were weak.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She is too weak to walk far.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The baby was weak at first.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He became weak after a long day.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -20.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "This old chair is weak.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.41,
+        "rms_dbfs": -20.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The wall is too weak to hold the shelf.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The bridge has a weak part.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -20.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The thin wood is weak.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The legs of the table are weak.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The phone has a weak signal.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.46,
+        "rms_dbfs": -18.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "There was a weak light in the room.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "He spoke in a weak voice.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The radio signal became weak.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I could hear a weak sound.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -22.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I am weak in math.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "He is weak at spelling.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She is weak at swimming.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -19.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We need to work on our weak points.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "My writing skills are weak.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "That is a weak argument.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The evidence is weak.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "He gave a weak reason for leaving.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The plan has a weak point.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "Her excuse sounded weak.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "I like weak tea.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "This coffee is too weak.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.37,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "She made a weak cup of coffee.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "The tea tastes weak.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "Add less water if the coffee is weak.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

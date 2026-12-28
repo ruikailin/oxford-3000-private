@@ -2,26 +2,506 @@
   "word_id": "ox3000-walk",
   "word": "walk",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/wɔk/",
+  "syllables": [
+    "walk"
+  ],
+  "display_word": "walk",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "walk-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To move on your feet, without running.",
+      "definition_zh": "步行；走路",
+      "grammar_zh": "walk to... 步行去；walk along/around 沿着走、四处走。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物沿蓝色小路步行。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I walk to school every day.",
+          "zh": "我每天步行上学。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walk to school",
+              "phrase": "walk to school",
+              "zh": "步行上学"
+            }
+          ]
+        },
+        {
+          "en": "We walked along the river.",
+          "zh": "我们沿河步行。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walked along",
+              "phrase": "walked along",
+              "zh": "沿着走"
+            }
+          ]
+        },
+        {
+          "en": "She walks very fast.",
+          "zh": "她走得很快。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walks very fast",
+              "phrase": "walks very fast",
+              "zh": "走得很快"
+            }
+          ]
+        },
+        {
+          "en": "Can you walk to the store?",
+          "zh": "你能步行去商店吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walk to the store",
+              "phrase": "walk to the store",
+              "zh": "步行去商店"
+            }
+          ]
+        },
+        {
+          "en": "He walked home last night.",
+          "zh": "他昨晚步行回家。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walked home",
+              "phrase": "walked home",
+              "zh": "步行回家"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "walk-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To take an animal out for a walk.",
+      "definition_zh": "遛（狗等）",
+      "grammar_zh": "walk the dog 遛狗；此处 walk 为及物动词。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人牵蓝色狗绳带狗散步。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I walk the dog every morning.",
+          "zh": "我每天早晨遛狗。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walk the dog",
+              "phrase": "walk the dog",
+              "zh": "遛狗"
+            }
+          ]
+        },
+        {
+          "en": "She walked her dog after dinner.",
+          "zh": "她晚饭后遛了狗。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walked her dog",
+              "phrase": "walked her dog",
+              "zh": "遛狗"
+            }
+          ]
+        },
+        {
+          "en": "Can you walk my dog today?",
+          "zh": "你今天能帮我遛狗吗？",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walk my dog",
+              "phrase": "walk my dog",
+              "zh": "帮我遛狗"
+            }
+          ]
+        },
+        {
+          "en": "He is walking the dog in the park.",
+          "zh": "他正在公园遛狗。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walking the dog",
+              "phrase": "walking the dog",
+              "zh": "遛狗"
+            }
+          ]
+        },
+        {
+          "en": "We take turns walking the dogs.",
+          "zh": "我们轮流遛狗。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walking the dogs",
+              "phrase": "walking the dogs",
+              "zh": "遛狗"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "walk-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To go with someone while they are walking, often to a place.",
+      "definition_zh": "陪某人步行；送某人到某处",
+      "grammar_zh": "walk someone home/to the door；及物用法，强调一路陪同。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一人陪朋友走到蓝色门口。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can I walk you home?",
+          "zh": "我可以陪你走回家吗？",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walk you home",
+              "phrase": "walk you home",
+              "zh": "陪你走回家"
+            }
+          ]
+        },
+        {
+          "en": "He walked me to the door.",
+          "zh": "他送我到门口。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walked me to the door",
+              "phrase": "walked me to the door",
+              "zh": "送我到门口"
+            }
+          ]
+        },
+        {
+          "en": "She walked her child to school.",
+          "zh": "她陪孩子步行去学校。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walked her child to school",
+              "phrase": "walked her child to school",
+              "zh": "陪孩子走去学校"
+            }
+          ]
+        },
+        {
+          "en": "I will walk you to your car.",
+          "zh": "我会陪你走到你的车旁。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walk you to your car",
+              "phrase": "walk you to your car",
+              "zh": "陪你走到车旁"
+            }
+          ]
+        },
+        {
+          "en": "We walked our friend to the bus stop.",
+          "zh": "我们陪朋友走到公交站。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walked our friend",
+              "phrase": "walked our friend",
+              "zh": "陪朋友步行"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "walk-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A journey on foot, often for pleasure or exercise.",
+      "definition_zh": "散步；步行活动",
+      "grammar_zh": "go for a walk/take a walk；a long walk。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "两人沿蓝色公园小径悠闲散步。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Let us go for a walk.",
+          "zh": "我们去散步吧。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "go for a walk",
+              "phrase": "go for a walk",
+              "zh": "去散步"
+            }
+          ]
+        },
+        {
+          "en": "We took a walk after lunch.",
+          "zh": "我们午餐后散了步。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "took a walk",
+              "phrase": "took a walk",
+              "zh": "散步"
+            }
+          ]
+        },
+        {
+          "en": "A short walk will help you feel better.",
+          "zh": "短暂散步会让你感觉好些。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "short walk",
+              "phrase": "short walk",
+              "zh": "短暂散步"
+            }
+          ]
+        },
+        {
+          "en": "She likes a morning walk.",
+          "zh": "她喜欢早晨散步。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "morning walk",
+              "phrase": "morning walk",
+              "zh": "晨间散步"
+            }
+          ]
+        },
+        {
+          "en": "It was a pleasant walk by the sea.",
+          "zh": "那次海边散步很愉快。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walk by the sea",
+              "phrase": "walk by the sea",
+              "zh": "海边散步"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "walk-05",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The distance or time needed to go somewhere on foot.",
+      "definition_zh": "步行距离；步行所需时间",
+      "grammar_zh": "It is a five-minute walk...（连字符复合修饰）；a short walk from...。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "简单地图，两处位置间蓝色步行线路和时钟。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The shop is a short walk from here.",
+          "zh": "商店离这里走路很近。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "short walk",
+              "phrase": "short walk",
+              "zh": "很短的步行距离"
+            }
+          ]
+        },
+        {
+          "en": "It is a ten-minute walk to school.",
+          "zh": "到学校步行要十分钟。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ten-minute walk",
+              "phrase": "ten-minute walk",
+              "zh": "十分钟的步行路程"
+            }
+          ]
+        },
+        {
+          "en": "The house is within a short walk of the park.",
+          "zh": "房子离公园步行很近。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "within a short walk",
+              "phrase": "within a short walk",
+              "zh": "在很短的步行距离内"
+            }
+          ]
+        },
+        {
+          "en": "How long is the walk to the station?",
+          "zh": "步行到车站要多久？",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walk to the station",
+              "phrase": "walk to the station",
+              "zh": "步行到车站"
+            }
+          ]
+        },
+        {
+          "en": "It is a long walk to the beach.",
+          "zh": "到海滩要走很长一段路。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "long walk",
+              "phrase": "long walk",
+              "zh": "较长的步行路程"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "walk-06",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used with through when showing someone how to do something one step at a time.",
+      "definition_zh": "逐步讲解；带领完成（walk through）",
+      "grammar_zh": "walk someone through something；由实际陪同步行引申为逐步指导。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "老师带学生依次看三张蓝色步骤卡片。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you walk me through the plan?",
+          "zh": "你能逐步给我讲解计划吗？",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walk me through",
+              "phrase": "walk me through",
+              "zh": "逐步给我讲解"
+            }
+          ]
+        },
+        {
+          "en": "She walked us through the problem.",
+          "zh": "她带我们一步一步解题。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walked us through",
+              "phrase": "walked us through",
+              "zh": "逐步带我们完成"
+            }
+          ]
+        },
+        {
+          "en": "I will walk you through each step.",
+          "zh": "我会带你完成每一步。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walk you through each step",
+              "phrase": "walk you through each step",
+              "zh": "逐步引导你"
+            }
+          ]
+        },
+        {
+          "en": "He walked me through the new system.",
+          "zh": "他逐步向我讲解新系统。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walked me through",
+              "phrase": "walked me through",
+              "zh": "逐步引导我"
+            }
+          ]
+        },
+        {
+          "en": "The teacher walked the class through the test.",
+          "zh": "老师带全班逐步讲解了测试。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "walked the class through",
+              "phrase": "walked the class through",
+              "zh": "逐步引导全班"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "walk",
+      "walks",
+      "walked",
+      "walking"
+    ],
+    "note_zh": "动词或可数名词；基本义步行，引申为陪同、引导；l 不发音。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "run",
+      "meaning_zh": "跑"
+    },
+    {
+      "word": "step",
+      "meaning_zh": "步"
+    },
+    {
+      "word": "move",
+      "meaning_zh": "移动"
+    }
+  ],
   "source_entries": [
     {
       "entry": "walk",
@@ -29,7 +509,703 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W AO1 K / W AA1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 120,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "move": [
+        "move"
+      ],
+      "on": [
+        "on"
+      ],
+      "your": [
+        "your"
+      ],
+      "feet": [
+        "foot"
+      ],
+      "without": [
+        "without"
+      ],
+      "running": [
+        "running"
+      ],
+      "I": [
+        "i"
+      ],
+      "walk": [
+        "walk"
+      ],
+      "to": [
+        "to"
+      ],
+      "school": [
+        "school"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "We": [
+        "we"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "along": [
+        "along"
+      ],
+      "the": [
+        "the"
+      ],
+      "river": [
+        "river"
+      ],
+      "She": [
+        "she"
+      ],
+      "walks": [
+        "walk"
+      ],
+      "very": [
+        "very"
+      ],
+      "fast": [
+        "fast"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "store": [
+        "store"
+      ],
+      "He": [
+        "he"
+      ],
+      "home": [
+        "home"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ],
+      "take": [
+        "take"
+      ],
+      "an": [
+        "an"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "out": [
+        "out"
+      ],
+      "for": [
+        "for"
+      ],
+      "a": [
+        "a"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "her": [
+        "her"
+      ],
+      "after": [
+        "after"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "my": [
+        "my"
+      ],
+      "today": [
+        "today"
+      ],
+      "is": [
+        "be"
+      ],
+      "walking": [
+        "walk"
+      ],
+      "in": [
+        "in"
+      ],
+      "park": [
+        "park"
+      ],
+      "turns": [
+        "turn"
+      ],
+      "dogs": [
+        "dog"
+      ],
+      "go": [
+        "go"
+      ],
+      "with": [
+        "with"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "while": [
+        "while"
+      ],
+      "they": [
+        "they"
+      ],
+      "are": [
+        "be"
+      ],
+      "often": [
+        "often"
+      ],
+      "place": [
+        "place"
+      ],
+      "me": [
+        "me"
+      ],
+      "door": [
+        "door"
+      ],
+      "child": [
+        "child"
+      ],
+      "will": [
+        "will"
+      ],
+      "car": [
+        "car"
+      ],
+      "our": [
+        "our"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "A": [
+        "a"
+      ],
+      "journey": [
+        "journey"
+      ],
+      "foot": [
+        "foot"
+      ],
+      "pleasure": [
+        "pleasure"
+      ],
+      "or": [
+        "or"
+      ],
+      "exercise": [
+        "exercise"
+      ],
+      "Let": [
+        "let"
+      ],
+      "us": [
+        "us"
+      ],
+      "took": [
+        "take"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "short": [
+        "short"
+      ],
+      "help": [
+        "help"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "better": [
+        "better"
+      ],
+      "likes": [
+        "like"
+      ],
+      "It": [
+        "it"
+      ],
+      "was": [
+        "be"
+      ],
+      "pleasant": [
+        "pleasant"
+      ],
+      "by": [
+        "by"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "The": [
+        "the"
+      ],
+      "distance": [
+        "distance"
+      ],
+      "time": [
+        "time"
+      ],
+      "needed": [
+        "need"
+      ],
+      "somewhere": [
+        "somewhere"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "from": [
+        "from"
+      ],
+      "here": [
+        "here"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "minute": [
+        "minute"
+      ],
+      "house": [
+        "house"
+      ],
+      "within": [
+        "within"
+      ],
+      "of": [
+        "of"
+      ],
+      "How": [
+        "how"
+      ],
+      "long": [
+        "long"
+      ],
+      "station": [
+        "station"
+      ],
+      "beach": [
+        "beach"
+      ],
+      "Used": [
+        "used"
+      ],
+      "through": [
+        "through"
+      ],
+      "when": [
+        "when"
+      ],
+      "showing": [
+        "show"
+      ],
+      "how": [
+        "how"
+      ],
+      "do": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "one": [
+        "one"
+      ],
+      "step": [
+        "step"
+      ],
+      "at": [
+        "at"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "each": [
+        "each"
+      ],
+      "new": [
+        "new"
+      ],
+      "system": [
+        "system"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "class": [
+        "class"
+      ],
+      "test": [
+        "test"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"walk\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "walk",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I walk to school every day.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We walked along the river.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She walks very fast.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Can you walk to the store?",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He walked home last night.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I walk the dog every morning.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She walked her dog after dinner.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -21.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Can you walk my dog today?",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He is walking the dog in the park.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We take turns walking the dogs.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Can I walk you home?",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He walked me to the door.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She walked her child to school.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "I will walk you to your car.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We walked our friend to the bus stop.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -20.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Let us go for a walk.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "We took a walk after lunch.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "A short walk will help you feel better.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -17.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "She likes a morning walk.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -16.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "It was a pleasant walk by the sea.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The shop is a short walk from here.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "It is a ten-minute walk to school.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -16.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "The house is within a short walk of the park.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "How long is the walk to the station?",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "It is a long walk to the beach.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -16.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "Can you walk me through the plan?",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "She walked us through the problem.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "I will walk you through each step.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "He walked me through the new system.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "The teacher walked the class through the test.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
