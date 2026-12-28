@@ -2,26 +2,170 @@
   "word_id": "ox3000-lower",
   "word": "lower",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈloʊər/",
+  "syllables": [
+    "low",
+    "er"
+  ],
+  "display_word": "lower",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "comparative_form_used_as_verb",
+    "parts": [
+      {
+        "part": "low",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "not high",
+        "meaning_zh": "低的"
+      },
+      {
+        "part": "-er",
+        "type_en": "Comparative form",
+        "type_zh": "比较级词尾",
+        "meaning_en": "comparatively low",
+        "meaning_zh": "更低"
+      }
+    ],
+    "combined_meaning_zh": "使降低",
+    "note_zh": "lower 是 low 的比较级形式，也可作动词，表示使变低；本词条索引仅指定动词。-er 并非一般的动词后缀。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "lower-01",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To move something or someone to a position that is less high.",
+      "definition_zh": "放低；降下",
+      "grammar_zh": "lower a box；lower your head。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人将蓝色箱子从高架往下放，箭头突出方向。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please lower the box to the floor.",
+          "zh": "请将箱子放到地板上。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She lowered her head.",
+          "zh": "她低下了头。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lowered her head",
+              "phrase": "lowered her head",
+              "zh": "低下头"
+            }
+          ]
+        },
+        {
+          "en": "He lowered the window.",
+          "zh": "他降下了车窗。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They lowered the flag.",
+          "zh": "他们降下了旗帜。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Lower your arms slowly.",
+          "zh": "缓慢放下双臂。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "lower-02",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To make an amount, level, price, or degree smaller.",
+      "definition_zh": "降低；减少",
+      "grammar_zh": "lower the price；lower your voice。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "店铺降价，蓝色向下箭头和钱币突出价格下降。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The store lowered its prices.",
+          "zh": "这家店降低了价格。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please lower your voice.",
+          "zh": "请降低你的声音。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lower your voice",
+              "phrase": "lower your voice",
+              "zh": "放低声音"
+            }
+          ]
+        },
+        {
+          "en": "We need to lower the cost.",
+          "zh": "我们需要降低成本。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The rain lowered the temperature.",
+          "zh": "雨水降低了气温。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Exercise can help lower stress.",
+          "zh": "锻炼有助于减轻压力。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "lower",
+      "lowers",
+      "lowered",
+      "lowering"
+    ],
+    "note_zh": "动词，表示使下降、放低或减少；与 low（低的）及其比较级形式有关。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "reduce",
+      "meaning_zh": "减少"
+    },
+    {
+      "word": "drop",
+      "meaning_zh": "降低"
+    }
+  ],
   "source_entries": [
     {
       "entry": "lower",
@@ -29,7 +173,496 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): L OW1 ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 50,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "move": [
+        "move"
+      ],
+      "something": [
+        "something"
+      ],
+      "or": [
+        "or"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "to": [
+        "to"
+      ],
+      "a": [
+        "a"
+      ],
+      "position": [
+        "position"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "less": [
+        "less"
+      ],
+      "high": [
+        "high"
+      ],
+      "Please": [
+        "please"
+      ],
+      "lower": [
+        "lower"
+      ],
+      "the": [
+        "the"
+      ],
+      "box": [
+        "box"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "She": [
+        "she"
+      ],
+      "lowered": [
+        "lower"
+      ],
+      "her": [
+        "her"
+      ],
+      "head": [
+        "head"
+      ],
+      "He": [
+        "he"
+      ],
+      "window": [
+        "window"
+      ],
+      "They": [
+        "they"
+      ],
+      "flag": [
+        "flag"
+      ],
+      "Lower": [
+        "lower"
+      ],
+      "your": [
+        "your"
+      ],
+      "arms": [
+        "arms"
+      ],
+      "slowly": [
+        "slowly"
+      ],
+      "make": [
+        "make"
+      ],
+      "an": [
+        "an"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "level": [
+        "level"
+      ],
+      "price": [
+        "price"
+      ],
+      "degree": [
+        "degree"
+      ],
+      "smaller": [
+        "small"
+      ],
+      "The": [
+        "the"
+      ],
+      "store": [
+        "store"
+      ],
+      "its": [
+        "its"
+      ],
+      "prices": [
+        "price"
+      ],
+      "voice": [
+        "voice"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "temperature": [
+        "temperature"
+      ],
+      "Exercise": [
+        "exercise"
+      ],
+      "can": [
+        "can"
+      ],
+      "help": [
+        "help"
+      ],
+      "stress": [
+        "stress"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"lower\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "lower",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Please lower the box to the floor.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She lowered her head.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -17.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He lowered the window.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -16.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "They lowered the flag.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.38,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Lower your arms slowly.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The store lowered its prices.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Please lower your voice.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We need to lower the cost.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -17.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The rain lowered the temperature.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Exercise can help lower stress.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -24.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/l/lower/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 104618,
+          "original_sha256": "3c2d6f3278b1ef5640efa0f0862b2349607cd0c269aa1ab73d40a037dba7fc60",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.8382,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 61585,
+          "new_sha256": "a3808e623d0c6dea2b9909745a41df76a802f1addd3ee392def250b052100232",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "10829c58188fb0d2c26767f1736e613e642d304d1dd456452ca71fd0614f74f6",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7399,
+          "correlation": 0.99646,
+          "rms_delta_db": -0.4362,
+          "peak": 0.72504,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "7d7466530315bf139bdb1700a858d50e6bea41d959ab7750690a579a874307f5",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 12332,
+          "original_sha256": "077136ac62c6899809b99b3240af66cc8ec99c5c113fad728414942155fcf8fa",
+          "duration_ms": 1460.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.598,
+          "correlation": 0.995308,
+          "rms_delta_db": -0.4893,
+          "peak": 0.70279,
+          "method": "mp3_48",
+          "new_bytes": 9308,
+          "new_sha256": "55bc52bca999b606c55dc73a92a98811e125eb7d98de39184cdd9d4720fd02ac",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 12716,
+          "original_sha256": "0a20dcb3604ae07caa6c070d7d2f3572933d4aa52dfab7ee5330640aa429b8f4",
+          "duration_ms": 1502.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.7189,
+          "correlation": 0.99812,
+          "rms_delta_db": -0.4135,
+          "peak": 0.71646,
+          "method": "mp3_48",
+          "new_bytes": 9596,
+          "new_sha256": "701d38c274310739995755560581c1b27107ecdbc3e6ace9cd1c0d912952e432",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "bc830ffff879d7903708d0c410570bf37a6c82e44173628001967354f88f5fd8",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.2606,
+          "correlation": 0.997889,
+          "rms_delta_db": -0.4301,
+          "peak": 0.67751,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "6a2edfdd8bd741d4b034dea5a7df7fff3957e46faf169752539029975137e614",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "5f9c2504ec93695228f6187e6115d9e2779a8ab455f81336a56a522dbb78479a",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.4573,
+          "correlation": 0.992981,
+          "rms_delta_db": -0.4474,
+          "peak": 0.6976,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "dc0a8ff4d5c09f1353bfe8a6e161251dd46c9de704a37259f09a012e87eaac5d",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 136664,
+          "original_sha256": "bb2e4b39850a1b19e95c698852fe6fd41d139c4657fcb7f7e2fa7d8747e56777",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.4145,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 84749,
+          "new_sha256": "eda5e41ee093b7bd3935b949d2dfb8b95194bcb96211bb8665f0a5e3fcc5496a",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "0fc22fef4551a534fe97a8807de3d0b782a0f736fb7119cd80d9f80e5f41de12",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7284,
+          "correlation": 0.995494,
+          "rms_delta_db": -0.4922,
+          "peak": 0.7097,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "778dd476166b005fd4d9374fc09481185182b456ce0640d1af63ab8e2bd8f4ca",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "a7b24c213cb34ed15d7f8d37592d96e051bffd5863af775bd80b21173d9430c2",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2784,
+          "correlation": 0.997,
+          "rms_delta_db": -0.4327,
+          "peak": 0.71258,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "c5c455c501d75dc70c7c940ea10eeb388e3789d5c0656ff1388d06b71ef43285",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "423d88433547c3e4a63906c3cc32bb5a8b4a578663b420cb6322353daa024a8f",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3035,
+          "correlation": 0.997152,
+          "rms_delta_db": -0.4478,
+          "peak": 0.70996,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "b00d625abf348dcb997b7aaef93179ff2ab8e0702598c85b5e5c22e1d3c300e5",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "b95227c1d11464e490e0524eb62cf6056e2aa2a8875915e397057591034c5e57",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0508,
+          "correlation": 0.9967,
+          "rms_delta_db": -0.4247,
+          "peak": 0.71739,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "e09c7b0e6eaac8b76b8b1dcb2fb579a1ef38e83885155b652234c326c8b1336d",
+          "changed": true
+        },
+        {
+          "path": "words/l/lower/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "50a82a7ecad4236b57f0c254403946efa88c01b94559d07242751c5d2c9a4cdf",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6036,
+          "correlation": 0.996308,
+          "rms_delta_db": -0.4415,
+          "peak": 0.70662,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "3504cfece950dc2c7b0484bcc3a923c540d200084f6c11cf25e8d128e7cc3b4b",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,155 @@
   "word_id": "ox3000-marry",
   "word": "marry",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈmæri/",
+  "syllables": [
+    "mar",
+    "ry"
+  ],
+  "display_word": "marry",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "marry-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To become someone's husband or wife.",
+      "definition_zh": "结婚；娶；嫁",
+      "grammar_zh": "marry someone；get married。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一对新人在婚礼上结婚，蓝色花束突出婚礼。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She married her best friend.",
+          "zh": "她和自己最好的朋友结婚了。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He wants to marry her.",
+          "zh": "他想娶她。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They got married last year.",
+          "zh": "他们去年结婚了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "got married",
+              "phrase": "got married",
+              "zh": "结婚了"
+            }
+          ]
+        },
+        {
+          "en": "When did your parents marry?",
+          "zh": "你父母什么时候结的婚？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She married a doctor.",
+          "zh": "她嫁给了一名医生。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "marry-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To perform the official event at which two people become married.",
+      "definition_zh": "为……主持婚礼；为……证婚",
+      "grammar_zh": "marry a couple。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "证婚人拿着蓝色书册为一对新人主持婚礼。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The judge married the couple.",
+          "zh": "法官为这对新人证婚。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "married the couple",
+              "phrase": "married the couple",
+              "zh": "为这对新人证婚"
+            }
+          ]
+        },
+        {
+          "en": "Who will marry them?",
+          "zh": "谁将为他们主持婚礼？",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She has married many couples.",
+          "zh": "她已经为许多对新人主持过婚礼。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They asked the judge to marry them.",
+          "zh": "他们请法官为他们证婚。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He married two people at the city hall.",
+          "zh": "他在市政厅为两个人证婚。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "marry",
+      "marries",
+      "married",
+      "marrying"
+    ],
+    "note_zh": "动词表示与某人结婚或主持婚礼；marry someone 不用介词，get married to someone 用 to。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "wedding",
+      "meaning_zh": "婚礼"
+    },
+    {
+      "word": "marriage",
+      "meaning_zh": "婚姻"
+    }
+  ],
   "source_entries": [
     {
       "entry": "marry",
@@ -29,7 +158,481 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): M EH1 R IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 45,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "become": [
+        "become"
+      ],
+      "someone's": [
+        "someone"
+      ],
+      "husband": [
+        "husband"
+      ],
+      "or": [
+        "or"
+      ],
+      "wife": [
+        "wife"
+      ],
+      "She": [
+        "she"
+      ],
+      "married": [
+        "married"
+      ],
+      "her": [
+        "her"
+      ],
+      "best": [
+        "best"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "He": [
+        "he"
+      ],
+      "wants": [
+        "want"
+      ],
+      "to": [
+        "to"
+      ],
+      "marry": [
+        "marry"
+      ],
+      "They": [
+        "they"
+      ],
+      "got": [
+        "get"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "When": [
+        "when"
+      ],
+      "did": [
+        "do"
+      ],
+      "your": [
+        "your"
+      ],
+      "parents": [
+        "parent"
+      ],
+      "a": [
+        "a"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "perform": [
+        "perform"
+      ],
+      "the": [
+        "the"
+      ],
+      "official": [
+        "official"
+      ],
+      "event": [
+        "event"
+      ],
+      "at": [
+        "at"
+      ],
+      "which": [
+        "which"
+      ],
+      "two": [
+        "two"
+      ],
+      "people": [
+        "people"
+      ],
+      "The": [
+        "the"
+      ],
+      "judge": [
+        "judge"
+      ],
+      "couple": [
+        "couple"
+      ],
+      "Who": [
+        "who"
+      ],
+      "will": [
+        "will"
+      ],
+      "them": [
+        "them"
+      ],
+      "has": [
+        "have"
+      ],
+      "many": [
+        "many"
+      ],
+      "couples": [
+        "couple"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "city": [
+        "city"
+      ],
+      "hall": [
+        "hall"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"marry\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "marry",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -16.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She married her best friend.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "He wants to marry her.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "They got married last year.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "When did your parents marry?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She married a doctor.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -17.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The judge married the couple.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -20.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Who will marry them?",
+        "duration_sec": 1.353,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -17.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She has married many couples.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -17.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "They asked the judge to marry them.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -22.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He married two people at the city hall.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/m/marry/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 218855,
+          "original_sha256": "16b515e33b2eccc53a04e28a1eebad46bf0abc1b31795395453e3ee23ac7ba24",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.3897,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 109306,
+          "new_sha256": "b531b994a0949c3f9989c6b2ba91eb8ce20aaf6ebbb4ae993c011875f0e2f0f7",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "0202ddb470dfa0f759c5da6d407f3c4119e5bf672f0e61a2aad63eab64008549",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8239,
+          "correlation": 0.996586,
+          "rms_delta_db": -0.4376,
+          "peak": 0.69873,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "69e1ca87f80a1ce90812448eee896a8eb9a480183d915e1549835e827cca1b23",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "7397734c6ca529bac03fa3b811df14165f71caa9f3c6cad437b054a9dbaf3d79",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3355,
+          "correlation": 0.996353,
+          "rms_delta_db": -0.4932,
+          "peak": 0.69867,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "d38d86dada59ca5ce0b405ae950d91a7b587222a6fc915c1cf15f7ce27435448",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "0fe2663a72c1d24857a3d40ab48f449034f1ec32f150f48eecf0fb5924b6219d",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.603,
+          "correlation": 0.996264,
+          "rms_delta_db": -0.4321,
+          "peak": 0.69729,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "233d926c0700600eafac7cb177dea2946582f48beb01d7c264dff70241f77470",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "2744303dbaebb73a8ddcd3741e3f7072b0fbac881f81c3bf7d8f0e6ad037b93f",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5265,
+          "correlation": 0.996309,
+          "rms_delta_db": -0.4577,
+          "peak": 0.70027,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "7c1d8ed527ba60197fbb31a4555a3033e0fbc25b459d4bf873e666e157d29604",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "a6c781ac421b61f3560ba7f3618f26cff003e33912e3970649bd556e411efa2d",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4498,
+          "correlation": 0.996316,
+          "rms_delta_db": -0.465,
+          "peak": 0.7108,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "d37ca646d278ffaa0e4638e980450e4ae8bda25415714835a2565a74448a3fc5",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 225235,
+          "original_sha256": "197addb3909c7f60f4c56759164e6ab53ff362d17515f4e79938a0a4dfa3bd84",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.5704,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 109917,
+          "new_sha256": "5f7cd6f7deca6597c899dca6a6dba4c592dc9ffa03d335f98fb5a50f65f6ad69",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "d4d1b03a651144e937ebd6978efa171e473d1ea466e47f4f2336b23c873b9f5c",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9552,
+          "correlation": 0.996703,
+          "rms_delta_db": -0.4358,
+          "peak": 0.71141,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "2d20027250d280ffe0be562b31733b5916ff0d82113c5d16d69f6753b8699495",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 11564,
+          "original_sha256": "9cf9b9a51dc19291d234a5ee735fc27759c9c14a5eb20aecd1c9b7d3b7aead27",
+          "duration_ms": 1353.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.7556,
+          "correlation": 0.998491,
+          "rms_delta_db": -0.4677,
+          "peak": 0.69455,
+          "method": "mp3_48",
+          "new_bytes": 8732,
+          "new_sha256": "a1688c7c7ff983442a15b482cf858e729a3dbf0dd0b4874f366549937b34684c",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "88017af30b3445484c3ed5d78b9e5037767982e0a35fa0432af6c5d067370173",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6592,
+          "correlation": 0.996446,
+          "rms_delta_db": -0.4486,
+          "peak": 0.71105,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "8a89f10b50b1d82fdfa311d621ff38a4ef58dc931b3f6b1c065aba5cb9412177",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "224b8297596951ecdaecac84a2478513ed8c1efe8e016cff16d1ca4be8e5cb30",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9317,
+          "correlation": 0.995332,
+          "rms_delta_db": -0.4204,
+          "peak": 0.70736,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "dacd34e2521010398208d6c90f8fb4ed74729e1cf5a2c3854d5f772ca7b53f41",
+          "changed": true
+        },
+        {
+          "path": "words/m/marry/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "2a16f81de242d77abf53e84395f2c85f7afaa6aa38aad8590e796a65238d1491",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8995,
+          "correlation": 0.995692,
+          "rms_delta_db": -0.4799,
+          "peak": 0.70264,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "827030f781ea8d82b826865b19f7a37bbddcd0968f3e3902c4d2b4310690058d",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
