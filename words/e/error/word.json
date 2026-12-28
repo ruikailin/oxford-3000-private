@@ -2,26 +2,147 @@
   "word_id": "ox3000-error",
   "word": "error",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈerər/",
+  "syllables": [
+    "er",
+    "ror"
+  ],
+  "display_word": "error",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "error-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Something that is wrong because someone made a mistake or a system did not work correctly.",
+      "definition_zh": "错误；失误",
+      "grammar_zh": "make an error；an error message。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一张答题纸上蓝色叉号指出错误。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I found an error in the report.",
+          "zh": "我在报告中发现一个错误。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She made an error in her answer.",
+          "zh": "她的答案里有个错误。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made an error",
+              "phrase": "made an error",
+              "zh": "犯了错误"
+            }
+          ]
+        },
+        {
+          "en": "The computer showed an error.",
+          "zh": "电脑显示了一个错误。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please correct the error.",
+          "zh": "请纠正这个错误。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There was an error in the system.",
+          "zh": "系统出了一个错误。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "error-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The difference between a measured or calculated result and the correct value.",
+      "definition_zh": "误差；偏差",
+      "grammar_zh": "measurement error；an error of。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两条长度线之间用蓝色短双箭头标明测量差距。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The result has a small error.",
+          "zh": "结果有一点小误差。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The error was less than one meter.",
+          "zh": "误差不到一米。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to reduce the error.",
+          "zh": "我们需要减小误差。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The test showed an error of two degrees.",
+          "zh": "测试显示两度的误差。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There may be an error in the measurement.",
+          "zh": "测量可能有误差。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "error",
+      "errors"
+    ],
+    "note_zh": "可数名词；表示错误、失误或（科学测量、计算）误差。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "mistake",
+      "meaning_zh": "错误"
+    },
+    {
+      "word": "wrong",
+      "meaning_zh": "错误的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "error",
@@ -29,7 +150,514 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): EH1 R ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 56,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Something": [
+        "something"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "wrong": [
+        "wrong"
+      ],
+      "because": [
+        "because"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "made": [
+        "make"
+      ],
+      "a": [
+        "a"
+      ],
+      "mistake": [
+        "mistake"
+      ],
+      "or": [
+        "or"
+      ],
+      "system": [
+        "system"
+      ],
+      "did": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "work": [
+        "work"
+      ],
+      "correctly": [
+        "correctly"
+      ],
+      "I": [
+        "i"
+      ],
+      "found": [
+        "found"
+      ],
+      "an": [
+        "an"
+      ],
+      "error": [
+        "error"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "report": [
+        "report"
+      ],
+      "She": [
+        "she"
+      ],
+      "her": [
+        "her"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "The": [
+        "the"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "showed": [
+        "show"
+      ],
+      "Please": [
+        "please"
+      ],
+      "correct": [
+        "correct"
+      ],
+      "There": [
+        "there"
+      ],
+      "was": [
+        "be"
+      ],
+      "difference": [
+        "difference"
+      ],
+      "between": [
+        "between"
+      ],
+      "measured": [
+        "measure"
+      ],
+      "calculated": [
+        "calculate"
+      ],
+      "result": [
+        "result"
+      ],
+      "and": [
+        "and"
+      ],
+      "value": [
+        "value"
+      ],
+      "has": [
+        "have"
+      ],
+      "small": [
+        "small"
+      ],
+      "less": [
+        "less"
+      ],
+      "than": [
+        "than"
+      ],
+      "one": [
+        "one"
+      ],
+      "meter": [
+        "meter"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "reduce": [
+        "reduce"
+      ],
+      "test": [
+        "test"
+      ],
+      "of": [
+        "of"
+      ],
+      "two": [
+        "two"
+      ],
+      "degrees": [
+        "degree"
+      ],
+      "may": [
+        "may"
+      ],
+      "be": [
+        "be"
+      ],
+      "measurement": [
+        "measurement"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"error\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "error",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I found an error in the report.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.39,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She made an error in her answer.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The computer showed an error.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -17.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Please correct the error.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There was an error in the system.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -17.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The result has a small error.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -19.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The error was less than one meter.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We need to reduce the error.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.46,
+        "rms_dbfs": -17.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The test showed an error of two degrees.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "There may be an error in the measurement.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/e/error/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 65168,
+          "original_sha256": "f1dbc50fb62486b6dd44b8bb21c98554dce006479da80706f2fd5a1f847c9b40",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.5635,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 38550,
+          "new_sha256": "a4c2e8b6fd50681c4af7de5bae09c19a48599452bcc09e9bc3c1c88c6913a79b",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "70c8f6a4c1ef42d9ad374ec2e1bbb27a5a7dbc1724ce715ef749cf2f3b7ef03f",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.2847,
+          "correlation": 0.997796,
+          "rms_delta_db": -0.4205,
+          "peak": 0.67698,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "c11c29c8a63b845ac42ff27c3c84bfaffceafa5fe858c705c22707c2c12abbdb",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "4b4ac19275bae29f8eafc8fc8f520f19101cfd568ed0c82b661f63fd092853de",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0857,
+          "correlation": 0.995471,
+          "rms_delta_db": -0.4162,
+          "peak": 0.71115,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "1e562959e97fcb2d37458e4be5ae7d2e81430d08856e79d95c4cec66acf345d9",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "71ea77ed10be9b1c1bb441217f7fa99050d96972af1312c66e5515827455b6fd",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9617,
+          "correlation": 0.996658,
+          "rms_delta_db": -0.4306,
+          "peak": 0.70521,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "589919accb92df4ccb38a7ea5b8ce9f76db1353f47cb917cc296edf6e899c0e2",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "f0a403a219bc6fa04f973376703bf9b16cbd8bf057ebf50ee414f75997b53c25",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6249,
+          "correlation": 0.996463,
+          "rms_delta_db": -0.4563,
+          "peak": 0.73223,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "fec196dedd045ed953457c10196b09736809991c6b7729af4606645e7ca9c704",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "c160d470522730038449850e1551976cabefaf288a6012e65c745f59b5ae86a9",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8798,
+          "correlation": 0.995584,
+          "rms_delta_db": -0.4802,
+          "peak": 0.71948,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "fb530648ff411136b33e247cf6bccde00043f65846689fca12dfcd9f5f83a611",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 32059,
+          "original_sha256": "4e392afc09e50e1796df1e8a5ddd22d03d874cf828c3df5e243ff4d90e502703",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 60.5906,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 22311,
+          "new_sha256": "d76cf91385af8f3fe911828368f8c447e5fce824f3cedde3e1f109c5235aeaeb",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "2be070a209d234cca88533ca5a9255c627c32cdfa1d5917a99c90e41178296fc",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3676,
+          "correlation": 0.995962,
+          "rms_delta_db": -0.4236,
+          "peak": 0.69398,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "a76b1e9305831099c8e3109c9008c4f5648b633a1004745e754ffcf78c5afffc",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "120494edbcedaf0619fc4e7667810d2d5a72d4a3d316e505a3a37b4f0b2fa375",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8239,
+          "correlation": 0.995227,
+          "rms_delta_db": -0.4421,
+          "peak": 0.6838,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "612951846325d72fe5329fdcedc98690e915db2554f4e35b0b530870f218fb74",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "a4d82a15e8b724a4b1681fe00fd783cac16cc2df8dcb69345157083a5715b2a6",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2855,
+          "correlation": 0.996148,
+          "rms_delta_db": -0.4742,
+          "peak": 0.67153,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "9dfc99efcc70dfbd480b2838abe6d5f2531ff66307ebecd697861ee3663987c9",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "4b6efc0ba65051b238c43bd98eef3ba7ed26310169e8a8002da867f1bdb84329",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5778,
+          "correlation": 0.996297,
+          "rms_delta_db": -0.4437,
+          "peak": 0.69786,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "9c8b6a3c2125b3a5af904c7be105b7b3ec1931bfb2ccc25886568ce62a35e08a",
+          "changed": true
+        },
+        {
+          "path": "words/e/error/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "7053b3de3c61c130d77ba3acab5cf572914504fc8acfaab000cbe4e8b3f1e404",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2159,
+          "correlation": 0.996907,
+          "rms_delta_db": -0.4412,
+          "peak": 0.70862,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "b090a989894d821320fb5ca5418bde12709b6246687ea041502964bb89197d51",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

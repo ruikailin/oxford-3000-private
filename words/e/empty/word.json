@@ -2,27 +2,210 @@
   "word_id": "ox3000-empty",
   "word": "empty",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1"
+  ],
   "part_of_speech": [
     "adj.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈempti/",
+  "syllables": [
+    "emp",
+    "ty"
+  ],
+  "display_word": "empty",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "empty-01",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Having nothing or no people inside.",
+      "definition_zh": "空的；无人或无物的",
+      "grammar_zh": "an empty box；an empty room。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "打开的蓝色空盒与装满东西的黑白盒对比。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The bottle is empty.",
+          "zh": "瓶子是空的。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We found an empty room.",
+          "zh": "我们找到一个空房间。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "empty room",
+              "phrase": "empty room",
+              "zh": "空房间"
+            }
+          ]
+        },
+        {
+          "en": "The bus was almost empty.",
+          "zh": "公共汽车上几乎没人。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is an empty seat by the window.",
+          "zh": "窗边有个空座位。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My bag is empty now.",
+          "zh": "我的包现在是空的。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "empty-02",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To remove everything from inside something or make a place lose its contents.",
+      "definition_zh": "清空；倒空；腾空",
+      "grammar_zh": "empty the bag；empty something into something。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人把蓝色箱子中的东西倒出来。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please empty the box.",
+          "zh": "请把箱子清空。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She emptied her bag onto the table.",
+          "zh": "她把包里的东西都倒在桌上。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "emptied her bag",
+              "phrase": "emptied her bag",
+              "zh": "倒空她的包"
+            }
+          ]
+        },
+        {
+          "en": "He emptied the bottle into the sink.",
+          "zh": "他把瓶里的东西倒进水槽。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to empty this room.",
+          "zh": "我们需要腾空这个房间。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She emptied the cup.",
+          "zh": "她把杯子倒空了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "empty-03",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Having no real meaning, purpose, or value.",
+      "definition_zh": "空洞的；无意义的；没有实际内容的",
+      "grammar_zh": "empty words；an empty promise。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "蓝边对话气泡为空，旁边人物失望。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He made an empty promise.",
+          "zh": "他作出了一个空头承诺。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "empty promise",
+              "phrase": "empty promise",
+              "zh": "空头承诺"
+            }
+          ]
+        },
+        {
+          "en": "She is tired of empty words.",
+          "zh": "她厌倦了空话。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The speech was full of empty ideas.",
+          "zh": "演讲中全是空洞的想法。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Those were just empty words.",
+          "zh": "那些只是空话。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The words sound empty without action.",
+          "zh": "如果没有行动，这些话听起来很空洞。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "empty",
+      "emptier",
+      "emptiest",
+      "empties",
+      "emptied",
+      "emptying"
+    ],
+    "note_zh": "形容词表示空的、无内容的；动词表示清空、倒空。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "full",
+      "meaning_zh": "满的"
+    },
+    {
+      "word": "clear",
+      "meaning_zh": "清空"
+    }
+  ],
   "source_entries": [
     {
       "entry": "empty",
@@ -35,7 +218,699 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): EH1 M P T IY0 / EH1 M T IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 68,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Having": [
+        "have"
+      ],
+      "nothing": [
+        "nothing"
+      ],
+      "or": [
+        "or"
+      ],
+      "no": [
+        "no"
+      ],
+      "people": [
+        "people"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "The": [
+        "the"
+      ],
+      "bottle": [
+        "bottle"
+      ],
+      "is": [
+        "be"
+      ],
+      "empty": [
+        "empty"
+      ],
+      "We": [
+        "we"
+      ],
+      "found": [
+        "found"
+      ],
+      "an": [
+        "an"
+      ],
+      "room": [
+        "room"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "was": [
+        "be"
+      ],
+      "almost": [
+        "almost"
+      ],
+      "There": [
+        "there"
+      ],
+      "seat": [
+        "seat"
+      ],
+      "by": [
+        "by"
+      ],
+      "the": [
+        "the"
+      ],
+      "window": [
+        "window"
+      ],
+      "My": [
+        "my"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "now": [
+        "now"
+      ],
+      "To": [
+        "to"
+      ],
+      "remove": [
+        "remove"
+      ],
+      "everything": [
+        "everything"
+      ],
+      "from": [
+        "from"
+      ],
+      "something": [
+        "something"
+      ],
+      "make": [
+        "make"
+      ],
+      "a": [
+        "a"
+      ],
+      "place": [
+        "place"
+      ],
+      "lose": [
+        "lose"
+      ],
+      "its": [
+        "its"
+      ],
+      "contents": [
+        "content"
+      ],
+      "Please": [
+        "please"
+      ],
+      "box": [
+        "box"
+      ],
+      "She": [
+        "she"
+      ],
+      "emptied": [
+        "empty"
+      ],
+      "her": [
+        "her"
+      ],
+      "onto": [
+        "onto"
+      ],
+      "table": [
+        "table"
+      ],
+      "He": [
+        "he"
+      ],
+      "into": [
+        "into"
+      ],
+      "sink": [
+        "sink"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "this": [
+        "this"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "real": [
+        "real"
+      ],
+      "meaning": [
+        "meaning"
+      ],
+      "purpose": [
+        "purpose"
+      ],
+      "value": [
+        "value"
+      ],
+      "made": [
+        "make"
+      ],
+      "promise": [
+        "promise"
+      ],
+      "tired": [
+        "tired"
+      ],
+      "of": [
+        "of"
+      ],
+      "words": [
+        "word"
+      ],
+      "speech": [
+        "speech"
+      ],
+      "full": [
+        "full"
+      ],
+      "ideas": [
+        "idea"
+      ],
+      "Those": [
+        "that"
+      ],
+      "were": [
+        "be"
+      ],
+      "just": [
+        "just"
+      ],
+      "sound": [
+        "sound"
+      ],
+      "without": [
+        "without"
+      ],
+      "action": [
+        "action"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"empty\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "empty",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The bottle is empty.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -20.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We found an empty room.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The bus was almost empty.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "There is an empty seat by the window.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "My bag is empty now.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please empty the box.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -20.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She emptied her bag onto the table.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.65,
+        "rms_dbfs": -21.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He emptied the bottle into the sink.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -22.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We need to empty this room.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -20.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "She emptied the cup.",
+        "duration_sec": 1.418,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "He made an empty promise.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She is tired of empty words.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The speech was full of empty ideas.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.29,
+        "rms_dbfs": -21.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Those were just empty words.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -20.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The words sound empty without action.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -19.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/e/empty/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 90887,
+          "original_sha256": "419aae0b775ed6ae3dd0982e7fb9377b8cb9c5b0b20187c866d73eba5080ac02",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.4232,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 59735,
+          "new_sha256": "c80e73be26a3487c42cd6b3bea9e26c40d1a1df53863be4c34de873f00d61431",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "1102fc2a4124a845722b9cc4156d54be09b944f93dc2bd08c9af80369e6685a3",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.7664,
+          "correlation": 0.993951,
+          "rms_delta_db": -0.4948,
+          "peak": 0.70211,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "66b4f5787b62ca8f7dff2c0a6cf0c52bd17a251b3aaebc87f9a5dfafa7c3278e",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "3335659c554773d10cc913de0886b4d0d799666ec2cd40433fd0ff8f0b7b7b2d",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5888,
+          "correlation": 0.996343,
+          "rms_delta_db": -0.4509,
+          "peak": 0.71674,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "beb530b6fc22c302f1277065dc35d3dedfd1ab2a93c2c8a36a3548d1af5b7592",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "bf2a3c7df119e3e557f4bf7cca66d89ab3caad8def66e5f45561510a0d4aeaf0",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.337,
+          "correlation": 0.995986,
+          "rms_delta_db": -0.4321,
+          "peak": 0.71285,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "dc2dd8d17618b0d636687215b094163aec155fdab9b192aee5352595b34c696e",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "5961852c91fe2d1ea14c4764420b4ba23a60b47c3a0f454f48e3c60738fecb60",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0594,
+          "correlation": 0.99574,
+          "rms_delta_db": -0.4592,
+          "peak": 0.74242,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "f0187c2f53d8c7e38fd845f6ccf732f4f3e686dd5db30788b08be0652b0bfd15",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "10819b917b71b4a58f92982788b360382ca61579f4a84cc5ec031b777309564e",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0559,
+          "correlation": 0.994208,
+          "rms_delta_db": -0.4606,
+          "peak": 0.69253,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "2f429334625e8f8765c7427ee0c86699c46bee1d2370df1cef7ba7fca4871427",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 105103,
+          "original_sha256": "63989198b02b65c4da7bbe09516f0fc94797ab3cbdcc72cada25570bf6e358b2",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.4122,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 63726,
+          "new_sha256": "6cf31738f300ac79b3af32f636607555eb9dc5dc9e96adf285c9463c0c01eede",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "b27c5a30ebc7616ab59d3e62ff21f81d9176cf5ee14f72b2255ae28b8d0edabd",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.998,
+          "correlation": 0.99681,
+          "rms_delta_db": -0.4408,
+          "peak": 0.71994,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "0b6b2a838efb53376406380a3cf53a8acaad8b28c7975efe212fedd3a23081c6",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "4187518e1026feeccad27f09dd5f1d3821daea1d6931cd3e126aebe44c41fda3",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3994,
+          "correlation": 0.99594,
+          "rms_delta_db": -0.4273,
+          "peak": 0.65695,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "dda47dee69a9fb46a03e01187040f2e22222042573cd9d74bf5ee807e414fa8c",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "c7b38a0d2d64da9f1e8e72421c9d7def686407988ef2485662953116598e2c3a",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.804,
+          "correlation": 0.993494,
+          "rms_delta_db": -0.4097,
+          "peak": 0.68753,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "6293cd5639fdaf26a261f93594ce1923a3444713a5d2a5a2d877d4b566fdd6a2",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "73a693f581a74359251cb3f119e3dda755fbbdac76f81a06d571d806b71ff18d",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4469,
+          "correlation": 0.996384,
+          "rms_delta_db": -0.4748,
+          "peak": 0.7191,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "cdab3623dfeb56b94af78fc92c3ca028c0e6db864f108ba7c4a2742ba7d3083c",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 12140,
+          "original_sha256": "4119a820bbd554d352ca9cf89efc95485d71a5d554e583209100f52fe2307790",
+          "duration_ms": 1417.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2914,
+          "correlation": 0.995995,
+          "rms_delta_db": -0.4324,
+          "peak": 0.69103,
+          "method": "mp3_48",
+          "new_bytes": 9164,
+          "new_sha256": "c1517c9d6b95b1079fcb36d91d743b0ba3f3626574bd38711a00b1a55ac70d66",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 119551,
+          "original_sha256": "71fc83cd8fd2759b9b60319c0ab8cbcae7490b73e193c249dee96b22dd7f9b4b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.5314,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 69073,
+          "new_sha256": "aa6430ab96bd54ee4c5ad4856c956b3a1d955b24d25ab626d1952e9c8b4b7156",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "878fe9c8f6e95ca3c193d37e07a663f056589f4af47814a51ecbc0c669c014b6",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7966,
+          "correlation": 0.996649,
+          "rms_delta_db": -0.4511,
+          "peak": 0.7023,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "e35dafaf4822f7c822f57f405b5c33f4a5b4dc5375701f92be4d08362b351c22",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "8a5fd34cce513a7875c4f0b371acf7aa590e2056be843dc8835bce0bcbc6e15a",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1493,
+          "correlation": 0.995816,
+          "rms_delta_db": -0.4497,
+          "peak": 0.69138,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "d8cbd95de3816c062032c5b6fedbf0bfc40a50e28891d833947c51d3c9847261",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "d8242b37a2f054cc9341c76c0de743a4e8c6691a04751a763416b898eaab8218",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4069,
+          "correlation": 0.996165,
+          "rms_delta_db": -0.4531,
+          "peak": 0.68454,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "e5cf1e9826054a80098f4c19a40b3919fa6c27a76aa35b25b2cd46856230ba6d",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "a9943fe70f0fb25ceec7ffafb830faa0552a8f7d7f362bbcb30180d394bdf088",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5752,
+          "correlation": 0.996361,
+          "rms_delta_db": -0.4488,
+          "peak": 0.74868,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "d856de9c12c93445df12fca17478b65af47ca07f44b91a439a198800c938dc91",
+          "changed": true
+        },
+        {
+          "path": "words/e/empty/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "fdbd252bd1a266735a9de1bfb3214e5d3f84ff653fe03e2cc3878ccb532da8ad",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9345,
+          "correlation": 0.993769,
+          "rms_delta_db": -0.4148,
+          "peak": 0.7042,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "5fff6a3207c2becc4c329139c2749e37e37df326962409d82bbc426641b18e50",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,155 @@
   "word_id": "ox3000-email",
   "word": "email",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈiˌmeɪl/",
+  "syllables": [
+    "e",
+    "mail"
+  ],
+  "display_word": "email",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "email-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A message sent from one person to another using the internet, or the system for sending such messages.",
+      "definition_zh": "电子邮件；电子邮件系统",
+      "grammar_zh": "send an email；check your email。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色信封图标出现在电脑屏幕上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I got an email from my friend.",
+          "zh": "我收到了一封朋友发来的电子邮件。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please send me an email.",
+          "zh": "请给我发一封电子邮件。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "send me an email",
+              "phrase": "send me an email",
+              "zh": "给我发电子邮件"
+            }
+          ]
+        },
+        {
+          "en": "She checks her email every morning.",
+          "zh": "她每天早上查看电子邮件。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The email has a picture in it.",
+          "zh": "电子邮件里有一张图片。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "What is your email address?",
+          "zh": "你的电子邮箱地址是什么？",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "email-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To send a message or a file to someone using email.",
+      "definition_zh": "给……发电子邮件；通过邮件发送",
+      "grammar_zh": "email someone；email something to someone。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色电子信封从一台电脑传送到另一台电脑。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you email me the report?",
+          "zh": "你能用电子邮件把报告发给我吗？",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "email me the report",
+              "phrase": "email me the report",
+              "zh": "把报告发邮件给我"
+            }
+          ]
+        },
+        {
+          "en": "I emailed her yesterday.",
+          "zh": "我昨天给她发了电子邮件。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please email the file to your teacher.",
+          "zh": "请把文件发邮件给老师。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He emails his team every week.",
+          "zh": "他每周给团队发邮件。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We will email you the details.",
+          "zh": "我们会把详细信息发邮件给你。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "email",
+      "emails",
+      "emailed",
+      "emailing"
+    ],
+    "note_zh": "名词指电子邮件或电子邮件系统，动词指发送电子邮件；email 来自 electronic mail（电子邮件）。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "mail",
+      "meaning_zh": "邮件"
+    },
+    {
+      "word": "message",
+      "meaning_zh": "消息"
+    }
+  ],
   "source_entries": [
     {
       "entry": "email",
@@ -29,7 +158,520 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): IY0 M EY1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 58,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "message": [
+        "message"
+      ],
+      "sent": [
+        "send"
+      ],
+      "from": [
+        "from"
+      ],
+      "one": [
+        "one"
+      ],
+      "person": [
+        "person"
+      ],
+      "to": [
+        "to"
+      ],
+      "another": [
+        "another"
+      ],
+      "using": [
+        "use"
+      ],
+      "the": [
+        "the"
+      ],
+      "internet": [
+        "internet"
+      ],
+      "or": [
+        "or"
+      ],
+      "system": [
+        "system"
+      ],
+      "for": [
+        "for"
+      ],
+      "sending": [
+        "send"
+      ],
+      "such": [
+        "such"
+      ],
+      "messages": [
+        "message"
+      ],
+      "I": [
+        "i"
+      ],
+      "got": [
+        "get"
+      ],
+      "an": [
+        "an"
+      ],
+      "email": [
+        "email"
+      ],
+      "my": [
+        "my"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "Please": [
+        "please"
+      ],
+      "send": [
+        "send"
+      ],
+      "me": [
+        "me"
+      ],
+      "She": [
+        "she"
+      ],
+      "checks": [
+        "check"
+      ],
+      "her": [
+        "her"
+      ],
+      "every": [
+        "every"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "The": [
+        "the"
+      ],
+      "has": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "in": [
+        "in"
+      ],
+      "it": [
+        "it"
+      ],
+      "What": [
+        "what"
+      ],
+      "is": [
+        "be"
+      ],
+      "your": [
+        "your"
+      ],
+      "address": [
+        "address"
+      ],
+      "To": [
+        "to"
+      ],
+      "file": [
+        "file"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "report": [
+        "report"
+      ],
+      "emailed": [
+        "email"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "He": [
+        "he"
+      ],
+      "emails": [
+        "email"
+      ],
+      "his": [
+        "his"
+      ],
+      "team": [
+        "team"
+      ],
+      "week": [
+        "week"
+      ],
+      "We": [
+        "we"
+      ],
+      "will": [
+        "will"
+      ],
+      "details": [
+        "detail"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"email\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "email",
+        "duration_sec": 1.14,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -17.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I got an email from my friend.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -18.13,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Please send me an email.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She checks her email every morning.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.47,
+        "rms_dbfs": -20.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The email has a picture in it.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.26,
+        "rms_dbfs": -17.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "What is your email address?",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Can you email me the report?",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -17.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "I emailed her yesterday.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Please email the file to your teacher.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He emails his team every week.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -19.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We will email you the details.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.43,
+        "rms_dbfs": -17.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/e/email/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 55564,
+          "original_sha256": "d6246858b5ec5ecaec9c860c8010ea7ded012dc6a0b14b994ef38235a3187756",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.2776,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 39443,
+          "new_sha256": "76a421aa99ee84d9ad5eec37b3f958b76d7ad76254068b1a07807d584765c218",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "65d3a7eb4c65b30404fad98c055fed3c4d0154700f81bddab55a8dffd45193f6",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.798,
+          "correlation": 0.997665,
+          "rms_delta_db": -0.4659,
+          "peak": 0.70438,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "b43d3fcc34b30df24aa2254f5e83edda996d26aa09b7c319cfec83d2bf6c8ab3",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "9361d637295402db195e11de269cdc8506125fed0ace10c5445ff2ae484df1ec",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.7976,
+          "correlation": 0.993751,
+          "rms_delta_db": -0.4617,
+          "peak": 0.71761,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "07d75674158737fc086bd2830dec02e2f95e47b9a9c0d2520ba09d1761304057",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "00f23ccdc5b6c241977b789aa0f8d673108c34ee9c47dc6dbe569538cd736a26",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4464,
+          "correlation": 0.994762,
+          "rms_delta_db": -0.4517,
+          "peak": 0.67043,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "9dcc9a5abc2accf7cb77cf638820926858eec6b944d40aae1f2508f9577451f6",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "292b3b74f0751a316c4041fffc5d368e824be95080c3d0732634e38229a1ad20",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.473,
+          "correlation": 0.996258,
+          "rms_delta_db": -0.4588,
+          "peak": 0.68715,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "07b3a3cb335bfbd923adb69736b21eaccc1d7b693caa3b340d6aea5407f945c7",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "f965d60e8a9cf839cdacd2777224c5099d5f518c82d9e39ec35451e36853e4ab",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2784,
+          "correlation": 0.995945,
+          "rms_delta_db": -0.4477,
+          "peak": 0.70832,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "1423d4004bedbfc90a66b3dca763adbcea3c446b61dfb1067dc02970192b416c",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 76749,
+          "original_sha256": "d522e033da0ec13ed70da39c78beaf7804fdb31688e88d8c2e48384da16cd498",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 55.7068,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 49653,
+          "new_sha256": "cc5edc1b6866f13a8c8c7b4198f85e457f8f636d3a68017f21fcbb0efb0a27c0",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "b9b8d92282a98104eb4b5ff45bfd950124a3abb3921d76c0295b62ff47c97959",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7969,
+          "correlation": 0.997791,
+          "rms_delta_db": -0.4819,
+          "peak": 0.70849,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "154db1a1809ea712aeac661903dbc52e2b63fac463d9bd3fe654eb1e1f490256",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "57d50dec899f4db41bbd3f17ae254aef2a5e3115010df1ef284d486cb389a504",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9137,
+          "correlation": 0.996661,
+          "rms_delta_db": -0.4376,
+          "peak": 0.71112,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "c7a30269fa7962c277ec3b74c43117460ae1b022079fbd89075bdbf68fa3a2b0",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "08dfd387dc7c49ff73466f5f369cdabe6c164090e75b9d812ffb8f4cc0c33723",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1428,
+          "correlation": 0.995953,
+          "rms_delta_db": -0.4725,
+          "peak": 0.69581,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "b214064958d236593b3f26ca0b6190f8a7de008d799c51e6a57e797fd62075ca",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "157e6f8bb50415294e8050c7bb577540eac12f91f782aee0309090d5a9359c9a",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4283,
+          "correlation": 0.997163,
+          "rms_delta_db": -0.4346,
+          "peak": 0.6925,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "8ce703607fa78b943bf7e7ca21b528e522ec5e48d6c7b59cae495e98bd71df62",
+          "changed": true
+        },
+        {
+          "path": "words/e/email/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "b2c591090152f04ea43dfd6ab2a97a3710d5d32648fdd2f742869232b3fbabc9",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0656,
+          "correlation": 0.996988,
+          "rms_delta_db": -0.4666,
+          "peak": 0.67352,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "2fdd177676bec81c32ff0f00f8909054a9b45199752f47eb1cd3c741730c6263",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,148 @@
   "word_id": "ox3000-enemy",
   "word": "enemy",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈenəmi/",
+  "syllables": [
+    "en",
+    "e",
+    "my"
+  ],
+  "display_word": "enemy",
+  "syllable_count": 3,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "enemy-01",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A person or group that is against another person or group and may try to harm them.",
+      "definition_zh": "敌人；敌对者",
+      "grammar_zh": "make an enemy；a common enemy。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个对立的人分站两边，蓝色分隔线强调敌对，没有武器或暴力。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He is not your enemy.",
+          "zh": "他不是你的敌人。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They became enemies after the argument.",
+          "zh": "争吵后，他们成了敌人。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do not make an enemy of your neighbor.",
+          "zh": "不要与邻居为敌。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "make an enemy",
+              "phrase": "make an enemy",
+              "zh": "树敌"
+            }
+          ]
+        },
+        {
+          "en": "The two countries were once enemies.",
+          "zh": "两国曾经敌对。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A former enemy became a friend.",
+          "zh": "以前的敌人成了朋友。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "enemy-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "Something that causes damage or stops something good from developing.",
+      "definition_zh": "有害事物；劲敌（比喻）",
+      "grammar_zh": "an enemy of health/progress。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "植物旁有干旱的土地和蓝色警示符号，表示阻碍生长。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Fear can be the enemy of progress.",
+          "zh": "恐惧可能是进步的敌人。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Heat is an enemy of fresh food.",
+          "zh": "高温不利于食品保鲜。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Heavy rain can be an enemy of young plants.",
+          "zh": "大雨可能伤害幼小的植物。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A lack of sleep is an enemy of good health.",
+          "zh": "睡眠不足不利于健康。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Time is our enemy in this race.",
+          "zh": "在这场竞赛中，时间是我们的劲敌。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "enemy",
+      "enemies"
+    ],
+    "note_zh": "可数名词，表示与自己为敌的人或敌对一方，也可把有害事物比作敌人。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "friend",
+      "meaning_zh": "朋友"
+    },
+    {
+      "word": "opponent",
+      "meaning_zh": "对手"
+    }
+  ],
   "source_entries": [
     {
       "entry": "enemy",
@@ -29,7 +151,538 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): EH1 N AH0 M IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 64,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "person": [
+        "person"
+      ],
+      "or": [
+        "or"
+      ],
+      "group": [
+        "group"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "against": [
+        "against"
+      ],
+      "another": [
+        "another"
+      ],
+      "and": [
+        "and"
+      ],
+      "may": [
+        "may"
+      ],
+      "try": [
+        "try"
+      ],
+      "to": [
+        "to"
+      ],
+      "harm": [
+        "harm"
+      ],
+      "them": [
+        "them"
+      ],
+      "He": [
+        "he"
+      ],
+      "not": [
+        "not"
+      ],
+      "your": [
+        "your"
+      ],
+      "enemy": [
+        "enemy"
+      ],
+      "They": [
+        "they"
+      ],
+      "became": [
+        "become"
+      ],
+      "enemies": [
+        "enemy"
+      ],
+      "after": [
+        "after"
+      ],
+      "the": [
+        "the"
+      ],
+      "argument": [
+        "argument"
+      ],
+      "Do": [
+        "do"
+      ],
+      "make": [
+        "make"
+      ],
+      "an": [
+        "an"
+      ],
+      "of": [
+        "of"
+      ],
+      "neighbor": [
+        "neighbor"
+      ],
+      "The": [
+        "the"
+      ],
+      "two": [
+        "two"
+      ],
+      "countries": [
+        "country"
+      ],
+      "were": [
+        "be"
+      ],
+      "once": [
+        "once"
+      ],
+      "former": [
+        "former"
+      ],
+      "a": [
+        "a"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "Something": [
+        "something"
+      ],
+      "causes": [
+        "cause"
+      ],
+      "damage": [
+        "damage"
+      ],
+      "stops": [
+        "stop"
+      ],
+      "something": [
+        "something"
+      ],
+      "good": [
+        "good"
+      ],
+      "from": [
+        "from"
+      ],
+      "developing": [
+        "develop"
+      ],
+      "Fear": [
+        "fear"
+      ],
+      "can": [
+        "can"
+      ],
+      "be": [
+        "be"
+      ],
+      "progress": [
+        "progress"
+      ],
+      "Heat": [
+        "heat"
+      ],
+      "fresh": [
+        "fresh"
+      ],
+      "food": [
+        "food"
+      ],
+      "Heavy": [
+        "heavy"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "young": [
+        "young"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "lack": [
+        "lack"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "health": [
+        "health"
+      ],
+      "Time": [
+        "time"
+      ],
+      "our": [
+        "our"
+      ],
+      "in": [
+        "in"
+      ],
+      "this": [
+        "this"
+      ],
+      "race": [
+        "race"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"enemy\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "enemy",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -21.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "He is not your enemy.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -3.97,
+        "rms_dbfs": -18.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "They became enemies after the argument.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -3.61,
+        "rms_dbfs": -19.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Do not make an enemy of your neighbor.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The two countries were once enemies.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -20.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "A former enemy became a friend.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.72,
+        "rms_dbfs": -21.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Fear can be the enemy of progress.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -3.41,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Heat is an enemy of fresh food.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -21.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Heavy rain can be an enemy of young plants.",
+        "duration_sec": 2.762,
+        "peak_dbfs": -3.32,
+        "rms_dbfs": -18.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "A lack of sleep is an enemy of good health.",
+        "duration_sec": 2.719,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Time is our enemy in this race.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -19.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/e/enemy/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 109825,
+          "original_sha256": "ad069f8d31fd7a930744374bfeb20edac04be9780c2bc76771986c08dc4804c3",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.6833,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 62964,
+          "new_sha256": "1acc80920f50b624b6dc51edc96b8a8f187a2d258efa7628963600afe4097ebf",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "a9de1597dd9e1e18b9bbe81e58252a868f3473f578ab9571211605b80a442f25",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0104,
+          "correlation": 0.993792,
+          "rms_delta_db": -0.4001,
+          "peak": 0.63323,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "5bd152b5a7d3e00ec514e83cbd0b6b8a83df8f4bd4beb821529cdd9719043697",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "68e0d8a04a5678de9dea838652943de0644ae669353962cf34d4f590ded5cfa4",
+          "duration_ms": 2569.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7847,
+          "correlation": 0.995422,
+          "rms_delta_db": -0.4751,
+          "peak": 0.6601,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "7f4017a9ee3e1e0730411bc2ddeb6a7e87a8017896c6b886b0c028debd90656b",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "e948df7b9579a9daa079d08d4779a8bd5014a82f3fcf36d2bb7e718ee021f571",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.3504,
+          "correlation": 0.992666,
+          "rms_delta_db": -0.4376,
+          "peak": 0.70102,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "e0f300e221bafb046016242f18b86829a54c7672114e476443375942223b6690",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "c1cee287534ec64025416b712a4c8df0bdee5918d4822f7027e5f13d4d6799e9",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.821,
+          "correlation": 0.993749,
+          "rms_delta_db": -0.4435,
+          "peak": 0.69782,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "8a3a49851e6563114cf072b583522a963de0609d112bef89902e9a80e441b31d",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "e0ac47148f4cafb218d4c7e782067ec582d98ac4535d29c4668097a28fd2667b",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2921,
+          "correlation": 0.997044,
+          "rms_delta_db": -0.4429,
+          "peak": 0.6518,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "80932bb8998cd68937822d87e667487bab61198037d217618f900885842956f6",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 111942,
+          "original_sha256": "00d133d3c8efcc76239731f2a87488e2cdc23e7202d2df7c702a26322dd81a37",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.8925,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 65578,
+          "new_sha256": "fe73c21764415f1eaffa818668f379d5940499531bf5c779539e207cd6a559f7",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "ef3abc611d7f2ee997489a130a7588f9bef56437ac68b5c52c30d05e5fa6dfe6",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.64,
+          "correlation": 0.996435,
+          "rms_delta_db": -0.4542,
+          "peak": 0.67564,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "4c826e2a91d3b9ad42af89b5b748c118a6ac1784fd2980bb5ea66f0685b4fd2e",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "c83d3b49fa23e66c04510ef2dc174b3a63370586e685bc41e9f054d00f324848",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1891,
+          "correlation": 0.997242,
+          "rms_delta_db": -0.4811,
+          "peak": 0.69939,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "e3ff75b327bd68cfd7484a80928db261d04f3a65d9b05074ae850e96fbf59703",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 22892,
+          "original_sha256": "41540c60519852bd6051d6d10bd218fb85aed06230cfff55bcef5de9dab82907",
+          "duration_ms": 2761.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3209,
+          "correlation": 0.996173,
+          "rms_delta_db": -0.4855,
+          "peak": 0.68242,
+          "method": "mp3_48",
+          "new_bytes": 17228,
+          "new_sha256": "c0d0b8a6c97ade57cbf6958094af4f3f986da3212c2a899c93b079a155605c8f",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 22508,
+          "original_sha256": "dfc462b593f4b963847a608eb64de90cbf72d04df697382cb215a0a5d7cd19a3",
+          "duration_ms": 2718.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5545,
+          "correlation": 0.994849,
+          "rms_delta_db": -0.4207,
+          "peak": 0.7304,
+          "method": "mp3_48",
+          "new_bytes": 16940,
+          "new_sha256": "4f15c4087d93d05adbfac3b4f352bfc23ad939dab7f0e609281413752896dbd0",
+          "changed": true
+        },
+        {
+          "path": "words/e/enemy/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "68af147af32550ea5a3a4bba8fa848d0d7dbb051695b428cd4def7aa30308e80",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4512,
+          "correlation": 0.996178,
+          "rms_delta_db": -0.459,
+          "peak": 0.69739,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "5abf56d8f873e2533cd2470ebcdc3e370f8b36e3597e2d6d9786e485e11c6eb0",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
