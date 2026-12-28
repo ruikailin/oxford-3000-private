@@ -2,27 +2,754 @@
   "word_id": "ox3000-wind",
   "word": "wind",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/wɪnd/；/waɪnd/",
+  "syllables": [
+    "wind"
+  ],
+  "display_word": "wind",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "wind-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Air moving across the land, sea, or sky.",
+      "definition_zh": "风；气流",
+      "grammar_zh": "/wɪnd/；strong wind、in the wind、the wind blows。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色风线吹动树叶。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The wind is strong today.",
+          "zh": "今天风很大。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wind is strong",
+              "phrase": "wind is strong",
+              "zh": "风很大"
+            }
+          ],
+          "wind_pronunciation": "/wɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "A cold wind blew from the north.",
+          "zh": "一阵冷风从北方吹来。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cold wind",
+              "phrase": "cold wind",
+              "zh": "冷风"
+            }
+          ],
+          "wind_pronunciation": "/wɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "The leaves moved in the wind.",
+          "zh": "叶子在风中摇动。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the wind",
+              "phrase": "in the wind",
+              "zh": "在风中"
+            }
+          ],
+          "wind_pronunciation": "/wɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "The wind stopped at night.",
+          "zh": "夜里风停了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wind stopped",
+              "phrase": "wind stopped",
+              "zh": "风停了"
+            }
+          ],
+          "wind_pronunciation": "/wɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "The wind blew the door shut.",
+          "zh": "风把门吹关了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wind blew",
+              "phrase": "wind blew",
+              "zh": "风吹"
+            }
+          ],
+          "wind_pronunciation": "/wɪnd/",
+          "pronunciation_form": "wind"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/wɪnd/",
+      "source_entry": "wind1"
+    },
+    {
+      "sense_id": "wind-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The ability to breathe easily while doing physical activity.",
+      "definition_zh": "呼吸；气力",
+      "grammar_zh": "/wɪnd/；get your wind back 恢复呼吸；lose your wind 一时气喘。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "跑步者停下来恢复呼吸，蓝色气息线表示气喘。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I stopped to get my wind back.",
+          "zh": "我停下来缓口气。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get my wind back",
+              "phrase": "get my wind back",
+              "zh": "缓口气"
+            }
+          ],
+          "wind_pronunciation": "/wɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "He lost his wind after the run.",
+          "zh": "他跑步后喘不过气来。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lost his wind",
+              "phrase": "lost his wind",
+              "zh": "喘不过气"
+            }
+          ],
+          "wind_pronunciation": "/wɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "She got her wind back and ran again.",
+          "zh": "她缓过气来后又跑起来。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "got her wind back",
+              "phrase": "got her wind back",
+              "zh": "缓过气来"
+            }
+          ],
+          "wind_pronunciation": "/wɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "Running up the hill took the wind out of me.",
+          "zh": "跑上山让我气喘吁吁。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "took the wind out of me",
+              "phrase": "took the wind out of me",
+              "zh": "让我气喘"
+            }
+          ],
+          "wind_pronunciation": "/wɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "Wait until you get your wind back.",
+          "zh": "等你缓过气来。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "get your wind back",
+              "phrase": "get your wind back",
+              "zh": "缓过气来"
+            }
+          ],
+          "wind_pronunciation": "/wɪnd/",
+          "pronunciation_form": "wind"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/wɪnd/",
+      "source_entry": "wind1"
+    },
+    {
+      "sense_id": "wind-03",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To put something long around another object or make it into a round shape by turning it.",
+      "definition_zh": "缠绕；卷绕",
+      "grammar_zh": "/waɪnd/；wind A around B；wound /waʊnd/ 为不规则过去式。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "手把蓝色线绕在线轴上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Wind the string around your finger.",
+          "zh": "把细绳缠在手指上。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Wind the string",
+              "phrase": "wind the string",
+              "zh": "缠绕细绳"
+            }
+          ],
+          "wind_pronunciation": "/waɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "She wound the rope around the box.",
+          "zh": "她把绳子缠在盒子上。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wound the rope",
+              "phrase": "wound the rope",
+              "zh": "缠绕了绳子"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        },
+        {
+          "en": "He winds the wire around the stick.",
+          "zh": "他把电线绕在小棍上。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winds the wire",
+              "phrase": "winds the wire",
+              "zh": "缠绕电线"
+            }
+          ],
+          "wind_pronunciation": "/waɪndz/",
+          "pronunciation_form": "winds"
+        },
+        {
+          "en": "I am winding the string around the card.",
+          "zh": "我正把线绕在卡片上。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winding the string",
+              "phrase": "winding the string",
+              "zh": "正在缠绕线"
+            }
+          ],
+          "wind_pronunciation": "/ˈwaɪndɪŋ/",
+          "pronunciation_form": "winding"
+        },
+        {
+          "en": "The long rope was wound around a wheel.",
+          "zh": "长绳缠绕在轮子上。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "was wound around",
+              "phrase": "was wound around",
+              "zh": "被缠绕在……上"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/waɪnd/",
+      "source_entry": "wind2"
+    },
+    {
+      "sense_id": "wind-04",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To make something work by turning a part of it, especially a clock.",
+      "definition_zh": "给……上发条；转动使运作",
+      "grammar_zh": "/waɪnd/；wind a clock/watch；wind up a toy。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "手转动老式钟的蓝色发条旋钮。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I wind the clock every day.",
+          "zh": "我每天给钟上发条。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wind the clock",
+              "phrase": "wind the clock",
+              "zh": "给钟上发条"
+            }
+          ],
+          "wind_pronunciation": "/waɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "He wound his watch this morning.",
+          "zh": "他今天早上给手表上了发条。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wound his watch",
+              "phrase": "wound his watch",
+              "zh": "给手表上发条"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        },
+        {
+          "en": "She winds up the toy before playing.",
+          "zh": "她在玩之前给玩具上发条。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winds up the toy",
+              "phrase": "winds up the toy",
+              "zh": "给玩具上发条"
+            }
+          ],
+          "wind_pronunciation": "/waɪndz/",
+          "pronunciation_form": "winds"
+        },
+        {
+          "en": "The clock needs to be wound.",
+          "zh": "钟需要上发条。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "needs to be wound",
+              "phrase": "needs to be wound",
+              "zh": "需要上发条"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        },
+        {
+          "en": "He is winding up the old clock.",
+          "zh": "他正在给旧钟上发条。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winding up",
+              "phrase": "winding up",
+              "zh": "正在上发条"
+            }
+          ],
+          "wind_pronunciation": "/ˈwaɪndɪŋ/",
+          "pronunciation_form": "winding"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/waɪnd/",
+      "source_entry": "wind2"
+    },
+    {
+      "sense_id": "wind-05",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To go along a path that turns many times instead of going straight.",
+      "definition_zh": "蜿蜒；曲折延伸",
+      "grammar_zh": "/waɪnd/；a road/river winds through...；winding 读 /ˈwaɪndɪŋ/。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "蓝色道路在山间蜿蜒。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The road winds up the hill.",
+          "zh": "道路蜿蜒上山。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winds up the hill",
+              "phrase": "winds up the hill",
+              "zh": "蜿蜒上山"
+            }
+          ],
+          "wind_pronunciation": "/waɪndz/",
+          "pronunciation_form": "winds"
+        },
+        {
+          "en": "The river winds through the town.",
+          "zh": "河流蜿蜒穿过小镇。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winds through",
+              "phrase": "winds through",
+              "zh": "蜿蜒穿过"
+            }
+          ],
+          "wind_pronunciation": "/waɪndz/",
+          "pronunciation_form": "winds"
+        },
+        {
+          "en": "We wound our way along the river.",
+          "zh": "我们沿着河流曲折前行。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wound our way",
+              "phrase": "wound our way",
+              "zh": "蜿蜒前行"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        },
+        {
+          "en": "A winding road leads to the village.",
+          "zh": "一条蜿蜒的道路通向村庄。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winding road",
+              "phrase": "winding road",
+              "zh": "蜿蜒道路"
+            }
+          ],
+          "wind_pronunciation": "/ˈwaɪndɪŋ/",
+          "pronunciation_form": "winding"
+        },
+        {
+          "en": "The path wound around the trees.",
+          "zh": "小路绕着树木蜿蜒而行。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wound around",
+              "phrase": "wound around",
+              "zh": "蜿蜒绕过"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/waɪnd/",
+      "source_entry": "wind2"
+    },
+    {
+      "sense_id": "wind-06",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "Used with up to bring an activity or meeting to an end.",
+      "definition_zh": "结束；收尾（wind up）",
+      "grammar_zh": "/waɪnd/；wind up a meeting；由收拢、卷起引申为结束。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "会议结束，负责人把蓝色文件夹合上，大家离开。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Let us wind up the meeting.",
+          "zh": "我们结束会议吧。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wind up the meeting",
+              "phrase": "wind up the meeting",
+              "zh": "结束会议"
+            }
+          ],
+          "wind_pronunciation": "/waɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "They wound up the discussion at six.",
+          "zh": "他们六点结束了讨论。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wound up the discussion",
+              "phrase": "wound up the discussion",
+              "zh": "结束讨论"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        },
+        {
+          "en": "We are winding up the project.",
+          "zh": "我们正在给项目收尾。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winding up the project",
+              "phrase": "winding up the project",
+              "zh": "为项目收尾"
+            }
+          ],
+          "wind_pronunciation": "/ˈwaɪndɪŋ/",
+          "pronunciation_form": "winding"
+        },
+        {
+          "en": "She winds up each class with a short test.",
+          "zh": "她以简短测验结束每节课。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winds up each class",
+              "phrase": "winds up each class",
+              "zh": "结束每节课"
+            }
+          ],
+          "wind_pronunciation": "/waɪndz/",
+          "pronunciation_form": "winds"
+        },
+        {
+          "en": "We wound up our work for the day.",
+          "zh": "我们结束了当天的工作。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wound up our work",
+              "phrase": "wound up our work",
+              "zh": "结束工作"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/waɪnd/",
+      "source_entry": "wind2"
+    },
+    {
+      "sense_id": "wind-07",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "Used with up to reach a particular place or situation in the end, often without planning it.",
+      "definition_zh": "最终落得；最后成了（wind up）",
+      "grammar_zh": "/waɪnd/；wind up doing/in...；近义 end up。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "两条蓝色路径最终汇入一个意外目的地。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We wound up at the wrong station.",
+          "zh": "我们最后到了错误的车站。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wound up at",
+              "phrase": "wound up at",
+              "zh": "最终到达"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        },
+        {
+          "en": "He wound up working from home.",
+          "zh": "他最终在家工作。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wound up working",
+              "phrase": "wound up working",
+              "zh": "最终工作"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        },
+        {
+          "en": "They may wind up in the same class.",
+          "zh": "他们也许最终会在同一个班。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wind up in",
+              "phrase": "wind up in",
+              "zh": "最终来到"
+            }
+          ],
+          "wind_pronunciation": "/waɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "She wound up buying the cheaper one.",
+          "zh": "她最后买了较便宜的那个。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wound up buying",
+              "phrase": "wound up buying",
+              "zh": "最终买了"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        },
+        {
+          "en": "How did you wind up here?",
+          "zh": "你怎么最后到了这里？",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wind up here",
+              "phrase": "wind up here",
+              "zh": "最终到这里"
+            }
+          ],
+          "wind_pronunciation": "/waɪnd/",
+          "pronunciation_form": "wind"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/waɪnd/",
+      "source_entry": "wind2"
+    },
+    {
+      "sense_id": "wind-08",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "Used with down to become less active or to relax after being busy.",
+      "definition_zh": "逐渐停止；放松（wind down）",
+      "grammar_zh": "/waɪnd/；wind down after work；活动逐渐减弱或结束。",
+      "illustration": "illustrations/sense_08.png",
+      "illustration_alt_zh": "工作后人物坐在蓝色椅子上放松，旁边时钟。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I like to wind down after work.",
+          "zh": "我喜欢下班后放松。",
+          "audio": "audio/examples/sense_08_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wind down",
+              "phrase": "wind down",
+              "zh": "放松"
+            }
+          ],
+          "wind_pronunciation": "/waɪnd/",
+          "pronunciation_form": "wind"
+        },
+        {
+          "en": "The party is winding down.",
+          "zh": "聚会渐渐接近尾声。",
+          "audio": "audio/examples/sense_08_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winding down",
+              "phrase": "winding down",
+              "zh": "逐渐结束"
+            }
+          ],
+          "wind_pronunciation": "/ˈwaɪndɪŋ/",
+          "pronunciation_form": "winding"
+        },
+        {
+          "en": "We wound down the activity in the evening.",
+          "zh": "我们傍晚逐步结束活动。",
+          "audio": "audio/examples/sense_08_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wound down",
+              "phrase": "wound down",
+              "zh": "逐步结束"
+            }
+          ],
+          "wind_pronunciation": "/waʊnd/",
+          "pronunciation_form": "wound"
+        },
+        {
+          "en": "She winds down by reading.",
+          "zh": "她通过阅读来放松。",
+          "audio": "audio/examples/sense_08_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "winds down",
+              "phrase": "winds down",
+              "zh": "放松"
+            }
+          ],
+          "wind_pronunciation": "/waɪndz/",
+          "pronunciation_form": "winds"
+        },
+        {
+          "en": "It takes time to wind down after a busy day.",
+          "zh": "忙碌一天后需要时间放松。",
+          "audio": "audio/examples/sense_08_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wind down after a busy day",
+              "phrase": "wind down after a busy day",
+              "zh": "忙碌一天后放松"
+            }
+          ],
+          "wind_pronunciation": "/waɪnd/",
+          "pronunciation_form": "wind"
+        }
+      ],
+      "usage_notes_zh": [],
+      "ipa_us": "/waɪnd/",
+      "source_entry": "wind2"
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "wind",
+      "winds",
+      "winding",
+      "wound"
+    ],
+    "note_zh": "同形异音词：wind1 名词“风” /wɪnd/；wind2 动词“缠绕、迂回” /waɪnd/，过去式和过去分词 wound /waʊnd/。wound“伤口”是另一词，读 /wuːnd/。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "air",
+      "meaning_zh": "空气"
+    },
+    {
+      "word": "blow",
+      "meaning_zh": "吹"
+    },
+    {
+      "word": "turn",
+      "meaning_zh": "转动"
+    }
+  ],
   "source_entries": [
     {
       "entry": "wind1",
@@ -35,11 +762,1120 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W AY1 N D / W IH1 N D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription. wind1 /wɪnd/, wind2 /waɪnd/, wound /waʊnd/. Forty sentence phoneme sequences explicitly reviewed, six automatic errors corrected.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 175,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Air": [
+        "air"
+      ],
+      "moving": [
+        "move"
+      ],
+      "across": [
+        "across"
+      ],
+      "the": [
+        "the"
+      ],
+      "land": [
+        "land"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "or": [
+        "or"
+      ],
+      "sky": [
+        "sky"
+      ],
+      "The": [
+        "the"
+      ],
+      "wind": [
+        "wind"
+      ],
+      "is": [
+        "be"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "today": [
+        "today"
+      ],
+      "A": [
+        "a"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "blew": [
+        "blow"
+      ],
+      "from": [
+        "from"
+      ],
+      "north": [
+        "north"
+      ],
+      "leaves": [
+        "leave"
+      ],
+      "moved": [
+        "move"
+      ],
+      "in": [
+        "in"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ],
+      "door": [
+        "door"
+      ],
+      "shut": [
+        "shut"
+      ],
+      "ability": [
+        "ability"
+      ],
+      "to": [
+        "to"
+      ],
+      "breathe": [
+        "breathe"
+      ],
+      "easily": [
+        "easily"
+      ],
+      "while": [
+        "while"
+      ],
+      "doing": [
+        "do"
+      ],
+      "physical": [
+        "physical"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "I": [
+        "i"
+      ],
+      "get": [
+        "get"
+      ],
+      "my": [
+        "my"
+      ],
+      "back": [
+        "back"
+      ],
+      "He": [
+        "he"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "his": [
+        "his"
+      ],
+      "after": [
+        "after"
+      ],
+      "run": [
+        "run"
+      ],
+      "She": [
+        "she"
+      ],
+      "got": [
+        "get"
+      ],
+      "her": [
+        "her"
+      ],
+      "and": [
+        "and"
+      ],
+      "ran": [
+        "run"
+      ],
+      "again": [
+        "again"
+      ],
+      "Running": [
+        "running"
+      ],
+      "up": [
+        "up"
+      ],
+      "hill": [
+        "hill"
+      ],
+      "took": [
+        "take"
+      ],
+      "out": [
+        "out"
+      ],
+      "of": [
+        "of"
+      ],
+      "me": [
+        "me"
+      ],
+      "Wait": [
+        "wait"
+      ],
+      "until": [
+        "until"
+      ],
+      "you": [
+        "you"
+      ],
+      "your": [
+        "your"
+      ],
+      "To": [
+        "to"
+      ],
+      "put": [
+        "put"
+      ],
+      "something": [
+        "something"
+      ],
+      "long": [
+        "long"
+      ],
+      "around": [
+        "around"
+      ],
+      "another": [
+        "another"
+      ],
+      "object": [
+        "object"
+      ],
+      "make": [
+        "make"
+      ],
+      "it": [
+        "it"
+      ],
+      "into": [
+        "into"
+      ],
+      "a": [
+        "a"
+      ],
+      "round": [
+        "round"
+      ],
+      "shape": [
+        "shape"
+      ],
+      "by": [
+        "by"
+      ],
+      "turning": [
+        "turn"
+      ],
+      "Wind": [
+        "wind"
+      ],
+      "string": [
+        "string"
+      ],
+      "finger": [
+        "finger"
+      ],
+      "wound": [
+        "wind"
+      ],
+      "rope": [
+        "rope"
+      ],
+      "box": [
+        "box"
+      ],
+      "winds": [
+        "wind"
+      ],
+      "wire": [
+        "wire"
+      ],
+      "stick": [
+        "stick"
+      ],
+      "am": [
+        "be"
+      ],
+      "winding": [
+        "wind"
+      ],
+      "card": [
+        "card"
+      ],
+      "was": [
+        "be"
+      ],
+      "wheel": [
+        "wheel"
+      ],
+      "work": [
+        "work"
+      ],
+      "part": [
+        "part"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "clock": [
+        "clock"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "watch": [
+        "watch"
+      ],
+      "this": [
+        "this"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "toy": [
+        "toy"
+      ],
+      "before": [
+        "before"
+      ],
+      "playing": [
+        "play"
+      ],
+      "needs": [
+        "need"
+      ],
+      "be": [
+        "be"
+      ],
+      "old": [
+        "old"
+      ],
+      "go": [
+        "go"
+      ],
+      "along": [
+        "along"
+      ],
+      "path": [
+        "path"
+      ],
+      "that": [
+        "that"
+      ],
+      "turns": [
+        "turn"
+      ],
+      "many": [
+        "many"
+      ],
+      "times": [
+        "time"
+      ],
+      "instead": [
+        "instead"
+      ],
+      "going": [
+        "go"
+      ],
+      "straight": [
+        "straight"
+      ],
+      "road": [
+        "road"
+      ],
+      "river": [
+        "river"
+      ],
+      "through": [
+        "through"
+      ],
+      "town": [
+        "town"
+      ],
+      "We": [
+        "we"
+      ],
+      "our": [
+        "our"
+      ],
+      "way": [
+        "way"
+      ],
+      "leads": [
+        "lead"
+      ],
+      "village": [
+        "village"
+      ],
+      "trees": [
+        "tree"
+      ],
+      "Used": [
+        "used"
+      ],
+      "with": [
+        "with"
+      ],
+      "bring": [
+        "bring"
+      ],
+      "an": [
+        "an"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "end": [
+        "end"
+      ],
+      "Let": [
+        "let"
+      ],
+      "us": [
+        "us"
+      ],
+      "They": [
+        "they"
+      ],
+      "discussion": [
+        "discussion"
+      ],
+      "six": [
+        "six"
+      ],
+      "are": [
+        "be"
+      ],
+      "project": [
+        "project"
+      ],
+      "each": [
+        "each"
+      ],
+      "class": [
+        "class"
+      ],
+      "short": [
+        "short"
+      ],
+      "test": [
+        "test"
+      ],
+      "for": [
+        "for"
+      ],
+      "reach": [
+        "reach"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "place": [
+        "place"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "often": [
+        "often"
+      ],
+      "without": [
+        "without"
+      ],
+      "planning": [
+        "planning"
+      ],
+      "wrong": [
+        "wrong"
+      ],
+      "station": [
+        "station"
+      ],
+      "working": [
+        "working"
+      ],
+      "home": [
+        "home"
+      ],
+      "may": [
+        "may"
+      ],
+      "same": [
+        "same"
+      ],
+      "buying": [
+        "buy"
+      ],
+      "cheaper": [
+        "cheap"
+      ],
+      "one": [
+        "one"
+      ],
+      "How": [
+        "how"
+      ],
+      "did": [
+        "do"
+      ],
+      "here": [
+        "here"
+      ],
+      "down": [
+        "down"
+      ],
+      "become": [
+        "become"
+      ],
+      "less": [
+        "less"
+      ],
+      "active": [
+        "active"
+      ],
+      "relax": [
+        "relax"
+      ],
+      "being": [
+        "being"
+      ],
+      "busy": [
+        "busy"
+      ],
+      "like": [
+        "like"
+      ],
+      "party": [
+        "party"
+      ],
+      "evening": [
+        "evening"
+      ],
+      "reading": [
+        "reading"
+      ],
+      "It": [
+        "it"
+      ],
+      "takes": [
+        "take"
+      ],
+      "time": [
+        "time"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 8,
+    "illustrations_present": 8,
+    "audio_expected": 42,
+    "audio_present": 42,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"wind\", \"sense_count\": 8, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played; verb variant played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "wind",
+        "phonemes": "wˈɪnd",
+        "pronunciation_pos": "n.",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.92,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wˈɪnd",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "wind",
+        "phonemes": "wˈaɪnd",
+        "pronunciation_pos": "v.",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wˈaɪnd",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word_verb.mp3"
+      },
+      {
+        "text": "The wind is strong today.",
+        "phonemes": "ðə wˈɪnd ɪz stɹˈɔŋ tədˈeɪ.",
+        "expected_wind_phonemes": "wˈɪnd",
+        "pronunciation_form": "/wɪnd/",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.21,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə wˈɪnd ɪz stɹˈɔŋ tədˈeɪ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "A cold wind blew from the north.",
+        "phonemes": "ɐ kˈoʊld wˈɪnd blˈuː fɹʌmðə nˈɔːɹθ.",
+        "expected_wind_phonemes": "wˈɪnd",
+        "pronunciation_form": "/wɪnd/",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -24.21,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ɐ kˈoʊld wˈɪnd blˈuː fɹʌmðə nˈɔːɹθ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The leaves moved in the wind.",
+        "phonemes": "ðə lˈiːvz mˈuːvd ɪnðə wˈɪnd.",
+        "expected_wind_phonemes": "wˈɪnd",
+        "pronunciation_form": "/wɪnd/",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə lˈiːvz mˈuːvd ɪnðə wˈɪnd.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The wind stopped at night.",
+        "phonemes": "ðə wˈɪnd stˈɑːpt æt nˈaɪt.",
+        "expected_wind_phonemes": "wˈɪnd",
+        "pronunciation_form": "/wɪnd/",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə wˈɪnd stˈɑːpt æt nˈaɪt.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The wind blew the door shut.",
+        "phonemes": "ðə wˈɪnd blˈuː ðə dˈɔːɹ ʃˈʌt.",
+        "expected_wind_phonemes": "wˈɪnd",
+        "pronunciation_form": "/wɪnd/",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə wˈɪnd blˈuː ðə dˈɔːɹ ʃˈʌt.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I stopped to get my wind back.",
+        "phonemes": "aɪ stˈɑːpt tə ɡɛt maɪ wˈɪnd bˈæk.",
+        "expected_wind_phonemes": "wˈɪnd",
+        "pronunciation_form": "/wɪnd/",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.25,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪ stˈɑːpt tə ɡɛt maɪ wˈɪnd bˈæk.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "He lost his wind after the run.",
+        "phonemes": "hiː lˈɔst hɪz wˈɪnd ˈæftɚ ðə ɹˈʌn.",
+        "expected_wind_phonemes": "wˈɪnd",
+        "pronunciation_form": "/wɪnd/",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -21.96,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː lˈɔst hɪz wˈɪnd ˈæftɚ ðə ɹˈʌn.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She got her wind back and ran again.",
+        "phonemes": "ʃiː ɡɑːt hɜː wˈɪnd bˈæk ænd ɹˈæn ɐɡˈɛn.",
+        "expected_wind_phonemes": "wˈɪnd",
+        "pronunciation_form": "/wɪnd/",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.56,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː ɡɑːt hɜː wˈɪnd bˈæk ænd ɹˈæn ɐɡˈɛn.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Running up the hill took the wind out of me.",
+        "phonemes": "ɹˈʌnɪŋ ˌʌp ðə hˈɪl tˈʊk ðə wˈɪnd ˌaʊɾəv mˌiː.",
+        "expected_wind_phonemes": "wˈɪnd",
+        "pronunciation_form": "/wɪnd/",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ɹˈʌnɪŋ ˌʌp ðə hˈɪl tˈʊk ðə wˈɪnd ˌaʊɾəv mˌiː.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Wait until you get your wind back.",
+        "phonemes": "wˈeɪt ʌntˈɪl juː ɡɛt jʊɹ wˈɪnd bˈæk.",
+        "expected_wind_phonemes": "wˈɪnd",
+        "pronunciation_form": "/wɪnd/",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -21.29,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wˈeɪt ʌntˈɪl juː ɡɛt jʊɹ wˈɪnd bˈæk.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Wind the string around your finger.",
+        "phonemes": "wˈaɪnd ðə stɹˈɪŋ ɚɹˈaʊnd jʊɹ fˈɪŋɡɚ.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪnd/",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wˈaɪnd ðə stɹˈɪŋ ɚɹˈaʊnd jʊɹ fˈɪŋɡɚ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She wound the rope around the box.",
+        "phonemes": "ʃiː wˈaʊnd ðə ɹˈoʊp ɚɹˈaʊnd ðə bˈɑːks.",
+        "expected_wind_phonemes": "wˈaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː wˈaʊnd ðə ɹˈoʊp ɚɹˈaʊnd ðə bˈɑːks.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "He winds the wire around the stick.",
+        "phonemes": "hiː wˈaɪndz ðə wˈaɪɚɹ ɚɹˈaʊnd ðə stˈɪk.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪndz/",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.12,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː wˈaɪndz ðə wˈaɪɚɹ ɚɹˈaʊnd ðə stˈɪk.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "I am winding the string around the card.",
+        "phonemes": "aɪɐm wˈaɪndɪŋ ðə stɹˈɪŋ ɚɹˈaʊnd ðə kˈɑːɹd.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/ˈwaɪndɪŋ/",
+        "duration_sec": 2.42,
+        "peak_dbfs": -1.89,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪɐm wˈaɪndɪŋ ðə stɹˈɪŋ ɚɹˈaʊnd ðə kˈɑːɹd.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The long rope was wound around a wheel.",
+        "phonemes": "ðə lˈɔŋ ɹˈoʊp wʌz wˈaʊnd ɚɹˈaʊnd ɐ wˈiːl.",
+        "expected_wind_phonemes": "wˈaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.48,
+        "rms_dbfs": -17.3,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə lˈɔŋ ɹˈoʊp wʌz wˈaʊnd ɚɹˈaʊnd ɐ wˈiːl.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I wind the clock every day.",
+        "phonemes": "aɪ wˈaɪnd ðə klˈɑːk ˈɛvɹi dˈeɪ.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪnd/",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -17.87,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪ wˈaɪnd ðə klˈɑːk ˈɛvɹi dˈeɪ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "He wound his watch this morning.",
+        "phonemes": "hiː wˈaʊnd hɪz wˈɑːtʃ ðɪs mˈɔːɹnɪŋ.",
+        "expected_wind_phonemes": "wˈaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.35,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː wˈaʊnd hɪz wˈɑːtʃ ðɪs mˈɔːɹnɪŋ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She winds up the toy before playing.",
+        "phonemes": "ʃiː wˈaɪndz ˈʌp ðə tˈɔɪ bᵻfˌɔːɹ plˈeɪɪŋ.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪndz/",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː wˈaɪndz ˈʌp ðə tˈɔɪ bᵻfˌɔːɹ plˈeɪɪŋ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The clock needs to be wound.",
+        "phonemes": "ðə klˈɑːk nˈiːdz təbi wˈaʊnd.",
+        "expected_wind_phonemes": "wˈaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə klˈɑːk nˈiːdz təbi wˈaʊnd.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He is winding up the old clock.",
+        "phonemes": "hiː ɪz wˈaɪndɪŋ ˌʌp ðɪ ˈoʊld klˈɑːk.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/ˈwaɪndɪŋ/",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -16.45,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː ɪz wˈaɪndɪŋ ˌʌp ðɪ ˈoʊld klˈɑːk.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "The road winds up the hill.",
+        "phonemes": "ðə ɹˈoʊd wˈaɪndz ˈʌp ðə hˈɪl.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪndz/",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə ɹˈoʊd wˈaɪndz ˈʌp ðə hˈɪl.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The river winds through the town.",
+        "phonemes": "ðə ɹˈɪvɚ wˈaɪndz θɹuː ðə tˈaʊn.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪndz/",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə ɹˈɪvɚ wˈaɪndz θɹuː ðə tˈaʊn.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "We wound our way along the river.",
+        "phonemes": "wiː wˈaʊnd ˌaʊɚ wˈeɪ ɐlˈɔŋ ðə ɹˈɪvɚ.",
+        "expected_wind_phonemes": "wˈaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -17.89,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wiː wˈaʊnd ˌaʊɚ wˈeɪ ɐlˈɔŋ ðə ɹˈɪvɚ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "A winding road leads to the village.",
+        "phonemes": "ɐ wˈaɪndɪŋ ɹˈoʊd lˈiːdz tə ðə vˈɪlɪdʒ.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/ˈwaɪndɪŋ/",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ɐ wˈaɪndɪŋ ɹˈoʊd lˈiːdz tə ðə vˈɪlɪdʒ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The path wound around the trees.",
+        "phonemes": "ðə pˈæθ wˈaʊnd ɚɹˈaʊnd ðə tɹˈiːz.",
+        "expected_wind_phonemes": "wˈaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.09,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə pˈæθ wˈaʊnd ɚɹˈaʊnd ðə tɹˈiːz.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "Let us wind up the meeting.",
+        "phonemes": "lˈɛt ˌʌs wˈaɪnd ˈʌp ðə mˈiːɾɪŋ.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪnd/",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.95,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes lˈɛt ˌʌs wˈaɪnd ˈʌp ðə mˈiːɾɪŋ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "They wound up the discussion at six.",
+        "phonemes": "ðeɪ wˌaʊnd ˈʌp ðə dɪskˈʌʃən æt sˈɪks.",
+        "expected_wind_phonemes": "wˌaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðeɪ wˌaʊnd ˈʌp ðə dɪskˈʌʃən æt sˈɪks.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "We are winding up the project.",
+        "phonemes": "wiː ɑːɹ wˈaɪndɪŋ ˌʌp ðə pɹˈɑːdʒɛkt.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/ˈwaɪndɪŋ/",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.19,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wiː ɑːɹ wˈaɪndɪŋ ˌʌp ðə pɹˈɑːdʒɛkt.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "She winds up each class with a short test.",
+        "phonemes": "ʃiː wˈaɪndz ˈʌp ˈiːtʃ klˈæs wɪð ɐ ʃˈɔːɹt tˈɛst.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪndz/",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.91,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː wˈaɪndz ˈʌp ˈiːtʃ klˈæs wɪð ɐ ʃˈɔːɹt tˈɛst.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "We wound up our work for the day.",
+        "phonemes": "wiː wˌaʊnd ˈʌp ˌaʊɚ wˈɜːk fɚðə dˈeɪ.",
+        "expected_wind_phonemes": "wˌaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.87,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wiː wˌaʊnd ˈʌp ˌaʊɚ wˈɜːk fɚðə dˈeɪ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "We wound up at the wrong station.",
+        "phonemes": "wiː wˌaʊnd ˈʌp æt ðə ɹˈɔŋ stˈeɪʃən.",
+        "expected_wind_phonemes": "wˌaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wiː wˌaʊnd ˈʌp æt ðə ɹˈɔŋ stˈeɪʃən.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "He wound up working from home.",
+        "phonemes": "hiː wˌaʊnd ˈʌp wˈɜːkɪŋ fɹʌm hˈoʊm.",
+        "expected_wind_phonemes": "wˌaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː wˌaʊnd ˈʌp wˈɜːkɪŋ fɹʌm hˈoʊm.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "They may wind up in the same class.",
+        "phonemes": "ðeɪ mˈeɪ wˈaɪnd ˈʌp ɪnðə sˈeɪm klˈæs.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪnd/",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -16.52,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðeɪ mˈeɪ wˈaɪnd ˈʌp ɪnðə sˈeɪm klˈæs.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "She wound up buying the cheaper one.",
+        "phonemes": "ʃiː wˌaʊnd ˈʌp bˈaɪɪŋ ðə tʃˈiːpɚ wˌʌn.",
+        "expected_wind_phonemes": "wˌaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː wˌaʊnd ˈʌp bˈaɪɪŋ ðə tʃˈiːpɚ wˌʌn.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "How did you wind up here?",
+        "phonemes": "hˌaʊ dˈɪd juː wˈaɪnd ˈʌp hˈɪɹ?",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪnd/",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hˌaʊ dˈɪd juː wˈaɪnd ˈʌp hˈɪɹ?",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      },
+      {
+        "text": "I like to wind down after work.",
+        "phonemes": "aɪ lˈaɪk tə wˈaɪnd dˌaʊn ˈæftɚ wˈɜːk.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪnd/",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.67,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪ lˈaɪk tə wˈaɪnd dˌaʊn ˈæftɚ wˈɜːk.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_01.mp3"
+      },
+      {
+        "text": "The party is winding down.",
+        "phonemes": "ðə pˈɑːɹɾi ɪz wˈaɪndɪŋ dˈaʊn.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/ˈwaɪndɪŋ/",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.52,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə pˈɑːɹɾi ɪz wˈaɪndɪŋ dˈaʊn.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_02.mp3"
+      },
+      {
+        "text": "We wound down the activity in the evening.",
+        "phonemes": "wiː wˌaʊnd dˈaʊn ðɪ æktˈɪvᵻɾi ɪnðɪ ˈiːvnɪŋ.",
+        "expected_wind_phonemes": "wˌaʊnd",
+        "pronunciation_form": "/waʊnd/",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wiː wˌaʊnd dˈaʊn ðɪ æktˈɪvᵻɾi ɪnðɪ ˈiːvnɪŋ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_03.mp3"
+      },
+      {
+        "text": "She winds down by reading.",
+        "phonemes": "ʃiː wˈaɪndz dˈaʊn baɪ ɹˈiːdɪŋ.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪndz/",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː wˈaɪndz dˈaʊn baɪ ɹˈiːdɪŋ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_04.mp3"
+      },
+      {
+        "text": "It takes time to wind down after a busy day.",
+        "phonemes": "ɪt tˈeɪks tˈaɪm tə wˈaɪnd dˌaʊn ˈæftɚɹ ɐ bˈɪzi dˈeɪ.",
+        "expected_wind_phonemes": "wˈaɪnd",
+        "pronunciation_form": "/waɪnd/",
+        "duration_sec": 2.975,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ɪt tˈeɪks tˈaɪm tə wˈaɪnd dˌaʊn ˈæftɚɹ ɐ bˈɪzi dˈeɪ.",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_08_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "pronunciations": [
+    {
+      "pos": "n. 风、气力",
+      "ipa": "/wɪnd/",
+      "audio": "audio/word.mp3",
+      "source_entry": "wind1"
+    },
+    {
+      "pos": "v. 缠绕、蜿蜒",
+      "ipa": "/waɪnd/",
+      "audio": "audio/word_verb.mp3",
+      "source_entry": "wind2"
+    }
+  ]
 }

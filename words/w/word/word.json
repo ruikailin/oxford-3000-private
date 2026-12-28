@@ -2,26 +2,429 @@
   "word_id": "ox3000-word",
   "word": "word",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/wɝd/",
+  "syllables": [
+    "word"
+  ],
+  "display_word": "word",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "word-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A group of sounds or letters that has a meaning and can be used in a language.",
+      "definition_zh": "单词；词",
+      "grammar_zh": "a word；the meaning of a word；word by word 逐词。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色字母方块组成简单单词 CAT。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "What does this word mean?",
+          "zh": "这个词是什么意思？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "this word",
+              "phrase": "this word",
+              "zh": "这个词"
+            }
+          ]
+        },
+        {
+          "en": "I learned five new words today.",
+          "zh": "我今天学习了五个新单词。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "new words",
+              "phrase": "new words",
+              "zh": "新单词"
+            }
+          ]
+        },
+        {
+          "en": "Write the word on the paper.",
+          "zh": "把这个词写在纸上。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Write the word",
+              "phrase": "write the word",
+              "zh": "写单词"
+            }
+          ]
+        },
+        {
+          "en": "How do you spell this word?",
+          "zh": "这个单词怎么拼写？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "spell this word",
+              "phrase": "spell this word",
+              "zh": "拼写这个词"
+            }
+          ]
+        },
+        {
+          "en": "Read each word carefully.",
+          "zh": "仔细读每个单词。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "each word",
+              "phrase": "each word",
+              "zh": "每个单词"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "word-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Something that someone says, especially a short piece of speech.",
+      "definition_zh": "话；言语",
+      "grammar_zh": "a few words；say a word；words of thanks；不一定仅一个单词。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人物说话，蓝色气泡中几条简洁线表示话语。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She said a few words of thanks.",
+          "zh": "她说了几句感谢的话。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a few words",
+              "phrase": "a few words",
+              "zh": "几句话"
+            }
+          ]
+        },
+        {
+          "en": "He did not say a word.",
+          "zh": "他一句话也没说。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "say a word",
+              "phrase": "say a word",
+              "zh": "说一句话"
+            }
+          ]
+        },
+        {
+          "en": "Her kind words helped me.",
+          "zh": "她亲切的话帮助了我。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "kind words",
+              "phrase": "kind words",
+              "zh": "亲切的话"
+            }
+          ]
+        },
+        {
+          "en": "I cannot find the right words.",
+          "zh": "我找不到合适的话语。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "right words",
+              "phrase": "right words",
+              "zh": "合适的话"
+            }
+          ]
+        },
+        {
+          "en": "Please listen to my words.",
+          "zh": "请听我说的话。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "my words",
+              "phrase": "my words",
+              "zh": "我的话"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "word-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A short private conversation with someone.",
+      "definition_zh": "简短交谈；聊几句",
+      "grammar_zh": "have a word with someone；a quick word。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "两人侧身简短交谈，蓝色小气泡表示几句话。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can I have a word with you?",
+          "zh": "我能和你聊几句吗？",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "have a word with",
+              "phrase": "have a word with",
+              "zh": "与……聊几句"
+            }
+          ]
+        },
+        {
+          "en": "She had a word with the teacher.",
+          "zh": "她和老师简短交谈了一下。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "had a word with",
+              "phrase": "had a word with",
+              "zh": "与……简短交谈"
+            }
+          ]
+        },
+        {
+          "en": "I need a quick word with my boss.",
+          "zh": "我需要和老板简短谈几句。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "quick word",
+              "phrase": "quick word",
+              "zh": "简短交谈"
+            }
+          ]
+        },
+        {
+          "en": "He asked for a word with me.",
+          "zh": "他请求和我聊几句。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a word with me",
+              "phrase": "a word with me",
+              "zh": "和我聊几句"
+            }
+          ]
+        },
+        {
+          "en": "Have a word with your friend.",
+          "zh": "和你的朋友谈几句。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Have a word with",
+              "phrase": "have a word with",
+              "zh": "和……聊几句"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "word-04",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "News or information that is passed to someone.",
+      "definition_zh": "消息；音信",
+      "grammar_zh": "get word、send word、word came that...；此义常不可数。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "人物收到蓝色消息信封，表示有音信。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We got word that she was safe.",
+          "zh": "我们收到她平安的消息。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "got word",
+              "phrase": "got word",
+              "zh": "收到消息"
+            }
+          ]
+        },
+        {
+          "en": "Send word when you arrive.",
+          "zh": "到达后传个消息。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Send word",
+              "phrase": "send word",
+              "zh": "传消息"
+            }
+          ]
+        },
+        {
+          "en": "There is no word yet.",
+          "zh": "还没有消息。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "no word yet",
+              "phrase": "no word yet",
+              "zh": "还没有消息"
+            }
+          ]
+        },
+        {
+          "en": "Word came that the road was open.",
+          "zh": "消息传来，道路已开放。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Word came",
+              "phrase": "word came",
+              "zh": "消息传来"
+            }
+          ]
+        },
+        {
+          "en": "Have you had any word from him?",
+          "zh": "你收到他的消息了吗？",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "word from him",
+              "phrase": "word from him",
+              "zh": "他的消息"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "word-05",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A promise or statement that someone expects others to believe.",
+      "definition_zh": "诺言；信用；承诺",
+      "grammar_zh": "give/keep/break your word；take someone's word for it 相信某人所说。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "两人握手达成承诺，蓝色勾强调信用。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I give you my word.",
+          "zh": "我向你保证。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "give you my word",
+              "phrase": "give you my word",
+              "zh": "向你保证"
+            }
+          ]
+        },
+        {
+          "en": "She always keeps her word.",
+          "zh": "她总是信守诺言。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "keeps her word",
+              "phrase": "keeps her word",
+              "zh": "信守诺言"
+            }
+          ]
+        },
+        {
+          "en": "He broke his word.",
+          "zh": "他违背了自己的承诺。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "broke his word",
+              "phrase": "broke his word",
+              "zh": "违背诺言"
+            }
+          ]
+        },
+        {
+          "en": "You can take my word for it.",
+          "zh": "你可以相信我的话。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "take my word for it",
+              "phrase": "take my word for it",
+              "zh": "相信我的话"
+            }
+          ]
+        },
+        {
+          "en": "He is a man of his word.",
+          "zh": "他是个信守诺言的人。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "man of his word",
+              "phrase": "man of his word",
+              "zh": "信守诺言的人"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "word",
+      "words"
+    ],
+    "note_zh": "可数名词表示单词、话语；引申为消息、承诺、简短交谈。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "sentence",
+      "meaning_zh": "句子"
+    },
+    {
+      "word": "language",
+      "meaning_zh": "语言"
+    },
+    {
+      "word": "message",
+      "meaning_zh": "消息"
+    }
+  ],
   "source_entries": [
     {
       "entry": "word",
@@ -29,7 +432,647 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W ER1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 118,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "group": [
+        "group"
+      ],
+      "of": [
+        "of"
+      ],
+      "sounds": [
+        "sound"
+      ],
+      "or": [
+        "or"
+      ],
+      "letters": [
+        "letter"
+      ],
+      "that": [
+        "that"
+      ],
+      "has": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "meaning": [
+        "meaning"
+      ],
+      "and": [
+        "and"
+      ],
+      "can": [
+        "can"
+      ],
+      "be": [
+        "be"
+      ],
+      "used": [
+        "used"
+      ],
+      "in": [
+        "in"
+      ],
+      "language": [
+        "language"
+      ],
+      "What": [
+        "what"
+      ],
+      "does": [
+        "do"
+      ],
+      "this": [
+        "this"
+      ],
+      "word": [
+        "word"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "I": [
+        "i"
+      ],
+      "learned": [
+        "learn"
+      ],
+      "five": [
+        "five"
+      ],
+      "new": [
+        "new"
+      ],
+      "words": [
+        "word"
+      ],
+      "today": [
+        "today"
+      ],
+      "Write": [
+        "write"
+      ],
+      "the": [
+        "the"
+      ],
+      "on": [
+        "on"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "write": [
+        "write"
+      ],
+      "How": [
+        "how"
+      ],
+      "do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "spell": [
+        "spell"
+      ],
+      "Read": [
+        "read"
+      ],
+      "each": [
+        "each"
+      ],
+      "carefully": [
+        "carefully"
+      ],
+      "Something": [
+        "something"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "says": [
+        "say"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "short": [
+        "short"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "speech": [
+        "speech"
+      ],
+      "She": [
+        "she"
+      ],
+      "said": [
+        "say"
+      ],
+      "few": [
+        "few"
+      ],
+      "thanks": [
+        "thanks"
+      ],
+      "He": [
+        "he"
+      ],
+      "did": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "say": [
+        "say"
+      ],
+      "Her": [
+        "her"
+      ],
+      "kind": [
+        "kind"
+      ],
+      "helped": [
+        "help"
+      ],
+      "me": [
+        "me"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "find": [
+        "find"
+      ],
+      "right": [
+        "right"
+      ],
+      "Please": [
+        "please"
+      ],
+      "listen": [
+        "listen"
+      ],
+      "to": [
+        "to"
+      ],
+      "my": [
+        "my"
+      ],
+      "private": [
+        "private"
+      ],
+      "conversation": [
+        "conversation"
+      ],
+      "with": [
+        "with"
+      ],
+      "Can": [
+        "can"
+      ],
+      "have": [
+        "have"
+      ],
+      "had": [
+        "have"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "need": [
+        "need"
+      ],
+      "quick": [
+        "quick"
+      ],
+      "boss": [
+        "boss"
+      ],
+      "asked": [
+        "ask"
+      ],
+      "for": [
+        "for"
+      ],
+      "Have": [
+        "have"
+      ],
+      "your": [
+        "your"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "News": [
+        "news"
+      ],
+      "information": [
+        "information"
+      ],
+      "is": [
+        "be"
+      ],
+      "passed": [
+        "pass"
+      ],
+      "We": [
+        "we"
+      ],
+      "got": [
+        "get"
+      ],
+      "she": [
+        "she"
+      ],
+      "was": [
+        "be"
+      ],
+      "safe": [
+        "safe"
+      ],
+      "Send": [
+        "send"
+      ],
+      "when": [
+        "when"
+      ],
+      "arrive": [
+        "arrive"
+      ],
+      "send": [
+        "send"
+      ],
+      "There": [
+        "there"
+      ],
+      "no": [
+        "no"
+      ],
+      "yet": [
+        "yet"
+      ],
+      "Word": [
+        "word"
+      ],
+      "came": [
+        "come"
+      ],
+      "road": [
+        "road"
+      ],
+      "open": [
+        "open"
+      ],
+      "any": [
+        "any"
+      ],
+      "from": [
+        "from"
+      ],
+      "him": [
+        "him"
+      ],
+      "promise": [
+        "promise"
+      ],
+      "statement": [
+        "statement"
+      ],
+      "expects": [
+        "expect"
+      ],
+      "others": [
+        "other"
+      ],
+      "believe": [
+        "believe"
+      ],
+      "give": [
+        "give"
+      ],
+      "always": [
+        "always"
+      ],
+      "keeps": [
+        "keep"
+      ],
+      "her": [
+        "her"
+      ],
+      "broke": [
+        "break"
+      ],
+      "his": [
+        "his"
+      ],
+      "You": [
+        "you"
+      ],
+      "take": [
+        "take"
+      ],
+      "it": [
+        "it"
+      ],
+      "man": [
+        "man"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"word\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "word",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "What does this word mean?",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -21.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I learned five new words today.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Write the word on the paper.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "How do you spell this word?",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Read each word carefully.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "She said a few words of thanks.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "He did not say a word.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -17.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Her kind words helped me.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "I cannot find the right words.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.52,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Please listen to my words.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Can I have a word with you?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She had a word with the teacher.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "I need a quick word with my boss.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He asked for a word with me.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -22.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Have a word with your friend.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -20.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "We got word that she was safe.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -18.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Send word when you arrive.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "There is no word yet.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -16.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "Word came that the road was open.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Have you had any word from him?",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "I give you my word.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -20.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "She always keeps her word.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "He broke his word.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "You can take my word for it.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -17.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "He is a man of his word.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -15.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

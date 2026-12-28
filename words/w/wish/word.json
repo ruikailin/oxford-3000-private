@@ -2,26 +2,506 @@
   "word_id": "ox3000-wish",
   "word": "wish",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/wɪʃ/",
+  "syllables": [
+    "wish"
+  ],
+  "display_word": "wish",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "wish-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To want something to happen or be true, especially when it is difficult or not true now.",
+      "definition_zh": "希望；但愿（与现实有差距）",
+      "grammar_zh": "wish + 从句；现在不真实情况常用过去式，be 常用 were；过去遗憾用 had + 过去分词。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物看窗外雨天，蓝色思考气泡中是希望出现的太阳。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I wish I had more time.",
+          "zh": "我希望自己有更多时间。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish I had",
+              "phrase": "wish I had",
+              "zh": "希望我有（实际不足）"
+            }
+          ]
+        },
+        {
+          "en": "She wishes she could fly.",
+          "zh": "她但愿自己会飞。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wishes she could",
+              "phrase": "wishes she could",
+              "zh": "但愿她能"
+            }
+          ]
+        },
+        {
+          "en": "I wish it were warmer today.",
+          "zh": "我希望今天能更暖和。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish it were",
+              "phrase": "wish it were",
+              "zh": "但愿它……"
+            }
+          ]
+        },
+        {
+          "en": "He wishes he had studied harder.",
+          "zh": "他后悔当初没更努力学习。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wishes he had studied",
+              "phrase": "wishes he had studied",
+              "zh": "但愿当初学得更努力"
+            }
+          ]
+        },
+        {
+          "en": "We wish you were here.",
+          "zh": "我们希望你此刻在这里。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish you were here",
+              "phrase": "wish you were here",
+              "zh": "但愿你在这里"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "wish-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To want to do something, often in a formal or polite way.",
+      "definition_zh": "希望做；想要做（正式）",
+      "grammar_zh": "wish to + 动词原形；比 want to 正式。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人物礼貌向服务台表达想与负责人交谈的愿望，蓝色话语泡。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I wish to speak to the manager.",
+          "zh": "我希望与经理交谈。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish to speak",
+              "phrase": "wish to speak",
+              "zh": "希望交谈"
+            }
+          ]
+        },
+        {
+          "en": "She wishes to leave early.",
+          "zh": "她希望提前离开。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wishes to leave",
+              "phrase": "wishes to leave",
+              "zh": "希望离开"
+            }
+          ]
+        },
+        {
+          "en": "Do you wish to continue?",
+          "zh": "你希望继续吗？",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish to continue",
+              "phrase": "wish to continue",
+              "zh": "希望继续"
+            }
+          ]
+        },
+        {
+          "en": "We wish to thank you.",
+          "zh": "我们希望感谢你。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish to thank",
+              "phrase": "wish to thank",
+              "zh": "希望感谢"
+            }
+          ]
+        },
+        {
+          "en": "He wishes to study abroad.",
+          "zh": "他希望出国留学。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wishes to study abroad",
+              "phrase": "wishes to study abroad",
+              "zh": "希望出国留学"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "wish-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To say that you hope something good happens to someone.",
+      "definition_zh": "祝愿；祝福",
+      "grammar_zh": "wish + 人 + 名词；wish you good luck/a happy birthday。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人们送蓝色生日卡祝福朋友。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I wish you good luck.",
+          "zh": "祝你好运。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish you good luck",
+              "phrase": "wish you good luck",
+              "zh": "祝你好运"
+            }
+          ]
+        },
+        {
+          "en": "We wish her a happy birthday.",
+          "zh": "我们祝她生日快乐。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish her a happy birthday",
+              "phrase": "wish her a happy birthday",
+              "zh": "祝她生日快乐"
+            }
+          ]
+        },
+        {
+          "en": "They wished us a safe trip.",
+          "zh": "他们祝我们旅途平安。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wished us a safe trip",
+              "phrase": "wished us a safe trip",
+              "zh": "祝我们旅途平安"
+            }
+          ]
+        },
+        {
+          "en": "She wished him well.",
+          "zh": "她祝他一切顺利。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wished him well",
+              "phrase": "wished him well",
+              "zh": "祝他顺利"
+            }
+          ]
+        },
+        {
+          "en": "I wish you all the best.",
+          "zh": "祝你一切顺利。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish you all the best",
+              "phrase": "wish you all the best",
+              "zh": "祝你一切顺利"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "wish-04",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A desire or hope for something that you want to happen.",
+      "definition_zh": "愿望；心愿",
+      "grammar_zh": "make a wish 许愿；wish come true 愿望成真。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "孩子面对蓝色生日蛋糕许愿。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Make a wish on your birthday.",
+          "zh": "在你生日时许个愿。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Make a wish",
+              "phrase": "make a wish",
+              "zh": "许愿"
+            }
+          ]
+        },
+        {
+          "en": "Her wish came true.",
+          "zh": "她的愿望实现了。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish came true",
+              "phrase": "wish came true",
+              "zh": "愿望成真"
+            }
+          ]
+        },
+        {
+          "en": "I have one wish.",
+          "zh": "我有一个愿望。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "one wish",
+              "phrase": "one wish",
+              "zh": "一个愿望"
+            }
+          ]
+        },
+        {
+          "en": "His wish was to see the sea.",
+          "zh": "他的心愿是去看海。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wish was to see",
+              "phrase": "wish was to see",
+              "zh": "心愿是去看"
+            }
+          ]
+        },
+        {
+          "en": "What is your greatest wish?",
+          "zh": "你最大的愿望是什么？",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "greatest wish",
+              "phrase": "greatest wish",
+              "zh": "最大的愿望"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "wish-05",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "What someone wants to be done or wants other people to respect.",
+      "definition_zh": "意愿；意图；要求",
+      "grammar_zh": "respect someone's wishes；against someone's wishes。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "人物认真倾听另一人选择蓝色方案，尊重对方意愿。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We must respect her wishes.",
+          "zh": "我们必须尊重她的意愿。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "respect her wishes",
+              "phrase": "respect her wishes",
+              "zh": "尊重她的意愿"
+            }
+          ]
+        },
+        {
+          "en": "He went against my wishes.",
+          "zh": "他违背了我的意愿。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "against my wishes",
+              "phrase": "against my wishes",
+              "zh": "违背我的意愿"
+            }
+          ]
+        },
+        {
+          "en": "It was his wish to stay at home.",
+          "zh": "他希望待在家里。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "his wish",
+              "phrase": "his wish",
+              "zh": "他的意愿"
+            }
+          ]
+        },
+        {
+          "en": "They followed her wishes.",
+          "zh": "他们遵照了她的意愿。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "followed her wishes",
+              "phrase": "followed her wishes",
+              "zh": "遵照她的意愿"
+            }
+          ]
+        },
+        {
+          "en": "I know my father's wishes.",
+          "zh": "我知道父亲的意愿。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "father's wishes",
+              "phrase": "father's wishes",
+              "zh": "父亲的意愿"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "wish-06",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "Used in the form wishes to express good feelings or hopes for someone's happiness.",
+      "definition_zh": "祝福；祝愿（复数 wishes）",
+      "grammar_zh": "best wishes；send good wishes；常用在书信、卡片末尾。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "一张蓝色祝福卡和小心形，没有实际文字。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Best wishes for your new job.",
+          "zh": "祝你新工作一切顺利。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Best wishes",
+              "phrase": "best wishes",
+              "zh": "美好祝愿"
+            }
+          ]
+        },
+        {
+          "en": "She sent her best wishes.",
+          "zh": "她送上了最好的祝福。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sent her best wishes",
+              "phrase": "sent her best wishes",
+              "zh": "送上祝福"
+            }
+          ]
+        },
+        {
+          "en": "Thank you for your good wishes.",
+          "zh": "谢谢你的美好祝愿。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "good wishes",
+              "phrase": "good wishes",
+              "zh": "美好祝愿"
+            }
+          ]
+        },
+        {
+          "en": "Please give him our best wishes.",
+          "zh": "请代我们向他致以最美好的祝愿。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "give him our best wishes",
+              "phrase": "give him our best wishes",
+              "zh": "转达祝福"
+            }
+          ]
+        },
+        {
+          "en": "We received many birthday wishes.",
+          "zh": "我们收到了许多生日祝福。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "birthday wishes",
+              "phrase": "birthday wishes",
+              "zh": "生日祝福"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "wish",
+      "wishes",
+      "wished",
+      "wishing"
+    ],
+    "note_zh": "动词表示希望、但愿、祝愿；名词表示愿望、意愿、祝福。wish + 过去时表示与当前事实相反；wish + 过去完成时表示过去遗憾。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "hope",
+      "meaning_zh": "希望"
+    },
+    {
+      "word": "want",
+      "meaning_zh": "想要"
+    },
+    {
+      "word": "dream",
+      "meaning_zh": "梦想"
+    }
+  ],
   "source_entries": [
     {
       "entry": "wish",
@@ -29,7 +509,709 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W IH1 SH. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 122,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "want": [
+        "want"
+      ],
+      "something": [
+        "something"
+      ],
+      "to": [
+        "to"
+      ],
+      "happen": [
+        "happen"
+      ],
+      "or": [
+        "or"
+      ],
+      "be": [
+        "be"
+      ],
+      "true": [
+        "true"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "when": [
+        "when"
+      ],
+      "it": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "not": [
+        "not"
+      ],
+      "now": [
+        "now"
+      ],
+      "I": [
+        "i"
+      ],
+      "wish": [
+        "wish"
+      ],
+      "had": [
+        "have"
+      ],
+      "more": [
+        "more"
+      ],
+      "time": [
+        "time"
+      ],
+      "She": [
+        "she"
+      ],
+      "wishes": [
+        "wish"
+      ],
+      "she": [
+        "she"
+      ],
+      "could": [
+        "could"
+      ],
+      "fly": [
+        "fly"
+      ],
+      "were": [
+        "be"
+      ],
+      "warmer": [
+        "warm"
+      ],
+      "today": [
+        "today"
+      ],
+      "He": [
+        "he"
+      ],
+      "he": [
+        "he"
+      ],
+      "studied": [
+        "study"
+      ],
+      "harder": [
+        "hard"
+      ],
+      "We": [
+        "we"
+      ],
+      "you": [
+        "you"
+      ],
+      "here": [
+        "here"
+      ],
+      "do": [
+        "do"
+      ],
+      "often": [
+        "often"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "formal": [
+        "formal"
+      ],
+      "polite": [
+        "polite"
+      ],
+      "way": [
+        "way"
+      ],
+      "speak": [
+        "speak"
+      ],
+      "the": [
+        "the"
+      ],
+      "manager": [
+        "manager"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "early": [
+        "early"
+      ],
+      "Do": [
+        "do"
+      ],
+      "continue": [
+        "continue"
+      ],
+      "thank": [
+        "thank"
+      ],
+      "study": [
+        "study"
+      ],
+      "abroad": [
+        "abroad"
+      ],
+      "say": [
+        "say"
+      ],
+      "that": [
+        "that"
+      ],
+      "hope": [
+        "hope"
+      ],
+      "good": [
+        "good"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "luck": [
+        "luck"
+      ],
+      "her": [
+        "her"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "birthday": [
+        "birthday"
+      ],
+      "They": [
+        "they"
+      ],
+      "wished": [
+        "wish"
+      ],
+      "us": [
+        "us"
+      ],
+      "safe": [
+        "safe"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "him": [
+        "him"
+      ],
+      "well": [
+        "well"
+      ],
+      "all": [
+        "all"
+      ],
+      "best": [
+        "best"
+      ],
+      "A": [
+        "a"
+      ],
+      "desire": [
+        "desire"
+      ],
+      "for": [
+        "for"
+      ],
+      "Make": [
+        "make"
+      ],
+      "on": [
+        "on"
+      ],
+      "your": [
+        "your"
+      ],
+      "make": [
+        "make"
+      ],
+      "Her": [
+        "her"
+      ],
+      "came": [
+        "come"
+      ],
+      "have": [
+        "have"
+      ],
+      "one": [
+        "one"
+      ],
+      "His": [
+        "his"
+      ],
+      "was": [
+        "be"
+      ],
+      "see": [
+        "see"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "What": [
+        "what"
+      ],
+      "greatest": [
+        "great"
+      ],
+      "wants": [
+        "want"
+      ],
+      "done": [
+        "do"
+      ],
+      "other": [
+        "other"
+      ],
+      "people": [
+        "people"
+      ],
+      "respect": [
+        "respect"
+      ],
+      "must": [
+        "must"
+      ],
+      "went": [
+        "go"
+      ],
+      "against": [
+        "against"
+      ],
+      "my": [
+        "my"
+      ],
+      "It": [
+        "it"
+      ],
+      "his": [
+        "his"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "followed": [
+        "follow"
+      ],
+      "know": [
+        "know"
+      ],
+      "father's": [
+        "father"
+      ],
+      "Used": [
+        "used"
+      ],
+      "form": [
+        "form"
+      ],
+      "express": [
+        "express"
+      ],
+      "feelings": [
+        "feeling"
+      ],
+      "hopes": [
+        "hope"
+      ],
+      "someone's": [
+        "someone"
+      ],
+      "happiness": [
+        "happiness"
+      ],
+      "Best": [
+        "best"
+      ],
+      "new": [
+        "new"
+      ],
+      "job": [
+        "job"
+      ],
+      "sent": [
+        "send"
+      ],
+      "Thank": [
+        "thank"
+      ],
+      "Please": [
+        "please"
+      ],
+      "give": [
+        "give"
+      ],
+      "our": [
+        "our"
+      ],
+      "received": [
+        "receive"
+      ],
+      "many": [
+        "many"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 6,
+    "illustrations_present": 6,
+    "audio_expected": 31,
+    "audio_present": 31,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"wish\", \"sense_count\": 6, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "wish",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I wish I had more time.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She wishes she could fly.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I wish it were warmer today.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He wishes he had studied harder.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We wish you were here.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I wish to speak to the manager.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -21.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She wishes to leave early.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Do you wish to continue?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -16.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We wish to thank you.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -19.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He wishes to study abroad.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I wish you good luck.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -22.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "We wish her a happy birthday.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "They wished us a safe trip.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She wished him well.",
+        "duration_sec": 1.396,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I wish you all the best.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Make a wish on your birthday.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Her wish came true.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -19.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "I have one wish.",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -19.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "His wish was to see the sea.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "What is your greatest wish?",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "We must respect her wishes.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -17.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "He went against my wishes.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -17.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "It was his wish to stay at home.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "They followed her wishes.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "I know my father's wishes.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "Best wishes for your new job.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "She sent her best wishes.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -21.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "Thank you for your good wishes.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "Please give him our best wishes.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -20.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "We received many birthday wishes.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -20.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
