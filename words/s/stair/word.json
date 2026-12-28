@@ -2,26 +2,101 @@
   "word_id": "ox3000-stair",
   "word": "stair",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/stɛr/",
+  "syllables": [
+    "stair"
+  ],
+  "display_word": "stair",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "stair-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "One of the steps in a set that leads from one level or floor to another.",
+      "definition_zh": "一级楼梯；楼梯（复数）",
+      "grammar_zh": "up the stairs；down the stairs。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "楼梯的其中一级用蓝色突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Be careful on the stairs.",
+          "zh": "在楼梯上小心。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She walked up the stairs.",
+          "zh": "她走上楼梯。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "up the stairs",
+              "phrase": "up the stairs",
+              "zh": "上楼梯"
+            }
+          ]
+        },
+        {
+          "en": "The child sat on the bottom stair.",
+          "zh": "孩子坐在最下面一级台阶上。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He carried the box down the stairs.",
+          "zh": "他把箱子搬下了楼梯。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "One stair is broken.",
+          "zh": "有一级台阶坏了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "stair",
+      "stairs"
+    ],
+    "note_zh": "可数名词，单数表示一级台阶；复数 stairs 指楼梯或一段楼梯。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "step",
+      "meaning_zh": "台阶"
+    },
+    {
+      "word": "floor",
+      "meaning_zh": "楼层"
+    }
+  ],
   "source_entries": [
     {
       "entry": "stair",
@@ -29,7 +104,299 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S T EH1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 34,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "One": [
+        "one"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "steps": [
+        "step"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "set": [
+        "set"
+      ],
+      "that": [
+        "that"
+      ],
+      "leads": [
+        "lead"
+      ],
+      "from": [
+        "from"
+      ],
+      "one": [
+        "one"
+      ],
+      "level": [
+        "level"
+      ],
+      "or": [
+        "or"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "to": [
+        "to"
+      ],
+      "another": [
+        "another"
+      ],
+      "Be": [
+        "be"
+      ],
+      "careful": [
+        "careful"
+      ],
+      "on": [
+        "on"
+      ],
+      "stairs": [
+        "stair"
+      ],
+      "She": [
+        "she"
+      ],
+      "walked": [
+        "walk"
+      ],
+      "up": [
+        "up"
+      ],
+      "The": [
+        "the"
+      ],
+      "child": [
+        "child"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "bottom": [
+        "bottom"
+      ],
+      "stair": [
+        "stair"
+      ],
+      "He": [
+        "he"
+      ],
+      "carried": [
+        "carry"
+      ],
+      "box": [
+        "box"
+      ],
+      "down": [
+        "down"
+      ],
+      "is": [
+        "be"
+      ],
+      "broken": [
+        "broken"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"stair\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "stair",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -19.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Be careful on the stairs.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -18.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She walked up the stairs.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The child sat on the bottom stair.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -20.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He carried the box down the stairs.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -20.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "One stair is broken.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/stair/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 115559,
+          "original_sha256": "a02c42c5d36f795d1048a762bfaae201f7566376deabe7f62b78bd6aed94024e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.0281,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 78279,
+          "new_sha256": "dee8e0be832f84ab97d69e8e94d0d070cfd98f1cec9f39b63758a9e0d0b746ff",
+          "changed": true
+        },
+        {
+          "path": "words/s/stair/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "f3172555250b772e2ce83dff75a1ad41e651780507c50583659f5811b6b2ccc2",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7268,
+          "correlation": 0.997432,
+          "rms_delta_db": -0.4316,
+          "peak": 0.70137,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "8c96e1d7a5f30511a7bb5df723190f2e5fe86dd55fbfb3ddc4ea5d7eff0eee49",
+          "changed": true
+        },
+        {
+          "path": "words/s/stair/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "93138e5389ffe7cd42d1d07a019bf0b540b8da4fbdb627bfc64db2290f9c1d07",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5462,
+          "correlation": 0.996316,
+          "rms_delta_db": -0.4322,
+          "peak": 0.69574,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "6a6c62624500f56203af23b13ca708bc5019158ad596418a92cf463faea6c9ac",
+          "changed": true
+        },
+        {
+          "path": "words/s/stair/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "1734085e7cc8a3f70d0da81ecf7caa0fc64ee45a1d7f9dd7e4d5391877f474b3",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4051,
+          "correlation": 0.994661,
+          "rms_delta_db": -0.4445,
+          "peak": 0.69322,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "4c724d2aed9df4852344cd43cdf0f983790f5b9f503713de8de9cea16b26a9b2",
+          "changed": true
+        },
+        {
+          "path": "words/s/stair/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "0a4c242a42b3c199072db9aa65a9484dfb06d188d327ee7eac9c9683dbc372c5",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7256,
+          "correlation": 0.996541,
+          "rms_delta_db": -0.4562,
+          "peak": 0.69618,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "8376353e74998b5b3b118371383c2c7cddd370ca902166fd984a5321a5c3629b",
+          "changed": true
+        },
+        {
+          "path": "words/s/stair/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "37256a9146f549b1dece9fe0ee9ba32833b0c9d3d55eebef2f616a9666bcd751",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8776,
+          "correlation": 0.996561,
+          "rms_delta_db": -0.4218,
+          "peak": 0.70368,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "adc44b90d2c3cd8c4c264fe089c71c55f4f31d63f38e8f4fad20e37b026ad40d",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
