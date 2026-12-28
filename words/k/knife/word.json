@@ -2,26 +2,101 @@
   "word_id": "ox3000-knife",
   "word": "knife",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/naɪf/",
+  "syllables": [
+    "knife"
+  ],
+  "display_word": "knife",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "knife-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A tool with a sharp metal edge used for cutting.",
+      "definition_zh": "刀；小刀",
+      "grammar_zh": "a sharp knife；a knife and fork。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "切好的水果旁放着蓝色把手的厨房刀具。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Use a knife to cut the bread.",
+          "zh": "用刀切面包。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She put the knife on the table.",
+          "zh": "她把刀放在桌子上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This knife is very sharp.",
+          "zh": "这把刀很锋利。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need a knife and fork.",
+          "zh": "我们需要一副刀叉。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "knife and fork",
+              "phrase": "knife and fork",
+              "zh": "刀叉"
+            }
+          ]
+        },
+        {
+          "en": "Wash the knives after dinner.",
+          "zh": "晚饭后把刀具洗干净。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "knife",
+      "knives"
+    ],
+    "note_zh": "可数名词，表示刀具；复数 knives，词首 k 不发音。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "cut",
+      "meaning_zh": "切"
+    },
+    {
+      "word": "fork",
+      "meaning_zh": "叉子"
+    }
+  ],
   "source_entries": [
     {
       "entry": "knife",
@@ -29,7 +104,290 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): N AY1 F. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "tool": [
+        "tool"
+      ],
+      "with": [
+        "with"
+      ],
+      "a": [
+        "a"
+      ],
+      "sharp": [
+        "sharp"
+      ],
+      "metal": [
+        "metal"
+      ],
+      "edge": [
+        "edge"
+      ],
+      "used": [
+        "used"
+      ],
+      "for": [
+        "for"
+      ],
+      "cutting": [
+        "cut"
+      ],
+      "Use": [
+        "use"
+      ],
+      "knife": [
+        "knife"
+      ],
+      "to": [
+        "to"
+      ],
+      "cut": [
+        "cut"
+      ],
+      "the": [
+        "the"
+      ],
+      "bread": [
+        "bread"
+      ],
+      "She": [
+        "she"
+      ],
+      "put": [
+        "put"
+      ],
+      "on": [
+        "on"
+      ],
+      "table": [
+        "table"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "and": [
+        "and"
+      ],
+      "fork": [
+        "fork"
+      ],
+      "Wash": [
+        "wash"
+      ],
+      "knives": [
+        "knife"
+      ],
+      "after": [
+        "after"
+      ],
+      "dinner": [
+        "dinner"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"knife\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "knife",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -16.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Use a knife to cut the bread.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She put the knife on the table.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "This knife is very sharp.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We need a knife and fork.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -17.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Wash the knives after dinner.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -18.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/k/knife/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 130984,
+          "original_sha256": "92162c34e311ef5bcdc9461bae83a6a314fd8f7369605d7aeeba2292230cac59",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.9479,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 75070,
+          "new_sha256": "7cae044224f3ce2cd08470965587ecdadb6029c0d9a5e570ec2c26cd096e679a",
+          "changed": true
+        },
+        {
+          "path": "words/k/knife/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "6954d3d54aac6145f1d0283f76bbf36a17ad289213cad93234d79b41d683e180",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.2039,
+          "correlation": 0.992698,
+          "rms_delta_db": -0.4579,
+          "peak": 0.70933,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "f82a11e40d95ad10fa8b3bdf2b0ebc5e0ad1212d45995ee8de9f54bf69e0cbbe",
+          "changed": true
+        },
+        {
+          "path": "words/k/knife/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "e6462f673dd7f7dcd09d5a0c0fe2cb0dc988fed99c28f7c81d9b92d16d20cd08",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2261,
+          "correlation": 0.995906,
+          "rms_delta_db": -0.4463,
+          "peak": 0.71388,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "b948de28de4e00ae8c5cf3536a71b3816a7e068640a9167675eb9fbba459d18c",
+          "changed": true
+        },
+        {
+          "path": "words/k/knife/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "239162685397c070285451f8dfe7c03762238ae8b7809e52df602f820cc2db83",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.698,
+          "correlation": 0.995011,
+          "rms_delta_db": -0.4197,
+          "peak": 0.699,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "331805a495d4045dbe9c8e7c7bca85898477499202811bb4110c100e622cb93c",
+          "changed": true
+        },
+        {
+          "path": "words/k/knife/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "6b0c811e3365c5daef1e2c0c158d44f35defbce5ba0f600eed572008117cd76f",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.4758,
+          "correlation": 0.998177,
+          "rms_delta_db": -0.4502,
+          "peak": 0.68628,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "51b7afd5a8e8fcecd02a026bdc59aa0ed055c60b1b0464468567b3bd33a649d0",
+          "changed": true
+        },
+        {
+          "path": "words/k/knife/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "21f4d703936da96097904524a241255c24d474857c0ba4d2f76ba32a31911c0e",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1082,
+          "correlation": 0.99563,
+          "rms_delta_db": -0.4394,
+          "peak": 0.69241,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "0e287bd9d1151f982c65895761779656571d35321a1700a9ec3cf8aabc5aa9a5",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

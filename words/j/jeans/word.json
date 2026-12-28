@@ -2,26 +2,100 @@
   "word_id": "ox3000-jeans",
   "word": "jeans",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/dʒinz/",
+  "syllables": [
+    "jeans"
+  ],
+  "display_word": "jeans",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "jeans-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Pants made of a strong type of cotton material, often blue.",
+      "definition_zh": "牛仔裤",
+      "grammar_zh": "a pair of jeans；wear jeans。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一条典型的蓝色牛仔裤平放展示。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He wears jeans to school.",
+          "zh": "他穿牛仔裤去学校。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I bought a pair of jeans.",
+          "zh": "我买了一条牛仔裤。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "pair of jeans",
+              "phrase": "pair of jeans",
+              "zh": "一条牛仔裤"
+            }
+          ]
+        },
+        {
+          "en": "These jeans are too long.",
+          "zh": "这条牛仔裤太长了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She washed her jeans yesterday.",
+          "zh": "她昨天洗了她的牛仔裤。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My black jeans are in the bag.",
+          "zh": "我的黑色牛仔裤在包里。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "jeans"
+    ],
+    "note_zh": "复数名词，表示牛仔裤；一条用 a pair of jeans；谓语通常用复数。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "pants",
+      "meaning_zh": "裤子"
+    },
+    {
+      "word": "clothes",
+      "meaning_zh": "衣服"
+    }
+  ],
   "source_entries": [
     {
       "entry": "jeans",
@@ -29,7 +103,290 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): JH IY1 N Z. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Pants": [
+        "pants"
+      ],
+      "made": [
+        "make"
+      ],
+      "of": [
+        "of"
+      ],
+      "a": [
+        "a"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "type": [
+        "type"
+      ],
+      "cotton": [
+        "cotton"
+      ],
+      "material": [
+        "material"
+      ],
+      "often": [
+        "often"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "He": [
+        "he"
+      ],
+      "wears": [
+        "wear"
+      ],
+      "jeans": [
+        "jeans"
+      ],
+      "to": [
+        "to"
+      ],
+      "school": [
+        "school"
+      ],
+      "I": [
+        "i"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "pair": [
+        "pair"
+      ],
+      "These": [
+        "this"
+      ],
+      "are": [
+        "be"
+      ],
+      "too": [
+        "too"
+      ],
+      "long": [
+        "long"
+      ],
+      "She": [
+        "she"
+      ],
+      "washed": [
+        "wash"
+      ],
+      "her": [
+        "her"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "My": [
+        "my"
+      ],
+      "black": [
+        "black"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "bag": [
+        "bag"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"jeans\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "jeans",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.44,
+        "rms_dbfs": -16.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "He wears jeans to school.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I bought a pair of jeans.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -18.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "These jeans are too long.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She washed her jeans yesterday.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "My black jeans are in the bag.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -5.02,
+        "rms_dbfs": -19.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/j/jeans/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 136255,
+          "original_sha256": "d00d756b903bd15e72c5041fd494e55c563d739299f419c9cab685d43998098e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.1614,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 66141,
+          "new_sha256": "1eceff9bd8f05d943c0938abe5243c445b4d0da17348434e3bcbf6644766a781",
+          "changed": true
+        },
+        {
+          "path": "words/j/jeans/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "c2c1d2e18d4e3a428ab5f0f67af61bbbeef7255e427e29b66e988fbaf8f98860",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2724,
+          "correlation": 0.996985,
+          "rms_delta_db": -0.4231,
+          "peak": 0.70462,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "d3f9b0f1d6618d01ab9010eb20c0a806e3ea32ae4c2ac7524afde0b83bb56be9",
+          "changed": true
+        },
+        {
+          "path": "words/j/jeans/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "42174a78e851279ca3a12b46fab5997a2a7d3871ffb6f58607d496eac8440ba4",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7982,
+          "correlation": 0.995405,
+          "rms_delta_db": -0.4591,
+          "peak": 0.70889,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "b58eb2179f9d33f2c4adf7868768a52cd2c7c83d22ac4e3c3bbc89dede334c53",
+          "changed": true
+        },
+        {
+          "path": "words/j/jeans/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "d7adb49502aeda34175578338b779447ec958da4fdd3470a1e5e6670d7b068e6",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6343,
+          "correlation": 0.995286,
+          "rms_delta_db": -0.4794,
+          "peak": 0.70079,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "5384dd73ad4f5c981ac08499fbbdeaebb1ebe7097c693813554aefeb1183d4bf",
+          "changed": true
+        },
+        {
+          "path": "words/j/jeans/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "6ec4b1800c888192cac8f9d69acd24546a7a3574ad0f8aec9afa6062893401a7",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6057,
+          "correlation": 0.996385,
+          "rms_delta_db": -0.4476,
+          "peak": 0.71284,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "5609ea1d993f31f209f96c1185381800baf73d4619135f94ae5480cfb0b65c49",
+          "changed": true
+        },
+        {
+          "path": "words/j/jeans/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "07b636ea28e9ce15fc6d2ead383c8e2f720c259b1073731af2df87e9fbe0c1c8",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3365,
+          "correlation": 0.994587,
+          "rms_delta_db": -0.4528,
+          "peak": 0.56102,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "4c788b08b07451fa2ee24138fffae3d47d3be7be9686d8a685773d539d36b99c",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
