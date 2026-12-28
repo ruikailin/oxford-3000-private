@@ -2,26 +2,95 @@
   "word_id": "ox3000-snake",
   "word": "snake",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/sneɪk/",
+  "syllables": [
+    "snake"
+  ],
+  "display_word": "snake",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "snake-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A long thin animal with no legs that moves along the ground.",
+      "definition_zh": "蛇",
+      "grammar_zh": "a snake；a large snake。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一条蓝色蛇平静地蜷曲在地上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We saw a snake in the garden.",
+          "zh": "我们在花园里看到一条蛇。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The snake moved through the grass.",
+          "zh": "蛇穿过草地。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Some snakes live near water.",
+          "zh": "有些蛇生活在水边。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is afraid of snakes.",
+          "zh": "她害怕蛇。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The snake was under a rock.",
+          "zh": "蛇在一块石头下面。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "snake",
+      "snakes"
+    ],
+    "note_zh": "可数名词，表示蛇；复数 snakes。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "animal",
+      "meaning_zh": "动物"
+    },
+    {
+      "word": "skin",
+      "meaning_zh": "皮肤"
+    }
+  ],
   "source_entries": [
     {
       "entry": "snake",
@@ -29,7 +98,299 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S N EY1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 34,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "long": [
+        "long"
+      ],
+      "thin": [
+        "thin"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "with": [
+        "with"
+      ],
+      "no": [
+        "no"
+      ],
+      "legs": [
+        "leg"
+      ],
+      "that": [
+        "that"
+      ],
+      "moves": [
+        "move"
+      ],
+      "along": [
+        "along"
+      ],
+      "the": [
+        "the"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "We": [
+        "we"
+      ],
+      "saw": [
+        "see"
+      ],
+      "a": [
+        "a"
+      ],
+      "snake": [
+        "snake"
+      ],
+      "in": [
+        "in"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "The": [
+        "the"
+      ],
+      "moved": [
+        "move"
+      ],
+      "through": [
+        "through"
+      ],
+      "grass": [
+        "grass"
+      ],
+      "Some": [
+        "some"
+      ],
+      "snakes": [
+        "snake"
+      ],
+      "live": [
+        "live"
+      ],
+      "near": [
+        "near"
+      ],
+      "water": [
+        "water"
+      ],
+      "She": [
+        "she"
+      ],
+      "is": [
+        "be"
+      ],
+      "afraid": [
+        "afraid"
+      ],
+      "of": [
+        "of"
+      ],
+      "was": [
+        "be"
+      ],
+      "under": [
+        "under"
+      ],
+      "rock": [
+        "rock"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"snake\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "snake",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -16.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We saw a snake in the garden.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -17.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The snake moved through the grass.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -17.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Some snakes live near water.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -17.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She is afraid of snakes.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -20.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The snake was under a rock.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/snake/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 162685,
+          "original_sha256": "8263b9fc185ec2b2db0ce877a61a49bb6fd195412eb36b9d5f6198487b07c6b2",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.5412,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 99833,
+          "new_sha256": "0e3144af2678d6834834321cab81520a1b0df80dd5e5c91474a6c8e42554262f",
+          "changed": true
+        },
+        {
+          "path": "words/s/snake/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "7219e6a01b6350df8cd4922a941ad78a6a8d1249ba75b8f0ced25f0460ebbbc8",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9639,
+          "correlation": 0.995554,
+          "rms_delta_db": -0.4512,
+          "peak": 0.72069,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "d46011f6b01606c153eeccb38e0cc6b8dc267e700b07c445f33812f6a9b412e9",
+          "changed": true
+        },
+        {
+          "path": "words/s/snake/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "ffc3106ed4faad610e0cebc76a0605f2c18d60a7cc599aec70c44dfeeaadd853",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6126,
+          "correlation": 0.996276,
+          "rms_delta_db": -0.4195,
+          "peak": 0.69789,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "6e380889c69e8706744c862e965ebc2da62155a36137d8203fec14db150edb7f",
+          "changed": true
+        },
+        {
+          "path": "words/s/snake/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "39f5fe4f5feed9c5fc554bb963ed117584ef904a7d9023f077c13ae820f6a3c5",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3536,
+          "correlation": 0.996112,
+          "rms_delta_db": -0.461,
+          "peak": 0.70565,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "ae2cee8c802483f7c08abb78655ab3caea8262e4129f205115d5ce28feed764e",
+          "changed": true
+        },
+        {
+          "path": "words/s/snake/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "34e62e76dcb921e6429877a6ffaadb037b975c187d5d9267cc4e5ae28fd11576",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7055,
+          "correlation": 0.997632,
+          "rms_delta_db": -0.4597,
+          "peak": 0.70995,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "a1b0386368904abc9ece33ed7e2c61c43e37892a30fb8d12995664436566d12a",
+          "changed": true
+        },
+        {
+          "path": "words/s/snake/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "c9d78d18c68322a52e7e343f8546b60e1175ecee74ae4a25f21158452ff4b9fa",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 17.9966,
+          "correlation": 0.992147,
+          "rms_delta_db": -0.4359,
+          "peak": 0.69516,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "1605a26981e2b7fc4bf7487fa946e5c363ac5371c313a283e3103235c97b1af2",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

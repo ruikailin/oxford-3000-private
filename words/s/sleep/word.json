@@ -2,27 +2,201 @@
   "word_id": "ox3000-sleep",
   "word": "sleep",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/slip/",
+  "syllables": [
+    "sleep"
+  ],
+  "display_word": "sleep",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": "AI-generated American English",
+  "audio_type": "Existing project en-US word recording; Kokoro v1.0 neural TTS for examples, af_heart, en-us.",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "sleep-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To rest with your eyes closed and your mind and body not fully active.",
+      "definition_zh": "睡觉；睡着",
+      "grammar_zh": "sleep well；sleep late。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人盖蓝色被子在床上安静睡觉。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I sleep for eight hours each night.",
+          "zh": "我每晚睡八个小时。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The baby is sleeping.",
+          "zh": "宝宝正在睡觉。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Did you sleep well last night?",
+          "zh": "你昨晚睡得好吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sleep well",
+              "phrase": "sleep well",
+              "zh": "睡得好"
+            }
+          ]
+        },
+        {
+          "en": "He slept on the floor.",
+          "zh": "他睡在地板上。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do not sleep too late.",
+          "zh": "不要睡得太晚。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sleep-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To have enough beds or space for a particular number of people to sleep.",
+      "definition_zh": "可供……人住宿",
+      "grammar_zh": "sleep two people；sleep six。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "房间有两张蓝色床，客人查看住宿容量。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This room sleeps two people.",
+          "zh": "这个房间可供两人住宿。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The house sleeps six.",
+          "zh": "这栋房子可住六人。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Our small boat sleeps four.",
+          "zh": "我们的小船可供四人睡觉。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The room can sleep three adults.",
+          "zh": "这个房间可供三名成年人住宿。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need a place that sleeps five.",
+          "zh": "我们需要一个能住五人的地方。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sleep-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The natural state or period of rest when your eyes are closed and you are not fully active.",
+      "definition_zh": "睡眠；睡觉时间",
+      "grammar_zh": "get some sleep；a good night's sleep。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人睡在床上，蓝色时钟表示休息时间。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I need more sleep.",
+          "zh": "我需要更多睡眠。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Get some sleep before the test.",
+          "zh": "考试前睡一会儿。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Get some sleep",
+              "phrase": "Get some sleep",
+              "zh": "睡一会儿"
+            }
+          ]
+        },
+        {
+          "en": "She got eight hours of sleep.",
+          "zh": "她睡了八个小时。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The noise woke him from his sleep.",
+          "zh": "噪音把他从睡梦中惊醒。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A good night's sleep helps me feel better.",
+          "zh": "一晚好觉让我感觉更好。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "sleep",
+      "sleeps",
+      "slept",
+      "sleeping"
+    ],
+    "note_zh": "不规则动词 sleep–slept–slept；动词表示睡觉或可供住宿，名词表示睡眠。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "rest",
+      "meaning_zh": "休息"
+    },
+    {
+      "word": "asleep",
+      "meaning_zh": "睡着的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "sleep",
@@ -35,7 +209,759 @@
       "pos": "n."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S L IY1 P. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 88,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "rest": [
+        "rest"
+      ],
+      "with": [
+        "with"
+      ],
+      "your": [
+        "your"
+      ],
+      "eyes": [
+        "eye"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "and": [
+        "and"
+      ],
+      "mind": [
+        "mind"
+      ],
+      "body": [
+        "body"
+      ],
+      "not": [
+        "not"
+      ],
+      "fully": [
+        "fully"
+      ],
+      "active": [
+        "active"
+      ],
+      "I": [
+        "i"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "for": [
+        "for"
+      ],
+      "eight": [
+        "eight"
+      ],
+      "hours": [
+        "hour"
+      ],
+      "each": [
+        "each"
+      ],
+      "night": [
+        "night"
+      ],
+      "The": [
+        "the"
+      ],
+      "baby": [
+        "baby"
+      ],
+      "is": [
+        "be"
+      ],
+      "sleeping": [
+        "sleep"
+      ],
+      "Did": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "well": [
+        "well"
+      ],
+      "last": [
+        "last"
+      ],
+      "He": [
+        "he"
+      ],
+      "slept": [
+        "sleep"
+      ],
+      "on": [
+        "on"
+      ],
+      "the": [
+        "the"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "Do": [
+        "do"
+      ],
+      "too": [
+        "too"
+      ],
+      "late": [
+        "late"
+      ],
+      "have": [
+        "have"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "beds": [
+        "bed"
+      ],
+      "or": [
+        "or"
+      ],
+      "space": [
+        "space"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "number": [
+        "number"
+      ],
+      "of": [
+        "of"
+      ],
+      "people": [
+        "people"
+      ],
+      "to": [
+        "to"
+      ],
+      "This": [
+        "this"
+      ],
+      "room": [
+        "room"
+      ],
+      "sleeps": [
+        "sleep"
+      ],
+      "two": [
+        "two"
+      ],
+      "house": [
+        "house"
+      ],
+      "six": [
+        "six"
+      ],
+      "Our": [
+        "our"
+      ],
+      "small": [
+        "small"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "four": [
+        "four"
+      ],
+      "can": [
+        "can"
+      ],
+      "three": [
+        "three"
+      ],
+      "adults": [
+        "adult"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "place": [
+        "place"
+      ],
+      "that": [
+        "that"
+      ],
+      "five": [
+        "five"
+      ],
+      "natural": [
+        "natural"
+      ],
+      "state": [
+        "state"
+      ],
+      "period": [
+        "period"
+      ],
+      "when": [
+        "when"
+      ],
+      "are": [
+        "be"
+      ],
+      "more": [
+        "more"
+      ],
+      "Get": [
+        "get"
+      ],
+      "some": [
+        "some"
+      ],
+      "before": [
+        "before"
+      ],
+      "test": [
+        "test"
+      ],
+      "She": [
+        "she"
+      ],
+      "got": [
+        "get"
+      ],
+      "noise": [
+        "noise"
+      ],
+      "woke": [
+        "wake"
+      ],
+      "him": [
+        "him"
+      ],
+      "from": [
+        "from"
+      ],
+      "his": [
+        "his"
+      ],
+      "A": [
+        "a"
+      ],
+      "good": [
+        "good"
+      ],
+      "night's": [
+        "night"
+      ],
+      "helps": [
+        "help"
+      ],
+      "me": [
+        "me"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "better": [
+        "better"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"sleep\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "sleep",
+        "duration_sec": 1.3,
+        "peak_dbfs": -5.9,
+        "rms_dbfs": -21.31,
+        "source": "existing project en-US word recording",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I sleep for eight hours each night.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The baby is sleeping.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -21.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Did you sleep well last night?",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He slept on the floor.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -17.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Do not sleep too late.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -17.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "This room sleeps two people.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -20.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The house sleeps six.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -20.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Our small boat sleeps four.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -20.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The room can sleep three adults.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -19.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We need a place that sleeps five.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I need more sleep.",
+        "duration_sec": 1.481,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Get some sleep before the test.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She got eight hours of sleep.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.39,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The noise woke him from his sleep.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -19.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "A good night's sleep helps me feel better.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/sleep/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 159442,
+          "original_sha256": "71eeb3c7f2bb4148b19ff6668a50bbdb0b8ab50345b7ffe3f7d8bc9fe84d9b84",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.059,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 98128,
+          "new_sha256": "77cc386788baeec8ab2224fbae2e7687a95336b5d02b325db296a76284f02e2d",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "4acc81fed563b772a192068b63ea0b5909c75eb597cf712bd6ce35c62dfbd9dd",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7998,
+          "correlation": 0.995154,
+          "rms_delta_db": -0.4162,
+          "peak": 0.71143,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "f3405b0491c49c72372fee124d496936da65895a298ab49173b3f7bf9b7ec354",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "d52f0d13efb6636fd5b61143ca72da1e2f873ec9313b1686fd541118a8637c24",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9815,
+          "correlation": 0.994142,
+          "rms_delta_db": -0.4589,
+          "peak": 0.71522,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "265de9b0d54026a0d881ff51dae6dfdb69a7b058f751abe6e2c4717d085d6181",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "535c7e2dd9e8ace62ae0900213aeb20e56d98168af16dbb2f7e2efdbcffb830d",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.5844,
+          "correlation": 0.993418,
+          "rms_delta_db": -0.4574,
+          "peak": 0.7017,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "08542b00b2248a8e2dd803c7ebc080d1bedeed62a1c0f4744f2571b566091a74",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "b3a4e74853410999b5bc53ba8cfe551e2af5fcd9638a25187e3ccef7483d7d6c",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2652,
+          "correlation": 0.994367,
+          "rms_delta_db": -0.4028,
+          "peak": 0.71344,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "561161336c8356b8542d99d0ca6ead38966c6ae8bb375e5bd05d4386261f65a4",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "ceac1178ecd3f22b59596c8deebc3f71e5d22730dd3bc3650895e1332285503e",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5576,
+          "correlation": 0.994964,
+          "rms_delta_db": -0.425,
+          "peak": 0.70534,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "fccf272397d4cf0dd9d213af5e073f840dcbc91e7c904bc4d952528cec231e2e",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 208015,
+          "original_sha256": "10514d47fc12ed88a22146e34d5774bc573dfd372215e84a09fb7471243c2be9",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.5159,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 114418,
+          "new_sha256": "a52ffc5cd675293f0d52f0619f6369dfe2d5368b6ec5a599fe40c5b66c6ed6f9",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "847681884ae033ac704d97780f2c46e7e497a0babf2ab9b72ea053380b79a007",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9329,
+          "correlation": 0.995556,
+          "rms_delta_db": -0.442,
+          "peak": 0.70947,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "c2a3865526855bc5b5a728f4aaf62e6fbc200aef7438939ef656074afd92c062",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "8050d8f53484e35a8735b984e3f408ceea08cb73c85b1f2ec1749a564824cc8f",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7808,
+          "correlation": 0.996565,
+          "rms_delta_db": -0.4302,
+          "peak": 0.69167,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "db87855efca7ad1e77e15aaf015e7238a1fc4ccfe70c8b5f3d39cdea581dfa1d",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "4e9bb3b379dce9819c9cb627be63056604583f8897a5dc239605c0c63007cc68",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0017,
+          "correlation": 0.995776,
+          "rms_delta_db": -0.4663,
+          "peak": 0.70299,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "409639768e570ff8cf115e0cc339997c1c1a1e113e95088aceb55aecde954a64",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "2858ee88db7517c9a05d3354aa3321920643da4e34af9b2c08f2d23af245074f",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8736,
+          "correlation": 0.995567,
+          "rms_delta_db": -0.4644,
+          "peak": 0.69156,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "2c90d6f4f9a86a538f5fc0389053bd87ca4e3c465ee9714fea68e6f2f37da38b",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "f1d4c87233d0a69751fc05cda5b4aea455dbaff0e627350201ad8df82c9b8dd7",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.504,
+          "correlation": 0.997313,
+          "rms_delta_db": -0.4355,
+          "peak": 0.68797,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "b3a8fd41410b5abd9fad7fb7a6f01a88b94e7ff9fc35527918aeeb737d49d281",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 166824,
+          "original_sha256": "a61d7a82dcd77a37e95df6cba382eb90734af454ac7632732eceaa522798fef9",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.7043,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 97114,
+          "new_sha256": "4160c6ad41aecb9bca244ea1923efab06ac4a56bf3dae94fabe56a274e4760da",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12524,
+          "original_sha256": "de3d81fdb9ea7230b2feb3bf21d46bf96b8b5a4c4b7a51d908a5375d50950b1b",
+          "duration_ms": 1481.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9288,
+          "correlation": 0.994177,
+          "rms_delta_db": -0.4731,
+          "peak": 0.70653,
+          "method": "mp3_48",
+          "new_bytes": 9452,
+          "new_sha256": "9bee98707a20549d56d73c150583e47fa42e0d7df5e3bf83facaca4e49c72af9",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "af127a120e275a6606b1921dbc6b05bbc7be408747d391d0812f314c053a308d",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4316,
+          "correlation": 0.996199,
+          "rms_delta_db": -0.4415,
+          "peak": 0.69665,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "b944819db809f4ff6c59a6173581190b9521bcaa8d9471e04c5cc3c7fc04ead0",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "9c125ef404dc3bfa1458ceb40a7212ca39b02740fdd7042c3af57a9449c1b08b",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6334,
+          "correlation": 0.995164,
+          "rms_delta_db": -0.4527,
+          "peak": 0.67685,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "de6f151834fc446dee39a193bc0b765a86509f8aedfcf9d8ac68b47a4b28b10d",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "9dba9ddfd928f6e8725347a1e2983f337fcc22783ab242c7149ff6fb8724754b",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3074,
+          "correlation": 0.996081,
+          "rms_delta_db": -0.4578,
+          "peak": 0.69908,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "fa236017a54c17a274992f6ba8d42819000e63a097b05dd643a0a3c1a7c10fbe",
+          "changed": true
+        },
+        {
+          "path": "words/s/sleep/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20780,
+          "original_sha256": "b4f685547c6e77958b1603f4dffda0de3605bbc90322417663d375a622f82738",
+          "duration_ms": 2505.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5264,
+          "correlation": 0.994897,
+          "rms_delta_db": -0.4337,
+          "peak": 0.70208,
+          "method": "mp3_48",
+          "new_bytes": 15644,
+          "new_sha256": "7b1aba56534b57bb5399074fdf264d6c9e1b48200ab901418abc4cc01dafbfdf",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
