@@ -2,26 +2,156 @@
   "word_id": "ox3000-begin",
   "word": "begin",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/bɪˈɡɪn/",
+  "syllables": [
+    "be",
+    "gin"
+  ],
+  "display_word": "begin",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 2,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "begin-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To start to happen or exist.",
+      "definition_zh": "开始；发生",
+      "grammar_zh": "活动、课程、事件可作主语。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一条时间线起点有蓝色发光标记，表示活动开始。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The class begins at nine.",
+          "zh": "课程九点开始。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The movie will begin soon.",
+          "zh": "电影马上开始。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The meeting began on time.",
+          "zh": "会议按时开始了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The game begins after lunch.",
+          "zh": "比赛在午饭后开始。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "When does the show begin?",
+          "zh": "演出什么时候开始？",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "begin-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To start doing something.",
+      "definition_zh": "开始做；着手做",
+      "grammar_zh": "begin to do / begin doing。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一名学生刚开始在空白练习纸上写第一行，蓝色笔突出。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I will begin my work now.",
+          "zh": "我现在开始工作。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She began to read the book.",
+          "zh": "她开始读这本书。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "began to read",
+              "phrase": "began to read",
+              "zh": "开始读"
+            }
+          ]
+        },
+        {
+          "en": "He began learning to swim.",
+          "zh": "他开始学习游泳。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Let us begin with an easy question.",
+          "zh": "我们从一个简单问题开始吧。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "begin with",
+              "phrase": "begin with",
+              "zh": "从……开始"
+            }
+          ]
+        },
+        {
+          "en": "They began to build a house.",
+          "zh": "他们开始建房子。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "begin",
+      "begins",
+      "began",
+      "begun",
+      "beginning"
+    ],
+    "note_zh": "不规则动词；begin to do 或 begin doing。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "start",
+      "meaning_zh": "开始"
+    },
+    {
+      "word": "end",
+      "meaning_zh": "结束"
+    }
+  ],
   "source_entries": [
     {
       "entry": "begin",
@@ -29,7 +159,490 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B IH0 G IH1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 48,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "start": [
+        "start"
+      ],
+      "to": [
+        "to"
+      ],
+      "happen": [
+        "happen"
+      ],
+      "or": [
+        "or"
+      ],
+      "exist": [
+        "exist"
+      ],
+      "The": [
+        "the"
+      ],
+      "class": [
+        "class"
+      ],
+      "begins": [
+        "begin"
+      ],
+      "at": [
+        "at"
+      ],
+      "nine": [
+        "nine"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "will": [
+        "will"
+      ],
+      "begin": [
+        "begin"
+      ],
+      "soon": [
+        "soon"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "began": [
+        "begin"
+      ],
+      "on": [
+        "on"
+      ],
+      "time": [
+        "time"
+      ],
+      "game": [
+        "game"
+      ],
+      "after": [
+        "after"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "When": [
+        "when"
+      ],
+      "does": [
+        "do"
+      ],
+      "the": [
+        "the"
+      ],
+      "show": [
+        "show"
+      ],
+      "doing": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "I": [
+        "i"
+      ],
+      "my": [
+        "my"
+      ],
+      "work": [
+        "work"
+      ],
+      "now": [
+        "now"
+      ],
+      "She": [
+        "she"
+      ],
+      "read": [
+        "read"
+      ],
+      "book": [
+        "book"
+      ],
+      "He": [
+        "he"
+      ],
+      "learning": [
+        "learning"
+      ],
+      "swim": [
+        "swim"
+      ],
+      "Let": [
+        "let"
+      ],
+      "us": [
+        "us"
+      ],
+      "with": [
+        "with"
+      ],
+      "an": [
+        "an"
+      ],
+      "easy": [
+        "easy"
+      ],
+      "question": [
+        "question"
+      ],
+      "They": [
+        "they"
+      ],
+      "build": [
+        "build"
+      ],
+      "a": [
+        "a"
+      ],
+      "house": [
+        "house"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"begin\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "begin",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The class begins at nine.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The movie will begin soon.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The meeting began on time.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The game begins after lunch.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -21.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "When does the show begin?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -19.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I will begin my work now.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.21,
+        "rms_dbfs": -21.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She began to read the book.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He began learning to swim.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -17.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Let us begin with an easy question.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.28,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "They began to build a house.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/b/begin/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 22365,
+          "original_sha256": "d8b31c825dea175e7f872e3598d54128b2cb07d62a29bf60162389a832a68a4e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 58.6466,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 12850,
+          "new_sha256": "5ce2fc56b6236efbaebe328878e9cf34b116d65af0fb5782bc6ad03ccdfc9ea9",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "740fb82e0debcc5c7dff831cb5be26bcf33c95d303221775c21364f515159d36",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9763,
+          "correlation": 0.994208,
+          "rms_delta_db": -0.4832,
+          "peak": 0.71708,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "fb693054cd76af1b3bd47e37a8fb30d75ceabd63a56a05332aaebba79e6aa2f9",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "530ab50c7df1408f65103289cec5be5943c1e81f5e6dc558343f8448fe5388bd",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1713,
+          "correlation": 0.996029,
+          "rms_delta_db": -0.4782,
+          "peak": 0.69848,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "5e320976b56586def00cea8dbdbbb86d7016af5a9dfc59eb99810876a6237b07",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "46a066fabed73979de45632a15d38702720ba631f78005406be867e3cebd642c",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.8841,
+          "correlation": 0.997765,
+          "rms_delta_db": -0.4683,
+          "peak": 0.69125,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "f415ae33de95db375074d4d3081d7ad1df5416e86d1518508ee8315b484fa193",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "a87400defba4568373701610e62036c5d68db4b04ce813ec2662381cbf5a0262",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.948,
+          "correlation": 0.996707,
+          "rms_delta_db": -0.443,
+          "peak": 0.70496,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "0e0831895fec6c4d44b56edcace0db2fdd7032c9d47ab9defb87fb910b78e1dd",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "be83a749a0daa52e91ed9bbb69aa0c14b8a0ff72939751c7000bbbd43ed0f3ba",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1406,
+          "correlation": 0.995807,
+          "rms_delta_db": -0.4466,
+          "peak": 0.69223,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "93c758cb3fe66b0b0ab7c7504e6e1f11f0dbc6a61554d1c872d9dc4332755409",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 98261,
+          "original_sha256": "c40478a3aa1d246c18c3953a1a51187ac07912501cd9b5317e30b29ab00243ed",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.2316,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 55458,
+          "new_sha256": "9474d829ebbe98d6b40a97ee7036d024331a97e0ccfddbd1503cec15600d7ca8",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "bba1812d882df21a142276d3e5dd69885cadd3b791311fc300d88b939dc1ccde",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3081,
+          "correlation": 0.996961,
+          "rms_delta_db": -0.4289,
+          "peak": 0.77498,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "2759cf64bce1cc625358c673a4f5f112cd02089508e632bdc4934276a664f528",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "b852c5c215ea0f0b4e4b64b112fa4f8a7ff5c4d14c5d7736fd583cfb01b96a52",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0528,
+          "correlation": 0.995701,
+          "rms_delta_db": -0.4526,
+          "peak": 0.70692,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "18aec5d16243c420284c7b76b7f36646c36b78cc166c6f70573fab97ca06792f",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "d01e3f700232f9ddb1fcac130a5b1b7674ada8c460aa6d243b6e8d4fa174eaed",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3841,
+          "correlation": 0.994587,
+          "rms_delta_db": -0.4404,
+          "peak": 0.69104,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "264e8051b1d2cfa1dde1d976c3a654640cea2c0ca5c88041c230e099ce729d21",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "ae950599ce52fdb0b60bc5262e1489f0d039d90d51f95b30a6576c3c85ea044d",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2218,
+          "correlation": 0.995909,
+          "rms_delta_db": -0.4469,
+          "peak": 0.68547,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "e7bc1786b7688d219a496d33711e17f47c849edd042f5258872c4a3b1aa2d48e",
+          "changed": true
+        },
+        {
+          "path": "words/b/begin/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "13aec12ab86acba12a92d81035129b4e4bc0f17edb5ae172fabddb3dfc76150c",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7826,
+          "correlation": 0.994926,
+          "rms_delta_db": -0.3765,
+          "peak": 0.69794,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "5aecc8c5f331b95fc4cebcaf8d74759a96dfe1d05e4e811762f111dff5744adb",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
