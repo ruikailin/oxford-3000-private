@@ -2,26 +2,149 @@
   "word_id": "ox3000-prove",
   "word": "prove",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/pruv/",
+  "syllables": [
+    "prove"
+  ],
+  "display_word": "prove",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "prove-01",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To show that something is true by using facts or evidence.",
+      "definition_zh": "证明；证实",
+      "grammar_zh": "prove that；prove something to someone。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "科学家用测试结果和蓝色对号证实事实。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you prove that it is true?",
+          "zh": "你能证明这是真的吗？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The test proved that the water was safe.",
+          "zh": "测试证明水是安全的。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She can prove her answer.",
+          "zh": "她能证明自己的答案。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The facts prove his point.",
+          "zh": "事实证明了他的观点。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "You need to prove your story.",
+          "zh": "你需要证明你的说法。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "prove-02",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To be found to have a particular quality after some time or use.",
+      "definition_zh": "结果是；被证明是",
+      "grammar_zh": "prove useful；prove to be difficult。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "工人试用蓝色工具修好椅子，说明工具很有用。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The new tool proved useful.",
+          "zh": "新工具证明很有用。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "proved useful",
+              "phrase": "proved useful",
+              "zh": "结果很有用"
+            }
+          ]
+        },
+        {
+          "en": "The trip proved to be easy.",
+          "zh": "这次旅行结果很轻松。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The plan proved successful.",
+          "zh": "这个计划最终取得了成功。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The job proved more difficult than we thought.",
+          "zh": "这项工作结果比我们想的更难。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her advice proved to be right.",
+          "zh": "她的建议后来证明是正确的。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "prove",
+      "proves",
+      "proved",
+      "proven",
+      "proving"
+    ],
+    "note_zh": "prove + 名词或 that 从句表示证实；prove (to be) + 形容词表示结果是。过去分词 proved 或 proven。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "proof",
+      "meaning_zh": "证据"
+    },
+    {
+      "word": "show",
+      "meaning_zh": "显示"
+    }
+  ],
   "source_entries": [
     {
       "entry": "prove",
@@ -29,7 +152,523 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): P R UW1 V. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 59,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "show": [
+        "show"
+      ],
+      "that": [
+        "that"
+      ],
+      "something": [
+        "something"
+      ],
+      "is": [
+        "be"
+      ],
+      "true": [
+        "true"
+      ],
+      "by": [
+        "by"
+      ],
+      "using": [
+        "use"
+      ],
+      "facts": [
+        "fact"
+      ],
+      "or": [
+        "or"
+      ],
+      "evidence": [
+        "evidence"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "prove": [
+        "prove"
+      ],
+      "it": [
+        "it"
+      ],
+      "The": [
+        "the"
+      ],
+      "test": [
+        "test"
+      ],
+      "proved": [
+        "prove"
+      ],
+      "the": [
+        "the"
+      ],
+      "water": [
+        "water"
+      ],
+      "was": [
+        "be"
+      ],
+      "safe": [
+        "safe"
+      ],
+      "She": [
+        "she"
+      ],
+      "can": [
+        "can"
+      ],
+      "her": [
+        "her"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "his": [
+        "his"
+      ],
+      "point": [
+        "point"
+      ],
+      "You": [
+        "you"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "your": [
+        "your"
+      ],
+      "story": [
+        "story"
+      ],
+      "be": [
+        "be"
+      ],
+      "found": [
+        "found"
+      ],
+      "have": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "quality": [
+        "quality"
+      ],
+      "after": [
+        "after"
+      ],
+      "some": [
+        "some"
+      ],
+      "time": [
+        "time"
+      ],
+      "use": [
+        "use"
+      ],
+      "new": [
+        "new"
+      ],
+      "tool": [
+        "tool"
+      ],
+      "useful": [
+        "useful"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "easy": [
+        "easy"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "successful": [
+        "successful"
+      ],
+      "job": [
+        "job"
+      ],
+      "more": [
+        "more"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "than": [
+        "than"
+      ],
+      "we": [
+        "we"
+      ],
+      "thought": [
+        "thought"
+      ],
+      "Her": [
+        "her"
+      ],
+      "advice": [
+        "advice"
+      ],
+      "right": [
+        "right"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"prove\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "prove",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -17.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Can you prove that it is true?",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The test proved that the water was safe.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She can prove her answer.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The facts prove his point.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "You need to prove your story.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.29,
+        "rms_dbfs": -17.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The new tool proved useful.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -17.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The trip proved to be easy.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The plan proved successful.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The job proved more difficult than we thought.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Her advice proved to be right.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.4,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/p/prove/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 215470,
+          "original_sha256": "302cc9b4dac716423da30ade86786312fbc3a0cd4f6d14cebf727e3af6521598",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.1222,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 123108,
+          "new_sha256": "6e328170501471414ee045a33aa3519c5bb7a4603363f315ad8c335723764eda",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "40b22a9a83bd870b4912f61070232b086da32fcb1d91993564e32c93e7d1aa68",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0223,
+          "correlation": 0.996856,
+          "rms_delta_db": -0.4444,
+          "peak": 0.71454,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "d398f11d53422d61432326bd4b703cdb04a42ec4c8f7282a377eb45c1909684b",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "02d783490a72a4f56f08e93bf30b6f01dee820a0ef580068c3ef0873fd6b9edb",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0277,
+          "correlation": 0.995692,
+          "rms_delta_db": -0.4523,
+          "peak": 0.69617,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "86191d762e32c5dacb9c376f18914a325a0272630940847fd00b73515b33731a",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "2149a02a03ce570280f5a97cf8ab2f81aeb733f717f6e2a831ea9302695edaff",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1075,
+          "correlation": 0.995871,
+          "rms_delta_db": -0.4624,
+          "peak": 0.70292,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "520087675c03999bc8433541973103c483e9499e06c0850751a7645698ebb817",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "9b38a6fe9750085d3118260ebc9390c55c187493521b9b1ac8a995fde4e40541",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3888,
+          "correlation": 0.996083,
+          "rms_delta_db": -0.4274,
+          "peak": 0.68773,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "805f4c14a005a554577489ee9e800407f1f7908a0e934e3842835f45926a542a",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "23a3d777a56a77aabd09acb250c0c031099964328893756a1ee696e79673e39e",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0056,
+          "correlation": 0.996923,
+          "rms_delta_db": -0.4597,
+          "peak": 0.6846,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "c99c65c855ea2c54b7c05bca49e7a98e3bba067fb6b42a820956e8f6e3345f9e",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 193442,
+          "original_sha256": "fabe37e0680d17d341adaf2c747aaff83a74d3ea18c3944353e69f7770bda602",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.9751,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 111212,
+          "new_sha256": "885c26edf7e015d3b6ff0e421f9cd794fba84b681e50c18bf1588281f94d9e3a",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "f4844b6018a6b2efec25c4954e605c57556759dd4683d6e99bf47ac2c5bdd9d0",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8795,
+          "correlation": 0.995798,
+          "rms_delta_db": -0.4972,
+          "peak": 0.72162,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "643260bc8131d39d9c06aa776f6b461c12617ee7674e7c0662d983cac1d75faf",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "ae00f4e57a3b69939c270fbe5894d28e407ebdddf4b847b24a0e71a434438f7a",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2298,
+          "correlation": 0.995853,
+          "rms_delta_db": -0.4264,
+          "peak": 0.72907,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "5d8ce34b1896a51947e09ceb96b7132d5c3cbd7203f7c155519b343e00f69c9e",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "8d8beb1cdd7cfe120d5e72eac3e04a4943109e718ffe12acf8c8a503bd60f402",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6389,
+          "correlation": 0.996443,
+          "rms_delta_db": -0.446,
+          "peak": 0.71057,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "d55848ce8511c97cb2e5f894eff3ed8ffdb93aeccbd4b3c8477b1af5a7b50676",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21740,
+          "original_sha256": "4029fa9548c1e2d488d68a979761f261cbedd869ec54fde720fb12bf503a36f0",
+          "duration_ms": 2633.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7572,
+          "correlation": 0.996525,
+          "rms_delta_db": -0.4459,
+          "peak": 0.70236,
+          "method": "mp3_48",
+          "new_bytes": 16364,
+          "new_sha256": "48ccbf03cd6d120bbe9121406c68fc6980e4c373d6cd13badfdec7b8eb464dc0",
+          "changed": true
+        },
+        {
+          "path": "words/p/prove/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "d8a133b43f915de6e8ca7e3d11523648e484f76ac27d36684c541f089afc9a71",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4525,
+          "correlation": 0.994949,
+          "rms_delta_db": -0.465,
+          "peak": 0.67573,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "dcfe80285cc375a3ffdb84210e8632236406bc54b533599ea804360d495fde4a",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
