@@ -2,26 +2,158 @@
   "word_id": "ox3000-fruit",
   "word": "fruit",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/frut/",
+  "syllables": [
+    "fruit"
+  ],
+  "display_word": "fruit",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "fruit-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The part of a plant that contains seeds and is often sweet and eaten as food.",
+      "definition_zh": "水果；果实",
+      "grammar_zh": "fresh fruit；a piece of fruit。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色篮子里有苹果、香蕉、橙子等水果。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I eat fruit every day.",
+          "zh": "我每天吃水果。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She bought some fresh fruit.",
+          "zh": "她买了一些新鲜水果。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Would you like a piece of fruit?",
+          "zh": "你想吃一块水果吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "piece of fruit",
+              "phrase": "piece of fruit",
+              "zh": "一块水果"
+            }
+          ]
+        },
+        {
+          "en": "The tree has small green fruits.",
+          "zh": "这棵树结了小小的绿色果实。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This fruit tastes very sweet.",
+          "zh": "这种水果味道很甜。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "fruit-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A good result that comes from effort or work.",
+      "definition_zh": "成果；结果（比喻）",
+      "grammar_zh": "the fruits of hard work；bear fruit。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "人树下收获蓝色果实，象征辛勤努力的成果。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We are enjoying the fruits of our work.",
+          "zh": "我们正享受自己的劳动成果。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fruits of our work",
+              "phrase": "fruits of our work",
+              "zh": "劳动成果"
+            }
+          ]
+        },
+        {
+          "en": "Their hard work finally bore fruit.",
+          "zh": "他们的努力终于有了成果。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Success is the fruit of many years of work.",
+          "zh": "成功是多年工作的成果。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She shared the fruits of her effort.",
+          "zh": "她分享了自己努力的成果。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The plan began to bear fruit.",
+          "zh": "这个计划开始见效。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "bear fruit",
+              "phrase": "bear fruit",
+              "zh": "取得成果"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "fruit",
+      "fruits"
+    ],
+    "note_zh": "名词，泛指水果通常不可数；指不同种类或单个植物果实时可数；比喻成果时常用 fruits。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "apple",
+      "meaning_zh": "苹果"
+    },
+    {
+      "word": "vegetable",
+      "meaning_zh": "蔬菜"
+    }
+  ],
   "source_entries": [
     {
       "entry": "fruit",
@@ -29,7 +161,532 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F R UW1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 62,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "part": [
+        "part"
+      ],
+      "of": [
+        "of"
+      ],
+      "a": [
+        "a"
+      ],
+      "plant": [
+        "plant"
+      ],
+      "that": [
+        "that"
+      ],
+      "contains": [
+        "contain"
+      ],
+      "seeds": [
+        "seed"
+      ],
+      "and": [
+        "and"
+      ],
+      "is": [
+        "be"
+      ],
+      "often": [
+        "often"
+      ],
+      "sweet": [
+        "sweet"
+      ],
+      "eaten": [
+        "eat"
+      ],
+      "as": [
+        "as"
+      ],
+      "food": [
+        "food"
+      ],
+      "I": [
+        "i"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "fruit": [
+        "fruit"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "some": [
+        "some"
+      ],
+      "fresh": [
+        "fresh"
+      ],
+      "Would": [
+        "would"
+      ],
+      "you": [
+        "you"
+      ],
+      "like": [
+        "like"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "has": [
+        "have"
+      ],
+      "small": [
+        "small"
+      ],
+      "green": [
+        "green"
+      ],
+      "fruits": [
+        "fruit"
+      ],
+      "This": [
+        "this"
+      ],
+      "tastes": [
+        "taste"
+      ],
+      "very": [
+        "very"
+      ],
+      "A": [
+        "a"
+      ],
+      "good": [
+        "good"
+      ],
+      "result": [
+        "result"
+      ],
+      "comes": [
+        "come"
+      ],
+      "from": [
+        "from"
+      ],
+      "effort": [
+        "effort"
+      ],
+      "or": [
+        "or"
+      ],
+      "work": [
+        "work"
+      ],
+      "We": [
+        "we"
+      ],
+      "are": [
+        "be"
+      ],
+      "enjoying": [
+        "enjoy"
+      ],
+      "the": [
+        "the"
+      ],
+      "our": [
+        "our"
+      ],
+      "Their": [
+        "their"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "finally": [
+        "finally"
+      ],
+      "bore": [
+        "bear"
+      ],
+      "Success": [
+        "success"
+      ],
+      "many": [
+        "many"
+      ],
+      "years": [
+        "year"
+      ],
+      "shared": [
+        "share"
+      ],
+      "her": [
+        "her"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "began": [
+        "begin"
+      ],
+      "to": [
+        "to"
+      ],
+      "bear": [
+        "bear"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"fruit\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "fruit",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I eat fruit every day.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.53,
+        "rms_dbfs": -20.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She bought some fresh fruit.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Would you like a piece of fruit?",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -20.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The tree has small green fruits.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "This fruit tastes very sweet.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.53,
+        "rms_dbfs": -20.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We are enjoying the fruits of our work.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -18.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Their hard work finally bore fruit.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -20.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Success is the fruit of many years of work.",
+        "duration_sec": 2.825,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -17.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She shared the fruits of her effort.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -19.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The plan began to bear fruit.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -20.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/f/fruit/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 125717,
+          "original_sha256": "de50405f909371c61db530cab979fe1c98f493208328ecce1c9a868833f52c28",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.1654,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 66634,
+          "new_sha256": "4112f76b04de6f69fd72c526b79e2c1830ec9cfb7003f4b51368b39850fd53b7",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "5eca7816f2739112ad990e87ba7ab0b33a64fba5168a5365b546ae3934c43bf2",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7098,
+          "correlation": 0.996364,
+          "rms_delta_db": -0.4247,
+          "peak": 0.66592,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "afb8470cd353de80d92451a4362dec17651d15e36b018c351b1ee75d2211a8ca",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "dee5e7c9b8aed826690352f929a89323efbf6432e5bb45557f7ab14989e8518c",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2209,
+          "correlation": 0.996085,
+          "rms_delta_db": -0.4601,
+          "peak": 0.70986,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "271bbda98d3b5b585ff63e8583f37ba9f18cdd45eb027d773d1c30048977abb5",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "00c32342d242ff15f09d763e41eed23b1057fca9b983bcf68d27d91ba81652d5",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.283,
+          "correlation": 0.997177,
+          "rms_delta_db": -0.4499,
+          "peak": 0.71004,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "83f733044e5c5bddbc0eec094380f9e1aeb2723b9e3b1dcc74dcfa3b3574da7c",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "6ad48060e9ed40b3ffe3675e0ac193d8c944dfaced57d1ab2e9d487cd2a97473",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5316,
+          "correlation": 0.996233,
+          "rms_delta_db": -0.4384,
+          "peak": 0.71012,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "70f028825925f7e576c6dfa8143caca4ba9eec98b8f124ce5750a861d738e456",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "a2df9a33e7cdc8ad2eef36bb895bd1e34c9adb9f4a66d3e2684710f2ddd613ac",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8764,
+          "correlation": 0.995401,
+          "rms_delta_db": -0.4355,
+          "peak": 0.66618,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "bf16e0c3bb96b20ae9d5ab6b8b6cc80ff38611f411682a0d7085fe34d68148a1",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 169453,
+          "original_sha256": "39223a22334d9ea97e151a72091a75c3bd85d0023bef5f0a4fb8f50f918f969d",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.016,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 85603,
+          "new_sha256": "db99567af7344defc8b72f4f939c469175257974b6b8f6e9cdd6ccb028328dc8",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "22359e0bd39d0b2f2ad1379bb7528d5eaf241e1c7109ca2e68691287442dcca7",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6221,
+          "correlation": 0.997374,
+          "rms_delta_db": -0.4425,
+          "peak": 0.69938,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "d25e991f3d4c4e9965957ed14bdb1537285129657fa667ae18634d966e30e60b",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "d38532c4b0cdc9405a8c51b7f6dc8b899c300a6fee492b750df5f8005296c3d3",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.0992,
+          "correlation": 0.997721,
+          "rms_delta_db": -0.4308,
+          "peak": 0.69794,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "365d315d5f544bfe5641bb0802589dffb903d057babe88747982bc87c3a230fc",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 23276,
+          "original_sha256": "cddb1338c9f518258cebadda9712813dadae7d74e9cd26bd15faf5e13180874b",
+          "duration_ms": 2825.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9069,
+          "correlation": 0.996684,
+          "rms_delta_db": -0.4428,
+          "peak": 0.70709,
+          "method": "mp3_48",
+          "new_bytes": 17516,
+          "new_sha256": "dea6d04d9e61ae07e64389ea6db8e96898f99a07dbe6bd915a14c589a5ef3e0c",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "ffa7681f1dc99e983f34003a92751f550a4e7f7058dd03e25d959beca877a2f3",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8056,
+          "correlation": 0.995121,
+          "rms_delta_db": -0.4005,
+          "peak": 0.69735,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "bdf19960b50cd7ee6b82d8e532dd16805599ea636268ae148ec4853174410948",
+          "changed": true
+        },
+        {
+          "path": "words/f/fruit/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "3e5ac04b0e4ec1f7a2351949b9a4dfb1fa0b152b628aae9be1d640f72660da53",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0475,
+          "correlation": 0.996763,
+          "rms_delta_db": -0.4374,
+          "peak": 0.7176,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "84f36e68d9eba247da9f47eb51d35fd5d65dcc707fb8906d773d058911a9899a",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

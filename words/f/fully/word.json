@@ -2,26 +2,101 @@
   "word_id": "ox3000-fully",
   "word": "fully",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈfʊli/",
+  "syllables": [
+    "ful",
+    "ly"
+  ],
+  "display_word": "fully",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "fully-01",
+      "pos": "adv.",
+      "level": "B2",
+      "pos_zh": "副词",
+      "definition_en": "Completely or as much as possible.",
+      "definition_zh": "完全地；充分地",
+      "grammar_zh": "fully understand；fully prepared。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色进度条完整填满，旁边黑白空框对比。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I fully understand your problem.",
+          "zh": "我完全理解你的问题。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "fully understand",
+              "phrase": "fully understand",
+              "zh": "完全理解"
+            }
+          ]
+        },
+        {
+          "en": "The room is fully booked.",
+          "zh": "房间已经全部订满。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is fully prepared for the test.",
+          "zh": "她为考试做好了充分准备。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The door is fully open.",
+          "zh": "门完全打开了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The machine is fully repaired.",
+          "zh": "机器已经完全修好。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "fully"
+    ],
+    "note_zh": "副词，表示完全地、充分地；full＋-ly，full 加 -ly 后只保留两个相连的 l，拼作 fully。。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "full",
+      "meaning_zh": "满的"
+    },
+    {
+      "word": "completely",
+      "meaning_zh": "完全地"
+    }
+  ],
   "source_entries": [
     {
       "entry": "fully",
@@ -29,7 +104,266 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): F UH1 L IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 23,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Completely": [
+        "completely"
+      ],
+      "or": [
+        "or"
+      ],
+      "as": [
+        "as"
+      ],
+      "much": [
+        "much"
+      ],
+      "possible": [
+        "possible"
+      ],
+      "I": [
+        "i"
+      ],
+      "fully": [
+        "fully"
+      ],
+      "understand": [
+        "understand"
+      ],
+      "your": [
+        "your"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "The": [
+        "the"
+      ],
+      "room": [
+        "room"
+      ],
+      "is": [
+        "be"
+      ],
+      "booked": [
+        "book"
+      ],
+      "She": [
+        "she"
+      ],
+      "prepared": [
+        "prepared"
+      ],
+      "for": [
+        "for"
+      ],
+      "the": [
+        "the"
+      ],
+      "test": [
+        "test"
+      ],
+      "door": [
+        "door"
+      ],
+      "open": [
+        "open"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "repaired": [
+        "repair"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"fully\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "fully",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -20.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I fully understand your problem.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -21.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The room is fully booked.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -19.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She is fully prepared for the test.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The door is fully open.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -19.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The machine is fully repaired.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -17.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/f/fully/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 36971,
+          "original_sha256": "900132e358cb6c90992afce4f4309447ac63201921bafd00b0e75b0ac69a0fc0",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 56.3083,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 24808,
+          "new_sha256": "aaffca030f74b1418fec398e0409fef2c140acbb178138e5d9f77480231b7801",
+          "changed": true
+        },
+        {
+          "path": "words/f/fully/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "6300718fd2296f7a75ab9b4d1c483288b2a98feee7f78bdc77e4e60e8da6ed23",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5806,
+          "correlation": 0.995069,
+          "rms_delta_db": -0.4693,
+          "peak": 0.75259,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "5d74adcfcb9857f116d3d0f82093930cc055ade4d0637776a9029c72a1ab1472",
+          "changed": true
+        },
+        {
+          "path": "words/f/fully/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "8b570d90d77c0ff60fb96f28604ccc4f2cea552b7ab753473e363b2893134973",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3719,
+          "correlation": 0.996121,
+          "rms_delta_db": -0.4476,
+          "peak": 0.71414,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "484c71e3f8079fc6664718143c65878ce8ef925bbc5fe7edd32fe1aa902b0f1b",
+          "changed": true
+        },
+        {
+          "path": "words/f/fully/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "3b624c0c8c5b00716f9acec89432c45dc67336e7df27e0e5c2092a33b73cd232",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4568,
+          "correlation": 0.996223,
+          "rms_delta_db": -0.446,
+          "peak": 0.71042,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "c3bf61c69dd4eb27d51848ff0f6153232042038e24ac4f50fd23a9e59c89025a",
+          "changed": true
+        },
+        {
+          "path": "words/f/fully/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "2bca69cf6333bde352502a418d66463410c0cace338296710eaaf5a7f4d45bfe",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0294,
+          "correlation": 0.995644,
+          "rms_delta_db": -0.4471,
+          "peak": 0.72724,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "64865f59ec5112011b0abe31f0b51f4cb63e84e1e7644e6cf87538bd5bdd731b",
+          "changed": true
+        },
+        {
+          "path": "words/f/fully/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "872a58ed5819695ba4947cce7cd5f7a2f05030479ab6d01c00873b2234a67ed1",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3708,
+          "correlation": 0.996126,
+          "rms_delta_db": -0.4503,
+          "peak": 0.70035,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "fb82309c06918dcf08a49297ec692dcb106fa748f392096f7676dc4b51d5970c",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
