@@ -2,26 +2,94 @@
   "word_id": "ox3000-sheep",
   "word": "sheep",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ʃip/",
+  "syllables": [
+    "sheep"
+  ],
+  "display_word": "sheep",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "sheep-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A farm animal with thick wool that is kept for its wool or meat.",
+      "definition_zh": "绵羊",
+      "grammar_zh": "a sheep；a group of sheep。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "草地上两只绵羊，其中一只用蓝色突出羊毛。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The sheep are in the field.",
+          "zh": "绵羊在田野里。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We saw three sheep on the farm.",
+          "zh": "我们在农场看见三只绵羊。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A sheep has thick wool.",
+          "zh": "绵羊有厚厚的羊毛。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The sheep eat grass.",
+          "zh": "绵羊吃草。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He keeps sheep in the hills.",
+          "zh": "他在山上养绵羊。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "sheep"
+    ],
+    "note_zh": "可数名词，单复数同形；one sheep, two sheep。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "wool",
+      "meaning_zh": "羊毛"
+    },
+    {
+      "word": "farm",
+      "meaning_zh": "农场"
+    }
+  ],
   "source_entries": [
     {
       "entry": "sheep",
@@ -29,7 +97,284 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): SH IY1 P. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 29,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "farm": [
+        "farm"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "with": [
+        "with"
+      ],
+      "thick": [
+        "thick"
+      ],
+      "wool": [
+        "wool"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "kept": [
+        "keep"
+      ],
+      "for": [
+        "for"
+      ],
+      "its": [
+        "its"
+      ],
+      "or": [
+        "or"
+      ],
+      "meat": [
+        "meat"
+      ],
+      "The": [
+        "the"
+      ],
+      "sheep": [
+        "sheep"
+      ],
+      "are": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "field": [
+        "field"
+      ],
+      "We": [
+        "we"
+      ],
+      "saw": [
+        "see"
+      ],
+      "three": [
+        "three"
+      ],
+      "on": [
+        "on"
+      ],
+      "has": [
+        "have"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "grass": [
+        "grass"
+      ],
+      "He": [
+        "he"
+      ],
+      "keeps": [
+        "keep"
+      ],
+      "hills": [
+        "hill"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"sheep\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "sheep",
+        "duration_sec": 0.905,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -18.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The sheep are in the field.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -21.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We saw three sheep on the farm.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "A sheep has thick wool.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -21.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The sheep eat grass.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He keeps sheep in the hills.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/sheep/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 143636,
+          "original_sha256": "e0483cbba4cae58a44debbe280025593fd5436e552b48a186228a785db465b02",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.0651,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 72956,
+          "new_sha256": "68b749b73be8796ffedcb44af5545edd9d6bde314649b14c28254a47f8101395",
+          "changed": true
+        },
+        {
+          "path": "words/s/sheep/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "ee45537d349945bd53ad617bb75a629d618c6e548f19898ad522c71ade78e3ad",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1528,
+          "correlation": 0.994313,
+          "rms_delta_db": -0.4378,
+          "peak": 0.74689,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "1e405edbf2f252465d64258c8e35b73c8f44543a55c6783b3cebcaa4f4419dbd",
+          "changed": true
+        },
+        {
+          "path": "words/s/sheep/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "c5dcdc2ec808fb4fa7c48214f0e142aa558f860467620059f7862f7e79d463a5",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 17.9865,
+          "correlation": 0.992225,
+          "rms_delta_db": -0.4595,
+          "peak": 0.70463,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "3444a56cff4286792e82507ca907ffcdf549997b6c47b94b858c7856a4f252a2",
+          "changed": true
+        },
+        {
+          "path": "words/s/sheep/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13292,
+          "original_sha256": "f88b80e9c592b255e5c4a140cf43de6a6d502cd3b12382b55801067fb442a008",
+          "duration_ms": 1566.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1099,
+          "correlation": 0.994174,
+          "rms_delta_db": -0.4186,
+          "peak": 0.739,
+          "method": "mp3_48",
+          "new_bytes": 10028,
+          "new_sha256": "1b6ca169f04101fc76f1264588d31e9f27b2118eb416562861365016ebdda8b5",
+          "changed": true
+        },
+        {
+          "path": "words/s/sheep/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13292,
+          "original_sha256": "86fe75f0022337743f0e57e74d0277bb326f21a6d7348ce18b2f3a96eabd4374",
+          "duration_ms": 1566.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6921,
+          "correlation": 0.995423,
+          "rms_delta_db": -0.4711,
+          "peak": 0.69111,
+          "method": "mp3_48",
+          "new_bytes": 10028,
+          "new_sha256": "76ad7409772ec4f94e14114fbf999f1330b09b54c1fb76c339c439c0c20cabff",
+          "changed": true
+        },
+        {
+          "path": "words/s/sheep/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "7edcee122a413fa066b5c53e74d30b12fb2a1a668785a48799bab4bf6a31d815",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3344,
+          "correlation": 0.996028,
+          "rms_delta_db": -0.437,
+          "peak": 0.70673,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "109d629082d73ef99bf2194310ae2dccefd2c46becaef94088562f4a03b6a6f0",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

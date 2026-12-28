@@ -2,26 +2,146 @@
   "word_id": "ox3000-shelf",
   "word": "shelf",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ʃɛlf/",
+  "syllables": [
+    "shelf"
+  ],
+  "display_word": "shelf",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "shelf-01",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A flat board fixed to a wall or inside a piece of furniture, used to hold things.",
+      "definition_zh": "架子；搁板",
+      "grammar_zh": "on the shelf；top shelf。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "墙上蓝色搁板摆放着几本书。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Put the book on the shelf.",
+          "zh": "把书放在架子上。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the shelf",
+              "phrase": "on the shelf",
+              "zh": "在架子上"
+            }
+          ]
+        },
+        {
+          "en": "The cup is on the top shelf.",
+          "zh": "杯子在最上层架子上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need another shelf in the kitchen.",
+          "zh": "厨房需要再加一个搁板。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The store has shelves full of food.",
+          "zh": "商店的货架上摆满了食物。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He took a box from the shelf.",
+          "zh": "他从架子上取下一个盒子。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "shelf-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A wide flat area of land under the sea near the coast, before the sea becomes much deeper.",
+      "definition_zh": "大陆架；海底台地",
+      "grammar_zh": "the continental shelf。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "海底剖面中蓝色浅海覆盖靠近海岸的台地，外缘水深骤增。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The sea is not very deep over the shelf.",
+          "zh": "大陆架上的海水不是很深。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Fish live in the water above the shelf.",
+          "zh": "鱼生活在大陆架上方的水域。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The shelf lies near the coast.",
+          "zh": "大陆架位于海岸附近。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The water gets deeper beyond the shelf.",
+          "zh": "超过大陆架后水变深。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Scientists study the ocean floor near the shelf.",
+          "zh": "科学家研究大陆架附近的海底。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "shelf",
+      "shelves"
+    ],
+    "note_zh": "可数名词，复数为 shelves。常指搁板，也可表示海底的陆架。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "bookcase",
+      "meaning_zh": "书柜"
+    },
+    {
+      "word": "storage",
+      "meaning_zh": "储存"
+    }
+  ],
   "source_entries": [
     {
       "entry": "shelf",
@@ -29,7 +149,538 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): SH EH1 L F. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 64,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "flat": [
+        "flat"
+      ],
+      "board": [
+        "board"
+      ],
+      "fixed": [
+        "fixed"
+      ],
+      "to": [
+        "to"
+      ],
+      "a": [
+        "a"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "or": [
+        "or"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "furniture": [
+        "furniture"
+      ],
+      "used": [
+        "used"
+      ],
+      "hold": [
+        "hold"
+      ],
+      "things": [
+        "thing"
+      ],
+      "Put": [
+        "put"
+      ],
+      "the": [
+        "the"
+      ],
+      "book": [
+        "book"
+      ],
+      "on": [
+        "on"
+      ],
+      "shelf": [
+        "shelf"
+      ],
+      "The": [
+        "the"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "is": [
+        "be"
+      ],
+      "top": [
+        "top"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "another": [
+        "another"
+      ],
+      "in": [
+        "in"
+      ],
+      "kitchen": [
+        "kitchen"
+      ],
+      "store": [
+        "store"
+      ],
+      "has": [
+        "have"
+      ],
+      "shelves": [
+        "shelf"
+      ],
+      "full": [
+        "full"
+      ],
+      "food": [
+        "food"
+      ],
+      "He": [
+        "he"
+      ],
+      "took": [
+        "take"
+      ],
+      "box": [
+        "box"
+      ],
+      "from": [
+        "from"
+      ],
+      "wide": [
+        "wide"
+      ],
+      "area": [
+        "area"
+      ],
+      "land": [
+        "land"
+      ],
+      "under": [
+        "under"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "near": [
+        "near"
+      ],
+      "coast": [
+        "coast"
+      ],
+      "before": [
+        "before"
+      ],
+      "becomes": [
+        "become"
+      ],
+      "much": [
+        "much"
+      ],
+      "deeper": [
+        "deep"
+      ],
+      "not": [
+        "not"
+      ],
+      "very": [
+        "very"
+      ],
+      "deep": [
+        "deep"
+      ],
+      "over": [
+        "over"
+      ],
+      "Fish": [
+        "fish"
+      ],
+      "live": [
+        "live"
+      ],
+      "water": [
+        "water"
+      ],
+      "above": [
+        "above"
+      ],
+      "lies": [
+        "lie"
+      ],
+      "gets": [
+        "get"
+      ],
+      "beyond": [
+        "beyond"
+      ],
+      "Scientists": [
+        "scientist"
+      ],
+      "study": [
+        "study"
+      ],
+      "ocean": [
+        "ocean"
+      ],
+      "floor": [
+        "floor"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"shelf\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "shelf",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -20.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Put the book on the shelf.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -20.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The cup is on the top shelf.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -20.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We need another shelf in the kitchen.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.36,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The store has shelves full of food.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He took a box from the shelf.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -19.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The sea is not very deep over the shelf.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Fish live in the water above the shelf.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -18.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The shelf lies near the coast.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The water gets deeper beyond the shelf.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -19.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Scientists study the ocean floor near the shelf.",
+        "duration_sec": 2.847,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -20.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/shelf/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 83621,
+          "original_sha256": "d9ecd5081b62020a41f607a058df13d29cb50b1613672e9180394768b7c2153b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.8727,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 49143,
+          "new_sha256": "22c95a159145310432714a68c915fafdd3fee1a8e8a03fd6892b9ecf62a8f5db",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "bf44b24ab81d99d04ceabb6e3f41dcf0edb7c9b34c638003cbe3e3cac67a171a",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0352,
+          "correlation": 0.99675,
+          "rms_delta_db": -0.4233,
+          "peak": 0.71389,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "a50ae47d6eb260fc0c90288c22f4a0e5b4fa965a119c747e0bd2ae99b8b52668",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "030503973e923a62a3a13e7bc0b86247bf80e7bbb282e4e9317014338a143edd",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8184,
+          "correlation": 0.995318,
+          "rms_delta_db": -0.4386,
+          "peak": 0.69188,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "6c186a1185d2982aed6e90513a7fe8a55a4af171ed483646b12e7d2d9a1957e6",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "cfa7c2099cce2aaa47655128294ecc5bc04ee48bef1f7def5e4f486432ac9778",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2985,
+          "correlation": 0.996236,
+          "rms_delta_db": -0.4853,
+          "peak": 0.67951,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "d9fadc2fbb0bfcfee052eeb4c93faf03b1ed8e25c1176af0cd1dc7092737fb3c",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "9b0a057d61c190fd1aaa1b954140af4a14e2d6be40c95611046dd67d972c08d0",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0093,
+          "correlation": 0.995643,
+          "rms_delta_db": -0.451,
+          "peak": 0.69345,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "953d2a4a6a2bb4dd390082560f46602b57ad3ef85da5073fb73b509c82de6b74",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "c155ea146d141e170dcab91f9f17a2f113052e7a0ce8c46bcc98e45180ddcc16",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7106,
+          "correlation": 0.99652,
+          "rms_delta_db": -0.4428,
+          "peak": 0.71578,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "258915b18e6f24c740aa1376770f88e68bb4d8f45d20dc33d899fd44c48baa78",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 82564,
+          "original_sha256": "10de218a228cbed81909c5ee79924556aabe2ef14e7375bb89abc2cc02cf2c5f",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 56.0156,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 44661,
+          "new_sha256": "d71418acd2ca4892518b09f12fd15a3c9e1db496408278c8015dc999f6cc4d29",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 20588,
+          "original_sha256": "9ee262612b7cb57ea416e189330d56aa8dbdd4394b07138d294f183b55fde1c1",
+          "duration_ms": 2484.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.3439,
+          "correlation": 0.992706,
+          "rms_delta_db": -0.4362,
+          "peak": 0.71319,
+          "method": "mp3_48",
+          "new_bytes": 15500,
+          "new_sha256": "57bb49dbcba06cffa40866271ff6c3b44e30440ddfc1737d32cf25da17cc425d",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "bd4a9aae7a34d75fda845256ad3b36d3be12f344b18e4b927841848e9b4f9044",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8384,
+          "correlation": 0.996524,
+          "rms_delta_db": -0.4313,
+          "peak": 0.70621,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "d3da8b68de195a98937f9dba7954357208eab774d3eb4e6e4763b093b085e284",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "2891b8cca33e88fc9688b9b9f4c63bc8a6ad3ce0d2ff45c39c7978254f8cbfd6",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2384,
+          "correlation": 0.995861,
+          "rms_delta_db": -0.4351,
+          "peak": 0.70769,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "a5ecc61623f3d9be3396ea8090015c08f5ad0df8896b16e0754dc70654ba709c",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "8af7682aa3b8ec19865bd5f9b94f88ca0d6f3cb06e748f0c11f3eca8682894de",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7156,
+          "correlation": 0.99519,
+          "rms_delta_db": -0.4538,
+          "peak": 0.69095,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "863125b0cb8f696241b268bb8bd8d970c28e5cdea089c2702dd59ffd653db9e0",
+          "changed": true
+        },
+        {
+          "path": "words/s/shelf/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 23468,
+          "original_sha256": "b5629fce95f02145307ee4a1a3a5546bbf34e6947cf7542c1da850da982aeed2",
+          "duration_ms": 2846.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1504,
+          "correlation": 0.996817,
+          "rms_delta_db": -0.426,
+          "peak": 0.72056,
+          "method": "mp3_48",
+          "new_bytes": 17660,
+          "new_sha256": "4ecb19082c5dd14a1315292743128844054fc60a1edc4653624e84218aedc90b",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
