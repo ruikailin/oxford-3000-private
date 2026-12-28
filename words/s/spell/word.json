@@ -2,26 +2,200 @@
   "word_id": "ox3000-spell",
   "word": "spell",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/spɛl/",
+  "syllables": [
+    "spell"
+  ],
+  "display_word": "spell",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "spell-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To say or write the letters of a word in the correct order.",
+      "definition_zh": "拼写；拼读",
+      "grammar_zh": "spell a word；how do you spell。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "学生指向蓝色字母 CAT，旁边有猫的图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "How do you spell that word?",
+          "zh": "那个单词怎么拼写？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "How do you spell",
+              "phrase": "How do you spell",
+              "zh": "……怎么拼写"
+            }
+          ]
+        },
+        {
+          "en": "Can you spell your name?",
+          "zh": "你能拼写自己的名字吗？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She learned to spell new words.",
+          "zh": "她学会了拼写新单词。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He spelled my name wrong.",
+          "zh": "他拼错了我的名字。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please spell it for me.",
+          "zh": "请帮我拼写一下。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "spell-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "Used when a set of letters forms a particular word.",
+      "definition_zh": "（字母）拼成；组成（单词）",
+      "grammar_zh": "the letters spell。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "学生确认字母正确拼成 book，蓝色对号强调组合正确。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The letters in this line spell a word.",
+          "zh": "这一行字母拼成一个单词。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The first letters spell a name.",
+          "zh": "首字母拼成一个名字。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "These letters spell a word we know.",
+          "zh": "这些字母拼成我们认识的单词。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The letters on the card spell the word book.",
+          "zh": "卡片上的字母拼成 book。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Put the letters together to spell the word.",
+          "zh": "把字母放在一起拼成单词。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "spell-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To mean that a particular result, usually a bad one, is likely to happen.",
+      "definition_zh": "预示；意味着（常指坏结果）",
+      "grammar_zh": "spell trouble；spell the end of。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "计划上方有乌云和蓝色警示标记，表示预示麻烦。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This could spell trouble for us.",
+          "zh": "这可能给我们带来麻烦。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "spell trouble",
+              "phrase": "spell trouble",
+              "zh": "意味着麻烦"
+            }
+          ]
+        },
+        {
+          "en": "The news may spell the end of the project.",
+          "zh": "这消息可能意味着项目结束。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The loss of the money could spell disaster.",
+          "zh": "资金损失可能带来灾难。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Such a mistake can spell trouble.",
+          "zh": "这样的错误可能会带来麻烦。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A long delay could spell the end of our plan.",
+          "zh": "长时间的延误可能意味着我们的计划告终。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "spell",
+      "spells",
+      "spelled",
+      "spelt",
+      "spelling"
+    ],
+    "note_zh": "美式常用 spelled，spelt 也可用；动词表示拼写、字母构成单词或预示某结果。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "letter",
+      "meaning_zh": "字母"
+    },
+    {
+      "word": "word",
+      "meaning_zh": "单词"
+    }
+  ],
   "source_entries": [
     {
       "entry": "spell",
@@ -29,7 +203,726 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S P EH1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 77,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "say": [
+        "say"
+      ],
+      "or": [
+        "or"
+      ],
+      "write": [
+        "write"
+      ],
+      "the": [
+        "the"
+      ],
+      "letters": [
+        "letter"
+      ],
+      "of": [
+        "of"
+      ],
+      "a": [
+        "a"
+      ],
+      "word": [
+        "word"
+      ],
+      "in": [
+        "in"
+      ],
+      "correct": [
+        "correct"
+      ],
+      "order": [
+        "order"
+      ],
+      "How": [
+        "how"
+      ],
+      "do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "spell": [
+        "spell"
+      ],
+      "that": [
+        "that"
+      ],
+      "Can": [
+        "can"
+      ],
+      "your": [
+        "your"
+      ],
+      "name": [
+        "name"
+      ],
+      "She": [
+        "she"
+      ],
+      "learned": [
+        "learn"
+      ],
+      "to": [
+        "to"
+      ],
+      "new": [
+        "new"
+      ],
+      "words": [
+        "word"
+      ],
+      "He": [
+        "he"
+      ],
+      "spelled": [
+        "spell"
+      ],
+      "my": [
+        "my"
+      ],
+      "wrong": [
+        "wrong"
+      ],
+      "Please": [
+        "please"
+      ],
+      "it": [
+        "it"
+      ],
+      "for": [
+        "for"
+      ],
+      "me": [
+        "me"
+      ],
+      "Used": [
+        "used"
+      ],
+      "when": [
+        "when"
+      ],
+      "set": [
+        "set"
+      ],
+      "forms": [
+        "form"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "The": [
+        "the"
+      ],
+      "this": [
+        "this"
+      ],
+      "line": [
+        "line"
+      ],
+      "first": [
+        "first"
+      ],
+      "These": [
+        "this"
+      ],
+      "we": [
+        "we"
+      ],
+      "know": [
+        "know"
+      ],
+      "on": [
+        "on"
+      ],
+      "card": [
+        "card"
+      ],
+      "book": [
+        "book"
+      ],
+      "Put": [
+        "put"
+      ],
+      "together": [
+        "together"
+      ],
+      "mean": [
+        "mean"
+      ],
+      "result": [
+        "result"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "one": [
+        "one"
+      ],
+      "is": [
+        "be"
+      ],
+      "likely": [
+        "likely"
+      ],
+      "happen": [
+        "happen"
+      ],
+      "This": [
+        "this"
+      ],
+      "could": [
+        "could"
+      ],
+      "trouble": [
+        "trouble"
+      ],
+      "us": [
+        "us"
+      ],
+      "news": [
+        "news"
+      ],
+      "may": [
+        "may"
+      ],
+      "end": [
+        "end"
+      ],
+      "project": [
+        "project"
+      ],
+      "loss": [
+        "loss"
+      ],
+      "money": [
+        "money"
+      ],
+      "disaster": [
+        "disaster"
+      ],
+      "Such": [
+        "such"
+      ],
+      "mistake": [
+        "mistake"
+      ],
+      "can": [
+        "can"
+      ],
+      "A": [
+        "a"
+      ],
+      "long": [
+        "long"
+      ],
+      "delay": [
+        "delay"
+      ],
+      "our": [
+        "our"
+      ],
+      "plan": [
+        "plan"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"spell\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "spell",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -21.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "How do you spell that word?",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Can you spell your name?",
+        "duration_sec": 1.503,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -19.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She learned to spell new words.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.5,
+        "rms_dbfs": -19.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He spelled my name wrong.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Please spell it for me.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -20.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The letters in this line spell a word.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The first letters spell a name.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "These letters spell a word we know.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The letters on the card spell the word book.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -17.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Put the letters together to spell the word.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -18.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "This could spell trouble for us.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -20.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The news may spell the end of the project.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The loss of the money could spell disaster.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Such a mistake can spell trouble.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.41,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "A long delay could spell the end of our plan.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -17.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/spell/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 177830,
+          "original_sha256": "f5393b4d78cebe8836a09344626dc7b39b699f9bfa545ec9ff9c11fd3ab9386e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.0809,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 104360,
+          "new_sha256": "c03f5c89ab1ab290e1d8a562feab07b6c3e7bfcb97c974eede53739839f37e2e",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "922b0d1b0eb874670a61cdef6beb87665ea6ef33b87d948004e94245fddf7e5b",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0879,
+          "correlation": 0.994327,
+          "rms_delta_db": -0.4734,
+          "peak": 0.70036,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "1fb5e33724513450c97fea5056b466433709a2089e13e1b300e881e1b993adb7",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 12716,
+          "original_sha256": "39b93c5b313a6a8ad1c448d142b156acd29651682867c0711a9a701cbf13d47d",
+          "duration_ms": 1502.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8021,
+          "correlation": 0.99549,
+          "rms_delta_db": -0.4652,
+          "peak": 0.71239,
+          "method": "mp3_48",
+          "new_bytes": 9596,
+          "new_sha256": "c9243f4b9fd8c6e52c13a5722623a24abeb47cd0ab171b41d33106974cc9e1d4",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "7e18188d0732787e8fa936d7f816ebf857264e413ab6c580615c1bb6b569d0ed",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3316,
+          "correlation": 0.99467,
+          "rms_delta_db": -0.4615,
+          "peak": 0.66865,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "bb4247dad4b950834cd513bf9384d527bd7b150c43a76889661bfa8a347ef8d1",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "f896eeef5e332b574bbd5bf3fa29aa773d4917acd31b8cd8031aa08a2866a157",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1545,
+          "correlation": 0.994446,
+          "rms_delta_db": -0.4731,
+          "peak": 0.69675,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "e9f64548f799d4b8f54836d14d7c676c1548a0328b2f3000d3f1ccd97f26fcf6",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "230d1fb4325b72a18080898621609f52f23025d576aeb2f88c0d979fc5cf0b01",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5225,
+          "correlation": 0.994729,
+          "rms_delta_db": -0.3985,
+          "peak": 0.69772,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "559e62f60c0d46fdd33de9be982fcc11282bbc9ce655b5a63d51122caf354bd6",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 150868,
+          "original_sha256": "0977ca23b977724666f71a859da040a395d9146ba8f598bc36bf2d6530a5a23a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.0217,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 89771,
+          "new_sha256": "57dd779e2c53160bc42dbcb1ebe7448f046377033fd436a4f96b9c8b218641ab",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "42354bedaf202771eea87e1660fc44f3749855c221d1d8f4408c88bfac6e6afa",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2771,
+          "correlation": 0.995878,
+          "rms_delta_db": -0.4492,
+          "peak": 0.71368,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "42c0e30b13da46210d5800be42c93be81c290ed5f7a1d1064a0f6c068148958e",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "dc373a838c2db4579858cb05ee08c4115af74b80783305b08aa0f49e20210c38",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7099,
+          "correlation": 0.996617,
+          "rms_delta_db": -0.4712,
+          "peak": 0.70413,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "e27cae6b3c688a63fa61c8c17298e89c908178563dd72a3109b3da43b513a68f",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "ac90bf6f6c87e627e28154dd41f12e44f191776e9a30ea314b1b5d336d9f647e",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3749,
+          "correlation": 0.994681,
+          "rms_delta_db": -0.4608,
+          "peak": 0.69409,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "bb847db1aec0031a73f2430b977b19968451fc1f77c7bfed63a93e2fdd0a40dd",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20588,
+          "original_sha256": "5e21473d3de6ebbbfe686afe3f1412fb632889050eeb2396b99e094f4e9b8382",
+          "duration_ms": 2484.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8434,
+          "correlation": 0.995207,
+          "rms_delta_db": -0.4329,
+          "peak": 0.69534,
+          "method": "mp3_48",
+          "new_bytes": 15500,
+          "new_sha256": "02ec51c423585035d2d76222d52ed42b3b8c208c224b0c87773b65b54f1617fa",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "20cc6ca289abfd414b006e70c55fafae57a7d885b8d648a9f110cf356f14f511",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2729,
+          "correlation": 0.995848,
+          "rms_delta_db": -0.4371,
+          "peak": 0.69574,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "3b319fb004a044b59854badb2fa4986de0129795692b8df83adf313162dc87cb",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 134532,
+          "original_sha256": "812728195d586dec6d1288ee4af39d75bed615da35c70498ba2c8d0be0667c2a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.8054,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 84998,
+          "new_sha256": "160316885fdb5ce58b8d93f2bdd8b9a69ca4b34c098f357dac162510bb00e6f4",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "1f8cf8e7f3d7c7bc082544f4cf32722b7526a941d700fb1585dea9c9f8b7154a",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2727,
+          "correlation": 0.994557,
+          "rms_delta_db": -0.4386,
+          "peak": 0.70835,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "9ef6745e01b51ad7a4194f81a81e08dd9af71d6a68085f709df951146af8f276",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "3835f035a2bd9d8945e4d975893008f1c50c86e02a5174b9e3225d811404d69b",
+          "duration_ms": 2590.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.08,
+          "correlation": 0.996839,
+          "rms_delta_db": -0.436,
+          "peak": 0.74739,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "ec44b341bcd8d99ff8a1c3080bd48ecd4369f372f1663f2ce0ca568a67f75c69",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "94a5f05156d24bd6ab6563d3db54ecb4e03b7d06337dcc3639cf965d3bce28b7",
+          "duration_ms": 2569.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1481,
+          "correlation": 0.995761,
+          "rms_delta_db": -0.4464,
+          "peak": 0.70041,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "a89b91ee1d3bbd07f9abb5df62e7821fbd33eeba0436da1e29f6cdc92c1a32d4",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "895e3408075d228bc8444a9a35ed5e33876d9a8baa0605bdc2b2ef64efbae432",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8505,
+          "correlation": 0.995462,
+          "rms_delta_db": -0.4459,
+          "peak": 0.6755,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "55b94d938a704ad167b72bf40a86aeea95b631e165d9dbf515583a316ba6927d",
+          "changed": true
+        },
+        {
+          "path": "words/s/spell/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 22700,
+          "original_sha256": "14d21224452ed5555746a701f9c49eab8f5531b4bbd1799bb8d39f4dd169c6b3",
+          "duration_ms": 2740.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9307,
+          "correlation": 0.99379,
+          "rms_delta_db": -0.4407,
+          "peak": 0.69966,
+          "method": "mp3_48",
+          "new_bytes": 17084,
+          "new_sha256": "cf3f83596dc2eaf000451905c834dd6184ba4daecdb89b1f39962636262f4e65",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,27 +2,208 @@
   "word_id": "ox3000-speed",
   "word": "speed",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/spid/",
+  "syllables": [
+    "speed"
+  ],
+  "display_word": "speed",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "speed-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The rate at which someone or something moves or happens.",
+      "definition_zh": "速度；速率",
+      "grammar_zh": "at high speed；the speed of。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "速度表上的蓝色指针和刻度弧表示速度。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The car was moving at high speed.",
+          "zh": "汽车正在高速行驶。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "at high speed",
+              "phrase": "at high speed",
+              "zh": "高速地"
+            }
+          ]
+        },
+        {
+          "en": "What is the speed of the train?",
+          "zh": "火车的速度是多少？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The machine works at a low speed.",
+          "zh": "机器以低速运转。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need to reduce our speed.",
+          "zh": "我们需要降低速度。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She was surprised by the speed of his reply.",
+          "zh": "她对他回复的速度感到惊讶。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "speed-02",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To move or travel very quickly.",
+      "definition_zh": "快速移动；疾驰",
+      "grammar_zh": "speed along；speed past。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "汽车在道路上快速移动，蓝色速度线强调疾驰。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The train sped through the station.",
+          "zh": "火车飞快地驶过车站。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A car sped past us.",
+          "zh": "一辆汽车飞快驶过我们身旁。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "sped past",
+              "phrase": "sped past",
+              "zh": "飞快驶过"
+            }
+          ]
+        },
+        {
+          "en": "The boat sped across the lake.",
+          "zh": "小船飞快驶过湖面。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He sped down the road.",
+          "zh": "他沿道路飞速前进。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bus was speeding along the main road.",
+          "zh": "公交车正沿主路快速行驶。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "speed-03",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To make something happen faster or to begin to move faster.",
+      "definition_zh": "加速；加快",
+      "grammar_zh": "speed up。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "相同任务耗时由 10 分钟缩短到蓝色的 5 分钟，表示加快。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We need to speed up the work.",
+          "zh": "我们需要加快工作进度。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "speed up",
+              "phrase": "speed up",
+              "zh": "加快"
+            }
+          ]
+        },
+        {
+          "en": "The new machine speeds up the process.",
+          "zh": "新机器加快了流程。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She sped up to get to class on time.",
+          "zh": "她加快速度，以便准时到课堂。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This tool will speed up the job.",
+          "zh": "这个工具会加快工作进度。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The change helped speed up the search.",
+          "zh": "这一改变有助于加快搜索速度。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "speed",
+      "speeds",
+      "sped",
+      "speeded",
+      "speeding"
+    ],
+    "note_zh": "名词表示速度；动词表示高速移动、加快。过去式 sped 或 speeded；常用 speed up。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "fast",
+      "meaning_zh": "快"
+    },
+    {
+      "word": "rate",
+      "meaning_zh": "速率"
+    }
+  ],
   "source_entries": [
     {
       "entry": "speed",
@@ -35,7 +216,717 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S P IY1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 74,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "rate": [
+        "rate"
+      ],
+      "at": [
+        "at"
+      ],
+      "which": [
+        "which"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "or": [
+        "or"
+      ],
+      "something": [
+        "something"
+      ],
+      "moves": [
+        "move"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "car": [
+        "car"
+      ],
+      "was": [
+        "be"
+      ],
+      "moving": [
+        "move"
+      ],
+      "high": [
+        "high"
+      ],
+      "speed": [
+        "speed"
+      ],
+      "What": [
+        "what"
+      ],
+      "is": [
+        "be"
+      ],
+      "the": [
+        "the"
+      ],
+      "of": [
+        "of"
+      ],
+      "train": [
+        "train"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "works": [
+        "work"
+      ],
+      "a": [
+        "a"
+      ],
+      "low": [
+        "low"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "reduce": [
+        "reduce"
+      ],
+      "our": [
+        "our"
+      ],
+      "She": [
+        "she"
+      ],
+      "surprised": [
+        "surprised"
+      ],
+      "by": [
+        "by"
+      ],
+      "his": [
+        "his"
+      ],
+      "reply": [
+        "reply"
+      ],
+      "To": [
+        "to"
+      ],
+      "move": [
+        "move"
+      ],
+      "travel": [
+        "travel"
+      ],
+      "very": [
+        "very"
+      ],
+      "quickly": [
+        "quickly"
+      ],
+      "sped": [
+        "speed"
+      ],
+      "through": [
+        "through"
+      ],
+      "station": [
+        "station"
+      ],
+      "A": [
+        "a"
+      ],
+      "past": [
+        "past"
+      ],
+      "us": [
+        "us"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "across": [
+        "across"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "He": [
+        "he"
+      ],
+      "down": [
+        "down"
+      ],
+      "road": [
+        "road"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "speeding": [
+        "speed"
+      ],
+      "along": [
+        "along"
+      ],
+      "main": [
+        "main"
+      ],
+      "make": [
+        "make"
+      ],
+      "happen": [
+        "happen"
+      ],
+      "faster": [
+        "fast"
+      ],
+      "begin": [
+        "begin"
+      ],
+      "up": [
+        "up"
+      ],
+      "work": [
+        "work"
+      ],
+      "new": [
+        "new"
+      ],
+      "speeds": [
+        "speed"
+      ],
+      "process": [
+        "process"
+      ],
+      "get": [
+        "get"
+      ],
+      "class": [
+        "class"
+      ],
+      "on": [
+        "on"
+      ],
+      "time": [
+        "time"
+      ],
+      "This": [
+        "this"
+      ],
+      "tool": [
+        "tool"
+      ],
+      "will": [
+        "will"
+      ],
+      "job": [
+        "job"
+      ],
+      "change": [
+        "change"
+      ],
+      "helped": [
+        "help"
+      ],
+      "search": [
+        "search"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"speed\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "speed",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The car was moving at high speed.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -17.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "What is the speed of the train?",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -21.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The machine works at a low speed.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.29,
+        "rms_dbfs": -20.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We need to reduce our speed.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -21.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She was surprised by the speed of his reply.",
+        "duration_sec": 2.719,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The train sped through the station.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "A car sped past us.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -23.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The boat sped across the lake.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -21.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He sped down the road.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -18.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The bus was speeding along the main road.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We need to speed up the work.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The new machine speeds up the process.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.31,
+        "rms_dbfs": -18.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "She sped up to get to class on time.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "This tool will speed up the job.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The change helped speed up the search.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -20.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/speed/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 93065,
+          "original_sha256": "1e14f3fcfeb3e72897bc0a785c8c0f8a88c65db6cfcabfdc5f6d7975c0d021cd",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.9172,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 59173,
+          "new_sha256": "e9502243e75f5ab7ce0900d0941430f3dfdae867e7f671a5bd49389429c07624",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "d1ed7e8f30fa8c08aa9acf0f75ee1a36498bf79850b6f79eb89188f08dfffa03",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.0785,
+          "correlation": 0.997643,
+          "rms_delta_db": -0.4171,
+          "peak": 0.71796,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "f0be908a736ed6a67d2bdd386aca10dff7d72887df4d3917c16732b75b437a4c",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "22b913eaf0a1d42e9eb729e4adf5bfb5d22f5396618426c48da3e95159abf33d",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8261,
+          "correlation": 0.996787,
+          "rms_delta_db": -0.4694,
+          "peak": 0.69464,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "1f34cfdd4ce1016e75cd90dc49d2c862ca3ef8893cf19daf66e123bf58e32d95",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "0322be93eab4237e1b2bc5ea1d5e9be1993c3562c40f9b6da9af9c42d86fb936",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5346,
+          "correlation": 0.995054,
+          "rms_delta_db": -0.4666,
+          "peak": 0.68503,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "bd5c115e3b6ad4b4305214c4c74974e3a717e28fe853c9b1edac598464165ee4",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "13bceba8a892235e9ce4cefe2548651740205dae1231a6e4a5427d2e79fd2288",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0028,
+          "correlation": 0.996948,
+          "rms_delta_db": -0.4666,
+          "peak": 0.68774,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "d178fce798c405a7d5eab95edae135a5436b71ce4732aad638e5f81c683abc49",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 22508,
+          "original_sha256": "8662643e9e91d23dda93fcb6d66e3337b874ab9fed595ab7a99698fecb897f5a",
+          "duration_ms": 2718.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9194,
+          "correlation": 0.99657,
+          "rms_delta_db": -0.4225,
+          "peak": 0.69824,
+          "method": "mp3_48",
+          "new_bytes": 16940,
+          "new_sha256": "9f91a73812e34cbc3cf874a97487dac65b96aa24aa77a7481a83a71bf5039732",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 125333,
+          "original_sha256": "d6bf106b3ec5e3b7b48ce561f100a99724ef588ba4e2164e16113164df355bae",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.6104,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 72378,
+          "new_sha256": "93b510f084f8ad735c500bc5dbd7c972fb12f45cfb999f5fea32864a14130b4a",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "3d610fdd354edaa04aedff43c6d8047d19857fccdd62a40ee92c4cbae575dce6",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7121,
+          "correlation": 0.996654,
+          "rms_delta_db": -0.4687,
+          "peak": 0.68918,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "036c6fc4d0224a6c75cb5181cb1267d9d7895643003fd4d75b6563bffca62f5b",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "8291b35f15788ed6a987c69e43c0a431a5dd892406fed3ebeb6edd8f70233c13",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.731,
+          "correlation": 0.996665,
+          "rms_delta_db": -0.4682,
+          "peak": 0.69291,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "af996e2439cad9a08bb031540f23637bbaf492a15510da76ad32020898e86e60",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "3142b4c9f8e3b4b9c738c9e2a925ac93587b55e651840da8c73b38a2b51292ca",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.269,
+          "correlation": 0.996139,
+          "rms_delta_db": -0.4685,
+          "peak": 0.70929,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "a92431ca13cb24500a7010fd7b8a002d8eaacfabd37845aa258e19e8af23c758",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "9e7a96a0d87b5d664687dafa329397cdca975ee9a0c77dd6460461e1fec7c36d",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.2967,
+          "correlation": 0.992829,
+          "rms_delta_db": -0.4576,
+          "peak": 0.72885,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "e14c268bdff65f8d17dcf734cfb244d156abf62e34b64f48cb6b1e74b5d03a8b",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20204,
+          "original_sha256": "3a417096246a599ace0a84ef37880369f9019d2e3e99d54876f115d486736b36",
+          "duration_ms": 2441.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.573,
+          "correlation": 0.99472,
+          "rms_delta_db": -0.4235,
+          "peak": 0.69051,
+          "method": "mp3_48",
+          "new_bytes": 15212,
+          "new_sha256": "b041f979161c2ace49961a746f9710dde407788bc2ed7cf79a46a60c47b83c7c",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 107079,
+          "original_sha256": "5bad773a51ac2bfb790dd8bc90591c6a67bf656c17c5cd71dd351047a11fc67b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.8221,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 56311,
+          "new_sha256": "62684d52be2461e23b7d35781e69ac313750e4f6eda01a3e94d6ba1b7a084df0",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "9cbc9c6b49bcf74fcc55f1051622744770230d6e120a80e4017df33e24be0e04",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8343,
+          "correlation": 0.993998,
+          "rms_delta_db": -0.4623,
+          "peak": 0.72043,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "1dd73f3c9f54cdbb6be9c8918b733ccab27ba37efc1b8a29918f7cdf272ab2dd",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "de0c049bcb6aace41ba44600337d2061aa0898a39ed5bad0b17c16242c6cbd34",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4019,
+          "correlation": 0.997165,
+          "rms_delta_db": -0.4302,
+          "peak": 0.68346,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "b19c355e577174e5aa263479598745c38aafdbc8c338d468330c54fa8461a2ac",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "00418e4ff385380395259b4843a6da47e4805e5cc63179b98a603a8760813be2",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7292,
+          "correlation": 0.995218,
+          "rms_delta_db": -0.4453,
+          "peak": 0.69769,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "f7157f33d415433b89b43b488b39153773363d2b011e6298dd97e6a12d5acc06",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "687367a06b386452c90979427f1a7b2617fb060b65f78af1100304b5acd994d5",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4304,
+          "correlation": 0.994771,
+          "rms_delta_db": -0.4398,
+          "peak": 0.70326,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "5b7ec5df80bdd7e93851c7b6f4a6b0d71e58fb3fda9beebe186795d2df2dbfe7",
+          "changed": true
+        },
+        {
+          "path": "words/s/speed/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "58d6c7a2832b04dc7b19f82e4c6c2acdaa42329fc0b0ec941497403ab3f8171a",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7551,
+          "correlation": 0.99635,
+          "rms_delta_db": -0.4021,
+          "peak": 0.69927,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "78acb6c3fc5b6d5c2c666e5c6c32ee56f525631fa9ea1f13d529ba0a4ca0d2ac",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
