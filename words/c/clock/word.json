@@ -2,26 +2,101 @@
   "word_id": "ox3000-clock",
   "word": "clock",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/klɑk/",
+  "syllables": [
+    "clock"
+  ],
+  "display_word": "clock",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "clock-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "An object that shows the time, usually on a wall or table.",
+      "definition_zh": "钟；时钟",
+      "grammar_zh": "look at the clock；alarm clock。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色时钟挂在黑白墙壁上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The clock is on the wall.",
+          "zh": "时钟挂在墙上。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Look at the clock.",
+          "zh": "看看时间。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Look at the clock",
+              "phrase": "look at the clock",
+              "zh": "看时钟"
+            }
+          ]
+        },
+        {
+          "en": "My alarm clock is next to my bed.",
+          "zh": "我的闹钟在床边。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The clock stopped last night.",
+          "zh": "时钟昨晚停了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is a clock in every classroom.",
+          "zh": "每个教室都有一个钟。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "clock",
+      "clocks"
+    ],
+    "note_zh": "可数名词；指显示时间的钟，一般与戴在手腕上的 watch 区别。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "watch",
+      "meaning_zh": "手表"
+    },
+    {
+      "word": "time",
+      "meaning_zh": "时间"
+    }
+  ],
   "source_entries": [
     {
       "entry": "clock",
@@ -29,7 +104,290 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K L AA1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "An": [
+        "an"
+      ],
+      "object": [
+        "object"
+      ],
+      "that": [
+        "that"
+      ],
+      "shows": [
+        "show"
+      ],
+      "the": [
+        "the"
+      ],
+      "time": [
+        "time"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "on": [
+        "on"
+      ],
+      "a": [
+        "a"
+      ],
+      "wall": [
+        "wall"
+      ],
+      "or": [
+        "or"
+      ],
+      "table": [
+        "table"
+      ],
+      "The": [
+        "the"
+      ],
+      "clock": [
+        "clock"
+      ],
+      "is": [
+        "be"
+      ],
+      "Look": [
+        "look"
+      ],
+      "at": [
+        "at"
+      ],
+      "look": [
+        "look"
+      ],
+      "My": [
+        "my"
+      ],
+      "alarm": [
+        "alarm"
+      ],
+      "next": [
+        "next"
+      ],
+      "to": [
+        "to"
+      ],
+      "my": [
+        "my"
+      ],
+      "bed": [
+        "bed"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ],
+      "There": [
+        "there"
+      ],
+      "in": [
+        "in"
+      ],
+      "every": [
+        "every"
+      ],
+      "classroom": [
+        "classroom"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"clock\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "clock",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -16.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The clock is on the wall.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -20.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Look at the clock.",
+        "duration_sec": 1.353,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -20.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "My alarm clock is next to my bed.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -3.47,
+        "rms_dbfs": -16.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The clock stopped last night.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -21.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There is a clock in every classroom.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -18.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/c/clock/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 51020,
+          "original_sha256": "03d5f21b08f244d4867d17e48336247cb414386e1589c91574a7f2870d76d629",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 58.4566,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 26263,
+          "new_sha256": "67749456c6e6679a8f2c3ed10054b6dbff0c526c0389d4bfbe99ee8c1723dfca",
+          "changed": true
+        },
+        {
+          "path": "words/c/clock/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "a85131e6d49439a963cd0b342f19910e0b0f93f589e44a9ac2c406a293a14063",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9646,
+          "correlation": 0.995518,
+          "rms_delta_db": -0.4529,
+          "peak": 0.70093,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "3acdfd3bdc4a5f26cb200a71f8c80bfbf26c67858b3941a017e11ffceb522598",
+          "changed": true
+        },
+        {
+          "path": "words/c/clock/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 11564,
+          "original_sha256": "e5008837286bec17cb9a11593ed602c678a3167073731b22577ebd47204f136f",
+          "duration_ms": 1353.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3597,
+          "correlation": 0.997225,
+          "rms_delta_db": -0.4385,
+          "peak": 0.69788,
+          "method": "mp3_48",
+          "new_bytes": 8732,
+          "new_sha256": "0ce0a21d281b6d25c1075712058968adac4d5dcb44157e4b3198e34a5363594c",
+          "changed": true
+        },
+        {
+          "path": "words/c/clock/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 20396,
+          "original_sha256": "fd084a813eb312d4634da30ef610d1f4b9337ac8686dbdb04ec5a27fd9e03487",
+          "duration_ms": 2462.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6127,
+          "correlation": 0.996319,
+          "rms_delta_db": -0.4457,
+          "peak": 0.67085,
+          "method": "mp3_48",
+          "new_bytes": 15356,
+          "new_sha256": "b8043330157945006a58dbe043ba3eb5427b329b4c413056a31a66c46eac5b11",
+          "changed": true
+        },
+        {
+          "path": "words/c/clock/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "b89f923fa31ff70901f3cba055500536e79233cdbe2a6df37b20ac02d837b561",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2784,
+          "correlation": 0.996001,
+          "rms_delta_db": -0.4478,
+          "peak": 0.69485,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "3fdceb17f1f9808fd8fa6b4cb98682cbb8f4550b64f699e8675364cc94a71ca0",
+          "changed": true
+        },
+        {
+          "path": "words/c/clock/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "24c176b4d8f50b6a864a7d1f285028cf880c95dbec262ccf1035e63a76aa0e7c",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8441,
+          "correlation": 0.995302,
+          "rms_delta_db": -0.4305,
+          "peak": 0.69931,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "4dec0dfcd8fffbed0e21991faed99a36f051786075f0b9bd1d20e647e30a84a7",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

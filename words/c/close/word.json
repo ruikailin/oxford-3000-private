@@ -2,29 +2,415 @@
   "word_id": "ox3000-close",
   "word": "close",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+  ],
   "part_of_speech": [
     "v.",
     "adj.",
     "adv.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kloʊz/ (v., n.) · /kloʊs/ (adj., adv.)",
+  "syllables": [
+    "close"
+  ],
+  "display_word": "close",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "close-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To move something so that an opening is covered or shut.",
+      "definition_zh": "关闭；合上",
+      "grammar_zh": "close the door；close your eyes。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "手将蓝色门合上，弧形箭头表示动作。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please close the door.",
+          "zh": "请关门。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "close the door",
+              "phrase": "close the door",
+              "zh": "关门"
+            }
+          ]
+        },
+        {
+          "en": "She closed the window.",
+          "zh": "她关上了窗户。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Close your eyes for a minute.",
+          "zh": "闭上眼睛一分钟。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He closed the book after reading.",
+          "zh": "他读完后合上了书。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The box will not close.",
+          "zh": "箱子合不上。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "close-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To stop a business, service, or event from continuing or to come to an end.",
+      "definition_zh": "停止营业；结束",
+      "grammar_zh": "close at + 时间；close a meeting。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "商店拉下蓝色卷帘门准备停止营业。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The store closes at eight.",
+          "zh": "这家商店八点关门。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They closed the restaurant last year.",
+          "zh": "他们去年关闭了餐厅。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The school will close for the summer.",
+          "zh": "学校将在夏季放假。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The chair closed the meeting.",
+          "zh": "主持人宣布会议结束。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The bank closes early today.",
+          "zh": "银行今天提前关门。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "close-03",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "The end of an event, period, or activity.",
+      "definition_zh": "结束；终结",
+      "grammar_zh": "at the close of；come to a close。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "时间线上蓝色结束点，旁边会议人员离开。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The meeting came to a close.",
+          "zh": "会议结束了。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "came to a close",
+              "phrase": "came to a close",
+              "zh": "结束了"
+            }
+          ]
+        },
+        {
+          "en": "We left at the close of the event.",
+          "zh": "活动结束时我们离开了。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The day was coming to a close.",
+          "zh": "这一天快结束了。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "At the close of the game, everyone stood up.",
+          "zh": "比赛结束时大家站了起来。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The year is drawing to a close.",
+          "zh": "这一年接近尾声了。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "close-04",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Near in distance or time.",
+      "definition_zh": "近的；接近的",
+      "grammar_zh": "close to + 地点或时间。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "两座房屋距离很近，蓝色短双向箭头显示距离。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Our house is close to the school.",
+          "zh": "我们家离学校很近。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "close to the school",
+              "phrase": "close to the school",
+              "zh": "靠近学校"
+            }
+          ]
+        },
+        {
+          "en": "The store is very close.",
+          "zh": "这家店很近。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The vacation is getting close.",
+          "zh": "假期越来越近了。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We found a hotel close to the beach.",
+          "zh": "我们找到了一家靠近海滩的酒店。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The end of the year is close.",
+          "zh": "年底临近了。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "close-05",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Having a strong personal relationship with someone.",
+      "definition_zh": "亲密的；关系密切的",
+      "grammar_zh": "close friend；be close to someone。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "两个好朋友相拥，蓝色爱心连接两人。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She is my close friend.",
+          "zh": "她是我的密友。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "close friend",
+              "phrase": "close friend",
+              "zh": "密友"
+            }
+          ]
+        },
+        {
+          "en": "I am very close to my sister.",
+          "zh": "我和姐姐关系很亲密。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They have a close relationship.",
+          "zh": "他们关系密切。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He has a few close friends.",
+          "zh": "他有几个亲密的朋友。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Our family is very close.",
+          "zh": "我们一家人感情很深。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "close-06",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Almost the same in amount, result, or appearance, or nearly equal in a competition.",
+      "definition_zh": "接近的；相似的；势均力敌的",
+      "grammar_zh": "a close game；close to the answer。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "两个跑步选手同时接近终点，蓝色线标示极小差距。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "It was a close game.",
+          "zh": "这是一场势均力敌的比赛。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "close game",
+              "phrase": "close game",
+              "zh": "比分接近的比赛"
+            }
+          ]
+        },
+        {
+          "en": "Your answer is very close.",
+          "zh": "你的答案非常接近正确答案。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Their results were very close.",
+          "zh": "他们的结果非常接近。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The two colors are close.",
+          "zh": "这两种颜色很相近。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It was a close race.",
+          "zh": "这是一场难分胜负的比赛。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "close-07",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "At or toward a short distance from someone or something.",
+      "definition_zh": "靠近；接近地",
+      "grammar_zh": "come close；stay close。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "小孩靠近成人站立，蓝色短箭头指向成人。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Come close so you can hear.",
+          "zh": "靠近一点，这样你能听见。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Stay close to me.",
+          "zh": "紧挨着我。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Stay close",
+              "phrase": "stay close",
+              "zh": "待在近处"
+            }
+          ]
+        },
+        {
+          "en": "She sat close to the window.",
+          "zh": "她坐在靠窗的地方。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The dog followed close behind.",
+          "zh": "狗紧跟在后面。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He stood close to his friend.",
+          "zh": "他紧挨着朋友站着。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "close",
+      "closes",
+      "closed",
+      "closing",
+      "closer",
+      "closest"
+    ],
+    "note_zh": "动词和名词的词尾读 /z/；表示接近的形容词、副词读 /s/。注意根据词性选择发音。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "shut",
+      "meaning_zh": "关闭"
+    },
+    {
+      "word": "near",
+      "meaning_zh": "近的"
+    },
+    {
+      "word": "end",
+      "meaning_zh": "结束"
+    }
+  ],
   "source_entries": [
     {
       "entry": "close1",
@@ -47,11 +433,1584 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K L OW1 S / K L OW1 Z. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 131,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "move": [
+        "move"
+      ],
+      "something": [
+        "something"
+      ],
+      "so": [
+        "so"
+      ],
+      "that": [
+        "that"
+      ],
+      "an": [
+        "an"
+      ],
+      "opening": [
+        "opening"
+      ],
+      "is": [
+        "be"
+      ],
+      "covered": [
+        "covered"
+      ],
+      "or": [
+        "or"
+      ],
+      "shut": [
+        "shut"
+      ],
+      "Please": [
+        "please"
+      ],
+      "close": [
+        "close"
+      ],
+      "the": [
+        "the"
+      ],
+      "door": [
+        "door"
+      ],
+      "She": [
+        "she"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "window": [
+        "window"
+      ],
+      "Close": [
+        "close"
+      ],
+      "your": [
+        "your"
+      ],
+      "eyes": [
+        "eye"
+      ],
+      "for": [
+        "for"
+      ],
+      "a": [
+        "a"
+      ],
+      "minute": [
+        "minute"
+      ],
+      "He": [
+        "he"
+      ],
+      "book": [
+        "book"
+      ],
+      "after": [
+        "after"
+      ],
+      "reading": [
+        "reading"
+      ],
+      "The": [
+        "the"
+      ],
+      "box": [
+        "box"
+      ],
+      "will": [
+        "will"
+      ],
+      "not": [
+        "not"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "business": [
+        "business"
+      ],
+      "service": [
+        "service"
+      ],
+      "event": [
+        "event"
+      ],
+      "from": [
+        "from"
+      ],
+      "continuing": [
+        "continue"
+      ],
+      "to": [
+        "to"
+      ],
+      "come": [
+        "come"
+      ],
+      "end": [
+        "end"
+      ],
+      "store": [
+        "store"
+      ],
+      "closes": [
+        "close"
+      ],
+      "at": [
+        "at"
+      ],
+      "eight": [
+        "eight"
+      ],
+      "They": [
+        "they"
+      ],
+      "restaurant": [
+        "restaurant"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "school": [
+        "school"
+      ],
+      "summer": [
+        "summer"
+      ],
+      "chair": [
+        "chair"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "bank": [
+        "bank"
+      ],
+      "early": [
+        "early"
+      ],
+      "today": [
+        "today"
+      ],
+      "of": [
+        "of"
+      ],
+      "period": [
+        "period"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "came": [
+        "come"
+      ],
+      "We": [
+        "we"
+      ],
+      "left": [
+        "left"
+      ],
+      "day": [
+        "day"
+      ],
+      "was": [
+        "be"
+      ],
+      "coming": [
+        "come"
+      ],
+      "At": [
+        "at"
+      ],
+      "game": [
+        "game"
+      ],
+      "everyone": [
+        "everyone"
+      ],
+      "stood": [
+        "stand"
+      ],
+      "up": [
+        "up"
+      ],
+      "drawing": [
+        "drawing"
+      ],
+      "Near": [
+        "near"
+      ],
+      "in": [
+        "in"
+      ],
+      "distance": [
+        "distance"
+      ],
+      "time": [
+        "time"
+      ],
+      "Our": [
+        "our"
+      ],
+      "house": [
+        "house"
+      ],
+      "very": [
+        "very"
+      ],
+      "vacation": [
+        "vacation"
+      ],
+      "getting": [
+        "get"
+      ],
+      "found": [
+        "found"
+      ],
+      "hotel": [
+        "hotel"
+      ],
+      "beach": [
+        "beach"
+      ],
+      "Having": [
+        "have"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "personal": [
+        "personal"
+      ],
+      "relationship": [
+        "relationship"
+      ],
+      "with": [
+        "with"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "my": [
+        "my"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "I": [
+        "i"
+      ],
+      "am": [
+        "be"
+      ],
+      "sister": [
+        "sister"
+      ],
+      "have": [
+        "have"
+      ],
+      "has": [
+        "have"
+      ],
+      "few": [
+        "few"
+      ],
+      "friends": [
+        "friend"
+      ],
+      "family": [
+        "family"
+      ],
+      "Almost": [
+        "almost"
+      ],
+      "same": [
+        "same"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "result": [
+        "result"
+      ],
+      "appearance": [
+        "appearance"
+      ],
+      "nearly": [
+        "nearly"
+      ],
+      "equal": [
+        "equal"
+      ],
+      "competition": [
+        "competition"
+      ],
+      "It": [
+        "it"
+      ],
+      "Your": [
+        "your"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "Their": [
+        "their"
+      ],
+      "results": [
+        "result"
+      ],
+      "were": [
+        "be"
+      ],
+      "two": [
+        "two"
+      ],
+      "colors": [
+        "color"
+      ],
+      "are": [
+        "be"
+      ],
+      "race": [
+        "race"
+      ],
+      "toward": [
+        "toward"
+      ],
+      "short": [
+        "short"
+      ],
+      "Come": [
+        "come"
+      ],
+      "you": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "hear": [
+        "hear"
+      ],
+      "Stay": [
+        "stay"
+      ],
+      "me": [
+        "me"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "followed": [
+        "follow"
+      ],
+      "behind": [
+        "behind"
+      ],
+      "his": [
+        "his"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 37,
+    "audio_present": 37,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"close\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played; adjective variant played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "close",
+        "phonemes": "klˈoʊz",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -17.08,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes klˈoʊz",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "close",
+        "phonemes": "klˈoʊs",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.28,
+        "rms_dbfs": -16.92,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes klˈoʊs",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word_adjective.mp3"
+      },
+      {
+        "text": "Please close the door.",
+        "phonemes": "plˈiːz klˈoʊz ðə dˈɔːɹ.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes plˈiːz klˈoʊz ðə dˈɔːɹ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She closed the window.",
+        "phonemes": "ʃiː klˈoʊzd ðə wˈɪndoʊ.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -17.15,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː klˈoʊzd ðə wˈɪndoʊ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Close your eyes for a minute.",
+        "phonemes": "klˈoʊz jʊɹ ˈaɪz fɚɹə mˈɪnɪt.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -18.49,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes klˈoʊz jʊɹ ˈaɪz fɚɹə mˈɪnɪt.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He closed the book after reading.",
+        "phonemes": "hiː klˈoʊzd ðə bˈʊk ˈæftɚ ɹˈiːdɪŋ.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.37,
+        "rms_dbfs": -21.41,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː klˈoʊzd ðə bˈʊk ˈæftɚ ɹˈiːdɪŋ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The box will not close.",
+        "phonemes": "ðə bˈɑːks wɪl nˌɑːt klˈoʊz.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə bˈɑːks wɪl nˌɑːt klˈoʊz.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The store closes at eight.",
+        "phonemes": "ðə stˈɔːɹ klˈoʊzᵻz æɾ ˈeɪt.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə stˈɔːɹ klˈoʊzᵻz æɾ ˈeɪt.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "They closed the restaurant last year.",
+        "phonemes": "ðeɪ klˈoʊzd ðə ɹˈɛstɹɑːnt lˈæst jˈɪɹ.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -19.47,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðeɪ klˈoʊzd ðə ɹˈɛstɹɑːnt lˈæst jˈɪɹ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The school will close for the summer.",
+        "phonemes": "ðə skˈuːl wɪl klˈoʊz fɚðə sˈʌmɚ.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -18.93,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə skˈuːl wɪl klˈoʊz fɚðə sˈʌmɚ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The chair closed the meeting.",
+        "phonemes": "ðə tʃˈɛɹ klˈoʊzd ðə mˈiːɾɪŋ.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə tʃˈɛɹ klˈoʊzd ðə mˈiːɾɪŋ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The bank closes early today.",
+        "phonemes": "ðə bˈæŋk klˈoʊzᵻz ˈɜːli tədˈeɪ.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -19.48,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə bˈæŋk klˈoʊzᵻz ˈɜːli tədˈeɪ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The meeting came to a close.",
+        "phonemes": "ðə mˈiːɾɪŋ kˈeɪm tʊ ɐ klˈoʊz.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.44,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə mˈiːɾɪŋ kˈeɪm tʊ ɐ klˈoʊz.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "We left at the close of the event.",
+        "phonemes": "wiː lˈɛft æt ðə klˈoʊz ʌvðɪ ᵻvˈɛnt.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -17.86,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wiː lˈɛft æt ðə klˈoʊz ʌvðɪ ᵻvˈɛnt.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The day was coming to a close.",
+        "phonemes": "ðə dˈeɪ wʌz kˈʌmɪŋ tʊ ɐ klˈoʊz.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -20.75,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə dˈeɪ wʌz kˈʌmɪŋ tʊ ɐ klˈoʊz.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "At the close of the game, everyone stood up.",
+        "phonemes": "æt ðə klˈoʊz ʌvðə ɡˈeɪm, ˈɛvɹɪwˌʌn stˈʊd ˈʌp.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -3.53,
+        "rms_dbfs": -23.47,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes æt ðə klˈoʊz ʌvðə ɡˈeɪm, ˈɛvɹɪwˌʌn stˈʊd ˈʌp.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The year is drawing to a close.",
+        "phonemes": "ðə jˈɪɹ ɪz dɹˈɔːɪŋ tʊ ɐ klˈoʊz.",
+        "pronunciation_pos": "v., n.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə jˈɪɹ ɪz dɹˈɔːɪŋ tʊ ɐ klˈoʊz.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Our house is close to the school.",
+        "phonemes": "ˌaʊɚ hˈaʊs ɪz klˈoʊs tə ðə skˈuːl.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -20.38,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ˌaʊɚ hˈaʊs ɪz klˈoʊs tə ðə skˈuːl.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The store is very close.",
+        "phonemes": "ðə stˈɔːɹ ɪz vˈɛɹi klˈoʊs.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə stˈɔːɹ ɪz vˈɛɹi klˈoʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The vacation is getting close.",
+        "phonemes": "ðə veɪkˈeɪʃən ɪz ɡˌɛɾɪŋ klˈoʊs.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -20.72,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə veɪkˈeɪʃən ɪz ɡˌɛɾɪŋ klˈoʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We found a hotel close to the beach.",
+        "phonemes": "wiː fˈaʊnd ɐ hoʊtˈɛl klˈoʊs tə ðə bˈiːtʃ.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes wiː fˈaʊnd ɐ hoʊtˈɛl klˈoʊs tə ðə bˈiːtʃ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "The end of the year is close.",
+        "phonemes": "ðɪ ˈɛnd ʌvðə jˈɪɹ ɪz klˈoʊs.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -22.43,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðɪ ˈɛnd ʌvðə jˈɪɹ ɪz klˈoʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "She is my close friend.",
+        "phonemes": "ʃiː ɪz maɪ klˈoʊs fɹˈɛnd.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː ɪz maɪ klˈoʊs fɹˈɛnd.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "I am very close to my sister.",
+        "phonemes": "aɪɐm vˈɛɹi klˈoʊs tə maɪ sˈɪstɚ.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -23.86,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes aɪɐm vˈɛɹi klˈoʊs tə maɪ sˈɪstɚ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "They have a close relationship.",
+        "phonemes": "ðeɪ hæv ɐ klˈoʊs ɹᵻlˈeɪʃənʃˌɪp.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðeɪ hæv ɐ klˈoʊs ɹᵻlˈeɪʃənʃˌɪp.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "He has a few close friends.",
+        "phonemes": "hiː hɐz ɐ fjˈuː klˈoʊs fɹˈɛndz.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː hɐz ɐ fjˈuː klˈoʊs fɹˈɛndz.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "Our family is very close.",
+        "phonemes": "ˌaʊɚ fˈæmɪli ɪz vˈɛɹi klˈoʊs.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.41,
+        "rms_dbfs": -20.52,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ˌaʊɚ fˈæmɪli ɪz vˈɛɹi klˈoʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "It was a close game.",
+        "phonemes": "ɪt wʌzɐ klˈoʊs ɡˈeɪm.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ɪt wʌzɐ klˈoʊs ɡˈeɪm.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "Your answer is very close.",
+        "phonemes": "jʊɹ ˈænsɚɹ ɪz vˈɛɹi klˈoʊs.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -17.95,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes jʊɹ ˈænsɚɹ ɪz vˈɛɹi klˈoʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "Their results were very close.",
+        "phonemes": "ðɛɹ ɹɪzˈʌlts wɜː vˈɛɹi klˈoʊs.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.75,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðɛɹ ɹɪzˈʌlts wɜː vˈɛɹi klˈoʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "The two colors are close.",
+        "phonemes": "ðə tˈuː kˈʌlɚz ɑːɹ klˈoʊs.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.24,
+        "rms_dbfs": -20.67,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə tˈuː kˈʌlɚz ɑːɹ klˈoʊs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "It was a close race.",
+        "phonemes": "ɪt wʌzɐ klˈoʊs ɹˈeɪs.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ɪt wʌzɐ klˈoʊs ɹˈeɪs.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "Come close so you can hear.",
+        "phonemes": "kˈʌm klˈoʊs sˌoʊ juː kæn hˈɪɹ.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes kˈʌm klˈoʊs sˌoʊ juː kæn hˈɪɹ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "Stay close to me.",
+        "phonemes": "stˈeɪ klˈoʊs tə mˌiː.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.396,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes stˈeɪ klˈoʊs tə mˌiː.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "She sat close to the window.",
+        "phonemes": "ʃiː sˈæt klˈoʊs tə ðə wˈɪndoʊ.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -17.81,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ʃiː sˈæt klˈoʊs tə ðə wˈɪndoʊ.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The dog followed close behind.",
+        "phonemes": "ðə dˈɑːɡ fˈɑːloʊd klˈoʊs bᵻhˈaɪnd.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -20.72,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes ðə dˈɑːɡ fˈɑːloʊd klˈoʊs bᵻhˈaɪnd.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "He stood close to his friend.",
+        "phonemes": "hiː stˈʊd klˈoʊs tə hɪz fɹˈɛnd.",
+        "pronunciation_pos": "adj., adv.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English af_heart explicit POS-specific phonemes hiː stˈʊd klˈoʊs tə hɪz fɹˈɛnd.",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/c/close/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 67822,
+          "original_sha256": "8bf2102a707f2d015dedf7a0669a02db850adcf366742bb6d77fbc14af09bca4",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.7782,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 37690,
+          "new_sha256": "337e01e83cb196b16db84cdb31b1ca9834cd2ef7a1fea2a934f901f02c3f2ffd",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "787658036f6536a9b71ae80dfd4384641b069ee788bb3905afeda3ae2db9065f",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1019,
+          "correlation": 0.996922,
+          "rms_delta_db": -0.4424,
+          "peak": 0.69294,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "6f093cb7eb8a8e03d49ccb9bbcfa946b30f540d7cec6b3e66e0dee4c266c6f17",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "d10e0bd68ca8ed30361ccf83a8a5eee2e49715220e91368c445e22e4e43d5e8a",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3814,
+          "correlation": 0.996195,
+          "rms_delta_db": -0.4576,
+          "peak": 0.70852,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "d39ea59db0e6a751ec5bf44af9e934ab472f219f6659c88a359b82d67ec27850",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "6ebb8749ac98d19f7466231e2f534ffb494fb1fb0248a501a7fdea23471e4d5b",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2115,
+          "correlation": 0.994679,
+          "rms_delta_db": -0.4901,
+          "peak": 0.69627,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "a2d19ac9d1fcf86b958392c9239b0063968d8fc0f79f90eb161f49b84ceee1ab",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "86890d32648daadf687ff9e7bbbd251bae629dd9dfd9aa7176a06e669bd81ddb",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9445,
+          "correlation": 0.99674,
+          "rms_delta_db": -0.4452,
+          "peak": 0.67839,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "c0ebfba60b1bfea15289dd98273249f65dfc3879121a290e6a069e10a237ac08",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "76454cf65cdcc570b91ca7484a01fb18cf7d2c9a14aea6386c1db4d50e921122",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5957,
+          "correlation": 0.996226,
+          "rms_delta_db": -0.418,
+          "peak": 0.73847,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "ac23b806eb451a31d26e7b418e5e8e7f21883186b6ff75fa6f27e91e517497d1",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 79003,
+          "original_sha256": "56ea979b4ed1c3e5b59a8f231a7bab996006ca83845f77442a43e768af1ba1cd",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.2946,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 41337,
+          "new_sha256": "8ea5d88e7af2e53532dcbb55cf43c73151141d2e3b6808028b1babca8ad07f0c",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "8a5dc8d40f747dbd4afc76cfe0876e72c454290a08421c0e83ff89bdc646f2fa",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.533,
+          "correlation": 0.995009,
+          "rms_delta_db": -0.4609,
+          "peak": 0.69393,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "3d73d26155cb087a27a3babfdc510350ea8bbe9541556af6d140082d93eff041",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "4ef55f75ca1371165abe28ae3b8bf0b1c1ffcbd0e1ddcc5e71b620fae3c6ba51",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5673,
+          "correlation": 0.996249,
+          "rms_delta_db": -0.4352,
+          "peak": 0.72824,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "df46a40e6ad80c4ac65db1100b6e3f37d4580864183dbfc495f46f579dc55cb9",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "59122f8122a52f4306d1890063fa65b3c15fff079e0447343b45ddce10d0421f",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0804,
+          "correlation": 0.995636,
+          "rms_delta_db": -0.4329,
+          "peak": 0.70838,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "3d16cc6cabc95f3e2514e712cef6fe1b2b702667cbf4646eae7a16941c391bf5",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "f268f78d4b059ba4ade25d345de804839f0711179122624b8b24ecb6069d62c1",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9769,
+          "correlation": 0.995615,
+          "rms_delta_db": -0.4469,
+          "peak": 0.69646,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "81dbf396837f2ac65db95f0b8c37a73cd2576bc62dd36735a4a2a4aac890f3ea",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "36a9453a5b6044c603dbfb148d414e9e18b337a67bb0e31e7f4fc966ec3b231d",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0487,
+          "correlation": 0.995611,
+          "rms_delta_db": -0.4425,
+          "peak": 0.71891,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "e02813bd88e7eb7d9db6b6d64a5ffd9b37b4343dd9a3fefa9e1a879ec3127217",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 138076,
+          "original_sha256": "35f7db818594ad4cecf746976bb0f53ae31bac50ddba45d73c33688d58fac02a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 55.141,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 73333,
+          "new_sha256": "5bad81191a59299627f22f4b9d51ff4177aae93ea59a716f632cc5f07ad027ee",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "cd52d01fdc4755e0e48e91e39f6be11947aa1b8e6bc33345bff46e54c0c1c881",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8824,
+          "correlation": 0.996671,
+          "rms_delta_db": -0.4434,
+          "peak": 0.67282,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "8bd34ee1f627eb6919f9ca43576ea7322f384847051396098b148e94e35b21ad",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "baf433eaefd52e9a70c0262f8f3615a93f5bbd95edc0e3c2c276f30fe41723d9",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6578,
+          "correlation": 0.99738,
+          "rms_delta_db": -0.4319,
+          "peak": 0.71707,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "a4d74401c8aa8559fd318d3a3383e746ee1df9cfcd6b7a01131550dc9dcb4b91",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "915c17d1e54635d529040ec6f1267e35394816866e10f16f67786b284189bf63",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9388,
+          "correlation": 0.996899,
+          "rms_delta_db": -0.4727,
+          "peak": 0.72737,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "cd26c0f1ab3e3561be54778f8157492acff9211d03ce4a3ee3f6fb5e35760a39",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20780,
+          "original_sha256": "ea2b249c393e82eb15c3f19881b36ec524f9271454a8fa9131c3f45ca34607f9",
+          "duration_ms": 2505.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3713,
+          "correlation": 0.99619,
+          "rms_delta_db": -0.4671,
+          "peak": 0.6657,
+          "method": "mp3_48",
+          "new_bytes": 15644,
+          "new_sha256": "3a511b0c9302ddfba2d905294e876ea757fcb1f675e26ea600f3dbda9b4f8136",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "64455f8b2884f297f78f61178149e33fdbd4314d44d07b00d2ae68ac2a24c792",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9236,
+          "correlation": 0.996487,
+          "rms_delta_db": -0.4127,
+          "peak": 0.70355,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "1e371a5926196d02550649f1116a43b65e033856632f920639063eb5d868cc2b",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 77760,
+          "original_sha256": "b354a696f5f7e72d8ba46e85c232169189dc272e952ced73d8057f357bfddecb",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.4347,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 46816,
+          "new_sha256": "1d61abdfb5024448a9a871d79e53b4e3bd6a6ab679912eb24307341ec6959cac",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "05e3551daad1d61e54567e723af43cab7c74968cb7b75de2051e4374d06e4afb",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3304,
+          "correlation": 0.996003,
+          "rms_delta_db": -0.4406,
+          "peak": 0.68956,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "8d85fc51787ec8424221b0e03eac41115482aef02a1a114d45bd8f21e0783ad0",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "c43fcfb3fa35c66ab848cebfac00a5824b8f39ce238a10c4182cadc0d298f4f0",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0031,
+          "correlation": 0.995846,
+          "rms_delta_db": -0.4853,
+          "peak": 0.70279,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "e9eb415a063c7ac61746f55aff08f11a9b62636719c983ca69e540d7b416127c",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "f0a6bc7e4ba3cb62044a98ef69e0170f3bce9fe368698e6f4c0e18df0545a84a",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3905,
+          "correlation": 0.996305,
+          "rms_delta_db": -0.4775,
+          "peak": 0.70355,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "7fdec8836f42dbe6dd58804a7822cc422d3cba8d6c69a68bc6ce2c8c86195d58",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "eb973dca51bf3a3dbfe93e4a9ae81f731498dba3e378cf6bfe919fc18441539a",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7998,
+          "correlation": 0.996651,
+          "rms_delta_db": -0.4567,
+          "peak": 0.69191,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "544a02a168e4e127c85f44b0c13740b4c251cd8288e0c4719adcd2474903747a",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "91fe8bb02b5656729117a99decc22b67e8d56a989e98ade94c73966b6e5f89c9",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1244,
+          "correlation": 0.995991,
+          "rms_delta_db": -0.4817,
+          "peak": 0.74999,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "51b9e663c6f918d3e4daae96ee38985d702cb21f0744d18e44395c806c888e3c",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/illustrations/sense_05.png",
+          "type": "image",
+          "original_bytes": 62698,
+          "original_sha256": "f52b7e8225993118103af3e395eb69c0efe3537a111f4216079504dc9313e9ca",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.4054,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 32168,
+          "new_sha256": "ff6ec5e3013a66eec1fbb961a85e66df65daf8878c2f773fef1ae8d53e4fea54",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_05_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "726576fbca2c985570199e32798c13fd7608c75720bbe5e7e75e0accf12dd4f9",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9961,
+          "correlation": 0.995581,
+          "rms_delta_db": -0.4338,
+          "peak": 0.70501,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "28009140adbe64e7c2b73b3315e16faa38e024e3ca2054037f26ec74fc5e5840",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_05_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "eff78f3caf3f4fe8980a607a968bc5564a5d66f5e0a0851a15ab106462e5f280",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7138,
+          "correlation": 0.996541,
+          "rms_delta_db": -0.4536,
+          "peak": 0.69153,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "50c7e8c8edb9552d9a1291b97718a34e9d4737fe2bb3027d53a3e8a9a9f6547a",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_05_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "ab1e7c1a70c32ebafb09a28e71278db11df1bc8fec62e189fd984165e39acc7e",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1653,
+          "correlation": 0.995647,
+          "rms_delta_db": -0.4142,
+          "peak": 0.72144,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "e0772cd871814629cd521ffffa4a890f8b730331fea31df68c8c7f62020afcde",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_05_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "842a81046d13fa2d58a7897b5328c3147998f4cc4e0d9ccc761bea24ccd130de",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3662,
+          "correlation": 0.996158,
+          "rms_delta_db": -0.4504,
+          "peak": 0.70809,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "7d5919c988d49c3a9b72542587ae1094f7ca30ff11ad9d1105ecb151f3c3c08c",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_05_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "21c1e7ddd344590a2fe2bfe96d08c57b51c9df735d8368251ce89e32a97ed3ba",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2789,
+          "correlation": 0.995909,
+          "rms_delta_db": -0.441,
+          "peak": 0.6756,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "6568575e786b6c309f2473f70310ed08e5b9198fbcf4e692d34e9b77ab9a23d5",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/illustrations/sense_06.png",
+          "type": "image",
+          "original_bytes": 86484,
+          "original_sha256": "f51b6bc00db75e7e9fbf4cbe098607485b0e25123032d562fcffddf6a284d9d2",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.3381,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 49741,
+          "new_sha256": "5e35d4ec64f8f2f762a57ac97d98af291df2b727668b47e7ac5ecb2bc64cf9c2",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_06_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13292,
+          "original_sha256": "57ebf194caeabeea99634df3e9e4349c4158299d523a04d51acb99e9f2d0ba1f",
+          "duration_ms": 1566.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3382,
+          "correlation": 0.996074,
+          "rms_delta_db": -0.4517,
+          "peak": 0.71567,
+          "method": "mp3_48",
+          "new_bytes": 10028,
+          "new_sha256": "05622acc37102117a371bf21a94beaacad5e6107762c8358c536c0679a3609e5",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_06_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "dffcf327b37abdc685997b0a93cc1a6046e0f2a87cce9d3e3c0cc29e9dcb20a4",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3427,
+          "correlation": 0.994447,
+          "rms_delta_db": -0.4153,
+          "peak": 0.71315,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "6fd3972c3a5eeb7bf3c662f40c8c6a891f095740c388a6bbfd4f92f6bd66c0b3",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_06_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "400247a68b99247df8d8a9cc29b59d97e2c1efd7280019a1222f8208d78b9ee1",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5644,
+          "correlation": 0.995119,
+          "rms_delta_db": -0.4673,
+          "peak": 0.71157,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "2f8500d38d7b381b40d1c0bcf9ff229ed6456aefc197ef1f90e6670d730e632a",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_06_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "fc9b7509c27b8a1269cff7482674099510fd8ad4c37d010a8575e08528771190",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0725,
+          "correlation": 0.994098,
+          "rms_delta_db": -0.414,
+          "peak": 0.68863,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "2be6e1ba679f60640093176f45b044708466588e1da75a7739e40e1ff6ee5f5d",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_06_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "4c549b8b477cf8bdc29bd9db46aa2e214c0db668cf42e8a23e1502a70f6260ac",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6478,
+          "correlation": 0.99649,
+          "rms_delta_db": -0.4524,
+          "peak": 0.72273,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "3d822c60ab2efeb4af0b01311fa25f9f0b862ef724f94ee89245cc916d8caa1e",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/illustrations/sense_07.png",
+          "type": "image",
+          "original_bytes": 48450,
+          "original_sha256": "fb9845137fc283358bd9076c486117bad2d23022cd7b7423695e2f98e4b7116f",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 57.821,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 26035,
+          "new_sha256": "77d2b1c601f6d6632f801cf60a044b33afe3b6ad3197ac465f27583f5088e941",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_07_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "99ee1b94a3059230d831b37d10adbf485d155745dcef6c93272d8780429fae4d",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0731,
+          "correlation": 0.994152,
+          "rms_delta_db": -0.4312,
+          "peak": 0.70652,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "f5115f7a28fde5737b6c44e3fd1247c8254d2a89e33a73050f7d1e1a1f645390",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_07_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 11948,
+          "original_sha256": "babcb5ef41d53ba3c958e90b035d9cd27f7448c0479a4a231eb7483b20391a58",
+          "duration_ms": 1396.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.175,
+          "correlation": 0.99688,
+          "rms_delta_db": -0.4159,
+          "peak": 0.69967,
+          "method": "mp3_48",
+          "new_bytes": 9020,
+          "new_sha256": "935391dcb35898a80b7dbc42d0badbd65fb917abfac3654228ea0c50e1f6882b",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_07_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "0600d671594411c5737b6a0fb05d1263d15db0616621c6a0db156936435716ad",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1868,
+          "correlation": 0.995773,
+          "rms_delta_db": -0.4249,
+          "peak": 0.69858,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "14e140bd51d0dfa191999e5d582592475a435b0f9272342f37aba10dfd405a4a",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_07_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "a258b657fc7d92df14c72338e4c4389ec545abca8ed20df12d90f888913f01fc",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6235,
+          "correlation": 0.99639,
+          "rms_delta_db": -0.4465,
+          "peak": 0.71024,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "75c5893b62437710eaf57eb6487d956e2ff7f4074b74c6277ab710f84d3d542b",
+          "changed": true
+        },
+        {
+          "path": "words/c/close/audio/examples/sense_07_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "27dc7d6d0d4af6aa458318ecb0374e369e9e5c4a7663914a7d81e7024bdd7814",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.99,
+          "correlation": 0.996801,
+          "rms_delta_db": -0.4379,
+          "peak": 0.70297,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "5c2364d35588e9c937cbb9a36f30ef6c314b8782e0efa07abb9263a9d4f04616",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "pronunciations": [
+    {
+      "pos": "v., n.",
+      "ipa": "/kloʊz/",
+      "audio": "audio/word.mp3"
+    },
+    {
+      "pos": "adj., adv.",
+      "ipa": "/kloʊs/",
+      "audio": "audio/word_adjective.mp3"
+    }
+  ]
 }

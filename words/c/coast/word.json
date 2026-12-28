@@ -2,26 +2,101 @@
   "word_id": "ox3000-coast",
   "word": "coast",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/koʊst/",
+  "syllables": [
+    "coast"
+  ],
+  "display_word": "coast",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "coast-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The land next to the sea, or the line where the land and sea meet.",
+      "definition_zh": "海岸；沿海地区",
+      "grammar_zh": "on the coast；along the coast。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "鸟瞰地图海陆交界处用蓝色曲线强调。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We live on the coast.",
+          "zh": "我们住在海岸边。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "on the coast",
+              "phrase": "on the coast",
+              "zh": "在海岸边"
+            }
+          ]
+        },
+        {
+          "en": "The road runs along the coast.",
+          "zh": "这条路沿海岸延伸。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They drove to the coast.",
+          "zh": "他们开车去了沿海地区。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There are small towns along the coast.",
+          "zh": "海岸线上有些小镇。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The storm reached the coast yesterday.",
+          "zh": "暴风雨昨天抵达海岸。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "coast",
+      "coasts"
+    ],
+    "note_zh": "可数名词，指陆地靠海的区域；on the coast 常表示在海边。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "beach",
+      "meaning_zh": "海滩"
+    },
+    {
+      "word": "sea",
+      "meaning_zh": "海"
+    }
+  ],
   "source_entries": [
     {
       "entry": "coast",
@@ -29,7 +104,278 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K OW1 S T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 27,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "land": [
+        "land"
+      ],
+      "next": [
+        "next"
+      ],
+      "to": [
+        "to"
+      ],
+      "the": [
+        "the"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "or": [
+        "or"
+      ],
+      "line": [
+        "line"
+      ],
+      "where": [
+        "where"
+      ],
+      "and": [
+        "and"
+      ],
+      "meet": [
+        "meet"
+      ],
+      "We": [
+        "we"
+      ],
+      "live": [
+        "live"
+      ],
+      "on": [
+        "on"
+      ],
+      "coast": [
+        "coast"
+      ],
+      "road": [
+        "road"
+      ],
+      "runs": [
+        "run"
+      ],
+      "along": [
+        "along"
+      ],
+      "They": [
+        "they"
+      ],
+      "drove": [
+        "drive"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "small": [
+        "small"
+      ],
+      "towns": [
+        "town"
+      ],
+      "storm": [
+        "storm"
+      ],
+      "reached": [
+        "reach"
+      ],
+      "yesterday": [
+        "yesterday"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"coast\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "coast",
+        "duration_sec": 1.012,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We live on the coast.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -18.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The road runs along the coast.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.73,
+        "rms_dbfs": -18.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "They drove to the coast.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "There are small towns along the coast.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The storm reached the coast yesterday.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/c/coast/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 151960,
+          "original_sha256": "76e39ef938ad07c0a9d155343ea8144ad7a5be8eae55c0ed0bc230c0b2146be7",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.5767,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 77748,
+          "new_sha256": "6e7d642aadb00db39404410acfa685a3a40f68752b12cb0becf2e3b2423a92bf",
+          "changed": true
+        },
+        {
+          "path": "words/c/coast/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "5046c66e299da2530e955cb241a305f6e305fb8022cb4d5f8a241deef17c4f39",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5607,
+          "correlation": 0.996635,
+          "rms_delta_db": -0.4897,
+          "peak": 0.72712,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "54c51b0e965d44660a03e51826cb83a2a47a4ded88ad86cb3661f41f89225d58",
+          "changed": true
+        },
+        {
+          "path": "words/c/coast/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "bb9e98c0badf6436f3064409a82d61d8b46574de6f529d9b2f5fe2414dfec691",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.4847,
+          "correlation": 0.993018,
+          "rms_delta_db": -0.4444,
+          "peak": 0.72989,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "a3dfcb4611036f16c8f6dfd07b5367e74c69f5873923a652dfb28ada45a1db02",
+          "changed": true
+        },
+        {
+          "path": "words/c/coast/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "3d214f2522c4ca3895cc47166b6233cef8b7edbc25cf28c8da3abd5b35a8295e",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7123,
+          "correlation": 0.99651,
+          "rms_delta_db": -0.4437,
+          "peak": 0.71381,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "29259d5aaf4071298569f9ad9c67832beb65ab22d521906f3e4d9f844e7085da",
+          "changed": true
+        },
+        {
+          "path": "words/c/coast/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "84da33e56c7d5dfadc325addd51ee10ca675123c3476677790567ee0fca91cf6",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2163,
+          "correlation": 0.997106,
+          "rms_delta_db": -0.4643,
+          "peak": 0.69312,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "409d4068d44eda89139bdf71512b4bbf6678e0e6627146bc242b9c1ad832c941",
+          "changed": true
+        },
+        {
+          "path": "words/c/coast/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "0c8899ad96566cc2e8f4b2c659fca42c943204eafb7bb2da6e3d546ef4a2023c",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6153,
+          "correlation": 0.996467,
+          "rms_delta_db": -0.458,
+          "peak": 0.70565,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "2aead2ae630a1e497f5737956ac6d493900d80fd1eef7be4350c114a0bdac18e",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

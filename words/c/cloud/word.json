@@ -2,26 +2,203 @@
   "word_id": "ox3000-cloud",
   "word": "cloud",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/klaʊd/",
+  "syllables": [
+    "cloud"
+  ],
+  "display_word": "cloud",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "cloud-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A white or gray mass of very small drops of water in the sky.",
+      "definition_zh": "云；云团",
+      "grammar_zh": "in the clouds；dark clouds。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝边白云漂浮在天空，下面是黑白山丘。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "There is a big cloud in the sky.",
+          "zh": "天空中有一朵大云。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Dark clouds are coming.",
+          "zh": "乌云正在聚集。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Dark clouds",
+              "phrase": "dark clouds",
+              "zh": "乌云"
+            }
+          ]
+        },
+        {
+          "en": "The sun went behind a cloud.",
+          "zh": "太阳躲到云后面去了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We flew above the clouds.",
+          "zh": "我们飞到云层上方。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Look at that white cloud.",
+          "zh": "看那朵白云。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cloud-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A large amount of smoke, dust, or other small things in the air.",
+      "definition_zh": "烟雾团；尘雾",
+      "grammar_zh": "a cloud of smoke/dust。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "汽车开过土路，后方升起蓝边尘雾团。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "A cloud of smoke rose from the fire.",
+          "zh": "火中升起一团烟雾。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The truck left a cloud of dust.",
+          "zh": "卡车驶过留下一团尘土。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cloud of dust",
+              "phrase": "cloud of dust",
+              "zh": "一团尘土"
+            }
+          ]
+        },
+        {
+          "en": "We saw a cloud of smoke above the house.",
+          "zh": "我们看见房子上方有一团烟雾。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A cloud of dust filled the room.",
+          "zh": "房间里弥漫着一团灰尘。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The wind moved the cloud of dust.",
+          "zh": "风吹动了尘雾。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "cloud-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A system that lets you keep and use files and information over the internet.",
+      "definition_zh": "云端；云服务",
+      "grammar_zh": "in the cloud；save to the cloud。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "蓝边云朵内有文件图标，用箭头连接电脑和手机。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I keep my photos in the cloud.",
+          "zh": "我把照片保存在云端。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in the cloud",
+              "phrase": "in the cloud",
+              "zh": "在云端"
+            }
+          ]
+        },
+        {
+          "en": "You can save this file to the cloud.",
+          "zh": "你可以把这个文件保存到云端。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The information is stored in the cloud.",
+          "zh": "信息存储在云端。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She uses the cloud for her work.",
+          "zh": "她工作时使用云服务。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We share files through the cloud.",
+          "zh": "我们通过云端共享文件。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "cloud",
+      "clouds"
+    ],
+    "note_zh": "可数名词；天空中的云，也指气体、烟尘等聚集成团；the cloud 表示云端服务。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "sky",
+      "meaning_zh": "天空"
+    },
+    {
+      "word": "smoke",
+      "meaning_zh": "烟"
+    }
+  ],
   "source_entries": [
     {
       "entry": "cloud",
@@ -29,7 +206,729 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K L AW1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 78,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "white": [
+        "white"
+      ],
+      "or": [
+        "or"
+      ],
+      "gray": [
+        "gray"
+      ],
+      "mass": [
+        "mass"
+      ],
+      "of": [
+        "of"
+      ],
+      "very": [
+        "very"
+      ],
+      "small": [
+        "small"
+      ],
+      "drops": [
+        "drop"
+      ],
+      "water": [
+        "water"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "sky": [
+        "sky"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "big": [
+        "big"
+      ],
+      "cloud": [
+        "cloud"
+      ],
+      "Dark": [
+        "dark"
+      ],
+      "clouds": [
+        "cloud"
+      ],
+      "are": [
+        "be"
+      ],
+      "coming": [
+        "come"
+      ],
+      "dark": [
+        "dark"
+      ],
+      "The": [
+        "the"
+      ],
+      "sun": [
+        "sun"
+      ],
+      "went": [
+        "go"
+      ],
+      "behind": [
+        "behind"
+      ],
+      "We": [
+        "we"
+      ],
+      "flew": [
+        "fly"
+      ],
+      "above": [
+        "above"
+      ],
+      "Look": [
+        "look"
+      ],
+      "at": [
+        "at"
+      ],
+      "that": [
+        "that"
+      ],
+      "large": [
+        "large"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "smoke": [
+        "smoke"
+      ],
+      "dust": [
+        "dust"
+      ],
+      "other": [
+        "other"
+      ],
+      "things": [
+        "thing"
+      ],
+      "air": [
+        "air"
+      ],
+      "rose": [
+        "rise"
+      ],
+      "from": [
+        "from"
+      ],
+      "fire": [
+        "fire"
+      ],
+      "truck": [
+        "truck"
+      ],
+      "left": [
+        "left"
+      ],
+      "saw": [
+        "see"
+      ],
+      "house": [
+        "house"
+      ],
+      "filled": [
+        "fill"
+      ],
+      "room": [
+        "room"
+      ],
+      "wind": [
+        "wind"
+      ],
+      "moved": [
+        "move"
+      ],
+      "system": [
+        "system"
+      ],
+      "lets": [
+        "let"
+      ],
+      "you": [
+        "you"
+      ],
+      "keep": [
+        "keep"
+      ],
+      "and": [
+        "and"
+      ],
+      "use": [
+        "use"
+      ],
+      "files": [
+        "file"
+      ],
+      "information": [
+        "information"
+      ],
+      "over": [
+        "over"
+      ],
+      "internet": [
+        "internet"
+      ],
+      "I": [
+        "i"
+      ],
+      "my": [
+        "my"
+      ],
+      "photos": [
+        "photo"
+      ],
+      "You": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "save": [
+        "save"
+      ],
+      "this": [
+        "this"
+      ],
+      "file": [
+        "file"
+      ],
+      "to": [
+        "to"
+      ],
+      "stored": [
+        "store"
+      ],
+      "She": [
+        "she"
+      ],
+      "uses": [
+        "use"
+      ],
+      "for": [
+        "for"
+      ],
+      "her": [
+        "her"
+      ],
+      "work": [
+        "work"
+      ],
+      "share": [
+        "share"
+      ],
+      "through": [
+        "through"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"cloud\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "cloud",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "There is a big cloud in the sky.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Dark clouds are coming.",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The sun went behind a cloud.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -19.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We flew above the clouds.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Look at that white cloud.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "A cloud of smoke rose from the fire.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -3.79,
+        "rms_dbfs": -21.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The truck left a cloud of dust.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -20.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We saw a cloud of smoke above the house.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "A cloud of dust filled the room.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.51,
+        "rms_dbfs": -20.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The wind moved the cloud of dust.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -17.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "I keep my photos in the cloud.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "You can save this file to the cloud.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The information is stored in the cloud.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She uses the cloud for her work.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We share files through the cloud.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -20.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/c/cloud/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 98424,
+          "original_sha256": "3c46f6a0412b23831247d7e3ebce36c2bf810c328c0882449b08ddf6a58c78c8",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 56.6023,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 62301,
+          "new_sha256": "c985afe41293dee1bef9ff81f739a398c8073cc5279ebbaae7d045b1f4c1e877",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "0f2b601ee2887fb8d21c72cdaf395457b3aa9f83810239274603c597f0f3ec83",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9282,
+          "correlation": 0.995593,
+          "rms_delta_db": -0.4676,
+          "peak": 0.696,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "4c48911672c37e3dbb55dbb4ca08b587bc0e7c20a7263ced99a6eb2c38c0f73c",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "b003d9c89752471829e699cd4e655f8db26edc0782cc7a9f33ebcbcb1ad05d10",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0585,
+          "correlation": 0.994426,
+          "rms_delta_db": -0.4863,
+          "peak": 0.69395,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "e06efa0e945b0ea6dd7ffeb46d7a64ab8e01a4029e2f90c619bfd46f4eeabd01",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "6240efb31ebc72ebd0210d07ee7f35440545f9d1c113a3aba7b705b3680e2339",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.0744,
+          "correlation": 0.992222,
+          "rms_delta_db": -0.437,
+          "peak": 0.69486,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "134a72dbd4d0858bb5763939901e47a5acac2b01524bd81b222771cc9f1ff8a8",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "635aef7d7294a54ab79d02676b6a2f2dabbf0fe4f78d74e20dab9bf52daccad6",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3366,
+          "correlation": 0.996102,
+          "rms_delta_db": -0.4504,
+          "peak": 0.69621,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "dbb9f73a9a9eabb336e24faf158702a6919fa9f2857990e9b3d525a0e04bdfb3",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "67ef2488d0fcfcb57115c5635677aa23a6c8c7b2fe1f039fe4d0f0c04d778990",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6132,
+          "correlation": 0.997211,
+          "rms_delta_db": -0.4132,
+          "peak": 0.71482,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "91bc2f88bcda080b7c4280d96ff90f68e53afdd9211b9c44ad90dc3081a35265",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 134886,
+          "original_sha256": "995e5e04d0c5e59424444ea4e32a0bac75eba779fee542ec2d91534e90e502a9",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.3929,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 75881,
+          "new_sha256": "65588ae3a0a03aa3591a0fd06f5a5f79ff718d9d6dc443d19b1c4c20b883d753",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "4eff73efca3134f486798b487aa454d323edf2cf86ec093adb33c6bc6066c6e2",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7671,
+          "correlation": 0.99543,
+          "rms_delta_db": -0.4703,
+          "peak": 0.64606,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "f57f7ec2d1a0185ec39b66a62418fb5c1f6e9cbe3cf032c8dd3b76b5e4934892",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "5d91279496f9f4a3b18917c49b96f97d99c36b7efb8157b531b3a8774123107f",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9929,
+          "correlation": 0.995703,
+          "rms_delta_db": -0.4596,
+          "peak": 0.714,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "98973d5e97e82ef9438235d099a15075548ec6c33731bae405aa6e174ad6672a",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 20204,
+          "original_sha256": "2a81bef66a898b5c0fac37422db9fe18db48a68c238379d8cdad4fc581b0ae7b",
+          "duration_ms": 2441.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8603,
+          "correlation": 0.995393,
+          "rms_delta_db": -0.4491,
+          "peak": 0.68379,
+          "method": "mp3_48",
+          "new_bytes": 15212,
+          "new_sha256": "0ad69f7da0a23850c2203de6a7c7a69330ca1e92958bb52470e960d207607927",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "fa68452133fc08f86272ed0712930f414bdbb455688734b078100d56438b5baf",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4511,
+          "correlation": 0.996071,
+          "rms_delta_db": -0.4314,
+          "peak": 0.66736,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "bbbb386fad04b4725f39fbc96cce10638da17744f36f04eae05957aa7c0ef7de",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "e88d6641b64b683f1ffa20c49393d2882cec8c801e37c455b03e6756a1d4714a",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1606,
+          "correlation": 0.996957,
+          "rms_delta_db": -0.4414,
+          "peak": 0.70209,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "6a682a959cb108953e78a48cc3da9d24fd2ebd4263315fb46e98f88d075eb4e5",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 81331,
+          "original_sha256": "1ae3df928683376f3dfa5542ad308e8d860182a81a628ce4a4e8a122e007951b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 54.6636,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 53769,
+          "new_sha256": "322d7bf2b0c2091148a0e508786d8ea6892403fcef74ff129fd9a52bf856d52d",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "f1275512d15916bfab5ed9fe75e932e93cde75161b6bc5b656a4306f17aab0ef",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5105,
+          "correlation": 0.996329,
+          "rms_delta_db": -0.463,
+          "peak": 0.70539,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "af618dc5edb349c30c86211a7fe71cfb883347699e8ea1cf9095e004b76c4a30",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "49f7bfecbcfe9a4b063fdfc4b0a6e3fd7cfa80b13b8a378cabb37d1d14481d77",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1834,
+          "correlation": 0.995792,
+          "rms_delta_db": -0.4317,
+          "peak": 0.70951,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "9429656f33c4a3704f976a7cbc02c7bc010ee116eac2772825a3c8795e4dc1cb",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "e3b36704d8b92610acaceb2413dafa4251b21a94f02d62c94deb62cf410f9fde",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1857,
+          "correlation": 0.995659,
+          "rms_delta_db": -0.4197,
+          "peak": 0.69591,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "41154810eae253139d90199bae5e27e4cb56e459b12cbb560018d57c1090e8c8",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "e15d8176563b91fa6e6a50fed86592360399d48c0f122e0b844d31a79d055f63",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2535,
+          "correlation": 0.995858,
+          "rms_delta_db": -0.4338,
+          "peak": 0.69764,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "71f485fb104970ab383a59685f46fe80348446a5581575a72b803f3fe44da646",
+          "changed": true
+        },
+        {
+          "path": "words/c/cloud/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "6048062c3ea58e9530f46fd247c20dd6fa5c0e4651a528bac37d1bec042d60e9",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9739,
+          "correlation": 0.995489,
+          "rms_delta_db": -0.4323,
+          "peak": 0.7086,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "dd05e4420e4720daa65a8b9f427540a22789812693cb8e1d83d578b8b1004d11",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
