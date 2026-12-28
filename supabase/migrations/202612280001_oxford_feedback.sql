@@ -20,9 +20,14 @@ alter table public.oxford_feedback enable row level security;
 -- Deliberately no policies for website visitors; all direct read/write access denied.
 revoke all on table public.oxford_feedback from public, anon, authenticated;
 
--- The only public operation is submitting one validated message. No row contents
--- or personal information are returned. A supplied UUID makes network retries safe.
-create function public.submit_oxford_feedback(
+-- Keep the privileged implementation out of the exposed API schema.
+create schema oxford_feedback_private;
+revoke all on schema oxford_feedback_private from public, anon, authenticated;
+grant usage on schema oxford_feedback_private to anon, authenticated;
+
+-- Only the narrow, validated submission operation can access the inbox.
+-- A supplied UUID makes network retries safe. No row contents are returned.
+create function oxford_feedback_private.submit_validated(
   p_id uuid,
   p_category text,
   p_error_type text,
@@ -77,6 +82,23 @@ begin
 end;
 $$;
 
+revoke all on function oxford_feedback_private.submit_validated(uuid,text,text,text,text,text,text,text) from public, anon, authenticated;
+grant execute on function oxford_feedback_private.submit_validated(uuid,text,text,text,text,text,text,text) to anon, authenticated;
+
+-- Public RPC itself runs with caller permissions; the private implementation
+-- has only the fixed, validated write path above, and is not exposed by PostgREST.
+create function public.submit_oxford_feedback(
+  p_id uuid, p_category text, p_error_type text, p_word text,
+  p_name text, p_email text, p_message text, p_website text
+) returns text
+language sql
+security invoker
+set search_path = ''
+as $
+  select oxford_feedback_private.submit_validated(
+    p_id, p_category, p_error_type, p_word, p_name, p_email, p_message, p_website
+  );
+$;
 revoke all on function public.submit_oxford_feedback(uuid,text,text,text,text,text,text,text) from public, anon, authenticated;
 grant execute on function public.submit_oxford_feedback(uuid,text,text,text,text,text,text,text) to anon, authenticated;
 notify pgrst, 'reload schema';
