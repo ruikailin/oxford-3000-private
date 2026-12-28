@@ -2,26 +2,256 @@
   "word_id": "ox3000-claim",
   "word": "claim",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "v., n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/kleɪm/",
+  "syllables": [
+    "claim"
+  ],
+  "display_word": "claim",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "claim-01",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To say that something is true, although it may not be proved.",
+      "definition_zh": "声称；宣称",
+      "grammar_zh": "claim that；claim to be/do。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物说话，蓝色对话框内问号代表尚未证实的说法。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He claims that he saw the accident.",
+          "zh": "他声称看到了那场事故。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "claims that",
+              "phrase": "claims that",
+              "zh": "声称"
+            }
+          ]
+        },
+        {
+          "en": "She claimed to know the answer.",
+          "zh": "她声称知道答案。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They claim the product is safe.",
+          "zh": "他们声称该产品安全。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He claims to be the owner.",
+          "zh": "他自称是所有者。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The company claims that its service is better.",
+          "zh": "公司声称其服务更好。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "claim-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A statement that something is true, which may need proof.",
+      "definition_zh": "声称；主张；说法",
+      "grammar_zh": "make a claim；support a claim。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "蓝色声明文件旁边是放大镜和问号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The claim may not be true.",
+          "zh": "这种说法可能不是真的。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need facts to support the claim.",
+          "zh": "我们需要事实来支持该主张。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "support the claim",
+              "phrase": "support the claim",
+              "zh": "支持主张"
+            }
+          ]
+        },
+        {
+          "en": "She made a claim about the product.",
+          "zh": "她就产品作出了一项声明。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The report questions his claim.",
+          "zh": "报告对他的说法提出质疑。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is no evidence for that claim.",
+          "zh": "没有证据支持那个说法。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "claim-03",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To ask for or take something that you believe belongs to you or that you have a right to receive.",
+      "definition_zh": "认领；索取；申请领取",
+      "grammar_zh": "claim a prize；claim money。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人用蓝色行李牌从机场柜台认领行李。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She claimed her bag at the airport.",
+          "zh": "她在机场领取了行李。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He went to claim his prize.",
+          "zh": "他去领取自己的奖品。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "claim his prize",
+              "phrase": "claim his prize",
+              "zh": "领取奖品"
+            }
+          ]
+        },
+        {
+          "en": "You can claim your money back.",
+          "zh": "你可以申请退还你的钱。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The owner came to claim the bike.",
+          "zh": "车主来认领自行车。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "No one has claimed the lost phone.",
+          "zh": "没有人认领那部丢失的手机。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "claim-04",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "A request for money or something else that you have a right to receive.",
+      "definition_zh": "索赔；索偿申请；权利要求",
+      "grammar_zh": "make a claim；insurance claim。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "人递交蓝色索赔申请表给保险工作人员。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He made a claim after the accident.",
+          "zh": "他在事故后提出索赔。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The company received my insurance claim.",
+          "zh": "公司收到了我的保险索赔申请。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "insurance claim",
+              "phrase": "insurance claim",
+              "zh": "保险索赔申请"
+            }
+          ]
+        },
+        {
+          "en": "She sent in her claim last week.",
+          "zh": "她上周提交了索赔申请。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We are waiting for a decision on the claim.",
+          "zh": "我们在等待有关索赔申请的决定。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They paid the claim.",
+          "zh": "他们支付了赔偿款。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "claim",
+      "claims",
+      "claimed",
+      "claiming"
+    ],
+    "note_zh": "动词表示声称、主张或要求获得；名词表示声明或索偿要求。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "say",
+      "meaning_zh": "说"
+    },
+    {
+      "word": "request",
+      "meaning_zh": "请求"
+    }
+  ],
   "source_entries": [
     {
       "entry": "claim",
@@ -29,7 +259,923 @@
       "pos": "v., n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): K L EY1 M. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 93,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "say": [
+        "say"
+      ],
+      "that": [
+        "that"
+      ],
+      "something": [
+        "something"
+      ],
+      "is": [
+        "be"
+      ],
+      "true": [
+        "true"
+      ],
+      "although": [
+        "although"
+      ],
+      "it": [
+        "it"
+      ],
+      "may": [
+        "may"
+      ],
+      "not": [
+        "not"
+      ],
+      "be": [
+        "be"
+      ],
+      "proved": [
+        "prove"
+      ],
+      "He": [
+        "he"
+      ],
+      "claims": [
+        "claim"
+      ],
+      "he": [
+        "he"
+      ],
+      "saw": [
+        "see"
+      ],
+      "the": [
+        "the"
+      ],
+      "accident": [
+        "accident"
+      ],
+      "She": [
+        "she"
+      ],
+      "claimed": [
+        "claim"
+      ],
+      "to": [
+        "to"
+      ],
+      "know": [
+        "know"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "They": [
+        "they"
+      ],
+      "claim": [
+        "claim"
+      ],
+      "product": [
+        "product"
+      ],
+      "safe": [
+        "safe"
+      ],
+      "owner": [
+        "owner"
+      ],
+      "The": [
+        "the"
+      ],
+      "company": [
+        "company"
+      ],
+      "its": [
+        "its"
+      ],
+      "service": [
+        "service"
+      ],
+      "better": [
+        "better"
+      ],
+      "A": [
+        "a"
+      ],
+      "statement": [
+        "statement"
+      ],
+      "which": [
+        "which"
+      ],
+      "need": [
+        "need"
+      ],
+      "proof": [
+        "proof"
+      ],
+      "We": [
+        "we"
+      ],
+      "facts": [
+        "fact"
+      ],
+      "support": [
+        "support"
+      ],
+      "made": [
+        "make"
+      ],
+      "a": [
+        "a"
+      ],
+      "about": [
+        "about"
+      ],
+      "report": [
+        "report"
+      ],
+      "questions": [
+        "question"
+      ],
+      "his": [
+        "his"
+      ],
+      "There": [
+        "there"
+      ],
+      "no": [
+        "no"
+      ],
+      "evidence": [
+        "evidence"
+      ],
+      "for": [
+        "for"
+      ],
+      "ask": [
+        "ask"
+      ],
+      "or": [
+        "or"
+      ],
+      "take": [
+        "take"
+      ],
+      "you": [
+        "you"
+      ],
+      "believe": [
+        "believe"
+      ],
+      "belongs": [
+        "belong"
+      ],
+      "have": [
+        "have"
+      ],
+      "right": [
+        "right"
+      ],
+      "receive": [
+        "receive"
+      ],
+      "her": [
+        "her"
+      ],
+      "bag": [
+        "bag"
+      ],
+      "at": [
+        "at"
+      ],
+      "airport": [
+        "airport"
+      ],
+      "went": [
+        "go"
+      ],
+      "prize": [
+        "prize"
+      ],
+      "You": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "your": [
+        "your"
+      ],
+      "money": [
+        "money"
+      ],
+      "back": [
+        "back"
+      ],
+      "came": [
+        "come"
+      ],
+      "bike": [
+        "bike"
+      ],
+      "No": [
+        "no"
+      ],
+      "one": [
+        "one"
+      ],
+      "has": [
+        "have"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "request": [
+        "request"
+      ],
+      "else": [
+        "else"
+      ],
+      "after": [
+        "after"
+      ],
+      "received": [
+        "receive"
+      ],
+      "my": [
+        "my"
+      ],
+      "insurance": [
+        "insurance"
+      ],
+      "sent": [
+        "send"
+      ],
+      "in": [
+        "in"
+      ],
+      "last": [
+        "last"
+      ],
+      "week": [
+        "week"
+      ],
+      "are": [
+        "be"
+      ],
+      "waiting": [
+        "wait"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "on": [
+        "on"
+      ],
+      "paid": [
+        "pay"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"claim\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "claim",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -16.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "He claims that he saw the accident.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -21.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She claimed to know the answer.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "They claim the product is safe.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He claims to be the owner.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The company claims that its service is better.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -3.28,
+        "rms_dbfs": -18.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The claim may not be true.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.38,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "We need facts to support the claim.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -20.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She made a claim about the product.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -17.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The report questions his claim.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -20.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "There is no evidence for that claim.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -20.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "She claimed her bag at the airport.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.28,
+        "rms_dbfs": -19.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "He went to claim his prize.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "You can claim your money back.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -17.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The owner came to claim the bike.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -19.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "No one has claimed the lost phone.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -17.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "He made a claim after the accident.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -19.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The company received my insurance claim.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She sent in her claim last week.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We are waiting for a decision on the claim.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "They paid the claim.",
+        "duration_sec": 1.46,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -20.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/c/claim/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 92333,
+          "original_sha256": "29af2ddbf12b22266f587bd84ac70018385ec5e0da3f686f329a4fde3e2ede25",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.223,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 53526,
+          "new_sha256": "0e140c59794582064b0508e8685ac4bc918764811bbb3b5742a7b42d27601fab",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "3478f6a48c7790c615b876504352f05e084c877d973e8a6d0402b601213eb313",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5654,
+          "correlation": 0.996407,
+          "rms_delta_db": -0.4618,
+          "peak": 0.69115,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "ca23f9df4896b1f5379454527a2f4dbee0dc85b4a8a0cab12ca79acb5e37c50e",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "5d119447f9e813d87241fab8ee78c78f51cde33d2676ed9ee67d80d233011525",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0696,
+          "correlation": 0.994437,
+          "rms_delta_db": -0.4966,
+          "peak": 0.69937,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "5afa9ba5d73f79968f55ca20d1b7da62e26a7daf960e488fd412e794018e60c3",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "7c2e17bfabcc22dc8b76ddda6962787f41f09f13abbeae1db874f9ade0f22340",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4112,
+          "correlation": 0.994865,
+          "rms_delta_db": -0.4576,
+          "peak": 0.70097,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "93d65d0b063123f4bb8576119cb617c7e611a2a9b6045bc4aa677759775bf010",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "14ce7843bf1acd23f3a334b8dec87a6de16492bf4041d5e628df8e0c13364a50",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4779,
+          "correlation": 0.997339,
+          "rms_delta_db": -0.4563,
+          "peak": 0.72413,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "85b8322e08005ac9757f0a7a40784d87f7e65fb5369142b288a0a21ee5b1e49f",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 22316,
+          "original_sha256": "9be468869aede32b1c9bff77f65379cf60b15641609c59a124a3fbaddabb0d4a",
+          "duration_ms": 2697.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5421,
+          "correlation": 0.994861,
+          "rms_delta_db": -0.4354,
+          "peak": 0.68543,
+          "method": "mp3_48",
+          "new_bytes": 16796,
+          "new_sha256": "69667d5e08d5735b57d25a70c3ac7dfa95d587802f37cdd16baae58e841ea766",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 76877,
+          "original_sha256": "0724cfdde1cf8da55e89a4c36bd0af48b41a59735714cb0ad7a92c0c271751c1",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 56.0568,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 44204,
+          "new_sha256": "7d83ddd1caebaa48a68ac13ed27df127184bbc04c53c0f33b67467e26675a50c",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "721f24ff145458fe15f8ae92e9f9504cb1b01a0382b9db45154c20fc2997f14d",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2969,
+          "correlation": 0.996001,
+          "rms_delta_db": -0.4539,
+          "peak": 0.6774,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "f7fa1c4f48a3bd5cd89e981a46f32f4a68b6b7f7f27833e0ef5b6406ab89c4a9",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "0d2e7b83f42a72dea20bef07aeaadbfdeb39b0c3280a210a264082ef1c5b0f03",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0133,
+          "correlation": 0.995573,
+          "rms_delta_db": -0.4224,
+          "peak": 0.70744,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "f6243e15a1aa54f7772e6b7b505ff607b456720eafb87c2226edf37a73e84032",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "15dafcb8a51b7e0a6328d8cfa1444dfb4b8d06bb0c3fe2c95553fbace27b1cab",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3721,
+          "correlation": 0.997297,
+          "rms_delta_db": -0.4601,
+          "peak": 0.70006,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "6db118acb4b90a35be864be1a5d6c716dfa3379c88d6cdca4a5507e1a26d4c62",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "694abca90828b8955456835f4f7bb13011f6c6498103203d3416b770fd793dcf",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6148,
+          "correlation": 0.996454,
+          "rms_delta_db": -0.4529,
+          "peak": 0.70322,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "bb8948a4a8469b0d362147aefed4683f996c98dc164f9798e83042cae0e44ac3",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "358201bfbe5e7dad5edfd3d9db0cc595c76ec50b2d6acace655525cf2b515f98",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2916,
+          "correlation": 0.995904,
+          "rms_delta_db": -0.4374,
+          "peak": 0.6928,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "8dc29bb2b6418395dc511d3aaa97242e8ddb1c63e20767ae8095bff8cc066508",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 123636,
+          "original_sha256": "4f26f48f320c312211bb074dae49af02a0b664db0bb129e0bae05df07768c150",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.3234,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 70716,
+          "new_sha256": "03ca56ce53fdb243dac442d5e677e9dbf7c2df0c72bfd897aa6184d3ec787d65",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "7afebd66eece8ff6a039c6528d97d30d03416775e2f236c0005f6f36d9afc312",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.773,
+          "correlation": 0.996454,
+          "rms_delta_db": -0.4337,
+          "peak": 0.6856,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "d6167529a5ca39ecb540bec6b335ce8b545f8bee06278fbf43cc45b5a1fa5c51",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "cbb465082d03f18f564c3147a8f6cb9089d05b85465f919ffd523f4971583143",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.8439,
+          "correlation": 0.997707,
+          "rms_delta_db": -0.4553,
+          "peak": 0.69671,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "e8935f42201c3e6a4ac0a70cc229e70ef32920969e7d33faf2d8ee2ae415e45f",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "81480e4ce6fde31c95b6e111ecccf27ca7e3d273704bdbe385e84a7c7bfad7f6",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.225,
+          "correlation": 0.997912,
+          "rms_delta_db": -0.4467,
+          "peak": 0.70235,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "1908debada9f2722faf81946a8921d678813002f7ea837edaef85d7a0b563e84",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "f9e4037cfd1f2901c0ad4f09ba9ee091092ff7171aba2921b93e8f3548e3e84f",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.39,
+          "correlation": 0.994669,
+          "rms_delta_db": -0.4484,
+          "peak": 0.72244,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "891210fb5ca8267622ee5e870659e8873733a52fcc09e9ba0c6558721327ec22",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "d270261ed8ab7b529b0541ad268257260add34386086b8f9da4c973cc6889c7a",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8104,
+          "correlation": 0.996661,
+          "rms_delta_db": -0.4622,
+          "peak": 0.69353,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "a235fea302e80f35cd7d87e779b0e640e5365ec2bbc22dd935644cec387fb188",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 123131,
+          "original_sha256": "11b843382cc6a62c383a8fcb521b3243654b63074a4af17d8bd8fa29a0d5bfa4",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.3104,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 69213,
+          "new_sha256": "2a719d4d3ec36036d1583f270c48bf063f34ac02650571d86dedd0d043b616d1",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "d125d78b4725f4ef9b680fb457c0db79ce0933b53b984d20862cac801f2bb964",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4489,
+          "correlation": 0.996277,
+          "rms_delta_db": -0.4638,
+          "peak": 0.71524,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "14c311a4b1c9cfc2c99507f9dec0cab353cd396d41c87f63a36eb5c369497a8e",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 20972,
+          "original_sha256": "da851c300c887f6349173beb1c37be7836b0bad99cb578780d3ba63bb2d9cfa0",
+          "duration_ms": 2526.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9912,
+          "correlation": 0.995356,
+          "rms_delta_db": -0.417,
+          "peak": 0.73692,
+          "method": "mp3_48",
+          "new_bytes": 15788,
+          "new_sha256": "c623397be5f43f206fcebdaa453f1918ba315f469b7f7f412b0e382dd1083443",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "14028c648c3e9df1b60667a7c6194b3746e368073c2f409f0c42e24e7ee86464",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3643,
+          "correlation": 0.994606,
+          "rms_delta_db": -0.4414,
+          "peak": 0.71143,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "6d598ca3f1f834b9d3620ee2a17bd76e35ebce180ca5f118b8ca10a3a07c0215",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20972,
+          "original_sha256": "7c33703a1739bdedc9dd9ee6fce27fde3e52c9acb9bde997b084a4d4ed119dda",
+          "duration_ms": 2526.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9691,
+          "correlation": 0.995512,
+          "rms_delta_db": -0.4529,
+          "peak": 0.68415,
+          "method": "mp3_48",
+          "new_bytes": 15788,
+          "new_sha256": "cc4174c5489b57e79d78b7308c97f99db3dddcd6715282fb50c3fcee03c1f23f",
+          "changed": true
+        },
+        {
+          "path": "words/c/claim/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 12332,
+          "original_sha256": "f7e144c49510cf3a2fa4e8bcd0b54ab052ce95f137d6a3fd023cacab42f74fa9",
+          "duration_ms": 1460.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.8143,
+          "correlation": 0.99741,
+          "rms_delta_db": -0.4178,
+          "peak": 0.69377,
+          "method": "mp3_48",
+          "new_bytes": 9308,
+          "new_sha256": "f693dd9be647a1e7d1505d7c9992ac58de182328fe322cc15a39d06e21109151",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
