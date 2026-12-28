@@ -94,11 +94,11 @@ create function public.submit_oxford_feedback(
 language sql
 security invoker
 set search_path = ''
-as $
+as $wrapper$
   select oxford_feedback_private.submit_validated(
     p_id, p_category, p_error_type, p_word, p_name, p_email, p_message, p_website
   );
-$;
+$wrapper$;
 revoke all on function public.submit_oxford_feedback(uuid,text,text,text,text,text,text,text) from public, anon, authenticated;
 grant execute on function public.submit_oxford_feedback(uuid,text,text,text,text,text,text,text) to anon, authenticated;
 notify pgrst, 'reload schema';
