@@ -1,0 +1,54 @@
+name: Oxford media optimization staging
+on:
+  push:
+    branches:
+      - media-optimization-20261227
+    paths:
+      - '.github/workflows/oxford-media-optimize.yml'
+permissions:
+  contents: write
+concurrency:
+  group: oxford-media-optimization-staging
+  cancel-in-progress: false
+jobs:
+  optimize:
+    if: github.repository == 'ruikailin/oxford-3000-private' && github.ref == 'refs/heads/media-optimization-20261227'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 1
+      - name: Prepare image and speech tools
+        run: |
+          python3 -m venv /tmp/oxford-media-venv
+          /tmp/oxford-media-venv/bin/pip install --disable-pip-version-check pillow numpy
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
+      - name: Optimize and verify one group at a time
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = "media-optimization-20261227"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p .oxford-media-audit
+          for n in 2 3 4; do
+            /tmp/oxford-media-venv/bin/python .oxford-media-audit/optimize_oxford_media.py --length "$n" --workers 4 --root . --report ".oxford-media-audit/length-$n.json"
+            # Stage only approved image/sentence assets and the audit report.
+            /tmp/oxford-media-venv/bin/python - "$n" <<'PY'
+          import json,subprocess,sys,pathlib
+          p=f'.oxford-media-audit/length-{sys.argv[1]}.json'
+          a=json.load(open(p))
+          expected={x['path'] for x in a['records'] if x['changed']}
+          changed=set(subprocess.check_output(['git','diff','--name-only','--'],text=True).splitlines())
+          assert changed==expected,(len(changed),len(expected),list(changed^expected)[:10])
+          subprocess.run(['git','add','--',p],check=True)
+          for i in range(0,len(changed),200):
+           subprocess.run(['git','add','--',*sorted(changed)[i:i+200]],check=True)
+          PY
+            git commit -m "Optimize Oxford ${n}-letter media, validated and backed up"
+            git push origin HEAD:refs/heads/media-optimization-20261227
+          done
