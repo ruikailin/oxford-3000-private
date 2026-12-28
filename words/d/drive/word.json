@@ -2,27 +2,400 @@
   "word_id": "ox3000-drive",
   "word": "drive",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "v.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/draɪv/",
+  "syllables": [
+    "drive"
+  ],
+  "display_word": "drive",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "drive-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To control a vehicle so that it moves.",
+      "definition_zh": "驾驶；开车",
+      "grammar_zh": "drive a car；drive to work。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "司机双手握蓝色方向盘驾驶汽车。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My mother drives to work.",
+          "zh": "我妈妈开车去上班。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Can you drive a car?",
+          "zh": "你会开车吗？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drive a car",
+              "phrase": "drive a car",
+              "zh": "开车"
+            }
+          ]
+        },
+        {
+          "en": "He drove carefully in the rain.",
+          "zh": "他在雨中小心驾驶。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is learning to drive.",
+          "zh": "她正在学习开车。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We drove home last night.",
+          "zh": "我们昨晚开车回家。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drive-02",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To take someone or something to a place in a vehicle.",
+      "definition_zh": "开车送；用车运送",
+      "grammar_zh": "drive someone to a place。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "司机开蓝色汽车接送乘客。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you drive me to the airport?",
+          "zh": "你能开车送我去机场吗？",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drive me to",
+              "phrase": "drive me to",
+              "zh": "开车送我到"
+            }
+          ]
+        },
+        {
+          "en": "She drove her children to school.",
+          "zh": "她开车送孩子们上学。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He drove his friend home.",
+          "zh": "他开车送朋友回家。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My father drove us to the park.",
+          "zh": "我父亲开车送我们去公园。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We can drive you to the store.",
+          "zh": "我们可以开车送你去商店。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drive-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A trip in a car or another vehicle.",
+      "definition_zh": "驾车行程；兜风",
+      "grammar_zh": "go for a drive；a short drive。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "蓝色汽车沿风景优美的道路行驶，表现一次驾车旅行。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We went for a drive on Sunday.",
+          "zh": "我们星期天开车兜了风。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "went for a drive",
+              "phrase": "went for a drive",
+              "zh": "开车兜风"
+            }
+          ]
+        },
+        {
+          "en": "It is a short drive to the lake.",
+          "zh": "开车去湖边路程很短。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The drive took an hour.",
+          "zh": "开车行程花了一小时。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She enjoyed the drive through the mountains.",
+          "zh": "她很享受穿过群山的驾车之旅。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We had a long drive home.",
+          "zh": "我们开了很久的车才回到家。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drive-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To provide the force or energy that makes something move or work.",
+      "definition_zh": "驱动；带动",
+      "grammar_zh": "drive a machine；drive a motor。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "蓝色齿轮带动相连的黑白齿轮转动。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The engine drives the machine.",
+          "zh": "发动机驱动这台机器。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Water can drive the wheel.",
+          "zh": "水可以带动轮子转动。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The motor drives the fan.",
+          "zh": "电动机驱动风扇。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The wind drives the boat forward.",
+          "zh": "风推动船向前行驶。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Electricity drives the system.",
+          "zh": "电力驱动这个系统。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drive-05",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To make someone do something or become a particular way.",
+      "definition_zh": "促使；迫使；使处于某种状态",
+      "grammar_zh": "drive someone to do；drive someone crazy。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "人努力朝目标奔跑，蓝色箭头象征内在动力。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Her love of science drives her to study.",
+          "zh": "她对科学的热爱促使她学习。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The noise drives me crazy.",
+          "zh": "噪声快把我逼疯了。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drives me crazy",
+              "phrase": "drives me crazy",
+              "zh": "使我快发疯"
+            }
+          ]
+        },
+        {
+          "en": "Fear drove him to leave.",
+          "zh": "恐惧迫使他离开。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The need for money drove her to work harder.",
+          "zh": "对金钱的需要促使她更加努力地工作。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The wish to help others drives him.",
+          "zh": "帮助他人的愿望激励着他。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drive-06",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A strong wish to achieve something, or an organized effort to reach a goal.",
+      "definition_zh": "干劲；动力；有组织的活动",
+      "grammar_zh": "drive to succeed；a drive to raise money。",
+      "illustration": "illustrations/sense_06.png",
+      "illustration_alt_zh": "人朝蓝色目标旗前进，表现干劲。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She has a strong drive to succeed.",
+          "zh": "她有很强的成功动力。",
+          "audio": "audio/examples/sense_06_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His drive helped him finish the work.",
+          "zh": "他的干劲帮助他完成了工作。",
+          "audio": "audio/examples/sense_06_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We joined a drive to raise money.",
+          "zh": "我们参加了一项筹款活动。",
+          "audio": "audio/examples/sense_06_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The team began a drive to improve safety.",
+          "zh": "团队发起了一项改善安全的活动。",
+          "audio": "audio/examples/sense_06_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "You need drive as well as skill.",
+          "zh": "你既需要干劲，也需要技能。",
+          "audio": "audio/examples/sense_06_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drive-07",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "A part of a computer or another device used to store information.",
+      "definition_zh": "驱动器；存储设备",
+      "grammar_zh": "hard drive；save to a drive。",
+      "illustration": "illustrations/sense_07.png",
+      "illustration_alt_zh": "蓝色存储驱动器与黑白电脑相连，文件图标示存储。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The computer needs a new hard drive.",
+          "zh": "这台电脑需要一个新硬盘。",
+          "audio": "audio/examples/sense_07_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "hard drive",
+              "phrase": "hard drive",
+              "zh": "硬盘"
+            }
+          ]
+        },
+        {
+          "en": "Save the file to the drive.",
+          "zh": "把文件保存到驱动器。",
+          "audio": "audio/examples/sense_07_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My photos are on this drive.",
+          "zh": "我的照片在这个存储设备上。",
+          "audio": "audio/examples/sense_07_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The drive is full.",
+          "zh": "这个驱动器满了。",
+          "audio": "audio/examples/sense_07_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He found the file on an old drive.",
+          "zh": "他在一个旧驱动器上找到了文件。",
+          "audio": "audio/examples/sense_07_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "drive",
+      "drives",
+      "drove",
+      "driven",
+      "driving"
+    ],
+    "note_zh": "不规则动词，过去式 drove，过去分词 driven；动词表示驾驶、驱动或促使，名词表示驾车行程、动力等。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "car",
+      "meaning_zh": "汽车"
+    },
+    {
+      "word": "move",
+      "meaning_zh": "移动"
+    }
+  ],
   "source_entries": [
     {
       "entry": "drive",
@@ -35,7 +408,1511 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D R AY1 V. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 140,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "control": [
+        "control"
+      ],
+      "a": [
+        "a"
+      ],
+      "vehicle": [
+        "vehicle"
+      ],
+      "so": [
+        "so"
+      ],
+      "that": [
+        "that"
+      ],
+      "it": [
+        "it"
+      ],
+      "moves": [
+        "move"
+      ],
+      "My": [
+        "my"
+      ],
+      "mother": [
+        "mother"
+      ],
+      "drives": [
+        "drive"
+      ],
+      "to": [
+        "to"
+      ],
+      "work": [
+        "work"
+      ],
+      "Can": [
+        "can"
+      ],
+      "you": [
+        "you"
+      ],
+      "drive": [
+        "drive"
+      ],
+      "car": [
+        "car"
+      ],
+      "He": [
+        "he"
+      ],
+      "drove": [
+        "drive"
+      ],
+      "carefully": [
+        "carefully"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "She": [
+        "she"
+      ],
+      "is": [
+        "be"
+      ],
+      "learning": [
+        "learning"
+      ],
+      "We": [
+        "we"
+      ],
+      "home": [
+        "home"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ],
+      "take": [
+        "take"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "or": [
+        "or"
+      ],
+      "something": [
+        "something"
+      ],
+      "place": [
+        "place"
+      ],
+      "me": [
+        "me"
+      ],
+      "airport": [
+        "airport"
+      ],
+      "her": [
+        "her"
+      ],
+      "children": [
+        "child"
+      ],
+      "school": [
+        "school"
+      ],
+      "his": [
+        "his"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "father": [
+        "father"
+      ],
+      "us": [
+        "us"
+      ],
+      "park": [
+        "park"
+      ],
+      "can": [
+        "can"
+      ],
+      "store": [
+        "store"
+      ],
+      "A": [
+        "a"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "another": [
+        "another"
+      ],
+      "went": [
+        "go"
+      ],
+      "for": [
+        "for"
+      ],
+      "on": [
+        "on"
+      ],
+      "Sunday": [
+        "sunday"
+      ],
+      "It": [
+        "it"
+      ],
+      "short": [
+        "short"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "The": [
+        "the"
+      ],
+      "took": [
+        "take"
+      ],
+      "an": [
+        "an"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "enjoyed": [
+        "enjoy"
+      ],
+      "through": [
+        "through"
+      ],
+      "mountains": [
+        "mountain"
+      ],
+      "had": [
+        "have"
+      ],
+      "long": [
+        "long"
+      ],
+      "provide": [
+        "provide"
+      ],
+      "force": [
+        "force"
+      ],
+      "energy": [
+        "energy"
+      ],
+      "makes": [
+        "make"
+      ],
+      "move": [
+        "move"
+      ],
+      "engine": [
+        "engine"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "Water": [
+        "water"
+      ],
+      "wheel": [
+        "wheel"
+      ],
+      "motor": [
+        "motor"
+      ],
+      "fan": [
+        "fan"
+      ],
+      "wind": [
+        "wind"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "forward": [
+        "forward"
+      ],
+      "Electricity": [
+        "electricity"
+      ],
+      "system": [
+        "system"
+      ],
+      "make": [
+        "make"
+      ],
+      "do": [
+        "do"
+      ],
+      "become": [
+        "become"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "way": [
+        "way"
+      ],
+      "Her": [
+        "her"
+      ],
+      "love": [
+        "love"
+      ],
+      "of": [
+        "of"
+      ],
+      "science": [
+        "science"
+      ],
+      "study": [
+        "study"
+      ],
+      "noise": [
+        "noise"
+      ],
+      "crazy": [
+        "crazy"
+      ],
+      "Fear": [
+        "fear"
+      ],
+      "him": [
+        "him"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "need": [
+        "need"
+      ],
+      "money": [
+        "money"
+      ],
+      "harder": [
+        "hard"
+      ],
+      "wish": [
+        "wish"
+      ],
+      "help": [
+        "help"
+      ],
+      "others": [
+        "other"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "achieve": [
+        "achieve"
+      ],
+      "organized": [
+        "organized"
+      ],
+      "effort": [
+        "effort"
+      ],
+      "reach": [
+        "reach"
+      ],
+      "goal": [
+        "goal"
+      ],
+      "has": [
+        "have"
+      ],
+      "succeed": [
+        "succeed"
+      ],
+      "His": [
+        "his"
+      ],
+      "helped": [
+        "help"
+      ],
+      "finish": [
+        "finish"
+      ],
+      "joined": [
+        "join"
+      ],
+      "raise": [
+        "raise"
+      ],
+      "team": [
+        "team"
+      ],
+      "began": [
+        "begin"
+      ],
+      "improve": [
+        "improve"
+      ],
+      "safety": [
+        "safety"
+      ],
+      "You": [
+        "you"
+      ],
+      "as": [
+        "as"
+      ],
+      "well": [
+        "well"
+      ],
+      "skill": [
+        "skill"
+      ],
+      "part": [
+        "part"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "device": [
+        "device"
+      ],
+      "used": [
+        "used"
+      ],
+      "information": [
+        "information"
+      ],
+      "needs": [
+        "need"
+      ],
+      "new": [
+        "new"
+      ],
+      "hard": [
+        "hard"
+      ],
+      "Save": [
+        "save"
+      ],
+      "file": [
+        "file"
+      ],
+      "photos": [
+        "photo"
+      ],
+      "are": [
+        "be"
+      ],
+      "this": [
+        "this"
+      ],
+      "full": [
+        "full"
+      ],
+      "found": [
+        "found"
+      ],
+      "old": [
+        "old"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 7,
+    "illustrations_present": 7,
+    "audio_expected": 36,
+    "audio_present": 36,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"drive\", \"sense_count\": 7, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "drive",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "My mother drives to work.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -17.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Can you drive a car?",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -17.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "He drove carefully in the rain.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She is learning to drive.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -17.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We drove home last night.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -18.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Can you drive me to the airport?",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She drove her children to school.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -20.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He drove his friend home.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -18.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "My father drove us to the park.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.26,
+        "rms_dbfs": -18.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We can drive you to the store.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We went for a drive on Sunday.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "It is a short drive to the lake.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The drive took an hour.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -21.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She enjoyed the drive through the mountains.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We had a long drive home.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -17.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The engine drives the machine.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -21.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Water can drive the wheel.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -18.04,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The motor drives the fan.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -17.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The wind drives the boat forward.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -18.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "Electricity drives the system.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "Her love of science drives her to study.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -19.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The noise drives me crazy.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -18.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Fear drove him to leave.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The need for money drove her to work harder.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -19.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "The wish to help others drives him.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      },
+      {
+        "text": "She has a strong drive to succeed.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_01.mp3"
+      },
+      {
+        "text": "His drive helped him finish the work.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_02.mp3"
+      },
+      {
+        "text": "We joined a drive to raise money.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -17.82,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_03.mp3"
+      },
+      {
+        "text": "The team began a drive to improve safety.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -18.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_04.mp3"
+      },
+      {
+        "text": "You need drive as well as skill.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -18.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_06_example_05.mp3"
+      },
+      {
+        "text": "The computer needs a new hard drive.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -2.08,
+        "rms_dbfs": -19.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_01.mp3"
+      },
+      {
+        "text": "Save the file to the drive.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -19.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_02.mp3"
+      },
+      {
+        "text": "My photos are on this drive.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -18.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_03.mp3"
+      },
+      {
+        "text": "The drive is full.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -21.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_04.mp3"
+      },
+      {
+        "text": "He found the file on an old drive.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -20.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_07_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/d/drive/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 147033,
+          "original_sha256": "8a0ad08bcf9747d01e59f10c1b9e4cfae09408bd00a17ba8fcc3a05c1ed4dcd5",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.0665,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 79579,
+          "new_sha256": "b7f786a5a9fc7b8b75d40448c5405de368290c6738ed50324fd281a55bcbe6ab",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "ad88b4f6b238232fa93aa24adc7e5acca76274fea3a256b9b21d204990b452d3",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6421,
+          "correlation": 0.997242,
+          "rms_delta_db": -0.4136,
+          "peak": 0.7144,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "e31f2fa12b0a959f02524a0b3b3e952e0c1734b3c7c824bd7eb0bb029848a29b",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "473ea422a1664d9e6648737df3726c7f665e20ea70338ae881592c890497bfba",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4526,
+          "correlation": 0.996351,
+          "rms_delta_db": -0.4672,
+          "peak": 0.70947,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "8779c67af4c66c236f866d9bb918d53f0395847a3f3251c49f753942e3cc6138",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "d47d93450b41d5fe699d19e56870ce15b58b58d9208dba52f5c561a3680e4e72",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0368,
+          "correlation": 0.996884,
+          "rms_delta_db": -0.4589,
+          "peak": 0.71944,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "9ebd6d1da3da070a435eeb140c35c0eea08955dc082c8ce395641b06e34fc0dc",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "7118596cb1d950f06b6ffbfce00aed916e2988939cb68fb5ca556e28713e6919",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1227,
+          "correlation": 0.994286,
+          "rms_delta_db": -0.4502,
+          "peak": 0.71891,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "3ae445393bf3483038500dfe1bdffe65fb79f2ae5840bb99c0f7c4222f14f806",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "9938d6c4560c60fe7cc98d67b157e0312b2d9e96aa6647105292f746a1557187",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6663,
+          "correlation": 0.996362,
+          "rms_delta_db": -0.4348,
+          "peak": 0.68984,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "c6cd916d8868bf6158a181a4f5adab062075127e3f3e213a0ad7648d9db732dc",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 139709,
+          "original_sha256": "24cbe66072841fc15cb497191e0073bf9efbd6d50fe029710fbade85b485394f",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.9094,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 77365,
+          "new_sha256": "9400e12fa815b85e83c5a8ae45f00c2ba444916cffcafb8d42e6d7cf4bc291b8",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "afd9261321258275a11f9822fe63fcdcfc4734a6baaf49bab22f29b700320e10",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6583,
+          "correlation": 0.997628,
+          "rms_delta_db": -0.471,
+          "peak": 0.6971,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "e1701fab4c80b0ecacd238d6d61457f9fa2a97027c04dbfee87b31a74dae2676",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "c99f50329e27db32e3cc55fe8361e2e453d5b0ead74d72df5aa87a0a481228ee",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9087,
+          "correlation": 0.995558,
+          "rms_delta_db": -0.4558,
+          "peak": 0.6837,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "6c5334d589eaca650afe0f7d19d72bc3f1fc9c5e81a45c1eef4fe41389ea47dc",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "d299fcb9662a7d1ae04953c0455f13d8fae3842adae1f844beb6f2c90ac5a1a2",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.8615,
+          "correlation": 0.997569,
+          "rms_delta_db": -0.4308,
+          "peak": 0.708,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "893c67f8b8e43d207bae9678fc273d79bc20e947de808f3a9785ef5ab29ea1b9",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "8aa2a252592e270c1e922680850cc10ebab6ccb50515680c88217285d6b472c4",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.5051,
+          "correlation": 0.997472,
+          "rms_delta_db": -0.4691,
+          "peak": 0.68697,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "7e491dc66fb7b440a142e09680906e6333507722797bec030c2773107ddfa0d9",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "ed91ea755a417c92855a38440d8a7a5a2c9b0d5f0503047ec7ca469a8a06d1c7",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9033,
+          "correlation": 0.995304,
+          "rms_delta_db": -0.4148,
+          "peak": 0.71018,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "4333b84301d6c6e3491dc24b25834323d8c14a2ddf3984c5cb9773fdcb86c2f8",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 149419,
+          "original_sha256": "f6f6c806637536de7a7db3c4a7b215ff7e678791f183c601c33e159458596559",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.7629,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 79778,
+          "new_sha256": "d83b790dbb9893d8399395b092f4414a91c9f35de1291fa1e10753d5dbd83f39",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "1af5c21a34a3dc61d19910b17e721f6a2f1e49a8fa0e18eedf2a63c3a6ee2ce4",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4002,
+          "correlation": 0.994702,
+          "rms_delta_db": -0.453,
+          "peak": 0.7008,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "891ddd510056069cdf54b0e9b9058aebdc004d8916e83faddf8e2c792c151122",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "da96cbde9ce37014fe7699f564a734e4984958558793800958cf22e8d22c0919",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9308,
+          "correlation": 0.995351,
+          "rms_delta_db": -0.4245,
+          "peak": 0.7224,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "651a337eae17fcc8a52f5ab7e2c76133d12ea8d614c344604b078ffc9bcace88",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "950a5c168bd1e0644647441b5e641cad415a631363247a1b21ae8929d59bb1a0",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0167,
+          "correlation": 0.996959,
+          "rms_delta_db": -0.4716,
+          "peak": 0.69406,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "7991160bcf89c962d1e3ab685a4a76ea7314086ce65652543a3696d93ef891e1",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "c3cb75238ec9f27445f3587a9c3a0df035a2ff977871f2a9bbdd8779fa38be7e",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0221,
+          "correlation": 0.995602,
+          "rms_delta_db": -0.4478,
+          "peak": 0.73452,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "c17b3f9006d1736ee6d01ee5b07bcc1b6dd1077bb1749d6a59dfe792bf8b8c32",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "166833db9de04888f7db043a9557b5dd3549f4a6283bbb2874d3639333e4f5c9",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.5394,
+          "correlation": 0.997275,
+          "rms_delta_db": -0.4455,
+          "peak": 0.69462,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "a9351c391a4daad256386419695a03708d8548cfae9df177227a69273e7e9508",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 108314,
+          "original_sha256": "2660de447626e480dc60b638a04b152c14c325dea5859161cbaad872b10c5068",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.9256,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 62399,
+          "new_sha256": "ff854cd866bcd47aa8bfa5fd572099c556b793d27e60833c58a7ad7eab270edd",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "5275f8227b4f48f2d334d95e618953d45b20eed7ae5870842a95ab543b3a3c84",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2132,
+          "correlation": 0.996971,
+          "rms_delta_db": -0.4394,
+          "peak": 0.69291,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "0aa50e70c9dab17634fc069ef61ff4a9dcfa4be5f940e3fb58537b06fded04a0",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "9191b985c91a69fbc704f9dfe94a1dfe927a9ba27f5bc260585cda3fb7aa7e6e",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.4347,
+          "correlation": 0.998033,
+          "rms_delta_db": -0.4381,
+          "peak": 0.69771,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "1e473c2750d43d55b5b9fc30ee68e33a6a41d10e4c6780320982aa2fa640d453",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "f8eed6b236a4ef1451dc5cb2ef0bc78b92b37ad2f127602eeff6742142a9d204",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.2235,
+          "correlation": 0.997895,
+          "rms_delta_db": -0.4348,
+          "peak": 0.70793,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "4df1bd7a4a61675ff23047d2e4a8e64f6eda1248657451d1c880c913777ac335",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "48748482219edb7ef974d5f1a376c0c0aad5cd650edfbefd78d5b2d30ed3738d",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7148,
+          "correlation": 0.996363,
+          "rms_delta_db": -0.424,
+          "peak": 0.71894,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "a215f4318a52b5b937d3d450c58ed1dd41668743b3c9ce61603d7152ee1b052e",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "913287ad8129ef252904d13440f539455ea9b74d27317f370dc48b6a127f525e",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2426,
+          "correlation": 0.99712,
+          "rms_delta_db": -0.4536,
+          "peak": 0.70099,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "e8275b81dfff221b78226e9849965eb125b45418eec78a81185e77dd7c89ffdc",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/illustrations/sense_05.png",
+          "type": "image",
+          "original_bytes": 131212,
+          "original_sha256": "86fe4f5d2e68010797aeb6356d6e17c6e805b3f2dfb72e8ac264ab93fc296f3e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.801,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 71294,
+          "new_sha256": "5703af7ef2f17222698f72bbd810a93e8fa187cf2aeb5178da87227d5db3d225",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_05_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "268b56aafeef86da3c75ce17dee54734dfa4a8ea4cf22b2417ef59111a8921e8",
+          "duration_ms": 2548.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.959,
+          "correlation": 0.996708,
+          "rms_delta_db": -0.44,
+          "peak": 0.70975,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "6418bb0aae23ee99ad03fb2efd7eb886782f3426dafc32c7d5daf5bc68021cea",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_05_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "fb1ca6f25022f6ccdd3efe348dd534c963f8e1f7493f7539cf07278e0ddf43a1",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.91,
+          "correlation": 0.997682,
+          "rms_delta_db": -0.4442,
+          "peak": 0.71355,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "9ad2ef611286251814cfcfa5b968725823d3599e7c3232e3582731f907104314",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_05_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "ff886f67e8866777e3f77a3f22f3e1d0dfd128085641a33c4e590eae57b48a1f",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.4567,
+          "correlation": 0.997942,
+          "rms_delta_db": -0.4156,
+          "peak": 0.71228,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "40f4c4ddc4df2ef22a2da97c581704d5c7569a72a4fd5c8b78bd3f2cdbcbf705",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_05_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 22124,
+          "original_sha256": "f423077c808fdf37f69e6123c1b1d5bb6d4c1412715ff7f9231f099dda63113b",
+          "duration_ms": 2676.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.1808,
+          "correlation": 0.997698,
+          "rms_delta_db": -0.4082,
+          "peak": 0.69741,
+          "method": "mp3_48",
+          "new_bytes": 16652,
+          "new_sha256": "100da06ce5d9d4a285186b81fb279d8c56c5da4a883e1a075b606397eb67031b",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_05_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "a57cddfc13ba307fbed8e8b9c5ac0387ab61d39bf420ce0322237d188799b8e9",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0498,
+          "correlation": 0.99682,
+          "rms_delta_db": -0.4405,
+          "peak": 0.69376,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "e34c5921470a0db51f43a8cb87d226ebe6646208fd02fe38d6cde0435505b456",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/illustrations/sense_06.png",
+          "type": "image",
+          "original_bytes": 135286,
+          "original_sha256": "7e772ca27f32f717d59a8e11e3cc7eb325d7fe9a9ba572c71767ba7eff8867d0",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.3938,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 74177,
+          "new_sha256": "be83faf3d5aa21f126a0da8df1878089d023aa40355f3a41e95eedb989447b4b",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_06_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "223c536f4a15bb6248f491c10a3db0287939a968248448aebd727c1306e61d07",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4799,
+          "correlation": 0.996452,
+          "rms_delta_db": -0.483,
+          "peak": 0.6983,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "9f070c56b558e50459e1687a27b0cbdc125314fc0bbdd6a026263bc7d0898c29",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_06_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "bb6c85066ad5eddbe767c808c0c26801d9d5d15f2e230fcdbb2acdec5a28f51f",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0571,
+          "correlation": 0.995567,
+          "rms_delta_db": -0.4289,
+          "peak": 0.70284,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "903fa74bb2057786041c0340f4ba704f088d7f33cc8833e462155160b21ddfa7",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_06_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "18e8dba2b825f5eec6f5a94bef8b8e0906cff5616481109812ff7060fdd92195",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3432,
+          "correlation": 0.996067,
+          "rms_delta_db": -0.4598,
+          "peak": 0.72289,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "4d397aa50e32173b18d96cb7a193da3235e32ae46c92d36fabc12ea9dd3d8126",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_06_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 22124,
+          "original_sha256": "2f7fd1c2e8604ae4bd5d41e1903060d82cdf1f4cbaeaec54ef24ce4152c18147",
+          "duration_ms": 2676.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.47,
+          "correlation": 0.99607,
+          "rms_delta_db": -0.4303,
+          "peak": 0.6949,
+          "method": "mp3_48",
+          "new_bytes": 16652,
+          "new_sha256": "09215c629fe70738e2041bd8fcaa8e3a572430ee52defbb8749f5263451d8919",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_06_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "1d222bdcb4d4c65724abdd62388e72123b777220a8ff55ea3b4b99b9e40ef9a7",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8893,
+          "correlation": 0.995425,
+          "rms_delta_db": -0.4432,
+          "peak": 0.71513,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "cefcfb38d798fa23544571fc8cdbef0c866a87f35d5dfcc50ac29caf279c8721",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/illustrations/sense_07.png",
+          "type": "image",
+          "original_bytes": 93434,
+          "original_sha256": "8eb7b074296a827991a2a0d3a7e756bb732ece36b4b038ac06638c5a06729bad",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.3024,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 56763,
+          "new_sha256": "c81f8ac5da360ddd97da5aca6523fea36d91789758e1e288774874e975d8a101",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_07_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "a42f2e3722c90405518653f272e79494c99e4ffb606c9de3fca2c343e10faabc",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3241,
+          "correlation": 0.996903,
+          "rms_delta_db": -0.4124,
+          "peak": 0.78741,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "9ea0e9cce16baaa6983153f6eea9eeb89283ba653f7e7e4e45e3d4853d43904d",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_07_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "db972465c7e143da6fa0e51c78d84650927ce70b137b03395dfbea6007cc3be6",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.5791,
+          "correlation": 0.993288,
+          "rms_delta_db": -0.4396,
+          "peak": 0.71445,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "1ec895ebb6662ef6d93bd8904909e5c660066c18582e1c8ad2a0820558792dca",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_07_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "0c55cebffb367805574c4415ad6059eb31c16a7d4ce893b19c4f84eceb7920cb",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9025,
+          "correlation": 0.996791,
+          "rms_delta_db": -0.4655,
+          "peak": 0.72747,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "62fc4f8ba32482c72dee179132fc39735456a04d6dc07e316ab930ca8d45798f",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_07_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 12140,
+          "original_sha256": "cf2a354abfd4370bdd2d8817ee97a551b56b24344e7ad60723322c3861a2b17e",
+          "duration_ms": 1438.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1076,
+          "correlation": 0.995885,
+          "rms_delta_db": -0.4602,
+          "peak": 0.71683,
+          "method": "mp3_48",
+          "new_bytes": 9164,
+          "new_sha256": "099ddd1d1f0cb76e5f9ea296d56aeb390e631f58efe1927d3a3ce821365cc3d6",
+          "changed": true
+        },
+        {
+          "path": "words/d/drive/audio/examples/sense_07_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "b8c6a68d8bc6868e63056c7411367aeed4abe72bfffb28648605d577794cc2dd",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.0166,
+          "correlation": 0.997587,
+          "rms_delta_db": -0.4226,
+          "peak": 0.71413,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "b8abdbdaaf99b6f832d8b317e9d6cb7c5a804d82eeed520d0fbe27dd69919820",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,150 @@
   "word_id": "ox3000-earth",
   "word": "earth",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ɝθ/",
+  "syllables": [
+    "earth"
+  ],
+  "display_word": "earth",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "earth-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The planet on which we live.",
+      "definition_zh": "地球",
+      "grammar_zh": "the Earth；on Earth。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "黑白太空中的蓝色地球，海陆轮廓清楚。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The Earth goes around the sun.",
+          "zh": "地球绕着太阳转。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We all live on Earth.",
+          "zh": "我们都生活在地球上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "live on Earth",
+              "phrase": "live on Earth",
+              "zh": "生活在地球上"
+            }
+          ]
+        },
+        {
+          "en": "Water covers much of the Earth.",
+          "zh": "水覆盖了地球的大部分。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The Earth is our home.",
+          "zh": "地球是我们的家园。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We studied the Earth in science class.",
+          "zh": "我们在科学课上学习了地球。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "earth-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "The ground or the loose material in which plants grow.",
+      "definition_zh": "土地；泥土",
+      "grammar_zh": "a piece of earth；dig into the earth。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "植物生长在蓝边泥土剖面中，根部清楚。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The rain made the earth wet.",
+          "zh": "雨把泥土弄湿了。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The plant grows in the earth.",
+          "zh": "植物在泥土里生长。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He put the seeds into the earth.",
+          "zh": "他把种子放入泥土。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children dug a hole in the earth.",
+          "zh": "孩子们在地上挖了一个洞。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We could smell the wet earth.",
+          "zh": "我们能闻到湿泥土的气味。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "earth",
+      "Earth"
+    ],
+    "note_zh": "名词表示地球或土地、泥土；作为行星名称常写 Earth。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "world",
+      "meaning_zh": "世界"
+    },
+    {
+      "word": "ground",
+      "meaning_zh": "地面"
+    },
+    {
+      "word": "soil",
+      "meaning_zh": "土壤"
+    }
+  ],
   "source_entries": [
     {
       "entry": "earth",
@@ -29,7 +153,484 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): ER1 TH. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 46,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "planet": [
+        "planet"
+      ],
+      "on": [
+        "on"
+      ],
+      "which": [
+        "which"
+      ],
+      "we": [
+        "we"
+      ],
+      "live": [
+        "live"
+      ],
+      "Earth": [
+        "earth"
+      ],
+      "goes": [
+        "go"
+      ],
+      "around": [
+        "around"
+      ],
+      "the": [
+        "the"
+      ],
+      "sun": [
+        "sun"
+      ],
+      "We": [
+        "we"
+      ],
+      "all": [
+        "all"
+      ],
+      "Water": [
+        "water"
+      ],
+      "covers": [
+        "cover"
+      ],
+      "much": [
+        "much"
+      ],
+      "of": [
+        "of"
+      ],
+      "is": [
+        "be"
+      ],
+      "our": [
+        "our"
+      ],
+      "home": [
+        "home"
+      ],
+      "studied": [
+        "study"
+      ],
+      "in": [
+        "in"
+      ],
+      "science": [
+        "science"
+      ],
+      "class": [
+        "class"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "or": [
+        "or"
+      ],
+      "loose": [
+        "loose"
+      ],
+      "material": [
+        "material"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "grow": [
+        "grow"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "made": [
+        "make"
+      ],
+      "earth": [
+        "earth"
+      ],
+      "wet": [
+        "wet"
+      ],
+      "plant": [
+        "plant"
+      ],
+      "grows": [
+        "grow"
+      ],
+      "He": [
+        "he"
+      ],
+      "put": [
+        "put"
+      ],
+      "seeds": [
+        "seed"
+      ],
+      "into": [
+        "into"
+      ],
+      "children": [
+        "child"
+      ],
+      "dug": [
+        "dig"
+      ],
+      "a": [
+        "a"
+      ],
+      "hole": [
+        "hole"
+      ],
+      "could": [
+        "could"
+      ],
+      "smell": [
+        "smell"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"earth\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "earth",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The Earth goes around the sun.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -18.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We all live on Earth.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.76,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Water covers much of the Earth.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The Earth is our home.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -3.36,
+        "rms_dbfs": -19.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We studied the Earth in science class.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -18.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The rain made the earth wet.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -18.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The plant grows in the earth.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -19.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He put the seeds into the earth.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The children dug a hole in the earth.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "We could smell the wet earth.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/e/earth/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 118564,
+          "original_sha256": "dd7104137bbf64ef8e0f0f2f74bdf2290bc7b12661eb35047a57354289f56c02",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.8765,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 68434,
+          "new_sha256": "ffac07e4c36804827feea9b89b0a40d0cd291a231f74d602e22467d79ab3da42",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "3dd3b028479d7e98f1621ae54a9273dd911dc23575592b11cac16bd699f0fb28",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2389,
+          "correlation": 0.994604,
+          "rms_delta_db": -0.4795,
+          "peak": 0.7042,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "1e8ba0dc4652130b95700f423fb8c4f06e3a8067a629b1383ac332e23803c3f1",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "23aaa4afc250ed111241a3a69533f343aa074f32f8c2706037365cdfe50a647d",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.5913,
+          "correlation": 0.997341,
+          "rms_delta_db": -0.4455,
+          "peak": 0.72778,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "10265b8f0039c945ce8ac81b7652db827def9b9ac37c0d3c2e9ff1aa51be723d",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "a49ea816b67c5f4a5108f6624c8f4f2a1a420e732f23ed0120c0856d75f73206",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6018,
+          "correlation": 0.997273,
+          "rms_delta_db": -0.4296,
+          "peak": 0.71115,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "0e79284125cde1513651f59ae35463d212488168a6098f032d720b86bad9d0fd",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "436e4bfade1cc4eb5acecc0f6f67c5581f22757a2fcd9baa763cf9809f164545",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1244,
+          "correlation": 0.996759,
+          "rms_delta_db": -0.4193,
+          "peak": 0.67933,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "b996cf436d20415b604ed149c6abec5e00ca9771426ab6b074b6732ffec39083",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "c9e3286545840298a026600c8d38c453c57bdf9b4a8021bbcfbc4b1fe66ff0cb",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2889,
+          "correlation": 0.996088,
+          "rms_delta_db": -0.4639,
+          "peak": 0.69675,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "1dcd25cf7b3291cc70553f194886db62d943780d7d015b9cc9ae4d61c34570f1",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 112221,
+          "original_sha256": "2c02891d89773bfadd6f3afbc8cb5d8a6692ddfcba5970baea1415e8286ce3ae",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 55.3825,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 61648,
+          "new_sha256": "2323dbdb4b49184002fa28b534c3df4f01830bce6b29f4c80753fa61f001dd74",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "8013c07085681f5868e9acaf6b009f1e3b26ce889c42e371650b014e07960f27",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3611,
+          "correlation": 0.996132,
+          "rms_delta_db": -0.4603,
+          "peak": 0.7031,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "6330478ad5814fe467764ed656495c8190370b46cc47f77f725658035b76d1d4",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "21260855076f348a5bb7078927c10d4f0eaeceaa1e3e7bdef68349ef1345899b",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2401,
+          "correlation": 0.995913,
+          "rms_delta_db": -0.4543,
+          "peak": 0.70685,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "286d19819b68f765ad429c9efe7cb8ae65dfb97584f911c4941cc248a179078c",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "1cbaba4b3071a8b0761751fbfac5cd8723b90a40c5981865e88f5b9dd8ef33cb",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3024,
+          "correlation": 0.994715,
+          "rms_delta_db": -0.4655,
+          "peak": 0.71246,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "441c2d8cef64c6c65638f7be99c1a48555dc88a485308efb55fff57dbac6afe6",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "decdc4c07d016090fe9a33a1c224a045e2dbb45ab0bdba6c97724419e19552b0",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0658,
+          "correlation": 0.995592,
+          "rms_delta_db": -0.4435,
+          "peak": 0.70053,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "c39d02cfd4b458b62a710db621396e58e57802b361dbd309623f27fe9754f0c0",
+          "changed": true
+        },
+        {
+          "path": "words/e/earth/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "4b0a6350ca9206b567ed521a4dbf772a082b49c8ef9ff346555c7d43e5199ea2",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9322,
+          "correlation": 0.99449,
+          "rms_delta_db": -0.5208,
+          "peak": 0.69232,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "ca934cdc64f5a413c64169db2dca830396236b16c8ce54e870a20c6e712315ba",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

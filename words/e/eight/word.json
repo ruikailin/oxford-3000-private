@@ -2,26 +2,101 @@
   "word_id": "ox3000-eight",
   "word": "eight",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "number"
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/eɪt/",
+  "syllables": [
+    "eight"
+  ],
+  "display_word": "eight",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "eight-01",
+      "pos": "number",
+      "level": "A1",
+      "pos_zh": "数词",
+      "definition_en": "The number after seven and before nine.",
+      "definition_zh": "八；8",
+      "grammar_zh": "eight + 复数名词；at eight 表示八点。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "清晰排列两行各四个蓝色圆点，合计八个。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I have eight books.",
+          "zh": "我有八本书。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "eight books",
+              "phrase": "eight books",
+              "zh": "八本书"
+            }
+          ]
+        },
+        {
+          "en": "The class starts at eight.",
+          "zh": "课程八点开始。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is eight years old.",
+          "zh": "她八岁。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need eight chairs.",
+          "zh": "我们需要八把椅子。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There are eight people in the room.",
+          "zh": "房间里有八个人。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "eight",
+      "eighth"
+    ],
+    "note_zh": "基数词，表示 8；序数词是 eighth（第八）。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "seven",
+      "meaning_zh": "七"
+    },
+    {
+      "word": "nine",
+      "meaning_zh": "九"
+    }
+  ],
   "source_entries": [
     {
       "entry": "eight",
@@ -29,7 +104,278 @@
       "pos": "number"
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): EY1 T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 27,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "number": [
+        "number"
+      ],
+      "after": [
+        "after"
+      ],
+      "seven": [
+        "seven"
+      ],
+      "and": [
+        "and"
+      ],
+      "before": [
+        "before"
+      ],
+      "nine": [
+        "nine"
+      ],
+      "I": [
+        "i"
+      ],
+      "have": [
+        "have"
+      ],
+      "eight": [
+        "eight"
+      ],
+      "books": [
+        "book"
+      ],
+      "class": [
+        "class"
+      ],
+      "starts": [
+        "start"
+      ],
+      "at": [
+        "at"
+      ],
+      "She": [
+        "she"
+      ],
+      "is": [
+        "be"
+      ],
+      "years": [
+        "year"
+      ],
+      "old": [
+        "old"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "chairs": [
+        "chair"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "people": [
+        "people"
+      ],
+      "in": [
+        "in"
+      ],
+      "the": [
+        "the"
+      ],
+      "room": [
+        "room"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"eight\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "eight",
+        "duration_sec": 0.969,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I have eight books.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The class starts at eight.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -20.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She is eight years old.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -21.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We need eight chairs.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -3.38,
+        "rms_dbfs": -20.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "There are eight people in the room.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -17.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/e/eight/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 60604,
+          "original_sha256": "a23c302d25a5cff9c6fc6e6da2b8647b8c269af5f2b6100be829d264ba4890f5",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 60.3283,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 45372,
+          "new_sha256": "044a5e57dbb10d3861a51d8f3294dab514ade062e691aedbe5ed3efd65bc40fc",
+          "changed": true
+        },
+        {
+          "path": "words/e/eight/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "36a8b54e6cfd023cff78dcec94c18ae22223073f68eed016b8063f09627ef90d",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.7083,
+          "correlation": 0.993878,
+          "rms_delta_db": -0.4806,
+          "peak": 0.71132,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "4d855286bd60f4f0438d57ac1b4e3c2a89449d7be67e75f07668d35f5af4f9fd",
+          "changed": true
+        },
+        {
+          "path": "words/e/eight/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "b79a5ebce0c3217115b40116248b5ff9332ef9dce0e1d37cd3b9592554ee1d93",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3357,
+          "correlation": 0.994548,
+          "rms_delta_db": -0.4223,
+          "peak": 0.71193,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "338acc8105eb9ada3c5c98ad0a0e3fd3c9f82e389cc5d714c8f97e9b9238491f",
+          "changed": true
+        },
+        {
+          "path": "words/e/eight/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "b2dc6378a49108a5c075f85e1ff0d5273cb4cb9e99dda407fafd0bb123838840",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2751,
+          "correlation": 0.994589,
+          "rms_delta_db": -0.4559,
+          "peak": 0.69667,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "a5a358cb1ad2aa05e9329f49a8c513da975df5aad3022e5e965691f228a712cd",
+          "changed": true
+        },
+        {
+          "path": "words/e/eight/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "f30f2c4cc670f3dac33eff1e386cf56a8ff0692bd0d306b1174c79da7071c183",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7584,
+          "correlation": 0.996634,
+          "rms_delta_db": -0.4519,
+          "peak": 0.67794,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "5a453fd53e0df8b44da7cdf0d36b3f49065ad9c2385a5655b253cef8eef96648",
+          "changed": true
+        },
+        {
+          "path": "words/e/eight/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "7d73daf115a768404b84d787187c15a82b0d0ea2032e534bf4d0825c3dcf1b9d",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.173,
+          "correlation": 0.997911,
+          "rms_delta_db": -0.4512,
+          "peak": 0.70365,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "4e0fe712b683d581734e6d87615017311e235c2e75bbb6e655be4901b99e1329",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

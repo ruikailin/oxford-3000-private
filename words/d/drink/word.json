@@ -2,26 +2,206 @@
   "word_id": "ox3000-drink",
   "word": "drink",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/drɪŋk/",
+  "syllables": [
+    "drink"
+  ],
+  "display_word": "drink",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "drink-01",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To take a liquid such as water into your body through your mouth.",
+      "definition_zh": "喝；饮用",
+      "grammar_zh": "drink water；drink a cup of tea。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人举起蓝色水杯喝水。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I drink water every morning.",
+          "zh": "我每天早上喝水。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drink water",
+              "phrase": "drink water",
+              "zh": "喝水"
+            }
+          ]
+        },
+        {
+          "en": "She drank a cup of tea.",
+          "zh": "她喝了一杯茶。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Have you drunk enough water?",
+          "zh": "你喝够水了吗？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Please drink slowly.",
+          "zh": "请慢慢喝。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children are drinking milk.",
+          "zh": "孩子们正在喝牛奶。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drink-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A liquid that you can drink, or an amount of it.",
+      "definition_zh": "饮料；一杯饮品",
+      "grammar_zh": "a cold drink；have a drink。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "桌上蓝色水杯和其他黑白饮料杯。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Would you like a drink?",
+          "zh": "你想喝点什么吗？",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I need a cold drink.",
+          "zh": "我需要一杯冷饮。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "cold drink",
+              "phrase": "cold drink",
+              "zh": "冷饮"
+            }
+          ]
+        },
+        {
+          "en": "She bought a drink at the store.",
+          "zh": "她在商店买了一杯饮料。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We had a drink after lunch.",
+          "zh": "我们午饭后喝了点饮料。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The drinks are on the table.",
+          "zh": "饮料在桌子上。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "drink-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To have alcoholic drinks, especially as a habit.",
+      "definition_zh": "喝酒；饮酒",
+      "grammar_zh": "drink too much；do not drink and drive。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "成年人推开蓝色酒杯，表现喝酒这一行为与适度。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He does not drink.",
+          "zh": "他不喝酒。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She drinks only on special days.",
+          "zh": "她只在特殊日子饮酒。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Do not drink and drive.",
+          "zh": "不要酒后驾车。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drink and drive",
+              "phrase": "drink and drive",
+              "zh": "酒后驾车"
+            }
+          ]
+        },
+        {
+          "en": "He decided to stop drinking.",
+          "zh": "他决定戒酒。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They drank too much last night.",
+          "zh": "他们昨晚喝了太多酒。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "drink",
+      "drinks",
+      "drank",
+      "drunk",
+      "drinking"
+    ],
+    "note_zh": "不规则动词；过去式 drank，过去分词 drunk。名词指饮料或喝一口。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "water",
+      "meaning_zh": "水"
+    },
+    {
+      "word": "thirsty",
+      "meaning_zh": "口渴的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "drink",
@@ -29,7 +209,720 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): D R IH1 NG K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 75,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "take": [
+        "take"
+      ],
+      "a": [
+        "a"
+      ],
+      "liquid": [
+        "liquid"
+      ],
+      "such": [
+        "such"
+      ],
+      "as": [
+        "as"
+      ],
+      "water": [
+        "water"
+      ],
+      "into": [
+        "into"
+      ],
+      "your": [
+        "your"
+      ],
+      "body": [
+        "body"
+      ],
+      "through": [
+        "through"
+      ],
+      "mouth": [
+        "mouth"
+      ],
+      "I": [
+        "i"
+      ],
+      "drink": [
+        "drink"
+      ],
+      "every": [
+        "every"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "She": [
+        "she"
+      ],
+      "drank": [
+        "drink"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "of": [
+        "of"
+      ],
+      "tea": [
+        "tea"
+      ],
+      "Have": [
+        "have"
+      ],
+      "you": [
+        "you"
+      ],
+      "drunk": [
+        "drunk"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "Please": [
+        "please"
+      ],
+      "slowly": [
+        "slowly"
+      ],
+      "The": [
+        "the"
+      ],
+      "children": [
+        "child"
+      ],
+      "are": [
+        "be"
+      ],
+      "drinking": [
+        "drink"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "A": [
+        "a"
+      ],
+      "that": [
+        "that"
+      ],
+      "can": [
+        "can"
+      ],
+      "or": [
+        "or"
+      ],
+      "an": [
+        "an"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "it": [
+        "it"
+      ],
+      "Would": [
+        "would"
+      ],
+      "like": [
+        "like"
+      ],
+      "need": [
+        "need"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "store": [
+        "store"
+      ],
+      "We": [
+        "we"
+      ],
+      "had": [
+        "have"
+      ],
+      "after": [
+        "after"
+      ],
+      "lunch": [
+        "lunch"
+      ],
+      "drinks": [
+        "drink"
+      ],
+      "on": [
+        "on"
+      ],
+      "table": [
+        "table"
+      ],
+      "have": [
+        "have"
+      ],
+      "alcoholic": [
+        "alcoholic"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "habit": [
+        "habit"
+      ],
+      "He": [
+        "he"
+      ],
+      "does": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "only": [
+        "only"
+      ],
+      "special": [
+        "special"
+      ],
+      "days": [
+        "day"
+      ],
+      "Do": [
+        "do"
+      ],
+      "and": [
+        "and"
+      ],
+      "drive": [
+        "drive"
+      ],
+      "decided": [
+        "decide"
+      ],
+      "to": [
+        "to"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "They": [
+        "they"
+      ],
+      "too": [
+        "too"
+      ],
+      "much": [
+        "much"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"drink\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "drink",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -15.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I drink water every morning.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -4.03,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She drank a cup of tea.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -19.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Have you drunk enough water?",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -19.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Please drink slowly.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -3.31,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The children are drinking milk.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -18.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Would you like a drink?",
+        "duration_sec": 1.524,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.38,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "I need a cold drink.",
+        "duration_sec": 1.61,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -22.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She bought a drink at the store.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -19.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We had a drink after lunch.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -21.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The drinks are on the table.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -20.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "He does not drink.",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -17.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She drinks only on special days.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -20.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Do not drink and drive.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -17.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He decided to stop drinking.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -19.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "They drank too much last night.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/d/drink/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 83912,
+          "original_sha256": "102e1444c1c4a220713f5705e62b4eb1662cfe1f3777f381b50124c6164d02bd",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.7343,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 46742,
+          "new_sha256": "26ec9d5f7b71e46dbe8ef311e8be91de3b49cf8368e175275dd590955c850191",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "edc430508805be48a1a82cd711f3a8877c9dcd8f20f29e3ad71721bdb5d25711",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8073,
+          "correlation": 0.995469,
+          "rms_delta_db": -0.4808,
+          "peak": 0.62852,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "16977e50587ea696929b30e7a29407767692582aad4572844af02671883a67c2",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "4de4ff75e5652f12debe7624557367b0b1bf568e72ba4939f6024b13e93de8f0",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9362,
+          "correlation": 0.99547,
+          "rms_delta_db": -0.4308,
+          "peak": 0.70909,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "6612671194d4059f91a06f2804291961a8eb60aa43c231482d6e443421129e71",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "aea8a89683a63f9581c694bf6c24d09c2ce94a2a0a61719eba50682d3486cea3",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9631,
+          "correlation": 0.997642,
+          "rms_delta_db": -0.4325,
+          "peak": 0.69003,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "27dd50e4ec6859027482e5874e9dd151565c9ef12d07b48747a6bd28ee894153",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 13100,
+          "original_sha256": "d9055306cbed5d7a27db93611fe64980b61c80d80f733792c641c7ba7d484fa0",
+          "duration_ms": 1545.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6635,
+          "correlation": 0.995095,
+          "rms_delta_db": -0.4339,
+          "peak": 0.68289,
+          "method": "mp3_48",
+          "new_bytes": 9884,
+          "new_sha256": "5fbeccfb36d460a3ba16cf8e6289206529743ef763ab29414223f137941027d5",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "ba31417d22a37cf441819fc7d97b083b6db56fca3425c41fa1603ef0cc8b997a",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2713,
+          "correlation": 0.994688,
+          "rms_delta_db": -0.4792,
+          "peak": 0.72584,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "9662073341d1cbdb093c37b844bdb32db8395f384e3abed1c029b5ed284cb0ae",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 112408,
+          "original_sha256": "78962af8021290bbec890a4caee80ab5fb042ba23d933cbfa0c6603283fffe76",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.9589,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 66465,
+          "new_sha256": "ed572af080e0a596cefe6fdbe650c5898e2023427812e9b6dda2a037e3e7eba5",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "60c7372ab337cf9ab68d829439be64679aa6bb72012703875775c0d04c7facc0",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4866,
+          "correlation": 0.996127,
+          "rms_delta_db": -0.4244,
+          "peak": 0.69615,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "64815d2191efbd2a38c60a35d23b394e26eefa1adc65e8939de87af1b2c456a1",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "60f7c81b1815a79e8b3c5e2d10b3bc38c6051ea0f8c99e0f800081f9521700ed",
+          "duration_ms": 1609.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7759,
+          "correlation": 0.997567,
+          "rms_delta_db": -0.4438,
+          "peak": 0.68631,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "46088c97fe12ef92974b96249697c832481ba065f3cca583afdb022bac72c3d6",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "4a42582aab30c72c285f97c5f6ec7a4116a427d3ea6afc9d4d530d87e60c44e1",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8901,
+          "correlation": 0.995306,
+          "rms_delta_db": -0.4125,
+          "peak": 0.69453,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "fc1a79d10ed318e783b2b7a24dfd35b6c82aa457c344cbfbefa4bc2eb88e7b54",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "d344311b236b781f8ac4d3e532766502c7efafff81e5d52b251fbf04b2730421",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1428,
+          "correlation": 0.996883,
+          "rms_delta_db": -0.4397,
+          "peak": 0.69427,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "2c30d62aabc89396cc369ee3b042826b31fb6828287a1946bd47b373dfc3e0db",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "e43673432fd013933e28163e7d86368e1b298658a4111cdf3fb42c94fb8f979f",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1902,
+          "correlation": 0.995803,
+          "rms_delta_db": -0.443,
+          "peak": 0.70232,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "3154e06cc11595faad226a5491b051e978bfc91e1c4c2a9053047464d467d419",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 110548,
+          "original_sha256": "c0d112f10f95a3ace21e11706fe5dca4a89f8ddfe3972c8f311545ce2fa9cc8b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.9592,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 64253,
+          "new_sha256": "69be52da0a264ad66554223daa87f0c8d59a178af8c3353daec3f203d5a790a2",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 12140,
+          "original_sha256": "7fe21bdc6a9451a582c2354fbdfd072cc1269eef92c3cb2fd5bfb9e3da1153ae",
+          "duration_ms": 1438.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.0349,
+          "correlation": 0.997893,
+          "rms_delta_db": -0.4564,
+          "peak": 0.71627,
+          "method": "mp3_48",
+          "new_bytes": 9164,
+          "new_sha256": "321fd143062edda3f370d56406b9479c8928c6f9e5bd5d8a49cd666015746a28",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "3bb860faf13f1543d3d417b419e48d7e029c8c6e95e71e34c2c4958639bc945b",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.079,
+          "correlation": 0.995984,
+          "rms_delta_db": -0.4936,
+          "peak": 0.69969,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "465eba1ee57c036aaf2b79c30fb64e12ae35c8f47f85a0e6c0885cb1615ea09e",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "5980a4be4570ebe9f4241c9c2d738df7c9fc939152e40212fc196d94e251b729",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7296,
+          "correlation": 0.996304,
+          "rms_delta_db": -0.4121,
+          "peak": 0.69614,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "9fb719f929842fa030bc1e8d613df3da3410440dea9cb275238a9ac1c742181d",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "99fd5184a5aa58d96c0045dc3ffe8204ee03f5fe1ccf48546196ed1085f7cfeb",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2539,
+          "correlation": 0.995842,
+          "rms_delta_db": -0.4222,
+          "peak": 0.70616,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "87ded18bcc0e2b68a3f3cd3801180491e99b2aaca729d9beee94e4d0792a1864",
+          "changed": true
+        },
+        {
+          "path": "words/d/drink/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "ff8c22855c8febb0504cd5e34e0ef846f8b3b99fee64c41262c78d64dd1251d1",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6965,
+          "correlation": 0.996491,
+          "rms_delta_db": -0.4434,
+          "peak": 0.69026,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "c098d29536a3e347d03938f3098ba4eadc1ec2e253db28a656e87dc024a02f2a",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
