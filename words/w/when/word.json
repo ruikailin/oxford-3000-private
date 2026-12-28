@@ -2,26 +2,428 @@
   "word_id": "ox3000-when",
   "word": "when",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adv., pron., conj."
   ],
-  "ipa_us": null,
-  "syllables": [],
+  "ipa_us": "/wɛn/",
+  "syllables": [
+    "when"
+  ],
+  "display_word": "when",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
   "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": "AI-generated American English",
+  "audio_type": "Existing project en-US word recording; Kokoro v1.0 neural TTS for examples, af_heart, en-us.",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "when-01",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "Used to ask at what time something happens.",
+      "definition_zh": "什么时候（疑问副词）",
+      "grammar_zh": "When do...?；间接疑问用陈述语序：when the bus comes。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "人物看向蓝色钟表并发问，蓝色问号。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "When do you start work?",
+          "zh": "你什么时候开始工作？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "When do you start",
+              "phrase": "when do you start",
+              "zh": "什么时候开始"
+            }
+          ]
+        },
+        {
+          "en": "When is your birthday?",
+          "zh": "你的生日是什么时候？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "When is",
+              "phrase": "when is",
+              "zh": "什么时候是"
+            }
+          ]
+        },
+        {
+          "en": "When did she arrive?",
+          "zh": "她什么时候到达？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "When did she arrive",
+              "phrase": "when did she arrive",
+              "zh": "什么时候到达"
+            }
+          ]
+        },
+        {
+          "en": "Do you know when the bus comes?",
+          "zh": "你知道公交车什么时候来吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "when the bus comes",
+              "phrase": "when the bus comes",
+              "zh": "公交车什么时候来"
+            }
+          ]
+        },
+        {
+          "en": "Tell me when you will arrive.",
+          "zh": "告诉我你什么时候会到。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "when you will arrive",
+              "phrase": "when you will arrive",
+              "zh": "你什么时候会到"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "when-02",
+      "pos": "pron.",
+      "level": "A1",
+      "pos_zh": "代词",
+      "definition_en": "Used after words like since or until to ask about a time.",
+      "definition_zh": "从何时；到何时（疑问时间指代）",
+      "grammar_zh": "since when、until when；介词后表示未知的时间点。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "时间线上的起点和终点，有蓝色问号标记。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Since when have you lived here?",
+          "zh": "你从什么时候开始住在这里？",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Since when",
+              "phrase": "since when",
+              "zh": "从什么时候"
+            }
+          ]
+        },
+        {
+          "en": "Until when can we stay?",
+          "zh": "我们能待到什么时候？",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Until when",
+              "phrase": "until when",
+              "zh": "到什么时候"
+            }
+          ]
+        },
+        {
+          "en": "Since when has the shop been closed?",
+          "zh": "商店从什么时候开始关门的？",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Since when",
+              "phrase": "since when",
+              "zh": "从什么时候"
+            }
+          ]
+        },
+        {
+          "en": "Until when will the road be closed?",
+          "zh": "道路会封闭到什么时候？",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Until when",
+              "phrase": "until when",
+              "zh": "到什么时候"
+            }
+          ]
+        },
+        {
+          "en": "From when will the new rule apply?",
+          "zh": "新规则从什么时候开始生效？",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "From when",
+              "phrase": "from when",
+              "zh": "从什么时候"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "when-03",
+      "pos": "conj.",
+      "level": "A1",
+      "pos_zh": "连词",
+      "definition_en": "At or during the time that something happens.",
+      "definition_zh": "当……时；在……的时候",
+      "grammar_zh": "when + 从句；未来时间从句通常用一般现在时，如 when I arrive。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "人物在蓝色时钟对应的时刻做饭，另一个人刚到家。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Call me when you get home.",
+          "zh": "你到家时给我打电话。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "when you get home",
+              "phrase": "when you get home",
+              "zh": "当你到家时"
+            }
+          ]
+        },
+        {
+          "en": "I was cooking when she arrived.",
+          "zh": "她到达时我正在做饭。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "when she arrived",
+              "phrase": "when she arrived",
+              "zh": "当她到达时"
+            }
+          ]
+        },
+        {
+          "en": "When I was young, I liked to swim.",
+          "zh": "我小时候喜欢游泳。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "When I was young",
+              "phrase": "when I was young",
+              "zh": "当我年轻时"
+            }
+          ]
+        },
+        {
+          "en": "When the rain stops, we will go out.",
+          "zh": "雨停时我们就出去。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "When the rain stops",
+              "phrase": "when the rain stops",
+              "zh": "雨停时"
+            }
+          ]
+        },
+        {
+          "en": "He smiled when he saw me.",
+          "zh": "他看到我时笑了。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "when he saw me",
+              "phrase": "when he saw me",
+              "zh": "当他看到我时"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "when-04",
+      "pos": "conj.",
+      "level": "A1",
+      "pos_zh": "连词",
+      "definition_en": "Used to show the situation in which something happens or is true.",
+      "definition_zh": "在……情况下；每当……（条件或规律）",
+      "grammar_zh": "在一般规律中 when 接条件从句，含 whenever/if 的意思。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "下雨时人物总会拿蓝色雨伞，表示条件与规律。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "When it rains, the ground gets wet.",
+          "zh": "下雨时地面就会变湿。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "When it rains",
+              "phrase": "when it rains",
+              "zh": "下雨时"
+            }
+          ]
+        },
+        {
+          "en": "I feel happy when I help others.",
+          "zh": "每当帮助别人时我就很开心。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "when I help others",
+              "phrase": "when I help others",
+              "zh": "当我帮助别人"
+            }
+          ]
+        },
+        {
+          "en": "When water gets cold enough, it turns into ice.",
+          "zh": "水足够冷时会变成冰。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "When water gets cold enough",
+              "phrase": "when water gets cold enough",
+              "zh": "水足够冷时"
+            }
+          ]
+        },
+        {
+          "en": "We rest when we feel tired.",
+          "zh": "当我们累了就休息。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "when we feel tired",
+              "phrase": "when we feel tired",
+              "zh": "感到疲倦时"
+            }
+          ]
+        },
+        {
+          "en": "When you need help, ask your teacher.",
+          "zh": "需要帮助时，就问老师。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "When you need help",
+              "phrase": "when you need help",
+              "zh": "需要帮助时"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "when-05",
+      "pos": "adv.",
+      "level": "A1",
+      "pos_zh": "副词",
+      "definition_en": "Used after a word for a time or period to introduce information about that time.",
+      "definition_zh": "……的时刻（引导时间定语从句）",
+      "grammar_zh": "the day/time/year when...；限定或补充时间，语法功能常称关系副词。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "日历中的蓝色日期格和当天发生的事件小图标。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I remember the day when we met.",
+          "zh": "我记得我们见面的那一天。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "day when we met",
+              "phrase": "day when we met",
+              "zh": "我们见面的那一天"
+            }
+          ]
+        },
+        {
+          "en": "There was a time when I lived here.",
+          "zh": "曾经有一段时间我住在这里。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "time when I lived here",
+              "phrase": "time when I lived here",
+              "zh": "我住在这里的时光"
+            }
+          ]
+        },
+        {
+          "en": "This is the moment when we must act.",
+          "zh": "这是我们必须行动的时刻。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "moment when we must act",
+              "phrase": "moment when we must act",
+              "zh": "必须行动的时刻"
+            }
+          ]
+        },
+        {
+          "en": "That was the year when we moved.",
+          "zh": "那是我们搬家的那一年。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "year when we moved",
+              "phrase": "year when we moved",
+              "zh": "我们搬家的那一年"
+            }
+          ]
+        },
+        {
+          "en": "Choose a time when everyone is free.",
+          "zh": "选一个大家都有空的时间。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "time when everyone is free",
+              "phrase": "time when everyone is free",
+              "zh": "大家都有空的时间"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "when"
+    ],
+    "note_zh": "疑问副词询问时间；也用于代词式时间指代和引导时间从句；从句中表示未来通常用现在时。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "time",
+      "meaning_zh": "时间"
+    },
+    {
+      "word": "before",
+      "meaning_zh": "之前"
+    },
+    {
+      "word": "after",
+      "meaning_zh": "之后"
+    }
+  ],
   "source_entries": [
     {
       "entry": "when",
@@ -29,7 +431,653 @@
       "pos": "adv., pron., conj."
     }
   ],
-  "status": "audio_only",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W EH1 N / HH W EH1 N / W IH1 N / HH W IH1 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 120,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "ask": [
+        "ask"
+      ],
+      "at": [
+        "at"
+      ],
+      "what": [
+        "what"
+      ],
+      "time": [
+        "time"
+      ],
+      "something": [
+        "something"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "When": [
+        "when"
+      ],
+      "do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "start": [
+        "start"
+      ],
+      "work": [
+        "work"
+      ],
+      "when": [
+        "when"
+      ],
+      "is": [
+        "be"
+      ],
+      "your": [
+        "your"
+      ],
+      "birthday": [
+        "birthday"
+      ],
+      "did": [
+        "do"
+      ],
+      "she": [
+        "she"
+      ],
+      "arrive": [
+        "arrive"
+      ],
+      "Do": [
+        "do"
+      ],
+      "know": [
+        "know"
+      ],
+      "the": [
+        "the"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "comes": [
+        "come"
+      ],
+      "Tell": [
+        "tell"
+      ],
+      "me": [
+        "me"
+      ],
+      "will": [
+        "will"
+      ],
+      "after": [
+        "after"
+      ],
+      "words": [
+        "word"
+      ],
+      "like": [
+        "like"
+      ],
+      "since": [
+        "since"
+      ],
+      "or": [
+        "or"
+      ],
+      "until": [
+        "until"
+      ],
+      "about": [
+        "about"
+      ],
+      "a": [
+        "a"
+      ],
+      "Since": [
+        "since"
+      ],
+      "have": [
+        "have"
+      ],
+      "lived": [
+        "live"
+      ],
+      "here": [
+        "here"
+      ],
+      "Until": [
+        "until"
+      ],
+      "can": [
+        "can"
+      ],
+      "we": [
+        "we"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "has": [
+        "have"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "been": [
+        "be"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "road": [
+        "road"
+      ],
+      "be": [
+        "be"
+      ],
+      "From": [
+        "from"
+      ],
+      "new": [
+        "new"
+      ],
+      "rule": [
+        "rule"
+      ],
+      "apply": [
+        "apply"
+      ],
+      "from": [
+        "from"
+      ],
+      "At": [
+        "at"
+      ],
+      "during": [
+        "during"
+      ],
+      "that": [
+        "that"
+      ],
+      "Call": [
+        "call"
+      ],
+      "get": [
+        "get"
+      ],
+      "home": [
+        "home"
+      ],
+      "I": [
+        "i"
+      ],
+      "was": [
+        "be"
+      ],
+      "cooking": [
+        "cooking"
+      ],
+      "arrived": [
+        "arrive"
+      ],
+      "young": [
+        "young"
+      ],
+      "liked": [
+        "like"
+      ],
+      "swim": [
+        "swim"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "stops": [
+        "stop"
+      ],
+      "go": [
+        "go"
+      ],
+      "out": [
+        "out"
+      ],
+      "He": [
+        "he"
+      ],
+      "smiled": [
+        "smile"
+      ],
+      "he": [
+        "he"
+      ],
+      "saw": [
+        "see"
+      ],
+      "show": [
+        "show"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "in": [
+        "in"
+      ],
+      "which": [
+        "which"
+      ],
+      "true": [
+        "true"
+      ],
+      "it": [
+        "it"
+      ],
+      "rains": [
+        "rain"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "gets": [
+        "get"
+      ],
+      "wet": [
+        "wet"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "help": [
+        "help"
+      ],
+      "others": [
+        "other"
+      ],
+      "water": [
+        "water"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "turns": [
+        "turn"
+      ],
+      "into": [
+        "into"
+      ],
+      "ice": [
+        "ice"
+      ],
+      "We": [
+        "we"
+      ],
+      "rest": [
+        "rest"
+      ],
+      "tired": [
+        "tired"
+      ],
+      "need": [
+        "need"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "word": [
+        "word"
+      ],
+      "for": [
+        "for"
+      ],
+      "period": [
+        "period"
+      ],
+      "introduce": [
+        "introduce"
+      ],
+      "information": [
+        "information"
+      ],
+      "remember": [
+        "remember"
+      ],
+      "day": [
+        "day"
+      ],
+      "met": [
+        "meet"
+      ],
+      "There": [
+        "there"
+      ],
+      "This": [
+        "this"
+      ],
+      "moment": [
+        "moment"
+      ],
+      "must": [
+        "must"
+      ],
+      "act": [
+        "act"
+      ],
+      "That": [
+        "that"
+      ],
+      "year": [
+        "year"
+      ],
+      "moved": [
+        "move"
+      ],
+      "Choose": [
+        "choose"
+      ],
+      "everyone": [
+        "everyone"
+      ],
+      "free": [
+        "free"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"when\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "when",
+        "duration_sec": 1.66,
+        "peak_dbfs": -5.6,
+        "rms_dbfs": -20.95,
+        "source": "existing project en-US word recording",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "When do you start work?",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.49,
+        "rms_dbfs": -19.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "When is your birthday?",
+        "duration_sec": 1.524,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -20.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "When did she arrive?",
+        "duration_sec": 1.46,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Do you know when the bus comes?",
+        "duration_sec": 1.759,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Tell me when you will arrive.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -15.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Since when have you lived here?",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -19.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "Until when can we stay?",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Since when has the shop been closed?",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Until when will the road be closed?",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -19.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "From when will the new rule apply?",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Call me when you get home.",
+        "duration_sec": 1.545,
+        "peak_dbfs": -2.5,
+        "rms_dbfs": -17.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "I was cooking when she arrived.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -20.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "When I was young, I liked to swim.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.55,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "When the rain stops, we will go out.",
+        "duration_sec": 2.312,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -17.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "He smiled when he saw me.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.25,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "When it rains, the ground gets wet.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.47,
+        "rms_dbfs": -18.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "I feel happy when I help others.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -17.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "When water gets cold enough, it turns into ice.",
+        "duration_sec": 3.081,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We rest when we feel tired.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -18.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "When you need help, ask your teacher.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -18.83,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "I remember the day when we met.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -2.39,
+        "rms_dbfs": -18.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "There was a time when I lived here.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.38,
+        "rms_dbfs": -17.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "This is the moment when we must act.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -20.09,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "That was the year when we moved.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -17.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "Choose a time when everyone is free.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -20.91,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

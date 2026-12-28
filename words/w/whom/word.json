@@ -2,26 +2,203 @@
   "word_id": "ox3000-whom",
   "word": "whom",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "pron."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/huːm/",
+  "syllables": [
+    "whom"
+  ],
+  "display_word": "whom",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "whom-01",
+      "pos": "pron.",
+      "level": "B2",
+      "pos_zh": "代词",
+      "definition_en": "Used to ask which person is the object of an action or comes after a word such as to or with.",
+      "definition_zh": "谁（疑问宾格，正式）",
+      "grammar_zh": "Whom did you...?；To whom...?；口语 Who did you speak to? 更常用。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一人拿蓝色信封，在几个人之间询问收件人。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "To whom should I send this letter?",
+          "zh": "我应该把信寄给谁？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "To whom",
+              "phrase": "to whom",
+              "zh": "给谁"
+            }
+          ]
+        },
+        {
+          "en": "Whom did you meet?",
+          "zh": "你见了谁？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Whom did you meet",
+              "phrase": "whom did you meet",
+              "zh": "你见了谁"
+            }
+          ]
+        },
+        {
+          "en": "With whom did she travel?",
+          "zh": "她和谁一起旅行？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "With whom",
+              "phrase": "with whom",
+              "zh": "和谁一起"
+            }
+          ]
+        },
+        {
+          "en": "For whom is this gift?",
+          "zh": "这份礼物是给谁的？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "For whom",
+              "phrase": "for whom",
+              "zh": "给谁"
+            }
+          ]
+        },
+        {
+          "en": "Whom did the teacher choose?",
+          "zh": "老师选了谁？",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Whom did the teacher choose",
+              "phrase": "whom did the teacher choose",
+              "zh": "老师选了谁"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "whom-02",
+      "pos": "pron.",
+      "level": "B2",
+      "pos_zh": "代词",
+      "definition_en": "Used to introduce information about a person who is the object of an action in the next group of words.",
+      "definition_zh": "……的人（关系代词宾格）",
+      "grammar_zh": "person + whom + 主语 + 谓语；介词可前置：with/to whom；限定性从句中也常省略宾格关系代词。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两人握手，蓝色指针标识先前见过的特定人物。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The man whom I met was kind.",
+          "zh": "我遇见的那个人很友善。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "whom I met",
+              "phrase": "whom I met",
+              "zh": "我遇见的"
+            }
+          ]
+        },
+        {
+          "en": "She is the friend to whom I wrote.",
+          "zh": "她是我写信的那位朋友。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "to whom I wrote",
+              "phrase": "to whom I wrote",
+              "zh": "我写信给的"
+            }
+          ]
+        },
+        {
+          "en": "The woman whom you called is here.",
+          "zh": "你打电话联系的那位女士在这里。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "whom you called",
+              "phrase": "whom you called",
+              "zh": "你打电话给的"
+            }
+          ]
+        },
+        {
+          "en": "He is the person with whom I work.",
+          "zh": "他是和我一起工作的人。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "with whom I work",
+              "phrase": "with whom I work",
+              "zh": "和我一起工作的人"
+            }
+          ]
+        },
+        {
+          "en": "The students whom we invited arrived early.",
+          "zh": "我们邀请的学生早到了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "whom we invited",
+              "phrase": "whom we invited",
+              "zh": "我们邀请的"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "whom"
+    ],
+    "note_zh": "who 的宾格形式，多用于正式语体，尤其介词前置时；日常口语中常用 who 代替。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "who",
+      "meaning_zh": "谁"
+    },
+    {
+      "word": "whose",
+      "meaning_zh": "谁的"
+    },
+    {
+      "word": "them",
+      "meaning_zh": "他们（宾格）"
+    }
+  ],
   "source_entries": [
     {
       "entry": "whom",
@@ -29,7 +206,335 @@
       "pos": "pron."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): HH UW1 M. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 64,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "ask": [
+        "ask"
+      ],
+      "which": [
+        "which"
+      ],
+      "person": [
+        "person"
+      ],
+      "is": [
+        "be"
+      ],
+      "the": [
+        "the"
+      ],
+      "object": [
+        "object"
+      ],
+      "of": [
+        "of"
+      ],
+      "an": [
+        "an"
+      ],
+      "action": [
+        "action"
+      ],
+      "or": [
+        "or"
+      ],
+      "comes": [
+        "come"
+      ],
+      "after": [
+        "after"
+      ],
+      "a": [
+        "a"
+      ],
+      "word": [
+        "word"
+      ],
+      "such": [
+        "such"
+      ],
+      "as": [
+        "as"
+      ],
+      "with": [
+        "with"
+      ],
+      "To": [
+        "to"
+      ],
+      "whom": [
+        "whom"
+      ],
+      "should": [
+        "should"
+      ],
+      "I": [
+        "i"
+      ],
+      "send": [
+        "send"
+      ],
+      "this": [
+        "this"
+      ],
+      "letter": [
+        "letter"
+      ],
+      "Whom": [
+        "whom"
+      ],
+      "did": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "meet": [
+        "meet"
+      ],
+      "With": [
+        "with"
+      ],
+      "she": [
+        "she"
+      ],
+      "travel": [
+        "travel"
+      ],
+      "For": [
+        "for"
+      ],
+      "gift": [
+        "gift"
+      ],
+      "for": [
+        "for"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "choose": [
+        "choose"
+      ],
+      "introduce": [
+        "introduce"
+      ],
+      "information": [
+        "information"
+      ],
+      "about": [
+        "about"
+      ],
+      "who": [
+        "who"
+      ],
+      "in": [
+        "in"
+      ],
+      "next": [
+        "next"
+      ],
+      "group": [
+        "group"
+      ],
+      "words": [
+        "word"
+      ],
+      "The": [
+        "the"
+      ],
+      "man": [
+        "man"
+      ],
+      "met": [
+        "meet"
+      ],
+      "was": [
+        "be"
+      ],
+      "kind": [
+        "kind"
+      ],
+      "She": [
+        "she"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "wrote": [
+        "write"
+      ],
+      "woman": [
+        "woman"
+      ],
+      "called": [
+        "call"
+      ],
+      "here": [
+        "here"
+      ],
+      "He": [
+        "he"
+      ],
+      "work": [
+        "work"
+      ],
+      "students": [
+        "student"
+      ],
+      "we": [
+        "we"
+      ],
+      "invited": [
+        "invite"
+      ],
+      "arrived": [
+        "arrive"
+      ],
+      "early": [
+        "early"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"whom\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "whom",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "To whom should I send this letter?",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -17.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Whom did you meet?",
+        "duration_sec": 1.481,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "With whom did she travel?",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -18.17,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "For whom is this gift?",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Whom did the teacher choose?",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -17.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The man whom I met was kind.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -17.26,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She is the friend to whom I wrote.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -18.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The woman whom you called is here.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He is the person with whom I work.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.53,
+        "rms_dbfs": -17.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The students whom we invited arrived early.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ]
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
