@@ -2,26 +2,155 @@
   "word_id": "ox3000-affect",
   "word": "affect",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/əˈfekt/",
+  "syllables": [
+    "af",
+    "fect"
+  ],
+  "display_word": "affect",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 2,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "affect-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To change the way something happens or works",
+      "definition_zh": "影响；使发生变化",
+      "grammar_zh": "affect + 名词，不加 on。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "下雨导致户外活动改为室内，蓝色雨滴突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The weather affects our plans.",
+          "zh": "天气影响我们的计划。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Lack of sleep can affect your health.",
+          "zh": "缺乏睡眠会影响健康。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Lack of sleep",
+              "phrase": "lack of sleep",
+              "zh": "缺乏睡眠"
+            }
+          ]
+        },
+        {
+          "en": "This change will affect everyone.",
+          "zh": "这个变化会影响所有人。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The new law affects small businesses.",
+          "zh": "新法律影响小企业。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Noise affects my work.",
+          "zh": "噪音影响我的工作。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "affect-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To make someone have strong feelings",
+      "definition_zh": "使感动；使情绪受到影响",
+      "grammar_zh": "可用 be deeply affected by。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "女孩看着旧的家庭照片落泪，蓝色眼泪突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The story affected me deeply.",
+          "zh": "这个故事深深打动了我。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "His words affected her.",
+          "zh": "他的话影响了她的情绪。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The sad news affected the whole family.",
+          "zh": "这个坏消息使全家受到情绪影响。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I was deeply affected by the film.",
+          "zh": "我被这部电影深深打动。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "deeply affected by",
+              "phrase": "deeply affected by",
+              "zh": "被深深打动"
+            }
+          ]
+        },
+        {
+          "en": "The music affected him in a special way.",
+          "zh": "音乐以特别的方式触动了他。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "affect",
+      "affects",
+      "affected",
+      "affecting"
+    ],
+    "note_zh": "及物动词，表示影响；effect 常作名词表示结果。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "effect",
+      "meaning_zh": "影响；结果"
+    },
+    {
+      "word": "influence",
+      "meaning_zh": "影响"
+    }
+  ],
   "source_entries": [
     {
       "entry": "affect",
@@ -29,7 +158,514 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AH0 F EH1 K T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 56,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "change": [
+        "change"
+      ],
+      "the": [
+        "the"
+      ],
+      "way": [
+        "way"
+      ],
+      "something": [
+        "something"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "or": [
+        "or"
+      ],
+      "works": [
+        "work"
+      ],
+      "The": [
+        "the"
+      ],
+      "weather": [
+        "weather"
+      ],
+      "affects": [
+        "affect"
+      ],
+      "our": [
+        "our"
+      ],
+      "plans": [
+        "plan"
+      ],
+      "Lack": [
+        "lack"
+      ],
+      "of": [
+        "of"
+      ],
+      "sleep": [
+        "sleep"
+      ],
+      "can": [
+        "can"
+      ],
+      "affect": [
+        "affect"
+      ],
+      "your": [
+        "your"
+      ],
+      "health": [
+        "health"
+      ],
+      "lack": [
+        "lack"
+      ],
+      "This": [
+        "this"
+      ],
+      "will": [
+        "will"
+      ],
+      "everyone": [
+        "everyone"
+      ],
+      "new": [
+        "new"
+      ],
+      "law": [
+        "law"
+      ],
+      "small": [
+        "small"
+      ],
+      "businesses": [
+        "business"
+      ],
+      "Noise": [
+        "noise"
+      ],
+      "my": [
+        "my"
+      ],
+      "work": [
+        "work"
+      ],
+      "make": [
+        "make"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "have": [
+        "have"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "feelings": [
+        "feeling"
+      ],
+      "story": [
+        "story"
+      ],
+      "affected": [
+        "affect"
+      ],
+      "me": [
+        "me"
+      ],
+      "deeply": [
+        "deeply"
+      ],
+      "His": [
+        "his"
+      ],
+      "words": [
+        "word"
+      ],
+      "her": [
+        "her"
+      ],
+      "sad": [
+        "sad"
+      ],
+      "news": [
+        "news"
+      ],
+      "whole": [
+        "whole"
+      ],
+      "family": [
+        "family"
+      ],
+      "I": [
+        "i"
+      ],
+      "was": [
+        "be"
+      ],
+      "by": [
+        "by"
+      ],
+      "film": [
+        "film"
+      ],
+      "music": [
+        "music"
+      ],
+      "him": [
+        "him"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "special": [
+        "special"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"affect\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "affect",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.43,
+        "rms_dbfs": -17.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The weather affects our plans.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -20.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Lack of sleep can affect your health.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "This change will affect everyone.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -21.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The new law affects small businesses.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.44,
+        "rms_dbfs": -19.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Noise affects my work.",
+        "duration_sec": 1.716,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The story affected me deeply.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -21.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "His words affected her.",
+        "duration_sec": 1.673,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -19.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The sad news affected the whole family.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -19.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "I was deeply affected by the film.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The music affected him in a special way.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -20.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/affect/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 276523,
+          "original_sha256": "a8da56bb57b712867400ffdf481b8e25eb6c05cd7498a077f938cf4a025ba9cf",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.2326,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 141981,
+          "new_sha256": "c06733f719e5bc01083d3b2ded2a95ebef7319ab1d0bb17067cafc5d8dc323bc",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "b0c819f9e9188c2406c4e989d566d929e2f74d19ed90afca05f3f1ec68563ba8",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6254,
+          "correlation": 0.996604,
+          "rms_delta_db": -0.4786,
+          "peak": 0.70357,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "4c0a9e5ebfe431b54f9f548f330badffbbba4be0e4a8c42dee68d23a7fcc1b77",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "907bd770520f170e61b3c80d4282753b065e76e789350239e91716fd676fec9f",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9899,
+          "correlation": 0.99431,
+          "rms_delta_db": -0.4772,
+          "peak": 0.69555,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "bb59bde1ae088b7bc6a8c03e34dbd856ada8bb6ca5bbedcb1c37ee11c2584ddb",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "53972a0dce9e66a827b455dc1b39f479c78b34f9a0ddbeb0de2ae795e07c54ae",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8054,
+          "correlation": 0.995544,
+          "rms_delta_db": -0.4787,
+          "peak": 0.70755,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "1517dcde82b0f5a58e47de454d305a88d9224e9ac80659fa5e3b0ecf65e9c582",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "66fe3ceccfd9e7c60d2c499719100dfbbbd8b3b982de32ba8e1c2f37103c202c",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1704,
+          "correlation": 0.996932,
+          "rms_delta_db": -0.433,
+          "peak": 0.6731,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "e5509c61d9148698d9924ba226b9448b7f54bbc90a5970db35114dda62a9bf5c",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14444,
+          "original_sha256": "65d87bcbc70674d27ef9304077b7e88e445c33a3a5871ca64607c9abf56d7779",
+          "duration_ms": 1716.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3593,
+          "correlation": 0.99608,
+          "rms_delta_db": -0.446,
+          "peak": 0.69359,
+          "method": "mp3_48",
+          "new_bytes": 10892,
+          "new_sha256": "f3b44aa730b9e6ed83ae4eae1bf04481ab17c79ddc599254f4a338c177e05ff2",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 277808,
+          "original_sha256": "2e8e79b06ee7566fa921e8331cd7456dfe4586462dcd384f59efca21ab13e7b1",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.4627,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 145071,
+          "new_sha256": "628e83bd7d07f7a56547cffbfa6bde4e020800aee6db6403c71a5651e4eb3a7a",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "133112edd730794f5dd0d9f7d37d6eef16f40d2c9a27938df3fce6e30b8e30fe",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.005,
+          "correlation": 0.994137,
+          "rms_delta_db": -0.4515,
+          "peak": 0.69584,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "b28cfc67ee8b10ad80e65b3e33169813e6e99ab6cbedfa064256a9a2fc6abf1d",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "aea8c67d483bc75cb579569ea3fb69f1b68cd512f10423ada0987922f60aac00",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7404,
+          "correlation": 0.995091,
+          "rms_delta_db": -0.407,
+          "peak": 0.71374,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "c3afb59dcf0c013c08086ce5c123e8636e8ed144b6e0be7e665acd6f063d17ca",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "ea348697e9cb4650250f0de3eee7f92ad2762105901bb08c18cf72ad178f06b3",
+          "duration_ms": 2590.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.9386,
+          "correlation": 0.993999,
+          "rms_delta_db": -0.4553,
+          "peak": 0.69362,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "0415667f0ead783c3ba7307a802f69ffdc98e94978219574d4fc6ea4afa91cf7",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "3232876017ae3db0b813bcd77022ed0adeadf8947ccd2c6a7b1a9b1d650dfefd",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8872,
+          "correlation": 0.996842,
+          "rms_delta_db": -0.4727,
+          "peak": 0.70251,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "5be4ba0f16d6c16734013686ac95551d9e9231ff39bbdf68e5f011ce2d0295ce",
+          "changed": true
+        },
+        {
+          "path": "words/a/affect/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "8d064a6e94cb84172a6b771397ae1f5ee8117ea24415f3c0cc203b556e642e72",
+          "duration_ms": 2590.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9647,
+          "correlation": 0.995592,
+          "rms_delta_db": -0.4478,
+          "peak": 0.71253,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "833a59d6d2e41ed5e0f1b1d06b4181fcb4ae82bc6e2d3ac1d2e1873e2e955557",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

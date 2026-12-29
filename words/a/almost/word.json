@@ -2,26 +2,101 @@
   "word_id": "ox3000-almost",
   "word": "almost",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈɔːlmoʊst/",
+  "syllables": [
+    "al",
+    "most"
+  ],
+  "display_word": "almost",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "almost-01",
+      "pos": "adv.",
+      "level": "A2",
+      "pos_zh": "副词",
+      "definition_en": "Very close to a particular number, time or state but not quite there",
+      "definition_zh": "几乎；差一点；差不多",
+      "grammar_zh": "almost all, almost finished, almost ten。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "水杯几乎装满水，水面距离杯口一点，蓝色水突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The glass is almost full.",
+          "zh": "杯子几乎满了。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It is almost ten.",
+          "zh": "快十点了。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I almost missed the bus.",
+          "zh": "我差点赶不上公交车。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We have almost finished the work.",
+          "zh": "我们差不多完成工作了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Almost all the students passed the test.",
+          "zh": "几乎所有学生都通过了考试。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Almost all",
+              "phrase": "almost all",
+              "zh": "几乎所有"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "almost"
+    ],
+    "note_zh": "副词，通常置于要修饰的词前。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "nearly",
+      "meaning_zh": "几乎"
+    },
+    {
+      "word": "about",
+      "meaning_zh": "大约"
+    }
+  ],
   "source_entries": [
     {
       "entry": "almost",
@@ -29,7 +104,296 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AO1 L M OW2 S T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 33,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Very": [
+        "very"
+      ],
+      "close": [
+        "close"
+      ],
+      "to": [
+        "to"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "number": [
+        "number"
+      ],
+      "time": [
+        "time"
+      ],
+      "or": [
+        "or"
+      ],
+      "state": [
+        "state"
+      ],
+      "but": [
+        "but"
+      ],
+      "not": [
+        "not"
+      ],
+      "quite": [
+        "quite"
+      ],
+      "there": [
+        "there"
+      ],
+      "The": [
+        "the"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "is": [
+        "be"
+      ],
+      "almost": [
+        "almost"
+      ],
+      "full": [
+        "full"
+      ],
+      "It": [
+        "it"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "I": [
+        "i"
+      ],
+      "missed": [
+        "miss"
+      ],
+      "the": [
+        "the"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "We": [
+        "we"
+      ],
+      "have": [
+        "have"
+      ],
+      "finished": [
+        "finish"
+      ],
+      "work": [
+        "work"
+      ],
+      "Almost": [
+        "almost"
+      ],
+      "all": [
+        "all"
+      ],
+      "students": [
+        "student"
+      ],
+      "passed": [
+        "pass"
+      ],
+      "test": [
+        "test"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"almost\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "almost",
+        "duration_sec": 1.226,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -20.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The glass is almost full.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -21.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "It is almost ten.",
+        "duration_sec": 1.524,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I almost missed the bus.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -19.05,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "We have almost finished the work.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -20.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Almost all the students passed the test.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/almost/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 109717,
+          "original_sha256": "db44d6d6c1bffd152f475d5518c78a9bff57c5f2b6f5fbed803a5cfe7d8abeb2",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.4398,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 73974,
+          "new_sha256": "6d1891a7b23de2c13de1cb2d8a6a7732d91bca8e0494b005f095a07904822a9c",
+          "changed": true
+        },
+        {
+          "path": "words/a/almost/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "5204f3b1104d07767e419bdd0a7183d72d6a558bf1862ddc912d4937cd80de83",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7527,
+          "correlation": 0.997362,
+          "rms_delta_db": -0.4167,
+          "peak": 0.69831,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "4bf5880cb3badc93f4c9f759b97bced7a028dee6851240ad7959609bfc30f04c",
+          "changed": true
+        },
+        {
+          "path": "words/a/almost/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 12908,
+          "original_sha256": "1363f7499a903f2d2bf23d8cfafa3c022fe5fc34bdff3114b3120cee2822d824",
+          "duration_ms": 1524.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5134,
+          "correlation": 0.996361,
+          "rms_delta_db": -0.4559,
+          "peak": 0.70242,
+          "method": "mp3_48",
+          "new_bytes": 9740,
+          "new_sha256": "d9f5efa78f9a140079a275dd3eae4e0023edb2df95bbe1820b976c2ea6f77ca8",
+          "changed": true
+        },
+        {
+          "path": "words/a/almost/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "926c6cbf3c31cefb53fd7da4df55759553c9862d48b9f9ccbb677f85bce97bea",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.756,
+          "correlation": 0.996522,
+          "rms_delta_db": -0.4381,
+          "peak": 0.68972,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "0aedbb0f379a29b91d6bcb1ac64faea5f5e413b440a3127f3afc92870f162271",
+          "changed": true
+        },
+        {
+          "path": "words/a/almost/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "742e90a7a567f9d1f17f6286f87b45ccfe6690cb6c74d4f40d6584ef3694a2d1",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8221,
+          "correlation": 0.996578,
+          "rms_delta_db": -0.4327,
+          "peak": 0.70524,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "0bb5d957515ab2a60809f6cab7672008871bf1936b3f5d75605d0741201b3a2f",
+          "changed": true
+        },
+        {
+          "path": "words/a/almost/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "66f0d115be061176b2cf4717ecc554ce62dfd6c59fdd376720e4158444f59047",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.8755,
+          "correlation": 0.997512,
+          "rms_delta_db": -0.417,
+          "peak": 0.70924,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "b6572288f09faaff800b179891c19c4850383b388afbf28cce2fc839d87538cd",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

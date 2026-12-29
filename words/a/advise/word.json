@@ -2,26 +2,161 @@
   "word_id": "ox3000-advise",
   "word": "advise",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ədˈvaɪz/",
+  "syllables": [
+    "ad",
+    "vise"
+  ],
+  "display_word": "advise",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 2,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "advise-01",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To tell someone what you think they should do",
+      "definition_zh": "建议；劝告",
+      "grammar_zh": "advise sb. to do sth.；也可接动名词。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "医生建议病人喝水休息，蓝色水杯突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The doctor advised me to rest.",
+          "zh": "医生建议我休息。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "advised me to",
+              "phrase": "advised me to",
+              "zh": "建议我做"
+            }
+          ]
+        },
+        {
+          "en": "I advise you to take the train.",
+          "zh": "我建议你坐火车。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She advised him to study every day.",
+          "zh": "她建议他每天学习。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My friend advised me to look for a new job.",
+          "zh": "我的朋友建议我找份新工作。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "look for",
+              "phrase": "look for",
+              "zh": "寻找"
+            }
+          ]
+        },
+        {
+          "en": "We advise you to book early.",
+          "zh": "我们建议您提前预订。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "advise-02",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "To give someone information in a formal way",
+      "definition_zh": "正式告知；通知",
+      "grammar_zh": "advise sb. of sth. 或 advise sb. that ...，较正式。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "工作人员将一个蓝色通知交给旅客",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please advise us of any change.",
+          "zh": "如有变动，请通知我们。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "advise us of",
+              "phrase": "advise us of",
+              "zh": "告知我们"
+            }
+          ]
+        },
+        {
+          "en": "The school advised parents that the trip was off.",
+          "zh": "学校通知家长旅行取消了。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We will advise you when the work is done.",
+          "zh": "工作完成时我们会通知你。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They advised me that the meeting had moved.",
+          "zh": "他们通知我会议改期了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The office advised us of the new rules.",
+          "zh": "办公室通知我们新规定。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "advise",
+      "advises",
+      "advised",
+      "advising"
+    ],
+    "note_zh": "动词，advise somebody to do something；区别 advice 是不可数名词。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "advice",
+      "meaning_zh": "建议"
+    },
+    {
+      "word": "recommend",
+      "meaning_zh": "推荐"
+    }
+  ],
   "source_entries": [
     {
       "entry": "advise",
@@ -29,7 +164,532 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AE0 D V AY1 Z / AH0 D V AY1 Z. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 62,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "tell": [
+        "tell"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "what": [
+        "what"
+      ],
+      "you": [
+        "you"
+      ],
+      "think": [
+        "think"
+      ],
+      "they": [
+        "they"
+      ],
+      "should": [
+        "should"
+      ],
+      "do": [
+        "do"
+      ],
+      "The": [
+        "the"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "advised": [
+        "advise"
+      ],
+      "me": [
+        "me"
+      ],
+      "to": [
+        "to"
+      ],
+      "rest": [
+        "rest"
+      ],
+      "I": [
+        "i"
+      ],
+      "advise": [
+        "advise"
+      ],
+      "take": [
+        "take"
+      ],
+      "the": [
+        "the"
+      ],
+      "train": [
+        "train"
+      ],
+      "She": [
+        "she"
+      ],
+      "him": [
+        "him"
+      ],
+      "study": [
+        "study"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "My": [
+        "my"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "look": [
+        "look"
+      ],
+      "for": [
+        "for"
+      ],
+      "a": [
+        "a"
+      ],
+      "new": [
+        "new"
+      ],
+      "job": [
+        "job"
+      ],
+      "We": [
+        "we"
+      ],
+      "book": [
+        "book"
+      ],
+      "early": [
+        "early"
+      ],
+      "give": [
+        "give"
+      ],
+      "information": [
+        "information"
+      ],
+      "in": [
+        "in"
+      ],
+      "formal": [
+        "formal"
+      ],
+      "way": [
+        "way"
+      ],
+      "Please": [
+        "please"
+      ],
+      "us": [
+        "us"
+      ],
+      "of": [
+        "of"
+      ],
+      "any": [
+        "any"
+      ],
+      "change": [
+        "change"
+      ],
+      "school": [
+        "school"
+      ],
+      "parents": [
+        "parent"
+      ],
+      "that": [
+        "that"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "was": [
+        "be"
+      ],
+      "off": [
+        "off"
+      ],
+      "will": [
+        "will"
+      ],
+      "when": [
+        "when"
+      ],
+      "work": [
+        "work"
+      ],
+      "is": [
+        "be"
+      ],
+      "done": [
+        "do"
+      ],
+      "They": [
+        "they"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "had": [
+        "have"
+      ],
+      "moved": [
+        "move"
+      ],
+      "office": [
+        "office"
+      ],
+      "rules": [
+        "rule"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"advise\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "advise",
+        "duration_sec": 1.226,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -19.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The doctor advised me to rest.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -20.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I advise you to take the train.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -21.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She advised him to study every day.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -20.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "My friend advised me to look for a new job.",
+        "duration_sec": 2.847,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -20.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We advise you to book early.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please advise us of any change.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -20.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The school advised parents that the trip was off.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We will advise you when the work is done.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "They advised me that the meeting had moved.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -20.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The office advised us of the new rules.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.88,
+        "rms_dbfs": -19.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/advise/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 250726,
+          "original_sha256": "95ede914d24c60dc406bc179dfb836c37708dc0a18b4c4b4f3fb049c2f643c2f",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.7632,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 131327,
+          "new_sha256": "e16f8c2ce8fa90eee8f5692ab97ac8cae51bd67a0808189f3ca44f15953f79b0",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "e78555079793f1c8dbec0571becd56043c894e2d2cc91b8a9fcd992805d88651",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3881,
+          "correlation": 0.995819,
+          "rms_delta_db": -0.4059,
+          "peak": 0.70538,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "3c854afb56792ca6b75d11f7194c338fbee826b1effafe2679d6024dc8771511",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "3fde29dcb40664797f261bc9457192862b50676a7d1fcf2ea5ad3cd7ffff2e93",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5312,
+          "correlation": 0.994863,
+          "rms_delta_db": -0.4399,
+          "peak": 0.72569,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "dcab9bd3138a7b9dc1e48ebb8a73c41e75ee006c4c96e66b43170b9cc8a2848d",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "43f1823381bb4edd4ae1df31cb12beb87ab1fec27587d00e93634406a31671b5",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0712,
+          "correlation": 0.995834,
+          "rms_delta_db": -0.4751,
+          "peak": 0.70332,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "b7e20eb45cbcf0cb8b6f44a21f302f2d20a939f222491ff429327e84f1795399",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 23468,
+          "original_sha256": "ab9addaff4492eb7f1fac7a665c9fa38d9fbb8e0d843d60062aa136ad8909a6b",
+          "duration_ms": 2846.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2003,
+          "correlation": 0.997114,
+          "rms_delta_db": -0.4679,
+          "peak": 0.70024,
+          "method": "mp3_48",
+          "new_bytes": 17660,
+          "new_sha256": "978b7f408e518f4469d7149e2f8bb9462393920466bd02d24960a3ed0be74bd8",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "fae5cd45e38e8ac571e5de7d76f5293bb2554a8c29c370dac84bf2de679aefd3",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1391,
+          "correlation": 0.99583,
+          "rms_delta_db": -0.4588,
+          "peak": 0.70015,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "081605b4d8c1348364a4dc333cf920e219bff73e0cfbfdb590c524fae46a0e6b",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 236379,
+          "original_sha256": "534e6152b6f0d9c665d3b4567b26ce8ef16f6d05aee8f90e297fd99a7adc8951",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.9382,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 124834,
+          "new_sha256": "59919edc736734713968965afce9d40abc9bcb22c75ebfe87237f13ea26c1a19",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "2c69a07012e4be49aef3ed65b9b52e11522a9fe01d83b2026ccdd569b996b30d",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4305,
+          "correlation": 0.997089,
+          "rms_delta_db": -0.4238,
+          "peak": 0.69161,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "72349d88ba06fd3ec9606546eeb7b85aaf369352b56a3d6268d7e017e69de500",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 22700,
+          "original_sha256": "a1b16d53f24fc73f6919834dadef8bd38a62bc4ca498bf72843b78516859a3cc",
+          "duration_ms": 2740.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4668,
+          "correlation": 0.994797,
+          "rms_delta_db": -0.4442,
+          "peak": 0.70485,
+          "method": "mp3_48",
+          "new_bytes": 17084,
+          "new_sha256": "4f106fd7dfb1d19b39f9818c3362a56a82a0daf4ca282ddeb5fdeae2529d7cf8",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "519c59156c9b3da58b94e376c0fe73ae293c83e8096774edfc1afdeb65bab34b",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5029,
+          "correlation": 0.995932,
+          "rms_delta_db": -0.4007,
+          "peak": 0.70266,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "7819d335ae850172132f97752f184904f770b61868ebe91ba42337ad373987ee",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21548,
+          "original_sha256": "ba5ad7bc408fc1de5cc05219d6aaba99c8bb3edca6d8c4169a21857194cce959",
+          "duration_ms": 2612.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7067,
+          "correlation": 0.996255,
+          "rms_delta_db": -0.4179,
+          "peak": 0.7012,
+          "method": "mp3_48",
+          "new_bytes": 16220,
+          "new_sha256": "57e53ca7ad3ba2423ef983f3438b6d6cf6e5f1e275434564e954bd6abb8c8d0d",
+          "changed": true
+        },
+        {
+          "path": "words/a/advise/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20588,
+          "original_sha256": "77ad876b466354089313bbf10bcd790e482af831d8d4b8dd2eaa9d1345515bd4",
+          "duration_ms": 2484.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4227,
+          "correlation": 0.996077,
+          "rms_delta_db": -0.4475,
+          "peak": 0.71783,
+          "method": "mp3_48",
+          "new_bytes": 15500,
+          "new_sha256": "1205ddab802ebfaab336d249781b66ebd776d56d437ffd26f540441499b23629",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
