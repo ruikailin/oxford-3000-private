@@ -2,26 +2,102 @@
   "word_id": "ox3000-actual",
   "word": "actual",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈæktʃuəl/",
+  "syllables": [
+    "ac",
+    "tu",
+    "al"
+  ],
+  "display_word": "actual",
+  "syllable_count": 3,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "actual-01",
+      "pos": "adj.",
+      "level": "B2",
+      "pos_zh": "形容词",
+      "definition_en": "Real, not what people think or expect",
+      "definition_zh": "实际的；真实的",
+      "grammar_zh": "actual cost, actual size 是常用搭配。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "商店估计价标签与实际收据不同，蓝色收据上的价格突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The actual cost was higher than we thought.",
+          "zh": "实际成本比我们想的高。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "actual cost",
+              "phrase": "actual cost",
+              "zh": "实际成本"
+            }
+          ]
+        },
+        {
+          "en": "What is the actual size of the room?",
+          "zh": "这个房间的实际大小是多少？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The actual number was much lower.",
+          "zh": "实际数字低得多。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This is the actual house, not a picture.",
+          "zh": "这是真实的房子，不是一张图片。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The actual trip took three hours.",
+          "zh": "实际旅行用了三小时。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "actual"
+    ],
+    "note_zh": "形容词，强调实际情况而非预期或想象。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "actually",
+      "meaning_zh": "实际上"
+    },
+    {
+      "word": "real",
+      "meaning_zh": "真实的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "actual",
@@ -29,7 +105,293 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AE1 K CH AH0 W AH0 L / AE1 K SH AH0 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 32,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Real": [
+        "real"
+      ],
+      "not": [
+        "not"
+      ],
+      "what": [
+        "what"
+      ],
+      "people": [
+        "people"
+      ],
+      "think": [
+        "think"
+      ],
+      "or": [
+        "or"
+      ],
+      "expect": [
+        "expect"
+      ],
+      "The": [
+        "the"
+      ],
+      "actual": [
+        "actual"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "was": [
+        "be"
+      ],
+      "higher": [
+        "high"
+      ],
+      "than": [
+        "than"
+      ],
+      "we": [
+        "we"
+      ],
+      "thought": [
+        "thought"
+      ],
+      "What": [
+        "what"
+      ],
+      "is": [
+        "be"
+      ],
+      "the": [
+        "the"
+      ],
+      "size": [
+        "size"
+      ],
+      "of": [
+        "of"
+      ],
+      "room": [
+        "room"
+      ],
+      "number": [
+        "number"
+      ],
+      "much": [
+        "much"
+      ],
+      "lower": [
+        "lower"
+      ],
+      "This": [
+        "this"
+      ],
+      "house": [
+        "house"
+      ],
+      "a": [
+        "a"
+      ],
+      "picture": [
+        "picture"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "took": [
+        "take"
+      ],
+      "three": [
+        "three"
+      ],
+      "hours": [
+        "hour"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"actual\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "actual",
+        "duration_sec": 1.247,
+        "peak_dbfs": -2.69,
+        "rms_dbfs": -17.55,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The actual cost was higher than we thought.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -3.41,
+        "rms_dbfs": -22.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "What is the actual size of the room?",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -21.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The actual number was much lower.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.54,
+        "rms_dbfs": -21.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "This is the actual house, not a picture.",
+        "duration_sec": 2.547,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -21.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The actual trip took three hours.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -22.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/actual/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 236749,
+          "original_sha256": "29430dcf79ebee769a93c1b9139a08da683e2f87e1e1fe550accc2c02689af46",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.3567,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 131951,
+          "new_sha256": "1b19be8291a76d47762646e90d8ed2cc182040c00b89843ed3d891cdf78de3c7",
+          "changed": true
+        },
+        {
+          "path": "words/a/actual/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "4a13c69599c25cbf35ab161071c9fbfb15513cf50126c8afc88ce615de4a1407",
+          "duration_ms": 2548.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6846,
+          "correlation": 0.995113,
+          "rms_delta_db": -0.4438,
+          "peak": 0.67502,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "4117e35af4f151401bf0399509ffe236d053d4494833796c2d1ec573c7537555",
+          "changed": true
+        },
+        {
+          "path": "words/a/actual/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "4e751039b60c20600a1567b7095d7f345059f36905e57df875dcf86d4cd822e3",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0154,
+          "correlation": 0.99561,
+          "rms_delta_db": -0.4584,
+          "peak": 0.71877,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "399f1409df78c0ba16ec9da810313800acc4f0179410672363d4ebe4929a655d",
+          "changed": true
+        },
+        {
+          "path": "words/a/actual/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "35d4ea6cd9ae387f184a5deba56e94a083e79b554e9e926e59ac34b9ac94be81",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2164,
+          "correlation": 0.994403,
+          "rms_delta_db": -0.445,
+          "peak": 0.74659,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "bbeabaef2d7a49c856cd430ccb30b06c8a0b0d161ac68cc87013baa9233cb0de",
+          "changed": true
+        },
+        {
+          "path": "words/a/actual/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "c1d0259cd9dab21047fd5efb637ac972d336745ad4b9e24485acfa905fa5c656",
+          "duration_ms": 2546.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3949,
+          "correlation": 0.996038,
+          "rms_delta_db": -0.4344,
+          "peak": 0.69426,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "e75c73dbb9c0b94811836bacba1d657afd590d5312f1a5051f82594a318b8617",
+          "changed": true
+        },
+        {
+          "path": "words/a/actual/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "432167fd71cecb7ec25f58c8df3db31e5fa34dbc574c9a06e74033e1f4b9c23b",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6057,
+          "correlation": 0.99639,
+          "rms_delta_db": -0.4468,
+          "peak": 0.71117,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "1f7bafed8b309fd5f906afc5aef25099ec0c6dfa39d73bc55ed9beb208e305fd",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

@@ -2,26 +2,224 @@
   "word_id": "ox3000-active",
   "word": "active",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈæktɪv/",
+  "syllables": [
+    "ac",
+    "tive"
+  ],
+  "display_word": "active",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "base_and_suffix",
+    "parts": [
+      {
+        "part": "act",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "do something",
+        "meaning_zh": "行动；做"
+      },
+      {
+        "part": "-ive",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "having a quality",
+        "meaning_zh": "具有某种性质"
+      }
+    ],
+    "combined_meaning_zh": "活跃的",
+    "note_zh": "act（行动）加 -ive（形容词后缀）表示活跃、积极。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "active-01",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Moving or doing things a lot",
+      "definition_zh": "活跃的；好动的",
+      "grammar_zh": "stay active 保持活跃。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "老人在公园快步走，红色运动鞋突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My grandfather is still very active.",
+          "zh": "我爷爷仍然很活跃。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Try to stay active every day.",
+          "zh": "试着每天保持活跃。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stay active",
+              "phrase": "stay active",
+              "zh": "保持活跃"
+            }
+          ]
+        },
+        {
+          "en": "She leads an active life.",
+          "zh": "她过着积极运动的生活。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "an active life",
+              "phrase": "an active life",
+              "zh": "活跃的生活"
+            }
+          ]
+        },
+        {
+          "en": "The dog is active all day.",
+          "zh": "这只狗整天都很活跃。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The children are very active after school.",
+          "zh": "孩子们放学后非常活跃。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "active-02",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Taking part in a group or activity",
+      "definition_zh": "积极参与的",
+      "grammar_zh": "active in + 活动或组织。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一位社区成员主动举手发言，红色袖口突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She is an active member of the club.",
+          "zh": "她是俱乐部的积极成员。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "active member",
+              "phrase": "active member",
+              "zh": "积极成员"
+            }
+          ]
+        },
+        {
+          "en": "My mother is active in the community.",
+          "zh": "我妈妈积极参与社区活动。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He plays an active part in the team.",
+          "zh": "他积极参与团队活动。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "active part",
+              "phrase": "active part",
+              "zh": "积极作用"
+            }
+          ]
+        },
+        {
+          "en": "We want students to be active in class.",
+          "zh": "我们希望学生在课堂上积极参与。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They are active in local events.",
+          "zh": "他们积极参加当地活动。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "active-03",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "Working or ready to work",
+      "definition_zh": "正在运作的；有效的",
+      "grammar_zh": "描述设备或账户目前处于启用状态。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个手机页面显示绿色启用开关，一旁另一开关灰色关闭",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My account is still active.",
+          "zh": "我的账户仍然有效。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This phone number is no longer active.",
+          "zh": "这个电话号码已停用。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The system is active again.",
+          "zh": "系统再次启用了。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The alarm is active at night.",
+          "zh": "警报器在夜间处于启用状态。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Keep your account active.",
+          "zh": "保持你的账户有效。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "active"
+    ],
+    "note_zh": "形容词，可描述身体活跃或积极参与。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "act",
+      "meaning_zh": "行动"
+    },
+    {
+      "word": "activity",
+      "meaning_zh": "活动"
+    }
+  ],
   "source_entries": [
     {
       "entry": "active",
@@ -29,7 +227,693 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AE1 K T IH0 V. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 66,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Moving": [
+        "move"
+      ],
+      "or": [
+        "or"
+      ],
+      "doing": [
+        "do"
+      ],
+      "things": [
+        "thing"
+      ],
+      "a": [
+        "a"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "My": [
+        "my"
+      ],
+      "grandfather": [
+        "grandfather"
+      ],
+      "is": [
+        "be"
+      ],
+      "still": [
+        "still"
+      ],
+      "very": [
+        "very"
+      ],
+      "active": [
+        "active"
+      ],
+      "Try": [
+        "try"
+      ],
+      "to": [
+        "to"
+      ],
+      "stay": [
+        "stay"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "She": [
+        "she"
+      ],
+      "leads": [
+        "lead"
+      ],
+      "an": [
+        "an"
+      ],
+      "life": [
+        "life"
+      ],
+      "The": [
+        "the"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "all": [
+        "all"
+      ],
+      "children": [
+        "child"
+      ],
+      "are": [
+        "be"
+      ],
+      "after": [
+        "after"
+      ],
+      "school": [
+        "school"
+      ],
+      "Taking": [
+        "take"
+      ],
+      "part": [
+        "part"
+      ],
+      "in": [
+        "in"
+      ],
+      "group": [
+        "group"
+      ],
+      "activity": [
+        "activity"
+      ],
+      "member": [
+        "member"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "club": [
+        "club"
+      ],
+      "mother": [
+        "mother"
+      ],
+      "community": [
+        "community"
+      ],
+      "He": [
+        "he"
+      ],
+      "plays": [
+        "play"
+      ],
+      "team": [
+        "team"
+      ],
+      "We": [
+        "we"
+      ],
+      "want": [
+        "want"
+      ],
+      "students": [
+        "student"
+      ],
+      "be": [
+        "be"
+      ],
+      "class": [
+        "class"
+      ],
+      "They": [
+        "they"
+      ],
+      "local": [
+        "local"
+      ],
+      "events": [
+        "event"
+      ],
+      "Working": [
+        "working"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "work": [
+        "work"
+      ],
+      "account": [
+        "account"
+      ],
+      "This": [
+        "this"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "number": [
+        "number"
+      ],
+      "no": [
+        "no"
+      ],
+      "longer": [
+        "long"
+      ],
+      "system": [
+        "system"
+      ],
+      "again": [
+        "again"
+      ],
+      "alarm": [
+        "alarm"
+      ],
+      "at": [
+        "at"
+      ],
+      "night": [
+        "night"
+      ],
+      "Keep": [
+        "keep"
+      ],
+      "your": [
+        "your"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"active\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "active",
+        "duration_sec": 1.161,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -20.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "My grandfather is still very active.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -3.48,
+        "rms_dbfs": -20.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Try to stay active every day.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.42,
+        "rms_dbfs": -20.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She leads an active life.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.29,
+        "rms_dbfs": -21.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The dog is active all day.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -20.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The children are very active after school.",
+        "duration_sec": 2.57,
+        "peak_dbfs": -3.17,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "She is an active member of the club.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.73,
+        "rms_dbfs": -21.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "My mother is active in the community.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He plays an active part in the team.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -3.44,
+        "rms_dbfs": -21.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "We want students to be active in class.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.42,
+        "rms_dbfs": -21.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "They are active in local events.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -22.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "My account is still active.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.29,
+        "rms_dbfs": -19.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "This phone number is no longer active.",
+        "duration_sec": 2.697,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -21.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The system is active again.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -22.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The alarm is active at night.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.59,
+        "rms_dbfs": -20.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Keep your account active.",
+        "duration_sec": 1.695,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/active/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 255828,
+          "original_sha256": "738adbb87963782c32818866a96305df7712a0ef97ff23837c81c141bebe8fb0",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.776,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 136983,
+          "new_sha256": "3eefba7ecdc0de0b5f564f6ce306a34cbdcae12d7316bf11ab9d0e4bb874a219",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 20588,
+          "original_sha256": "960eef7b105e5fe0ef5b3fff310642dd2fa0c1b603b121ce199345302fb80659",
+          "duration_ms": 2484.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2557,
+          "correlation": 0.994356,
+          "rms_delta_db": -0.437,
+          "peak": 0.67001,
+          "method": "mp3_48",
+          "new_bytes": 15500,
+          "new_sha256": "11df74edbc88163ad0fa6de6d8264592fe17cd3c941546a7720f567f0ea4b51a",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "8499bc615def9624e181e90a64f5be17540b7dd511fcd36492dd90c144b9654f",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7285,
+          "correlation": 0.996497,
+          "rms_delta_db": -0.4466,
+          "peak": 0.67485,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "3309a246e117d50afb129e57acdcdc550c2420d2079ad0b09dc9fdfb526f6bef",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "3c7b3fe6fe2364e926962ee2fc007e83dd338e9c9668d9d6188176b8b41e033f",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0824,
+          "correlation": 0.995814,
+          "rms_delta_db": -0.4622,
+          "peak": 0.68437,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "d9a39cc97524d567997ddb01b529ab47e97d7642b95d3733c31799f02f98e2a1",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "a1d98a5eb4652f22232ea341926288341ee03c1a293eafa569fb0e93c3e136b0",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4738,
+          "correlation": 0.996194,
+          "rms_delta_db": -0.4473,
+          "peak": 0.70469,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "e20544231c1aaefc19f8d36bcc746ffe35985d115b9afa6c14d698558e52521b",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "9e401ded4181dc8fdc42afd4d61fe1348b578cb4d1baf1a5caeb94b3681b6c55",
+          "duration_ms": 2569.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7202,
+          "correlation": 0.99512,
+          "rms_delta_db": -0.4419,
+          "peak": 0.69454,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "ce5b3eb79f4151c0ffe0af82aa45aada3399c87f6fa3f0ad0fa559e02acc0743",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 256232,
+          "original_sha256": "e06e237879751b60b3e48d8612e6d3715baf85e84b8e531ed02c1b58ba77c7c7",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.6028,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 141210,
+          "new_sha256": "589e056b779c1530159250a9d64da0ce6113de04dd5a425ce638efc4f04fc21e",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "8040dcd12c65cd1d891f5461d881c1e293d485d52ee43c3c2d33d0783fedf434",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1321,
+          "correlation": 0.994171,
+          "rms_delta_db": -0.4318,
+          "peak": 0.65053,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "5e4b2148d5e85c5ed3c782d6d93fec0ffa71c0eca1081799219c1bfe36c4e001",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "ad32a273a68b6d4065b7798096142cacfe6962190987a1b2f0d58428007671ea",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4918,
+          "correlation": 0.997308,
+          "rms_delta_db": -0.4513,
+          "peak": 0.69381,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "c3ed4afb9b4c2f51f1e0de519fb27955fcc6b722bfa982edb8ccc722925357ca",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "cf66de84f6c551c6102202e4545bb5e1daa2d2be8ec5b0fe8dadbacaca7b7036",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.584,
+          "correlation": 0.995116,
+          "rms_delta_db": -0.4651,
+          "peak": 0.67312,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "7da7577d8236dbca825136bc8f053cbb14db8f3ad0ae8e80289a574524977c10",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "fd7353ef9d6e295600e64e5314a24b5bdb487978f99d197d4f70ba2ab0b84cc0",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6203,
+          "correlation": 0.99635,
+          "rms_delta_db": -0.4386,
+          "peak": 0.67454,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "ca55076f26144d9c2e79a5e3b5cf568c9389ed82fe5731578d239ba5c5afbebb",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "5b70bdc4010f899b012815b3df2a02a858f267a2a50caa3dfbcd1d25a5ec77a9",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8526,
+          "correlation": 0.996523,
+          "rms_delta_db": -0.4324,
+          "peak": 0.70427,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "6c57aaeef2c6805572e8664a04b396066f35a1e8e518adbdf69d029f1a631e8d",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 172398,
+          "original_sha256": "0eeb5d3e0c3911ee4f4500a0cb39a50f58e0a99ea1456962993f0b84ace7453b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.7955,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 103678,
+          "new_sha256": "24d3c1fb334a3ea205868d2e7efd37f49121346785d5d200b10c18d838ad9367",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "4acbcd17c68cf6e82ddf52e5f9fcb9b4e0a2f05b969ca039a456835689801864",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1599,
+          "correlation": 0.994385,
+          "rms_delta_db": -0.4557,
+          "peak": 0.68441,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "b5ef57cecc0e901de49af37d0d0471e2ccf467cca7f0b78136f574c8453531d5",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 22316,
+          "original_sha256": "1ca2572e2c01e043a1675c8c0f1e38657370e5ba772ea377360f13aecc541604",
+          "duration_ms": 2697.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7214,
+          "correlation": 0.995159,
+          "rms_delta_db": -0.4441,
+          "peak": 0.70237,
+          "method": "mp3_48",
+          "new_bytes": 16796,
+          "new_sha256": "f2d89c7fd71a7e24ca14eb97eb45643d069634a4ee709fbb4e643b2241255d5b",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "17bca3ebfdc0663dfb9ace7b79f362aa441b581ef89f3c9d3496b76448459d37",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.614,
+          "correlation": 0.993634,
+          "rms_delta_db": -0.4857,
+          "peak": 0.70449,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "4e905ae77657bc56f2452b4103ff91ca7b388631592945c1c17e5aed88d98ec5",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "705701be41708d1f5a263f60fd2bd3805253e7ae203aa2a14d437c93e3caff44",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0731,
+          "correlation": 0.996,
+          "rms_delta_db": -0.5016,
+          "peak": 0.66131,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "efd7f72409d49365bb7ca41ab9f2acd922fa5704627a71b5f67d7744f79eb56e",
+          "changed": true
+        },
+        {
+          "path": "words/a/active/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "e198743cf5c1e77a2feb9cae2866b13329458c3e490763c6bffb9f56ebb9dba6",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6977,
+          "correlation": 0.997478,
+          "rms_delta_db": -0.4426,
+          "peak": 0.68917,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "758dd0618036aeff610c28e98b6508a642dad1a51960081c8b8dfba164dee1bf",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

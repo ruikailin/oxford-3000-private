@@ -2,26 +2,219 @@
   "word_id": "ox3000-action",
   "word": "action",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈækʃən/",
+  "syllables": [
+    "ac",
+    "tion"
+  ],
+  "display_word": "action",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "base_and_suffix",
+    "parts": [
+      {
+        "part": "act",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "do something",
+        "meaning_zh": "行动；做"
+      },
+      {
+        "part": "-ion",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "action or result",
+        "meaning_zh": "名词后缀"
+      }
+    ],
+    "combined_meaning_zh": "行动",
+    "note_zh": "act（行动）加 -ion（名词后缀）表示行动或行为。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "action-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Something that someone does",
+      "definition_zh": "行动；行为",
+      "grammar_zh": "an action 表示一次行动；actions 表示多个行为。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "小孩主动捡起一个红色纸袋并放进垃圾桶",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "His actions show that he cares.",
+          "zh": "他的行为表明他很关心别人。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Think before you take any action.",
+          "zh": "行动之前先想一想。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "take any action",
+              "phrase": "take any action",
+              "zh": "采取行动"
+            }
+          ]
+        },
+        {
+          "en": "Helping others is a kind action.",
+          "zh": "帮助别人是一种善意的行为。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Every action has a result.",
+          "zh": "每个行为都有结果。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her actions made me happy.",
+          "zh": "她的行为让我很开心。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "action-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Doing something to deal with a problem",
+      "definition_zh": "采取措施；行动",
+      "grammar_zh": "take action to do sth. 常见表达。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "居民合力清除堵住路的树枝，红色警示牌突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We need to take action now.",
+          "zh": "我们现在需要采取行动。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "take action",
+              "phrase": "take action",
+              "zh": "采取行动"
+            }
+          ]
+        },
+        {
+          "en": "The school took action to save water.",
+          "zh": "学校采取了节水措施。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We must take action to protect the park.",
+          "zh": "我们必须采取行动保护公园。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The city took action after the storm.",
+          "zh": "城市在暴风雨后采取了行动。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It is time for action, not just talk.",
+          "zh": "现在该行动，而不只是说说了。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "action-03",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Exciting things happening in a film or story",
+      "definition_zh": "（电影或故事的）情节动作；精彩场面",
+      "grammar_zh": "action film 表示动作电影。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "两人在影院看银幕上正在追赶的汽车，红色车突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This film has a lot of action.",
+          "zh": "这部电影有很多精彩动作场面。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I like action films.",
+          "zh": "我喜欢动作电影。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "action films",
+              "phrase": "action films",
+              "zh": "动作电影"
+            }
+          ]
+        },
+        {
+          "en": "The action begins in the first scene.",
+          "zh": "精彩情节从第一幕就开始了。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is little action in this story.",
+          "zh": "这个故事的动作场面很少。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My father enjoys films with lots of action.",
+          "zh": "我爸爸喜欢动作场面很多的电影。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "action",
+      "actions"
+    ],
+    "note_zh": "可数或不可数名词，常见 take action。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "act",
+      "meaning_zh": "行动"
+    },
+    {
+      "word": "active",
+      "meaning_zh": "积极的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "action",
@@ -29,7 +222,726 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AE1 K SH AH0 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 77,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Something": [
+        "something"
+      ],
+      "that": [
+        "that"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "does": [
+        "do"
+      ],
+      "His": [
+        "his"
+      ],
+      "actions": [
+        "action"
+      ],
+      "show": [
+        "show"
+      ],
+      "he": [
+        "he"
+      ],
+      "cares": [
+        "care"
+      ],
+      "Think": [
+        "think"
+      ],
+      "before": [
+        "before"
+      ],
+      "you": [
+        "you"
+      ],
+      "take": [
+        "take"
+      ],
+      "any": [
+        "any"
+      ],
+      "action": [
+        "action"
+      ],
+      "Helping": [
+        "help"
+      ],
+      "others": [
+        "other"
+      ],
+      "is": [
+        "be"
+      ],
+      "a": [
+        "a"
+      ],
+      "kind": [
+        "kind"
+      ],
+      "Every": [
+        "every"
+      ],
+      "has": [
+        "have"
+      ],
+      "result": [
+        "result"
+      ],
+      "Her": [
+        "her"
+      ],
+      "made": [
+        "make"
+      ],
+      "me": [
+        "me"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "Doing": [
+        "do"
+      ],
+      "something": [
+        "something"
+      ],
+      "to": [
+        "to"
+      ],
+      "deal": [
+        "deal"
+      ],
+      "with": [
+        "with"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "now": [
+        "now"
+      ],
+      "The": [
+        "the"
+      ],
+      "school": [
+        "school"
+      ],
+      "took": [
+        "take"
+      ],
+      "save": [
+        "save"
+      ],
+      "water": [
+        "water"
+      ],
+      "must": [
+        "must"
+      ],
+      "protect": [
+        "protect"
+      ],
+      "the": [
+        "the"
+      ],
+      "park": [
+        "park"
+      ],
+      "city": [
+        "city"
+      ],
+      "after": [
+        "after"
+      ],
+      "storm": [
+        "storm"
+      ],
+      "It": [
+        "it"
+      ],
+      "time": [
+        "time"
+      ],
+      "for": [
+        "for"
+      ],
+      "not": [
+        "not"
+      ],
+      "just": [
+        "just"
+      ],
+      "talk": [
+        "talk"
+      ],
+      "Exciting": [
+        "exciting"
+      ],
+      "things": [
+        "thing"
+      ],
+      "happening": [
+        "happen"
+      ],
+      "in": [
+        "in"
+      ],
+      "film": [
+        "film"
+      ],
+      "or": [
+        "or"
+      ],
+      "story": [
+        "story"
+      ],
+      "This": [
+        "this"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ],
+      "I": [
+        "i"
+      ],
+      "like": [
+        "like"
+      ],
+      "films": [
+        "film"
+      ],
+      "begins": [
+        "begin"
+      ],
+      "first": [
+        "first"
+      ],
+      "scene": [
+        "scene"
+      ],
+      "There": [
+        "there"
+      ],
+      "little": [
+        "little"
+      ],
+      "this": [
+        "this"
+      ],
+      "My": [
+        "my"
+      ],
+      "father": [
+        "father"
+      ],
+      "enjoys": [
+        "enjoy"
+      ],
+      "lots": [
+        "lot"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"action\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "action",
+        "duration_sec": 1.14,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -22.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "His actions show that he cares.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -22.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Think before you take any action.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -21.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Helping others is a kind action.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Every action has a result.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.24,
+        "rms_dbfs": -22.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Her actions made me happy.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -23.03,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We need to take action now.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -22.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The school took action to save water.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.24,
+        "rms_dbfs": -23.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We must take action to protect the park.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -20.93,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The city took action after the storm.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -21.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "It is time for action, not just talk.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -19.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "This film has a lot of action.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "I like action films.",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -22.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The action begins in the first scene.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.59,
+        "rms_dbfs": -24.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "There is little action in this story.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -22.61,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "My father enjoys films with lots of action.",
+        "duration_sec": 3.039,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/action/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 181319,
+          "original_sha256": "b18009a8808f31a6dd3ab84a371d96833d47cdcd71c33ee1305b7ee0b47aef4d",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.4221,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 106787,
+          "new_sha256": "0263b78af8f66c451036c6fe4a4493a597cacc25b608e7291656bacf73dc1b7d",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "10b1f4395083141c50824125ffdb6d6409e94f18900757ae8c62de08442a04fd",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8989,
+          "correlation": 0.995424,
+          "rms_delta_db": -0.434,
+          "peak": 0.6991,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "f897042dbb78c50d1cf146bc22ccb5f03602d622a5083e2586a2a5e893fab19f",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "12187ae43cc2771bb68faba5437b2d5c53a07e1042ac16d3467dbb3153e3adcf",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7794,
+          "correlation": 0.995355,
+          "rms_delta_db": -0.4556,
+          "peak": 0.69528,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "45e761b4e4d098fea716e89e37f49f39341b6d4bb56f393c77bbe1bb18424b04",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "cfa7829835539d4c1e1e097aecb9b97737b8f1e4faae76eeff5ab354ae76da6f",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4165,
+          "correlation": 0.995972,
+          "rms_delta_db": -0.42,
+          "peak": 0.70552,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "61aee440428bb8f255578e64aafa3be2b64df48149bf406fef6af030505489d9",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "6b850a99a120a0214b5cffafb63fd3d0478815ce422ac8016372f8900f2a84f0",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3138,
+          "correlation": 0.995919,
+          "rms_delta_db": -0.4427,
+          "peak": 0.68874,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "2dc99a9b6baec7087a816615d8fa044a67439b044f881d3eb2543a2c8b00c615",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "ff11e85e527910c416f54c86cc75d46d12a2152c6a55ac173080163b8daf5254",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4704,
+          "correlation": 0.994924,
+          "rms_delta_db": -0.4653,
+          "peak": 0.695,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "46e27d5732699b8c872e766fb0dd3ccc52dd6e43a61b0790111f8d0f8419566b",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 309326,
+          "original_sha256": "b610f579dd02f0fdaa100c6cbbf2cd3d7ff327323a00f99f9a9fe0a6e87c162f",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.231,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 155172,
+          "new_sha256": "bc31e1b7c3523a5b2c8a661e3bdaed8bc7196ebc39413c70f57c19e306910c2a",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "b2223fb7fc7633c6a6f7e79ae513653d3f9315d243645e0d0bfb48cd46b86dd5",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8384,
+          "correlation": 0.996694,
+          "rms_delta_db": -0.4558,
+          "peak": 0.69578,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "7f2d69195052eb07809b913aa8e75abfaab70bbda69f3f35f4ade22411c6fbc3",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "b3126a759f0be9c829021c1c90c9096f30fac7ac94070f413e6fcd47f9762458",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0788,
+          "correlation": 0.994091,
+          "rms_delta_db": -0.4295,
+          "peak": 0.689,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "5b501e0b0b1ad7771b4bc65f2c5cb6bb841de58b4a71e408a2afb74928882e63",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 20588,
+          "original_sha256": "1b36c7832f6b86191cee268caad72666407f76e01b5889ad70baecb787d8bbb6",
+          "duration_ms": 2484.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6587,
+          "correlation": 0.996298,
+          "rms_delta_db": -0.4146,
+          "peak": 0.70947,
+          "method": "mp3_48",
+          "new_bytes": 15500,
+          "new_sha256": "ddc7a2e73816a0843d86b922b3b567502dae9b330954f2c1504688dc8336237e",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "d0141339cb8401c0ecb84a1810cee66f0550c2ec36e9b8df26dac8387b61fb87",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.4797,
+          "correlation": 0.992927,
+          "rms_delta_db": -0.4108,
+          "peak": 0.71443,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "c4a14c6c6a6fabcf8f44303a189dda409ad4acd2f8f01da6728110057539ef8a",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "4cc3405fc436d4685b7078be7d137f60bd49108fa7046cf703569030ab5ace77",
+          "duration_ms": 2590.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0277,
+          "correlation": 0.995627,
+          "rms_delta_db": -0.4404,
+          "peak": 0.7228,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "1d7c27f3d0e346705324ee6e56dfee9d899e104fd85da253dba122e3a6797d3b",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 255464,
+          "original_sha256": "ba9a58bec79d5837ed35f2db3f7f6970aef4a48444413baa487a4af34bae77b5",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.7808,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 143908,
+          "new_sha256": "b2a3f68681f0d98ac759bfed78fd0ad6e3524eee3d49c1c6ea2e0b95e5c9b146",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "6047c000723f035e28d22f9c8aedefd6b2f97e1e5dfa182db88815a2c786c7d8",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.633,
+          "correlation": 0.995084,
+          "rms_delta_db": -0.4516,
+          "peak": 0.7072,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "9e4629ecc42d6ce74cee01c6ef2721a3ff65cf21dfb2c00d6f141d4392fa2220",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "535853c654ed22b2c94755bc801719ecdb686b686cb07d978a49e475ed1185a4",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0458,
+          "correlation": 0.995958,
+          "rms_delta_db": -0.492,
+          "peak": 0.69932,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "d98624ad445034d155ccd96577da79e8feda8a75a7cf6c21f048606e5f538bc3",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "9da354ef4ad252bddf7aeb234c4e8c7adc86b965dc927136bc4cad2058aa23ef",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6143,
+          "correlation": 0.995075,
+          "rms_delta_db": -0.4514,
+          "peak": 0.66181,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "34a2a48824513f055cc9d5635cadb05453e3ccf1d907258ff203b808e28f3245",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "674274f24c1765eb1c97b2f50f74894506fb7ca24f1ce787378131fa33c7573a",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.922,
+          "correlation": 0.995586,
+          "rms_delta_db": -0.4693,
+          "peak": 0.70066,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "b87c8e7ae18e0076292110596677a30335f14fb982516dfc9219c2571a2dbdf6",
+          "changed": true
+        },
+        {
+          "path": "words/a/action/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 25004,
+          "original_sha256": "6d10a62c20586c8450aac7a91fd6a089f6011cd379fd6acc762c16338d54f2b2",
+          "duration_ms": 3038.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5948,
+          "correlation": 0.996146,
+          "rms_delta_db": -0.4213,
+          "peak": 0.69214,
+          "method": "mp3_48",
+          "new_bytes": 18812,
+          "new_sha256": "07eeddd0dee8787fbbe307d0c7d17a04e09bcd1f18fac851fe1708fb53e8f5de",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
