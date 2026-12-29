@@ -2,27 +2,238 @@
   "word_id": "ox3000-worth",
   "word": "worth",
   "level": "B1",
+  "levels": [
+    "B1",
+    "B2"
+  ],
   "part_of_speech": [
     "adj.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/wɜrθ/",
+  "syllables": [
+    "worth"
+  ],
+  "display_word": "worth",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "worth-01",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "having a particular value in money",
+      "definition_zh": "值……钱；价值为",
+      "grammar_zh": "be worth + 金额；how much is something worth。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人看看蓝色旧自行车和钱币，考虑自行车值多少钱。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This bike is worth a hundred dollars.",
+          "zh": "这辆自行车值一百美元。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worth a hundred dollars",
+              "phrase": "worth a hundred dollars",
+              "zh": "值一百美元"
+            }
+          ]
+        },
+        {
+          "en": "How much is your old phone worth?",
+          "zh": "你的旧手机值多少钱？",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The house is worth more now.",
+          "zh": "这栋房子现在更值钱了。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The painting may be worth a lot of money.",
+          "zh": "这幅画可能值很多钱。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My old car is not worth much.",
+          "zh": "我的旧车不值多少钱。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "not worth much",
+              "phrase": "not worth much",
+              "zh": "不太值钱"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "worth-02",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "good enough to spend time, money, or effort on",
+      "definition_zh": "值得的；值得做的",
+      "grammar_zh": "be worth + 名词或动名词；不接 to do。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "徒步者虽疲惫却抵达蓝色湖景观景点，觉得努力值得。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "This book is worth reading.",
+          "zh": "这本书值得读。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worth reading",
+              "phrase": "worth reading",
+              "zh": "值得阅读"
+            }
+          ]
+        },
+        {
+          "en": "The trip was worth the money.",
+          "zh": "这趟旅行花的钱很值得。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The movie is worth watching.",
+          "zh": "这部电影值得看。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worth watching",
+              "phrase": "worth watching",
+              "zh": "值得观看"
+            }
+          ]
+        },
+        {
+          "en": "It took a long time, but it was worth it.",
+          "zh": "虽然花了很长时间，但值得。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worth it",
+              "phrase": "worth it",
+              "zh": "值得"
+            }
+          ]
+        },
+        {
+          "en": "It is not worth getting angry about such a small thing.",
+          "zh": "不值得为这么小的事生气。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "worth-03",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "the value of something, or an amount equal to a particular sum or period",
+      "definition_zh": "价值；某一金额或时段所对应的量",
+      "grammar_zh": "ten dollars' worth of；a week's worth of。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "几枚蓝色硬币与相应的一小堆商品放在一起。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She bought ten dollars' worth of fruit.",
+          "zh": "她买了价值十美元的水果。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "ten dollars' worth",
+              "phrase": "ten dollars' worth",
+              "zh": "价值十美元"
+            }
+          ]
+        },
+        {
+          "en": "We have a week's worth of food at home.",
+          "zh": "我们家里有够吃一周的食物。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a week's worth",
+              "phrase": "a week's worth",
+              "zh": "一周所需的量"
+            }
+          ]
+        },
+        {
+          "en": "The teacher helped him see his own worth.",
+          "zh": "老师帮助他认识自己的价值。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "his own worth",
+              "phrase": "his own worth",
+              "zh": "他自身的价值"
+            }
+          ]
+        },
+        {
+          "en": "He spent a month's worth of pay on the bike.",
+          "zh": "他花了一个月的工资买自行车。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The worth of a good friend is not measured in money.",
+          "zh": "好朋友的价值不是用钱衡量的。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "worth"
+    ],
+    "note_zh": "形容词常用于 be worth，名词指价值或某数量的东西。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "value",
+      "meaning_zh": "价值"
+    },
+    {
+      "word": "price",
+      "meaning_zh": "价格"
+    },
+    {
+      "word": "useful",
+      "meaning_zh": "有用的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "worth",
@@ -35,7 +246,744 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W ER1 TH. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 83,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "having": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "value": [
+        "value"
+      ],
+      "in": [
+        "in"
+      ],
+      "money": [
+        "money"
+      ],
+      "This": [
+        "this"
+      ],
+      "bike": [
+        "bike"
+      ],
+      "is": [
+        "be"
+      ],
+      "worth": [
+        "worth"
+      ],
+      "hundred": [
+        "hundred"
+      ],
+      "dollars": [
+        "dollar"
+      ],
+      "How": [
+        "how"
+      ],
+      "much": [
+        "much"
+      ],
+      "your": [
+        "your"
+      ],
+      "old": [
+        "old"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "The": [
+        "the"
+      ],
+      "house": [
+        "house"
+      ],
+      "more": [
+        "more"
+      ],
+      "now": [
+        "now"
+      ],
+      "painting": [
+        "painting"
+      ],
+      "may": [
+        "may"
+      ],
+      "be": [
+        "be"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ],
+      "My": [
+        "my"
+      ],
+      "car": [
+        "car"
+      ],
+      "not": [
+        "not"
+      ],
+      "good": [
+        "good"
+      ],
+      "enough": [
+        "enough"
+      ],
+      "to": [
+        "to"
+      ],
+      "spend": [
+        "spend"
+      ],
+      "time": [
+        "time"
+      ],
+      "or": [
+        "or"
+      ],
+      "effort": [
+        "effort"
+      ],
+      "on": [
+        "on"
+      ],
+      "book": [
+        "book"
+      ],
+      "reading": [
+        "reading"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "was": [
+        "be"
+      ],
+      "the": [
+        "the"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "watching": [
+        "watch"
+      ],
+      "It": [
+        "it"
+      ],
+      "took": [
+        "take"
+      ],
+      "long": [
+        "long"
+      ],
+      "but": [
+        "but"
+      ],
+      "it": [
+        "it"
+      ],
+      "getting": [
+        "get"
+      ],
+      "angry": [
+        "angry"
+      ],
+      "about": [
+        "about"
+      ],
+      "such": [
+        "such"
+      ],
+      "small": [
+        "small"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "something": [
+        "something"
+      ],
+      "an": [
+        "an"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "equal": [
+        "equal"
+      ],
+      "sum": [
+        "sum"
+      ],
+      "period": [
+        "period"
+      ],
+      "She": [
+        "she"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "fruit": [
+        "fruit"
+      ],
+      "We": [
+        "we"
+      ],
+      "have": [
+        "have"
+      ],
+      "week's": [
+        "week"
+      ],
+      "food": [
+        "food"
+      ],
+      "at": [
+        "at"
+      ],
+      "home": [
+        "home"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "helped": [
+        "help"
+      ],
+      "him": [
+        "him"
+      ],
+      "see": [
+        "see"
+      ],
+      "his": [
+        "his"
+      ],
+      "own": [
+        "own"
+      ],
+      "He": [
+        "he"
+      ],
+      "spent": [
+        "spend"
+      ],
+      "month's": [
+        "month"
+      ],
+      "pay": [
+        "pay"
+      ],
+      "friend": [
+        "friend"
+      ],
+      "measured": [
+        "measure"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"worth\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "worth",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.6,
+        "rms_dbfs": -20.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "This bike is worth a hundred dollars.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -21.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "How much is your old phone worth?",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -17.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The house is worth more now.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The painting may be worth a lot of money.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "My old car is not worth much.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -17.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "This book is worth reading.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The trip was worth the money.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -2.79,
+        "rms_dbfs": -19.97,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The movie is worth watching.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -17.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "It took a long time, but it was worth it.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -3.24,
+        "rms_dbfs": -20.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "It is not worth getting angry about such a small thing.",
+        "duration_sec": 3.316,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -20.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "She bought ten dollars' worth of fruit.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "We have a week's worth of food at home.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -19.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The teacher helped him see his own worth.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -20.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He spent a month's worth of pay on the bike.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -17.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The worth of a good friend is not measured in money.",
+        "duration_sec": 3.188,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -19.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/w/worth/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 279980,
+          "original_sha256": "b0d80baafee009a8f730d4827443543360f548386fd98075c07e72a9c3ff0c11",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.8142,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 141145,
+          "new_sha256": "3b17e7e330a654b0fee77b4fc4bfad9435b612d6ba63a51313026011f8efb647",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "ff90496872d20d013043e6dcd8fb668f3b80d5b457a363484ac9bf9185f2d501",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7283,
+          "correlation": 0.994995,
+          "rms_delta_db": -0.4124,
+          "peak": 0.72507,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "5eea4c23035f6e17ac02592d2987efa11446bf7e012c3a8fbbc2d78ec345b4f2",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "fd0aaae640b7a515dad652d1ff9ebe81e0af860c961e0739a7c40e09bbd8a2a6",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1719,
+          "correlation": 0.995784,
+          "rms_delta_db": -0.4435,
+          "peak": 0.73181,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "ef60fb0ad73dde78c284fc943b1dd7510efdfc29a30bf304ace8a00c0815b94b",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "2b282e9a09d733fcc3cbca4bcd56c2328c6d69737ffa278e2a5502719711ed0f",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0304,
+          "correlation": 0.995664,
+          "rms_delta_db": -0.4527,
+          "peak": 0.71149,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "a1a08eb1508aea6a35cd1f9021fbeac350f015d18ae174dd877245fc80369fe6",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20780,
+          "original_sha256": "378289eef58fd4ffa9784faeb2919c07a7ffea7139351e5f72d7504a79cb0776",
+          "duration_ms": 2505.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4163,
+          "correlation": 0.994784,
+          "rms_delta_db": -0.4752,
+          "peak": 0.72666,
+          "method": "mp3_48",
+          "new_bytes": 15644,
+          "new_sha256": "ef635004d2c336a7e240006b2626d78e6c8de4a2f43cb4f46d8794f0c0d61b88",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "a47d8d00dfc01c73f05d405e5b13cbc019dee909919af45935beb4aed14f93fd",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3162,
+          "correlation": 0.996047,
+          "rms_delta_db": -0.4624,
+          "peak": 0.7024,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "e9a12b0b1229ef63d2625dda7931e9f87cf10775494bf101bf931247ef45df30",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 273259,
+          "original_sha256": "72658e0bdd2c8166094d079a59448e64975f10587112e68ce225da37f27b8abc",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.4315,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 132982,
+          "new_sha256": "aec5b9d6fc32462e45dafada9233377d611de6cfd69e9847d59491e2ca88b483",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "009110675c6b8eeee7de8254b96c21c134d7a48a66a5a2d99a55df474922da4e",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.287,
+          "correlation": 0.994858,
+          "rms_delta_db": -0.492,
+          "peak": 0.71311,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "876d716ebce824a757f463f12f9ac15f51cf173d1469af5bd44602696a2e5067",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "eec2cf846bd36cb7adc40afb5ac54ef4503481ba270bcff2520e9b4b5ee97168",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9432,
+          "correlation": 0.995623,
+          "rms_delta_db": -0.4586,
+          "peak": 0.72544,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "1d4fbca1149ff3e4628b57913e2aa6668df6f15ad81bae99442bd775b2ee6bdb",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "f8236033d0878b51e3913118be4c53559c595f110b306e2b3dbd7b58b5443e37",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4912,
+          "correlation": 0.997245,
+          "rms_delta_db": -0.4285,
+          "peak": 0.69818,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "0e3dc2f13158b7528d03a063aa6e7f36e3ba003ac4e40886e25e7d2e8f74b54d",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "16b16ffa244a69ea0e011e16fff8646bb7ee85b95952c12311240219e617b7a8",
+          "duration_ms": 2548.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.4604,
+          "correlation": 0.993057,
+          "rms_delta_db": -0.4512,
+          "peak": 0.6885,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "af19e7de942135b98d6334cd77d17d4f7cc818088146f6206a01e44b1811ad62",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 27308,
+          "original_sha256": "ae39d4243af1604222915c66ec5eaf036efa0469fbf556e958649e2b6d41db11",
+          "duration_ms": 3316.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6123,
+          "correlation": 0.995096,
+          "rms_delta_db": -0.4624,
+          "peak": 0.70667,
+          "method": "mp3_48",
+          "new_bytes": 20540,
+          "new_sha256": "2d523a88438799dfc80fef1e368ce8bdad6d099d19e85ded40b3468ad8b85479",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 207468,
+          "original_sha256": "d04a0c9027fe280a64e4b85f9d2d34bce464d4f36e3fad3297d551b2c5599319",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.6986,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 110601,
+          "new_sha256": "67fd47c67bf3dedb5bd4fe582ffea0078030855e0425d622826a7ebbcc236da8",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "2f75d4747744e5743b0b287feb7fa1e172b6c758bccafb4f224996d4257b1ecb",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4928,
+          "correlation": 0.997333,
+          "rms_delta_db": -0.4486,
+          "peak": 0.71018,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "7a18500dc037e5e9d2f086679192f6ab0fabf852e0fdab6e1efafe00fbd937d6",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "8d68d967761688e41fcbd19a342b38f16bc6024cc8e59f2ed1529e1a4e7877d2",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0067,
+          "correlation": 0.995334,
+          "rms_delta_db": -0.3974,
+          "peak": 0.70961,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "967ebec6af054b2127b575484babad8cf35e01ec2ff055e021c1afa34a51d22b",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 20204,
+          "original_sha256": "69e1d56c760b484501d784dc0fede071479a4a989bb25079b70b83a003fd9718",
+          "duration_ms": 2441.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.0297,
+          "correlation": 0.994204,
+          "rms_delta_db": -0.462,
+          "peak": 0.7063,
+          "method": "mp3_48",
+          "new_bytes": 15212,
+          "new_sha256": "33dcdc4a457138d1e2944c1bb7ac543600a02657d6a4bbcfefdf36e61a4dbe4b",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20204,
+          "original_sha256": "35d821943644c8410d595675ce91a10c4d3710e46bd5315b746bda0682d6458e",
+          "duration_ms": 2441.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2106,
+          "correlation": 0.994303,
+          "rms_delta_db": -0.4368,
+          "peak": 0.70736,
+          "method": "mp3_48",
+          "new_bytes": 15212,
+          "new_sha256": "2f826e705f86cd200ded92d5654f6b4b21b0a332db5c7a6e20c3ce476923e0be",
+          "changed": true
+        },
+        {
+          "path": "words/w/worth/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 26156,
+          "original_sha256": "a0f6564eaf2e351f2ad3f8e055c87e1e6dc2e4128ce3054c0d1c3dfc3535c443",
+          "duration_ms": 3188.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4584,
+          "correlation": 0.996236,
+          "rms_delta_db": -0.4649,
+          "peak": 0.69994,
+          "method": "mp3_48",
+          "new_bytes": 19676,
+          "new_sha256": "34dd7aed2cb3067a7198e4e78b1579cabe147c5f65469163ffcef3aebbbf059b",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
