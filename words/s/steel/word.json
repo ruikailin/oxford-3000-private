@@ -2,26 +2,110 @@
   "word_id": "ox3000-steel",
   "word": "steel",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/stil/",
+  "syllables": [
+    "steel"
+  ],
+  "display_word": "steel",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "steel-01",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "a strong metal made mainly from iron",
+      "definition_zh": "钢；钢铁",
+      "grammar_zh": "不可数；steel + 名词表示钢制的。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "工人在工作台上加工蓝灰色钢条。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The bridge is made of steel.",
+          "zh": "这座桥是用钢建造的。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "made of steel",
+              "phrase": "made of steel",
+              "zh": "由钢制成"
+            }
+          ]
+        },
+        {
+          "en": "We bought a steel table for the kitchen.",
+          "zh": "我们买了一张厨房用钢桌。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The factory produces steel.",
+          "zh": "这家工厂生产钢材。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Steel is often used to build tall buildings.",
+          "zh": "钢常用于建造高楼。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The door has a heavy steel frame.",
+          "zh": "这扇门有一个沉重的钢框架。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "steel frame",
+              "phrase": "steel frame",
+              "zh": "钢框架"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "steel"
+    ],
+    "note_zh": "通常不可数；常用作名词修饰语。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "metal",
+      "meaning_zh": "金属"
+    },
+    {
+      "word": "iron",
+      "meaning_zh": "铁"
+    },
+    {
+      "word": "material",
+      "meaning_zh": "材料"
+    }
+  ],
   "source_entries": [
     {
       "entry": "steel",
@@ -29,7 +113,290 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S T IY1 L. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 31,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "metal": [
+        "metal"
+      ],
+      "made": [
+        "make"
+      ],
+      "mainly": [
+        "mainly"
+      ],
+      "from": [
+        "from"
+      ],
+      "iron": [
+        "iron"
+      ],
+      "The": [
+        "the"
+      ],
+      "bridge": [
+        "bridge"
+      ],
+      "is": [
+        "be"
+      ],
+      "of": [
+        "of"
+      ],
+      "steel": [
+        "steel"
+      ],
+      "We": [
+        "we"
+      ],
+      "bought": [
+        "buy"
+      ],
+      "table": [
+        "table"
+      ],
+      "for": [
+        "for"
+      ],
+      "the": [
+        "the"
+      ],
+      "kitchen": [
+        "kitchen"
+      ],
+      "factory": [
+        "factory"
+      ],
+      "produces": [
+        "produce"
+      ],
+      "Steel": [
+        "steel"
+      ],
+      "often": [
+        "often"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "build": [
+        "build"
+      ],
+      "tall": [
+        "tall"
+      ],
+      "buildings": [
+        "building"
+      ],
+      "door": [
+        "door"
+      ],
+      "has": [
+        "have"
+      ],
+      "heavy": [
+        "heavy"
+      ],
+      "frame": [
+        "frame"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"steel\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "steel",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.57,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The bridge is made of steel.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -20.92,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We bought a steel table for the kitchen.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -20.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The factory produces steel.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -20.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Steel is often used to build tall buildings.",
+        "duration_sec": 2.762,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -21.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The door has a heavy steel frame.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -21.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/steel/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 216524,
+          "original_sha256": "5ae0232db0c4f598093dbf10a2828c21cc104c5eca53de7c67dfd8cdeebbd6b6",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.5882,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 125342,
+          "new_sha256": "e33b3dc69866049d380097b2a70ec06800f07c7bf1357141f9c63013f48e86c5",
+          "changed": true
+        },
+        {
+          "path": "words/s/steel/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "f4b0609e1cf423a7cbae3cc21b03afb7c87704adccfb40560816cc2675f9412a",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.264,
+          "correlation": 0.995944,
+          "rms_delta_db": -0.4478,
+          "peak": 0.71215,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "520b2b04d53d182f000da9755edeed62b8cd36ffd4093eac5a7cc32ff70b6ab8",
+          "changed": true
+        },
+        {
+          "path": "words/s/steel/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "dd996f20faf41719d398bbc4d0d34f7edaf2bb2268df2feff8afe014caa386b5",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9586,
+          "correlation": 0.995846,
+          "rms_delta_db": -0.488,
+          "peak": 0.69773,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "e189ad883d7d05202005cf4bbab0a5f4aa91100d0a5b081770ddcd50d1d5749f",
+          "changed": true
+        },
+        {
+          "path": "words/s/steel/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "254dd0e82a9c3772b0140bd9a5e828a16f8cecf60418096f4e94944663259fe0",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4468,
+          "correlation": 0.9962,
+          "rms_delta_db": -0.4445,
+          "peak": 0.71299,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "6caebcfbd771bfdcceb3ad0bf8a00d7deb9e0b0cf8e0304d8921cac2599ca11b",
+          "changed": true
+        },
+        {
+          "path": "words/s/steel/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 22892,
+          "original_sha256": "bb5ce94f2031ee0728107715868c3c17ef0b09c436904cf1912a3b0317d6b21a",
+          "duration_ms": 2761.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7549,
+          "correlation": 0.996545,
+          "rms_delta_db": -0.4518,
+          "peak": 0.7046,
+          "method": "mp3_48",
+          "new_bytes": 17228,
+          "new_sha256": "7804451824e55040ba792fb60921c1a831f9c39f24477d5e11469478202ed6eb",
+          "changed": true
+        },
+        {
+          "path": "words/s/steel/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "b5ddc1893bb619f107f008091c7c2c5fc5e6ea462e1bf3d7cd7f42d74ee8a8b5",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2246,
+          "correlation": 0.996855,
+          "rms_delta_db": -0.4138,
+          "peak": 0.70525,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "866c2cf5acfe251053172d8a7aa2d48ddcd450157da52ee9406de065fd821061",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
