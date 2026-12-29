@@ -2,26 +2,106 @@
   "word_id": "ox3000-sugar",
   "word": "sugar",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈʃʊɡər/",
+  "syllables": [
+    "sug",
+    "ar"
+  ],
+  "display_word": "sugar",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "sugar-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "a sweet substance used in food and drinks",
+      "definition_zh": "糖；食糖",
+      "grammar_zh": "不可数；sugar in tea；a spoon of sugar。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一勺白砂糖，旁边是蓝色糖碗与一杯茶。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Do you take sugar in your coffee?",
+          "zh": "你的咖啡加糖吗？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Add a little sugar to the tea.",
+          "zh": "在茶里加一点糖。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There is too much sugar in this drink.",
+          "zh": "这杯饮料糖分太多。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "too much sugar",
+              "phrase": "too much sugar",
+              "zh": "过多的糖"
+            }
+          ]
+        },
+        {
+          "en": "I am trying to eat less sugar.",
+          "zh": "我正在努力少吃糖。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We need sugar to make this cake.",
+          "zh": "我们需要糖来做这个蛋糕。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "sugar",
+      "sugars"
+    ],
+    "note_zh": "食糖一般不可数；不同种类的糖可用复数。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "sweet",
+      "meaning_zh": "甜的"
+    },
+    {
+      "word": "salt",
+      "meaning_zh": "盐"
+    },
+    {
+      "word": "food",
+      "meaning_zh": "食物"
+    }
+  ],
   "source_entries": [
     {
       "entry": "sugar",
@@ -29,7 +109,299 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): SH UH1 G ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 34,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "sweet": [
+        "sweet"
+      ],
+      "substance": [
+        "substance"
+      ],
+      "used": [
+        "used"
+      ],
+      "in": [
+        "in"
+      ],
+      "food": [
+        "food"
+      ],
+      "and": [
+        "and"
+      ],
+      "drinks": [
+        "drink"
+      ],
+      "Do": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "take": [
+        "take"
+      ],
+      "sugar": [
+        "sugar"
+      ],
+      "your": [
+        "your"
+      ],
+      "coffee": [
+        "coffee"
+      ],
+      "Add": [
+        "add"
+      ],
+      "little": [
+        "little"
+      ],
+      "to": [
+        "to"
+      ],
+      "the": [
+        "the"
+      ],
+      "tea": [
+        "tea"
+      ],
+      "There": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "too": [
+        "too"
+      ],
+      "much": [
+        "much"
+      ],
+      "this": [
+        "this"
+      ],
+      "drink": [
+        "drink"
+      ],
+      "I": [
+        "i"
+      ],
+      "am": [
+        "be"
+      ],
+      "trying": [
+        "try"
+      ],
+      "eat": [
+        "eat"
+      ],
+      "less": [
+        "less"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "make": [
+        "make"
+      ],
+      "cake": [
+        "cake"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"sugar\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "sugar",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.74,
+        "rms_dbfs": -20.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Do you take sugar in your coffee?",
+        "duration_sec": 1.972,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -20.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Add a little sugar to the tea.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -21.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "There is too much sugar in this drink.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -19.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I am trying to eat less sugar.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -19.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We need sugar to make this cake.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.8,
+        "rms_dbfs": -20.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/sugar/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 186413,
+          "original_sha256": "8f96bc5954ac189e3629a8bd44d5365522305ca0ad8d38f366b16a999bc3702a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.926,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 105091,
+          "new_sha256": "2ee9a72dc4c3b44d468c6374f4668fe9127ecc11e79119b7b5fb353acce22afc",
+          "changed": true
+        },
+        {
+          "path": "words/s/sugar/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "c9c89fa464b8296ca276b699a85ea9c913585e5e45a754000cb41db77192852c",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3475,
+          "correlation": 0.995902,
+          "rms_delta_db": -0.4172,
+          "peak": 0.71291,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "562ba1df1c38ec0a1479e212f3a6ae85148073db792cb0fdda6e70489e9a8102",
+          "changed": true
+        },
+        {
+          "path": "words/s/sugar/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "e4eab8e2f49bdf5c12682ab24223a43afd3155ca11f41347cd86996869013812",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7904,
+          "correlation": 0.995267,
+          "rms_delta_db": -0.4408,
+          "peak": 0.70748,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "02e3db495c9fbf17199fd67ae78db7177456b5dae03b60ea58d276d288cc6c7a",
+          "changed": true
+        },
+        {
+          "path": "words/s/sugar/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "14abfbb95406f4794def1fee8c4a17e44cc6ccd7b1109d5f630615186b86c462",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5978,
+          "correlation": 0.996304,
+          "rms_delta_db": -0.4318,
+          "peak": 0.70644,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "7ce9eef7cdb58213b278b4ef16db07c85721e25675144ea48e99635cf212a3c3",
+          "changed": true
+        },
+        {
+          "path": "words/s/sugar/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "f4f05623af93620d09a84d98d1d7c36869565ba0a129c701609c01c00559e1ca",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3746,
+          "correlation": 0.995866,
+          "rms_delta_db": -0.4105,
+          "peak": 0.71222,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "ef85ae34ae1e112526413ed1b38d19aa8282571f754549bb063c0adc58f6a646",
+          "changed": true
+        },
+        {
+          "path": "words/s/sugar/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "22c3d2226b618e6e5ed0619ae0ee496b8c4b99d7c785a06a8cf83796630534c0",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.43,
+          "correlation": 0.996139,
+          "rms_delta_db": -0.435,
+          "peak": 0.72452,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "ff6ca22eccbb7a2b2cf223cd206ae850c3ce523cdc76437796f4e52eed615322",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

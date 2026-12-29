@@ -2,26 +2,173 @@
   "word_id": "ox3000-sunny",
   "word": "sunny",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈsʌni/",
+  "syllables": [
+    "sun",
+    "ny"
+  ],
+  "display_word": "sunny",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "base_and_suffix",
+    "parts": [
+      {
+        "part": "sun",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "sun",
+        "meaning_zh": "太阳"
+      },
+      {
+        "part": "-y",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "full of or having",
+        "meaning_zh": "充满；具有"
+      }
+    ],
+    "combined_meaning_zh": "充满阳光的",
+    "note_zh": "sun + -y；添加后缀时双写 n。由阳光充足引申为性格开朗。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "sunny-01",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "with a lot of light from the sun",
+      "definition_zh": "阳光充足的；晴朗的",
+      "grammar_zh": "a sunny day；a sunny room。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "晴天的阳光照在散步的人身上，天空点蓝。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "It is sunny and warm today.",
+          "zh": "今天阳光明媚，天气温暖。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We went to the park on a sunny day.",
+          "zh": "我们在一个晴天去了公园。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a sunny day",
+              "phrase": "a sunny day",
+              "zh": "晴朗的一天"
+            }
+          ]
+        },
+        {
+          "en": "This room is sunny in the morning.",
+          "zh": "这个房间早上阳光充足。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Tomorrow will be sunnier than today.",
+          "zh": "明天会比今天更晴朗。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She sat in a sunny spot by the window.",
+          "zh": "她坐在窗边阳光充足的地方。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "sunny-02",
+      "pos": "adj.",
+      "level": "A1",
+      "pos_zh": "形容词",
+      "definition_en": "happy, friendly, and positive",
+      "definition_zh": "开朗的；乐观的",
+      "grammar_zh": "常修饰性格、笑容或态度。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个开朗的人热情地迎接朋友。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She has a sunny personality.",
+          "zh": "她性格开朗。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a sunny personality",
+              "phrase": "a sunny personality",
+              "zh": "开朗的性格"
+            }
+          ]
+        },
+        {
+          "en": "His sunny smile made everyone feel welcome.",
+          "zh": "他阳光般的笑容让每个人都感到受欢迎。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He always has a sunny attitude at work.",
+          "zh": "他工作时总保持乐观的态度。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Her sunny face made me smile.",
+          "zh": "她开朗的神情让我也笑了。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The teacher has a sunny way of talking to children.",
+          "zh": "这位老师和孩子们说话时总是很开朗。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "sunny",
+      "sunnier",
+      "sunniest"
+    ],
+    "note_zh": "由 sun + -y 构成；表示阳光充足，也可引申为开朗。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "sun",
+      "meaning_zh": "太阳"
+    },
+    {
+      "word": "bright",
+      "meaning_zh": "明亮的"
+    },
+    {
+      "word": "cheerful",
+      "meaning_zh": "开朗的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "sunny",
@@ -29,7 +176,520 @@
       "pos": "adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S AH1 N IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 58,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "with": [
+        "with"
+      ],
+      "a": [
+        "a"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ],
+      "light": [
+        "light"
+      ],
+      "from": [
+        "from"
+      ],
+      "the": [
+        "the"
+      ],
+      "sun": [
+        "sun"
+      ],
+      "It": [
+        "it"
+      ],
+      "is": [
+        "be"
+      ],
+      "sunny": [
+        "sunny"
+      ],
+      "and": [
+        "and"
+      ],
+      "warm": [
+        "warm"
+      ],
+      "today": [
+        "today"
+      ],
+      "We": [
+        "we"
+      ],
+      "went": [
+        "go"
+      ],
+      "to": [
+        "to"
+      ],
+      "park": [
+        "park"
+      ],
+      "on": [
+        "on"
+      ],
+      "day": [
+        "day"
+      ],
+      "This": [
+        "this"
+      ],
+      "room": [
+        "room"
+      ],
+      "in": [
+        "in"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "Tomorrow": [
+        "tomorrow"
+      ],
+      "will": [
+        "will"
+      ],
+      "be": [
+        "be"
+      ],
+      "sunnier": [
+        "sunny"
+      ],
+      "than": [
+        "than"
+      ],
+      "She": [
+        "she"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "spot": [
+        "spot"
+      ],
+      "by": [
+        "by"
+      ],
+      "window": [
+        "window"
+      ],
+      "happy": [
+        "happy"
+      ],
+      "friendly": [
+        "friendly"
+      ],
+      "positive": [
+        "positive"
+      ],
+      "has": [
+        "have"
+      ],
+      "personality": [
+        "personality"
+      ],
+      "His": [
+        "his"
+      ],
+      "smile": [
+        "smile"
+      ],
+      "made": [
+        "make"
+      ],
+      "everyone": [
+        "everyone"
+      ],
+      "feel": [
+        "feel"
+      ],
+      "welcome": [
+        "welcome"
+      ],
+      "He": [
+        "he"
+      ],
+      "always": [
+        "always"
+      ],
+      "attitude": [
+        "attitude"
+      ],
+      "at": [
+        "at"
+      ],
+      "work": [
+        "work"
+      ],
+      "Her": [
+        "her"
+      ],
+      "face": [
+        "face"
+      ],
+      "me": [
+        "me"
+      ],
+      "The": [
+        "the"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "way": [
+        "way"
+      ],
+      "talking": [
+        "talk"
+      ],
+      "children": [
+        "child"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"sunny\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "sunny",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.63,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "It is sunny and warm today.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -18.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We went to the park on a sunny day.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -19.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "This room is sunny in the morning.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -19.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Tomorrow will be sunnier than today.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -17.9,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She sat in a sunny spot by the window.",
+        "duration_sec": 2.441,
+        "peak_dbfs": -2.75,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "She has a sunny personality.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -18.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "His sunny smile made everyone feel welcome.",
+        "duration_sec": 2.847,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "He always has a sunny attitude at work.",
+        "duration_sec": 2.484,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -21.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Her sunny face made me smile.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.36,
+        "rms_dbfs": -19.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The teacher has a sunny way of talking to children.",
+        "duration_sec": 3.167,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/sunny/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 244415,
+          "original_sha256": "bfbcd99e1b872bdc64c309309040de1bb0223eac0acc0fc6d2b027a35feadb0c",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.5111,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 136949,
+          "new_sha256": "d90406484cca74ea7e8f76110d431f88cc54cdf676f417a9cb5e18df0b91795d",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "0e338851b18db98e33647c84063e549b20ad4db72287476f5ffdabf534dbfecd",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.5736,
+          "correlation": 0.99329,
+          "rms_delta_db": -0.4604,
+          "peak": 0.71404,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "8012471362d3afc701c5ec21a3041c5507764ffbea77ff1960848bf16734b576",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "44566ec9d46241f58c50cae2daa81ddab13ac1766d648ba1f77fc5e473a355d8",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2848,
+          "correlation": 0.994407,
+          "rms_delta_db": -0.4202,
+          "peak": 0.68595,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "418c7c662dfdc1515c7a05a59baa759d655fb63a2199ca6f8a6bd21c1d5b7894",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "ea9dbd0e093a5fc4fd73b4a05c1bab168f601f33fd0ee79a92f8b2da140c3c50",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4161,
+          "correlation": 0.99449,
+          "rms_delta_db": -0.418,
+          "peak": 0.70813,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "73bddefde3f069017f2db0f1f467f6cb4948caa28e0a7417ca5724db32a5a66d",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "c0e6a24458198a957fb8a50872f54ddaaf06f56a8224c209b81653d6ad0f5a1d",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.7138,
+          "correlation": 0.9935,
+          "rms_delta_db": -0.4541,
+          "peak": 0.70212,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "c52bb4b2f091422c72e2f0579226e044651de534641554e1dc90bbe12cb5900d",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20204,
+          "original_sha256": "d61169e29ccfc814f69f1d13de8c8175d79f5232c59c8d3a7be5aabfed0efa61",
+          "duration_ms": 2441.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8203,
+          "correlation": 0.995209,
+          "rms_delta_db": -0.4319,
+          "peak": 0.72824,
+          "method": "mp3_48",
+          "new_bytes": 15212,
+          "new_sha256": "6e111bd69dfe57107ead9d768b20acb6d3cdb9ee77e04df627876c8f35ef61a5",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 242372,
+          "original_sha256": "50c0431cd6f56c2573a4d8e1a11020a71167aefef12e6bc24f332b1582eff6b4",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.268,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 133323,
+          "new_sha256": "de2fc385e6773270d0c8e17a76157595bb7ae30c4617e8d788ab52a8d7fb3e16",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "b2ea50df2bc9dcf08fc60f3b3ab68a34d4fe159eb9502cf7df8967b5dcd37e3b",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.165,
+          "correlation": 0.995696,
+          "rms_delta_db": -0.4313,
+          "peak": 0.71305,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "a65a1670d9c41559c236af915d9245e25d86715886e5ba8f60f6ce29b27e63ac",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 23468,
+          "original_sha256": "cd5d4cea0f7925707979c976ba3e1822f689261b84ea0221130ebaf4046a4192",
+          "duration_ms": 2846.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3153,
+          "correlation": 0.994369,
+          "rms_delta_db": -0.423,
+          "peak": 0.70468,
+          "method": "mp3_48",
+          "new_bytes": 17660,
+          "new_sha256": "62b00ab519e0b94989359ce5e3b9aaade98ad24983eda1e77aa5f585910b651c",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 20588,
+          "original_sha256": "2a4bc339227c498a304870810edb97f83fa2499bf98bcec4b869e070a586a879",
+          "duration_ms": 2484.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4534,
+          "correlation": 0.996091,
+          "rms_delta_db": -0.4417,
+          "peak": 0.70086,
+          "method": "mp3_48",
+          "new_bytes": 15500,
+          "new_sha256": "ec2dceb5d10c53d90147a2267ec9716da0d15b0e48dbad4a4d255ad3024465a6",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "7ea7a5ae05a0fa5dcea97755caf472992dff0a20901ac0d056e46f5d38fa80e6",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2275,
+          "correlation": 0.996007,
+          "rms_delta_db": -0.4654,
+          "peak": 0.67896,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "778848cd867efd6cf6221989bf3f32db560c9b0f7d6885c526f5ac96196e83da",
+          "changed": true
+        },
+        {
+          "path": "words/s/sunny/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 25964,
+          "original_sha256": "304ea07b8dc85721d5bdad44eb3cf5ff7297687bb8da02a97ceca2346707e170",
+          "duration_ms": 3166.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2756,
+          "correlation": 0.994662,
+          "rms_delta_db": -0.4676,
+          "peak": 0.7125,
+          "method": "mp3_48",
+          "new_bytes": 19532,
+          "new_sha256": "99d3a06b867f0bf6a5a941a5d7541ab33c6e1363128775a1737a525730d53355",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

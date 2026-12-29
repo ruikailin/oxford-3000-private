@@ -2,26 +2,215 @@
   "word_id": "ox3000-storm",
   "word": "storm",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/stɔrm/",
+  "syllables": [
+    "storm"
+  ],
+  "display_word": "storm",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "storm-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a period of very bad weather with strong wind and often rain or snow",
+      "definition_zh": "暴风雨；暴风雪；风暴",
+      "grammar_zh": "可数名词；a heavy storm 等。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "黑云下蓝色雨线落下，强风吹弯树木。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "A storm is coming tonight.",
+          "zh": "今晚将有一场暴风雨。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We stayed inside during the storm.",
+          "zh": "暴风雨期间我们待在室内。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The storm broke a tree near our house.",
+          "zh": "暴风雨吹断了我们家附近的一棵树。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Many homes lost power in the storm.",
+          "zh": "很多家庭在风暴中停电了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "lost power",
+              "phrase": "lost power",
+              "zh": "停电"
+            }
+          ]
+        },
+        {
+          "en": "The storm ended before morning.",
+          "zh": "风暴在早晨之前结束了。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "storm-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to move in or out of a place very quickly in an angry way",
+      "definition_zh": "气冲冲地走；怒气冲冲地闯进或离开",
+      "grammar_zh": "storm into/out of 等。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人生气地冲出房间，蓝色门在身后关上。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She stormed out of the room after the argument.",
+          "zh": "争吵后她气冲冲地离开了房间。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stormed out of",
+              "phrase": "stormed out of",
+              "zh": "气冲冲地离开"
+            }
+          ]
+        },
+        {
+          "en": "He stormed into the office.",
+          "zh": "他怒气冲冲地闯进办公室。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stormed into",
+              "phrase": "stormed into",
+              "zh": "怒气冲冲地进入"
+            }
+          ]
+        },
+        {
+          "en": "My brother stormed off without a word.",
+          "zh": "我哥哥一言不发地气冲冲走了。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "stormed off",
+              "phrase": "stormed off",
+              "zh": "气冲冲地走开"
+            }
+          ]
+        },
+        {
+          "en": "She stormed upstairs and closed the door.",
+          "zh": "她气冲冲地上了楼并关上门。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The angry customer stormed out of the shop.",
+          "zh": "那位生气的顾客冲出了商店。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "storm-03",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "to enter a place suddenly and by force",
+      "definition_zh": "强行闯入；冲进",
+      "grammar_zh": "storm + 地点；也可用 storm into。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一群人冲过蓝色入口进入建筑。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The crowd stormed the gates.",
+          "zh": "人群强行冲进大门。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Fans stormed onto the field after the game.",
+          "zh": "比赛结束后，球迷涌入场地。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The crowd tried to storm the building.",
+          "zh": "人群试图强行闯入建筑物。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "People stormed into the hall as the doors opened.",
+          "zh": "门一开，人群便涌进大厅。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The police stopped the crowd from storming the office.",
+          "zh": "警察阻止人群强行闯入办公室。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "storm",
+      "storms",
+      "stormed",
+      "storming"
+    ],
+    "note_zh": "名词指风暴；动词强调愤怒或猛烈的行动。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "rain",
+      "meaning_zh": "雨"
+    },
+    {
+      "word": "wind",
+      "meaning_zh": "风"
+    },
+    {
+      "word": "weather",
+      "meaning_zh": "天气"
+    }
+  ],
   "source_entries": [
     {
       "entry": "storm",
@@ -29,7 +218,750 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): S T AO1 R M. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 85,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "period": [
+        "period"
+      ],
+      "of": [
+        "of"
+      ],
+      "very": [
+        "very"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "weather": [
+        "weather"
+      ],
+      "with": [
+        "with"
+      ],
+      "strong": [
+        "strong"
+      ],
+      "wind": [
+        "wind"
+      ],
+      "and": [
+        "and"
+      ],
+      "often": [
+        "often"
+      ],
+      "rain": [
+        "rain"
+      ],
+      "or": [
+        "or"
+      ],
+      "snow": [
+        "snow"
+      ],
+      "A": [
+        "a"
+      ],
+      "storm": [
+        "storm"
+      ],
+      "is": [
+        "be"
+      ],
+      "coming": [
+        "come"
+      ],
+      "tonight": [
+        "tonight"
+      ],
+      "We": [
+        "we"
+      ],
+      "stayed": [
+        "stay"
+      ],
+      "inside": [
+        "inside"
+      ],
+      "during": [
+        "during"
+      ],
+      "the": [
+        "the"
+      ],
+      "The": [
+        "the"
+      ],
+      "broke": [
+        "break"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "near": [
+        "near"
+      ],
+      "our": [
+        "our"
+      ],
+      "house": [
+        "house"
+      ],
+      "Many": [
+        "many"
+      ],
+      "homes": [
+        "home"
+      ],
+      "lost": [
+        "lost"
+      ],
+      "power": [
+        "power"
+      ],
+      "in": [
+        "in"
+      ],
+      "ended": [
+        "end"
+      ],
+      "before": [
+        "before"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "to": [
+        "to"
+      ],
+      "move": [
+        "move"
+      ],
+      "out": [
+        "out"
+      ],
+      "place": [
+        "place"
+      ],
+      "quickly": [
+        "quickly"
+      ],
+      "an": [
+        "an"
+      ],
+      "angry": [
+        "angry"
+      ],
+      "way": [
+        "way"
+      ],
+      "She": [
+        "she"
+      ],
+      "stormed": [
+        "storm"
+      ],
+      "room": [
+        "room"
+      ],
+      "after": [
+        "after"
+      ],
+      "argument": [
+        "argument"
+      ],
+      "He": [
+        "he"
+      ],
+      "into": [
+        "into"
+      ],
+      "office": [
+        "office"
+      ],
+      "My": [
+        "my"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "off": [
+        "off"
+      ],
+      "without": [
+        "without"
+      ],
+      "word": [
+        "word"
+      ],
+      "upstairs": [
+        "upstairs"
+      ],
+      "closed": [
+        "closed"
+      ],
+      "door": [
+        "door"
+      ],
+      "customer": [
+        "customer"
+      ],
+      "shop": [
+        "shop"
+      ],
+      "enter": [
+        "enter"
+      ],
+      "suddenly": [
+        "suddenly"
+      ],
+      "by": [
+        "by"
+      ],
+      "force": [
+        "force"
+      ],
+      "crowd": [
+        "crowd"
+      ],
+      "gates": [
+        "gate"
+      ],
+      "Fans": [
+        "fan"
+      ],
+      "onto": [
+        "onto"
+      ],
+      "field": [
+        "field"
+      ],
+      "game": [
+        "game"
+      ],
+      "tried": [
+        "try"
+      ],
+      "building": [
+        "building"
+      ],
+      "People": [
+        "people"
+      ],
+      "hall": [
+        "hall"
+      ],
+      "as": [
+        "as"
+      ],
+      "doors": [
+        "door"
+      ],
+      "opened": [
+        "open"
+      ],
+      "police": [
+        "police"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "from": [
+        "from"
+      ],
+      "storming": [
+        "storm"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"storm\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "storm",
+        "duration_sec": 1.076,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -19.69,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "A storm is coming tonight.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.32,
+        "rms_dbfs": -21.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We stayed inside during the storm.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The storm broke a tree near our house.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.31,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Many homes lost power in the storm.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -18.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The storm ended before morning.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -19.16,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "She stormed out of the room after the argument.",
+        "duration_sec": 2.825,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -19.43,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "He stormed into the office.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -18.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "My brother stormed off without a word.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -17.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She stormed upstairs and closed the door.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The angry customer stormed out of the shop.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -18.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "The crowd stormed the gates.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -19.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Fans stormed onto the field after the game.",
+        "duration_sec": 2.783,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -22.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "The crowd tried to storm the building.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.16,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "People stormed into the hall as the doors opened.",
+        "duration_sec": 2.996,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -18.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The police stopped the crowd from storming the office.",
+        "duration_sec": 2.847,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -20.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/s/storm/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 269092,
+          "original_sha256": "f1e20fa1ff8b031b68dd3f513af1c16df7dff62fd844b8247510e297fa9849bb",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.2232,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 143362,
+          "new_sha256": "3ff5ae7ca18cf737ee9dc11672041971ad9ceb14f1dd40c342ada2d6c960ec2f",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "4b2d3ca86ff4d99ab535d2ad4f6238e59806fb47dd9fe78dfb62a3ffd43af2ab",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8991,
+          "correlation": 0.995129,
+          "rms_delta_db": -0.3868,
+          "peak": 0.68258,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "77cc47a82d000ff042c9c10c0394a613ccc607b5d6b2a3135d788ced3c99d7b8",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "503f2d39a48443c77c843f54cdeef34e4451a09e0c3b56a91cf89c1c0518b6f6",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0087,
+          "correlation": 0.995614,
+          "rms_delta_db": -0.4562,
+          "peak": 0.71555,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "e6847f9a19012e11e3e840a6d44e4d39a721732ecc62b281074f10ed86b9b312",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "088e1ea4f5d6269af5c6a590a06426f6431768df46dd576194aecc6c6d887590",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7909,
+          "correlation": 0.995246,
+          "rms_delta_db": -0.4405,
+          "peak": 0.70519,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "74d91e1c69a6ca22174703e94e74119d65a2f9adb9d9ebccc5c0f9743a7c22be",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "63f92508089a83ada3c1fa7109be2e4244eafda47b71b6404c9e18c895ca4aa6",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0696,
+          "correlation": 0.99681,
+          "rms_delta_db": -0.4458,
+          "peak": 0.70174,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "f74c2d356d9b81244091d79fad9365a664ac53af0062f1bc3b348de3dcba8c81",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "f08589919f342b3410b873f4d6dcbe26e44367bf1ce1643683875694396c5dc0",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 17.6709,
+          "correlation": 0.991611,
+          "rms_delta_db": -0.4906,
+          "peak": 0.7099,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "d83ac410625502f5b6353e412d29447708cffafe465d9a5851bb0d4e8d9592a8",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 212600,
+          "original_sha256": "59afe71d3d2c4e8028b23c175a4116e6acc9d11c161102b9972b25f04411b62a",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.3853,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 123094,
+          "new_sha256": "cb6fa3c34a737648d3c3cd973ce8c53e6204a391c536e7e3ff67455d286f76c1",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 23276,
+          "original_sha256": "638f3f524681336c449c83f2236854a299f759eabeff46cd9783b4da31ca9430",
+          "duration_ms": 2825.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5512,
+          "correlation": 0.994762,
+          "rms_delta_db": -0.425,
+          "peak": 0.69487,
+          "method": "mp3_48",
+          "new_bytes": 17516,
+          "new_sha256": "c8158913afa0d3af5a7edd7b7c620a53a4203e8962813bd644b783b501424b42",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "39448f69ce94b67cebd3e57638a30b054d85d357c2f2e24dfe9d40b21617bc36",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0915,
+          "correlation": 0.995906,
+          "rms_delta_db": -0.4733,
+          "peak": 0.708,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "517599063e868bd8d3b8ba1df73e02cf53b02d9debb68e55e023f5249ac6253c",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "31e3fcaa01fcc3dd7641df0994a7539d074bd1517aa42810b47127daf9916e8a",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5379,
+          "correlation": 0.994999,
+          "rms_delta_db": -0.4714,
+          "peak": 0.71258,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "268784f087a995154058d52a89f856cbeff98a5953148798dbb697b2020433da",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20972,
+          "original_sha256": "2d536bc8f9f2db652e20fc167181da952c25ab752c78ab4d3c076cc57e718ebc",
+          "duration_ms": 2526.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2996,
+          "correlation": 0.995863,
+          "rms_delta_db": -0.4246,
+          "peak": 0.7231,
+          "method": "mp3_48",
+          "new_bytes": 15788,
+          "new_sha256": "d78c1fdc9b0b0616a124d1a473e01cf684ad97022b2b4acd5a69ce98317feca5",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 22124,
+          "original_sha256": "a222f2ad5e2a181a0613b072decf8ab89999ba1b27386dff3e66adc07a2c2ab8",
+          "duration_ms": 2676.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5728,
+          "correlation": 0.996384,
+          "rms_delta_db": -0.457,
+          "peak": 0.69211,
+          "method": "mp3_48",
+          "new_bytes": 16652,
+          "new_sha256": "2761942dc71f8692d63cb23e7458ef64d8d9214c838cdef7c9eefe01260bff08",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 280973,
+          "original_sha256": "52ad0b58710710623a0041d5984681264928a9cdf3a0b575d45c3481bd16dcf6",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.6865,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 142604,
+          "new_sha256": "221d9865ca5b25c8fce1abc8e2adaf6b7bc274208c0dd6636dec58b1b88b243d",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "d39a291dd7be598e6925cd8d52df592ff1172aca444d85b4c1276c659e1b5ef1",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6921,
+          "correlation": 0.996488,
+          "rms_delta_db": -0.447,
+          "peak": 0.71636,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "d46b876627312fc2e3de0dc69fd7a8fb4e4a2e962c076d4ecf9bc8d6b3a48e7f",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 22892,
+          "original_sha256": "508a2fd0da84ce212e35f3a564b1535ae10efda5efd6427832616d42a064dea7",
+          "duration_ms": 2782.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8947,
+          "correlation": 0.993886,
+          "rms_delta_db": -0.4607,
+          "peak": 0.69675,
+          "method": "mp3_48",
+          "new_bytes": 17228,
+          "new_sha256": "1eac00629671f3fa95fe20356b1ff4033c639f3737574f9039b387405f42e9e5",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "89427e67f99025bcdf5898263989947aeaaf6e7c62d3157dfda1af20e048d42c",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2599,
+          "correlation": 0.995764,
+          "rms_delta_db": -0.4234,
+          "peak": 0.69537,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "d0a88fb609d0d6a2e7b3ef44ce5efacdd9ea2aa483c14e04c4f8c23e24fbd0d6",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 24620,
+          "original_sha256": "de2268eb3c7422fdce4d8d4e2e9fa907aad4da3f84adc781ccf9112e86b5507f",
+          "duration_ms": 2996.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3968,
+          "correlation": 0.994684,
+          "rms_delta_db": -0.4478,
+          "peak": 0.69374,
+          "method": "mp3_48",
+          "new_bytes": 18524,
+          "new_sha256": "30a9976b5ccf668512c29a9f1261db9fdd18f0e264795d484126e8e949b0e557",
+          "changed": true
+        },
+        {
+          "path": "words/s/storm/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 23468,
+          "original_sha256": "140c8d92131c1ed02eb93e7ef43c473eb8f5f6d9be09b982c5e27bb4fc300040",
+          "duration_ms": 2846.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7215,
+          "correlation": 0.996359,
+          "rms_delta_db": -0.4294,
+          "peak": 0.70347,
+          "method": "mp3_48",
+          "new_bytes": 17660,
+          "new_sha256": "fae4e774e57e2e6d501a65c9fa5f6674f417fb4d9e7efeef25c7d38844d9cc86",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
