@@ -2,26 +2,107 @@
   "word_id": "ox3000-aspect",
   "word": "aspect",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈæspekt/",
+  "syllables": [
+    "as",
+    "pect"
+  ],
+  "display_word": "aspect",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0 neural US English; rotating distinct female/male headword and example voices",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "aspect-01",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "A particular part or feature of a subject or situation",
+      "definition_zh": "方面；层面；特点",
+      "grammar_zh": "an important aspect of + 名词。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人分析工作不同方面，蓝色拼图块代表一个方面",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Cost is an important aspect of this plan.",
+          "zh": "成本是这个计划的一个重要方面。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "an important aspect of",
+              "phrase": "an important aspect of",
+              "zh": "一个重要方面"
+            }
+          ],
+          "voice": "am_echo"
+        },
+        {
+          "en": "We discussed every aspect of the project.",
+          "zh": "我们讨论了项目的每个方面。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        },
+        {
+          "en": "Health is one aspect of a good life.",
+          "zh": "健康是美好生活的一个方面。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_puck"
+        },
+        {
+          "en": "I enjoy many aspects of my job.",
+          "zh": "我喜欢工作中的许多方面。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_heart"
+        },
+        {
+          "en": "She considered a different aspect of the problem.",
+          "zh": "她考虑了这个问题的不同方面。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_michael"
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "aspect",
+      "aspects"
+    ],
+    "note_zh": "可数名词，指整体中的一个方面，常用 aspect of。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "part",
+      "meaning_zh": "部分"
+    },
+    {
+      "word": "side",
+      "meaning_zh": "方面"
+    }
+  ],
   "source_entries": [
     {
       "entry": "aspect",
@@ -29,11 +110,321 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AE1 S P EH2 K T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 35,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "A": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "part": [
+        "part"
+      ],
+      "or": [
+        "or"
+      ],
+      "feature": [
+        "feature"
+      ],
+      "of": [
+        "of"
+      ],
+      "a": [
+        "a"
+      ],
+      "subject": [
+        "subject"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "Cost": [
+        "cost"
+      ],
+      "is": [
+        "be"
+      ],
+      "an": [
+        "an"
+      ],
+      "important": [
+        "important"
+      ],
+      "aspect": [
+        "aspect"
+      ],
+      "this": [
+        "this"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "We": [
+        "we"
+      ],
+      "discussed": [
+        "discuss"
+      ],
+      "every": [
+        "every"
+      ],
+      "the": [
+        "the"
+      ],
+      "project": [
+        "project"
+      ],
+      "Health": [
+        "health"
+      ],
+      "one": [
+        "one"
+      ],
+      "good": [
+        "good"
+      ],
+      "life": [
+        "life"
+      ],
+      "I": [
+        "i"
+      ],
+      "enjoy": [
+        "enjoy"
+      ],
+      "many": [
+        "many"
+      ],
+      "aspects": [
+        "aspect"
+      ],
+      "my": [
+        "my"
+      ],
+      "job": [
+        "job"
+      ],
+      "She": [
+        "she"
+      ],
+      "considered": [
+        "consider"
+      ],
+      "different": [
+        "different"
+      ],
+      "problem": [
+        "problem"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"aspect\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "aspect",
+        "voice": "am_echo",
+        "duration_sec": 1.161,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -18.48,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Cost is an important aspect of this plan.",
+        "voice": "am_echo",
+        "duration_sec": 3.338,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -22.71,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We discussed every aspect of the project.",
+        "voice": "af_sarah",
+        "duration_sec": 2.655,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -21.0,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Health is one aspect of a good life.",
+        "voice": "am_puck",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.32,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "I enjoy many aspects of my job.",
+        "voice": "af_heart",
+        "duration_sec": 2.441,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -20.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She considered a different aspect of the problem.",
+        "voice": "am_michael",
+        "duration_sec": 3.359,
+        "peak_dbfs": -2.82,
+        "rms_dbfs": -19.24,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/aspect/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 211876,
+          "original_sha256": "9cf5cdb1c51fbde10c93c401bd8874604e4f4e2566100828967d5fc347f8d6e8",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.5623,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 117793,
+          "new_sha256": "070a004411332c1bd57799591e4004d5170415d54e98d39119017037c0827273",
+          "changed": true,
+          "lossless_postcompression": {
+            "method": "Zopfli DEFLATE, exact decoded RGBA and profile match",
+            "before_bytes": 122767,
+            "before_sha256": "eda5913d38b71956ae97c5913421b1f3554b5d530f63cc44c429837354bb91f2",
+            "after_bytes": 117793,
+            "saved_bytes": 4974,
+            "exact_pixels": true
+          }
+        },
+        {
+          "path": "words/a/aspect/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 27500,
+          "original_sha256": "545aa501e6fe9dc714e2dcf6875d42b49d061e1b27e9b377992a43033846d7e4",
+          "duration_ms": 3337.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9622,
+          "correlation": 0.997727,
+          "rms_delta_db": -0.4461,
+          "peak": 0.70558,
+          "method": "mp3_48",
+          "new_bytes": 20684,
+          "new_sha256": "045bde0ca19b41c72bf8c8c1ff4a2f191efdbb9334d30d8f4c1a3d2d9338e130",
+          "changed": true
+        },
+        {
+          "path": "words/a/aspect/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 21932,
+          "original_sha256": "50f3a33a122af850b4aac738e3a7a5c384bdd78c142a8e1b1677c05370a80ca2",
+          "duration_ms": 2654.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0962,
+          "correlation": 0.995871,
+          "rms_delta_db": -0.4663,
+          "peak": 0.70835,
+          "method": "mp3_48",
+          "new_bytes": 16508,
+          "new_sha256": "b3adc5cbd2536775db66584b435366b6dca59e1b7fbf2b182594edd9d4b3bfd2",
+          "changed": true
+        },
+        {
+          "path": "words/a/aspect/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "7bd691cd4a2890cd3e6a8e54bd049ed9a4116d9fa2abbf3ee6aa96201a299f92",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7953,
+          "correlation": 0.997571,
+          "rms_delta_db": -0.4554,
+          "peak": 0.68266,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "b577c97e6c41e3a11f01af0b852a7450fc929f43e84774a5a4ada3a945059565",
+          "changed": true
+        },
+        {
+          "path": "words/a/aspect/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20204,
+          "original_sha256": "d5c88dba114813a866e94006cea39c4c6be60769723b362718b4a804bf0d4f84",
+          "duration_ms": 2441.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9631,
+          "correlation": 0.996873,
+          "rms_delta_db": -0.4722,
+          "peak": 0.69836,
+          "method": "mp3_48",
+          "new_bytes": 15212,
+          "new_sha256": "44633493bfe63071d7c58199d9106a41de7845402b75f5da1f08538927228505",
+          "changed": true
+        },
+        {
+          "path": "words/a/aspect/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 27500,
+          "original_sha256": "a6c23d574b68cf871d4fdefba5894bc93e60351242d5f2b73d95a804582aa621",
+          "duration_ms": 3358.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4056,
+          "correlation": 0.994807,
+          "rms_delta_db": -0.4699,
+          "peak": 0.72268,
+          "method": "mp3_48",
+          "new_bytes": 20684,
+          "new_sha256": "f9800e7fd22a569f89107a139435db69853b7bae3efb630a9fe0b6ac1c938682",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "headword_voice": "am_echo"
 }
