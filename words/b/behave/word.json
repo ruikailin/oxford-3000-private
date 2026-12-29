@@ -2,26 +2,165 @@
   "word_id": "ox3000-behave",
   "word": "behave",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/bɪˈheɪv/",
+  "syllables": [
+    "be",
+    "have"
+  ],
+  "display_word": "behave",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 2,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0 neural US English; rotating distinct female/male headword and example voices",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "behave-01",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To act in a particular way",
+      "definition_zh": "表现；举止",
+      "grammar_zh": "behave + 副词；behave like + 名词。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个孩子在课堂有不同表现，一个举手一个大声说话，蓝色举手标记突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She behaves well at school.",
+          "zh": "她在学校表现良好。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "behaves well",
+              "phrase": "behaves well",
+              "zh": "表现良好"
+            }
+          ],
+          "voice": "am_michael"
+        },
+        {
+          "en": "He behaved like a child.",
+          "zh": "他的表现像个小孩。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_bella"
+        },
+        {
+          "en": "Why did you behave that way?",
+          "zh": "你为什么那样表现？",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "The dogs behaved badly at the park.",
+          "zh": "那些狗在公园里表现不好。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        },
+        {
+          "en": "People behave differently when they are tired.",
+          "zh": "人们疲倦时的表现会不同。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_puck"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "behave-02",
+      "pos": "v.",
+      "level": "A2",
+      "pos_zh": "动词",
+      "definition_en": "To act in the right or polite way",
+      "definition_zh": "守规矩；举止得当",
+      "grammar_zh": "behave yourself 常用于提醒。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "老师提醒孩子安静坐好，蓝色安静手势突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please behave yourself at the party.",
+          "zh": "在聚会上请守规矩。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "behave yourself",
+              "phrase": "behave yourself",
+              "zh": "守规矩"
+            }
+          ],
+          "voice": "af_bella"
+        },
+        {
+          "en": "The children behaved during the film.",
+          "zh": "孩子们看电影时很守规矩。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "Can you behave for five minutes?",
+          "zh": "你能安静守规矩五分钟吗？",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        },
+        {
+          "en": "He always behaves when his mother is there.",
+          "zh": "妈妈在时他总是很乖。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_puck"
+        },
+        {
+          "en": "The dog learned to behave.",
+          "zh": "这只狗学会了守规矩。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_heart"
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "behave",
+      "behaves",
+      "behaved",
+      "behaving"
+    ],
+    "note_zh": "不及物动词，behave well/badly，behave oneself。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "behavior",
+      "meaning_zh": "行为"
+    },
+    {
+      "word": "act",
+      "meaning_zh": "行动"
+    }
+  ],
   "source_entries": [
     {
       "entry": "behave",
@@ -29,11 +168,534 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B IH0 HH EY1 V. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 52,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "To": [
+        "to"
+      ],
+      "act": [
+        "act"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "way": [
+        "way"
+      ],
+      "She": [
+        "she"
+      ],
+      "behaves": [
+        "behave"
+      ],
+      "well": [
+        "well"
+      ],
+      "at": [
+        "at"
+      ],
+      "school": [
+        "school"
+      ],
+      "He": [
+        "he"
+      ],
+      "behaved": [
+        "behave"
+      ],
+      "like": [
+        "like"
+      ],
+      "child": [
+        "child"
+      ],
+      "Why": [
+        "why"
+      ],
+      "did": [
+        "do"
+      ],
+      "you": [
+        "you"
+      ],
+      "behave": [
+        "behave"
+      ],
+      "that": [
+        "that"
+      ],
+      "The": [
+        "the"
+      ],
+      "dogs": [
+        "dog"
+      ],
+      "badly": [
+        "badly"
+      ],
+      "the": [
+        "the"
+      ],
+      "park": [
+        "park"
+      ],
+      "People": [
+        "people"
+      ],
+      "differently": [
+        "differently"
+      ],
+      "when": [
+        "when"
+      ],
+      "they": [
+        "they"
+      ],
+      "are": [
+        "be"
+      ],
+      "tired": [
+        "tired"
+      ],
+      "right": [
+        "right"
+      ],
+      "or": [
+        "or"
+      ],
+      "polite": [
+        "polite"
+      ],
+      "Please": [
+        "please"
+      ],
+      "yourself": [
+        "yourself"
+      ],
+      "party": [
+        "party"
+      ],
+      "children": [
+        "child"
+      ],
+      "during": [
+        "during"
+      ],
+      "film": [
+        "film"
+      ],
+      "Can": [
+        "can"
+      ],
+      "for": [
+        "for"
+      ],
+      "five": [
+        "five"
+      ],
+      "minutes": [
+        "minute"
+      ],
+      "always": [
+        "always"
+      ],
+      "his": [
+        "his"
+      ],
+      "mother": [
+        "mother"
+      ],
+      "is": [
+        "be"
+      ],
+      "there": [
+        "there"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "learned": [
+        "learn"
+      ],
+      "to": [
+        "to"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"behave\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "behave",
+        "voice": "am_michael",
+        "duration_sec": 1.14,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -16.74,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She behaves well at school.",
+        "voice": "am_michael",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -17.14,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "He behaved like a child.",
+        "voice": "af_bella",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Why did you behave that way?",
+        "voice": "am_echo",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -21.13,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The dogs behaved badly at the park.",
+        "voice": "af_sarah",
+        "duration_sec": 2.292,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -20.71,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "People behave differently when they are tired.",
+        "voice": "am_puck",
+        "duration_sec": 2.57,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -21.84,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "Please behave yourself at the party.",
+        "voice": "af_bella",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -18.3,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The children behaved during the film.",
+        "voice": "am_echo",
+        "duration_sec": 2.911,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -21.08,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "Can you behave for five minutes?",
+        "voice": "af_sarah",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -20.94,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He always behaves when his mother is there.",
+        "voice": "am_puck",
+        "duration_sec": 2.612,
+        "peak_dbfs": -3.36,
+        "rms_dbfs": -21.82,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The dog learned to behave.",
+        "voice": "af_heart",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -20.73,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/b/behave/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 231569,
+          "original_sha256": "9e3dffa5eea7f91f73b5a5ee73c3bce98df7e68af2e1f6c996620a14323fecf0",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.4046,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 125755,
+          "new_sha256": "6cd1a11297d3a83a464037a99412d32fb22455c639b69f11b352e0023331768f",
+          "changed": true,
+          "lossless_postcompression": {
+            "method": "Zopfli DEFLATE, exact decoded RGBA and profile match",
+            "before_bytes": 131428,
+            "before_sha256": "2cde2384c5e93b615b2f798792d806708be2c59cd1e81712aeafa0493413d792",
+            "after_bytes": 125755,
+            "saved_bytes": 5673,
+            "exact_pixels": true
+          }
+        },
+        {
+          "path": "words/b/behave/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "d0d640790af05bfbd611bc2f91d5587ccce4a40c6419b4cd454aa04f017d3bf8",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9753,
+          "correlation": 0.995405,
+          "rms_delta_db": -0.433,
+          "peak": 0.70479,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "7fd21f876eb206b53a68a359ec88b2ef03e8e73b0383ad2384c9e2a3a22d63e5",
+          "changed": true
+        },
+        {
+          "path": "words/b/behave/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "50d2a4f8fe7d922ef957388c514b8da0d9284bb2ca6f0f7f0b327c78b4ed2423",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.019,
+          "correlation": 0.997884,
+          "rms_delta_db": -0.458,
+          "peak": 0.71013,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "facfe738d4a50a18e644582eca1eff2dc8796ad56372a0dd8650ecc78552813f",
+          "changed": true
+        },
+        {
+          "path": "words/b/behave/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "1471d386bceb0ca3d6cac555aa726fd7950d84d5011751d94a83117d73e68582",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6784,
+          "correlation": 0.997616,
+          "rms_delta_db": -0.4746,
+          "peak": 0.6987,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "430ad2c5b0ea780e4f8abb3101cadb0e8db2f6ef00e86957257aa00a2d633682",
+          "changed": true
+        },
+        {
+          "path": "words/b/behave/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "b9254b9ee4c4c1f956a54553cec6ecae1bb702aadcef81e820c337ef52b251ed",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4804,
+          "correlation": 0.996232,
+          "rms_delta_db": -0.4537,
+          "peak": 0.69093,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "e00acc852c65cafb08ef8617e5fff71a4f0e2630599a46c946102e530ccdaf30",
+          "changed": true
+        },
+        {
+          "path": "words/b/behave/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "4c73ad10001f4165946a052049b4099f8938eb031fee9db375c04024784178af",
+          "duration_ms": 2569.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6395,
+          "correlation": 0.997373,
+          "rms_delta_db": -0.4473,
+          "peak": 0.70411,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "3d6e461afa0ff4d0106f97ac0a11a48be0ef51f1942c6faddbbc46607efd53d0",
+          "changed": true
+        },
+        {
+          "path": "words/b/behave/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 233245,
+          "original_sha256": "c741714e09d297caf3c94716774070fa5dfbf3fb36307b303169571bc57241d9",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.6997,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 128471,
+          "new_sha256": "d465d5d41bf69b4e4dea0ceead5cc4f88e6af16e6f90b255a208d26fe8577c5e",
+          "changed": true,
+          "lossless_postcompression": {
+            "method": "Zopfli DEFLATE, exact decoded RGBA and profile match",
+            "before_bytes": 133368,
+            "before_sha256": "036448de526304958b6b3c1637e476a1e8282314475739f30d2cd68027d9f859",
+            "after_bytes": 128471,
+            "saved_bytes": 4897,
+            "exact_pixels": true
+          }
+        },
+        {
+          "path": "words/b/behave/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "b835a45a82c0429a9277156d8c4f7fb3fc1bd9d8adad8506e2d3988a06fc1e90",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.9891,
+          "correlation": 0.998508,
+          "rms_delta_db": -0.4414,
+          "peak": 0.7006,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "1cff112080f5322be57431858411fc40de6f3cae12b095e94bf0b440280dd352",
+          "changed": true
+        },
+        {
+          "path": "words/b/behave/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 24044,
+          "original_sha256": "459154a35d8f41c5fdcbdaf96ebffca201dd5ce1aa53d6dc37180a3a7e33f081",
+          "duration_ms": 2910.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1918,
+          "correlation": 0.995708,
+          "rms_delta_db": -0.4303,
+          "peak": 0.70697,
+          "method": "mp3_48",
+          "new_bytes": 18092,
+          "new_sha256": "f5f34a7422959bf7a0eadc2d9b90e96d139b5d3fddc53a80eed0011430e7a9fd",
+          "changed": true
+        },
+        {
+          "path": "words/b/behave/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "7a353a9bb1b3677b2d72c081023be5d80f25de0c054d535599318e1f41e47269",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3551,
+          "correlation": 0.996329,
+          "rms_delta_db": -0.4881,
+          "peak": 0.69706,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "a81a7c9e889a6a2a6184cb5e141c355364f0171a4c6a66a8792bde0b7f8708cf",
+          "changed": true
+        },
+        {
+          "path": "words/b/behave/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21548,
+          "original_sha256": "c3c73a4f7a4259f82c76a5b12d80b633225bb7f921554a6880caba0c7106cbab",
+          "duration_ms": 2612.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6938,
+          "correlation": 0.997399,
+          "rms_delta_db": -0.4416,
+          "peak": 0.67901,
+          "method": "mp3_48",
+          "new_bytes": 16220,
+          "new_sha256": "f92858718c3c2a1ee10e5e7d54f9d672acb9cc8618298d2e8d349dec82f3fc9f",
+          "changed": true
+        },
+        {
+          "path": "words/b/behave/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "12367e0892337010a904c2a20756703806349f77853e64a119140cdebedda3cf",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8623,
+          "correlation": 0.996648,
+          "rms_delta_db": -0.4472,
+          "peak": 0.69205,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "771d5cb942cf49b3f0d21298714af95e6ceee9039259790ab31f0ce1920df45d",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "headword_voice": "am_michael"
 }

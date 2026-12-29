@@ -2,26 +2,106 @@
   "word_id": "ox3000-august",
   "word": "August",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈɔːɡəst/",
+  "syllables": [
+    "Au",
+    "gust"
+  ],
+  "display_word": "August",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0 neural US English; rotating distinct female/male headword and example voices",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "august-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "The eighth month of the year",
+      "definition_zh": "八月",
+      "grammar_zh": "表示月份用 in August；具体日期前用 on。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "夏季日历上第8个月以蓝色数字8突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My birthday is in August.",
+          "zh": "我的生日在八月。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "in August",
+              "phrase": "in August",
+              "zh": "在八月"
+            }
+          ],
+          "voice": "af_heart"
+        },
+        {
+          "en": "We usually go on vacation in August.",
+          "zh": "我们通常八月去度假。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_michael"
+        },
+        {
+          "en": "August is often hot here.",
+          "zh": "这里八月通常很热。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_bella"
+        },
+        {
+          "en": "School starts in August.",
+          "zh": "学校八月开学。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "The concert is on August tenth.",
+          "zh": "音乐会在八月十日举行。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "August"
+    ],
+    "note_zh": "专有名词，八月，月份首字母大写；in August 表示在八月。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "month",
+      "meaning_zh": "月份"
+    },
+    {
+      "word": "summer",
+      "meaning_zh": "夏天"
+    }
+  ],
   "source_entries": [
     {
       "entry": "August",
@@ -29,11 +109,285 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AA1 G AH0 S T / AO1 G AH0 S T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 23,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "The": [
+        "the"
+      ],
+      "eighth": [
+        "eight"
+      ],
+      "month": [
+        "month"
+      ],
+      "of": [
+        "of"
+      ],
+      "the": [
+        "the"
+      ],
+      "year": [
+        "year"
+      ],
+      "My": [
+        "my"
+      ],
+      "birthday": [
+        "birthday"
+      ],
+      "is": [
+        "be"
+      ],
+      "in": [
+        "in"
+      ],
+      "August": [
+        "august"
+      ],
+      "We": [
+        "we"
+      ],
+      "usually": [
+        "usually"
+      ],
+      "go": [
+        "go"
+      ],
+      "on": [
+        "on"
+      ],
+      "vacation": [
+        "vacation"
+      ],
+      "often": [
+        "often"
+      ],
+      "hot": [
+        "hot"
+      ],
+      "here": [
+        "here"
+      ],
+      "School": [
+        "school"
+      ],
+      "starts": [
+        "start"
+      ],
+      "concert": [
+        "concert"
+      ],
+      "tenth": [
+        "ten"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"august\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "August",
+        "voice": "af_heart",
+        "duration_sec": 1.097,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -17.12,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "My birthday is in August.",
+        "voice": "af_heart",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -17.51,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We usually go on vacation in August.",
+        "voice": "am_michael",
+        "duration_sec": 3.146,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -20.17,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "August is often hot here.",
+        "voice": "af_bella",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -20.19,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "School starts in August.",
+        "voice": "am_echo",
+        "duration_sec": 2.292,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -21.3,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The concert is on August tenth.",
+        "voice": "af_sarah",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -20.3,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/august/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 162553,
+          "original_sha256": "7d664a9406898ed68b66f47f68bcf2defc121a8e93a501c90e6c4529f9ccd840",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.0431,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 76263,
+          "new_sha256": "c961914358859c0b766de34226b314d206fa0b06d9e895a8df07b52d4c1c1558",
+          "changed": true,
+          "lossless_postcompression": {
+            "method": "Zopfli DEFLATE, exact decoded RGBA and profile match",
+            "before_bytes": 80736,
+            "before_sha256": "cf450cb7da98729ea7441de5460b60753ca044e2355a8c66d35edda9c74e7577",
+            "after_bytes": 76263,
+            "saved_bytes": 4473,
+            "exact_pixels": true
+          }
+        },
+        {
+          "path": "words/a/august/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "48290ff0149a2063e13e8110eb1359af8c244c313a958ec5a103eebfc5d7a0b3",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3566,
+          "correlation": 0.996228,
+          "rms_delta_db": -0.4786,
+          "peak": 0.69877,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "e528a1a0e15c159b089764048d53d2f5cbed68a0b96f6fa712448caa30f98d98",
+          "changed": true
+        },
+        {
+          "path": "words/a/august/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 25964,
+          "original_sha256": "8c8a3af0331002fd23993d66f6d179b2ce0340adcae4e6548972f550f814bb45",
+          "duration_ms": 3145.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4453,
+          "correlation": 0.997078,
+          "rms_delta_db": -0.433,
+          "peak": 0.71334,
+          "method": "mp3_48",
+          "new_bytes": 19532,
+          "new_sha256": "0be86018ac30fc51e87e399cf4e8279ee74e35d8975edd5b3e7eebb83810f6d2",
+          "changed": true
+        },
+        {
+          "path": "words/a/august/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "0a5574384eceb8a34df0951e35d438550de2df56e9bb13849fff6be2af057df5",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2331,
+          "correlation": 0.997379,
+          "rms_delta_db": -0.4898,
+          "peak": 0.69313,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "72e397fc5847e684a947c9258f224c46488fbfe790904d90b5a1d949996bcc21",
+          "changed": true
+        },
+        {
+          "path": "words/a/august/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "525d287d18318f47c8891d2e805e54dcbf427d88257b10703ca454379691bfc9",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.4527,
+          "correlation": 0.998062,
+          "rms_delta_db": -0.4317,
+          "peak": 0.70509,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "e34babfef714aeb2d51622282f192268fda32eb55630c55884e1a03e70ce68d7",
+          "changed": true
+        },
+        {
+          "path": "words/a/august/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "402be4f016edbd09a39121ce4b584b45bd975b0bbc7e016a94ee63181a439c63",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9555,
+          "correlation": 0.995441,
+          "rms_delta_db": -0.4285,
+          "peak": 0.70152,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "5b44d186b51ac9887dae5f7c5664ef467da487f70dca0d94547b8cd8c359db0d",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "headword_voice": "af_heart"
 }

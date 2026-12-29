@@ -2,27 +2,276 @@
   "word_id": "ox3000-before",
   "word": "before",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "prep.",
     "conj., adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/bɪˈfɔːr/",
+  "syllables": [
+    "be",
+    "fore"
+  ],
+  "display_word": "before",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 2,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0 neural US English; rotating distinct female/male headword and example voices",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "before-01",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "Earlier than a particular time or event",
+      "definition_zh": "在……之前",
+      "grammar_zh": "before + 时间或名词。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一只蓝色时钟，指向晚饭时间之前",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I get home before six.",
+          "zh": "我六点前到家。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_heart"
+        },
+        {
+          "en": "Wash your hands before dinner.",
+          "zh": "晚饭前洗手。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "before dinner",
+              "phrase": "before dinner",
+              "zh": "晚饭前"
+            }
+          ],
+          "voice": "am_michael"
+        },
+        {
+          "en": "We met before the meeting.",
+          "zh": "我们在会议前见面。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_bella"
+        },
+        {
+          "en": "Please finish this before Friday.",
+          "zh": "请在周五之前完成它。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "She was born before me.",
+          "zh": "她比我早出生。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "before-02",
+      "pos": "prep.",
+      "level": "A1",
+      "pos_zh": "介词",
+      "definition_en": "In front of or in the presence of someone, especially in a formal situation",
+      "definition_zh": "在……面前",
+      "grammar_zh": "较正式，before the judge / before an audience。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一人站在蓝色讲台前面对听众",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "He stood before the class.",
+          "zh": "他站在全班同学面前。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_michael"
+        },
+        {
+          "en": "She appeared before the judge.",
+          "zh": "她出现在法官面前。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "before the judge",
+              "phrase": "before the judge",
+              "zh": "在法官面前"
+            }
+          ],
+          "voice": "af_bella"
+        },
+        {
+          "en": "The students stood before their teacher.",
+          "zh": "学生站在老师面前。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "He spoke before a large audience.",
+          "zh": "他在众多听众面前发言。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        },
+        {
+          "en": "The actor stood before the crowd.",
+          "zh": "演员站在人群面前。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_puck"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "before-03",
+      "pos": "conj.",
+      "level": "A2",
+      "pos_zh": "连词",
+      "definition_en": "Earlier than the time when something happens",
+      "definition_zh": "在……之前（连接从句）",
+      "grammar_zh": "before + 主语 + 谓语。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "小孩在吃饭前洗手，蓝色水滴突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Brush your teeth before you go to bed.",
+          "zh": "睡觉前刷牙。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "go to bed",
+              "phrase": "go to bed",
+              "zh": "上床睡觉"
+            }
+          ],
+          "voice": "af_bella"
+        },
+        {
+          "en": "I will call you before I leave.",
+          "zh": "我离开前会打电话给你。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "Think before you speak.",
+          "zh": "三思而后言。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        },
+        {
+          "en": "She checked the door before she went out.",
+          "zh": "她出门前检查了门。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_puck"
+        },
+        {
+          "en": "Read the question before you answer it.",
+          "zh": "回答之前先读题。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_heart"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "before-04",
+      "pos": "adv.",
+      "level": "A2",
+      "pos_zh": "副词",
+      "definition_en": "At an earlier time than now or another past time",
+      "definition_zh": "以前；从前",
+      "grammar_zh": "常用于句末，never before, once before。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人想起以前旅行照片，蓝色旧照片突出",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I have seen this film before.",
+          "zh": "我以前看过这部电影。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "Have we met before?",
+          "zh": "我们以前见过吗？",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        },
+        {
+          "en": "She has never been here before.",
+          "zh": "她以前从未来过这里。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_puck"
+        },
+        {
+          "en": "I had done the job once before.",
+          "zh": "我以前做过一次这份工作。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "once before",
+              "phrase": "once before",
+              "zh": "以前一次"
+            }
+          ],
+          "voice": "af_heart"
+        },
+        {
+          "en": "He told me about it before.",
+          "zh": "他以前跟我说过此事。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_michael"
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "before"
+    ],
+    "note_zh": "介词、连词、副词，表示在……之前。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "after",
+      "meaning_zh": "之后"
+    },
+    {
+      "word": "earlier",
+      "meaning_zh": "更早"
+    }
+  ],
   "source_entries": [
     {
       "entry": "before",
@@ -35,11 +284,987 @@
       "pos": "conj., adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): B IH0 F AO1 R / B IY2 F AO1 R. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 95,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Earlier": [
+        "early"
+      ],
+      "than": [
+        "than"
+      ],
+      "a": [
+        "a"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "time": [
+        "time"
+      ],
+      "or": [
+        "or"
+      ],
+      "event": [
+        "event"
+      ],
+      "I": [
+        "i"
+      ],
+      "get": [
+        "get"
+      ],
+      "home": [
+        "home"
+      ],
+      "before": [
+        "before"
+      ],
+      "six": [
+        "six"
+      ],
+      "Wash": [
+        "wash"
+      ],
+      "your": [
+        "your"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "We": [
+        "we"
+      ],
+      "met": [
+        "meet"
+      ],
+      "the": [
+        "the"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "Please": [
+        "please"
+      ],
+      "finish": [
+        "finish"
+      ],
+      "this": [
+        "this"
+      ],
+      "Friday": [
+        "friday"
+      ],
+      "She": [
+        "she"
+      ],
+      "was": [
+        "be"
+      ],
+      "born": [
+        "born"
+      ],
+      "me": [
+        "me"
+      ],
+      "In": [
+        "in"
+      ],
+      "front": [
+        "front"
+      ],
+      "of": [
+        "of"
+      ],
+      "in": [
+        "in"
+      ],
+      "presence": [
+        "presence"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "especially": [
+        "especially"
+      ],
+      "formal": [
+        "formal"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "He": [
+        "he"
+      ],
+      "stood": [
+        "stand"
+      ],
+      "class": [
+        "class"
+      ],
+      "appeared": [
+        "appear"
+      ],
+      "judge": [
+        "judge"
+      ],
+      "The": [
+        "the"
+      ],
+      "students": [
+        "student"
+      ],
+      "their": [
+        "their"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "spoke": [
+        "speak"
+      ],
+      "large": [
+        "large"
+      ],
+      "audience": [
+        "audience"
+      ],
+      "actor": [
+        "actor"
+      ],
+      "crowd": [
+        "crowd"
+      ],
+      "when": [
+        "when"
+      ],
+      "something": [
+        "something"
+      ],
+      "happens": [
+        "happen"
+      ],
+      "Brush": [
+        "brush"
+      ],
+      "teeth": [
+        "tooth"
+      ],
+      "you": [
+        "you"
+      ],
+      "go": [
+        "go"
+      ],
+      "to": [
+        "to"
+      ],
+      "bed": [
+        "bed"
+      ],
+      "will": [
+        "will"
+      ],
+      "call": [
+        "call"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "Think": [
+        "think"
+      ],
+      "speak": [
+        "speak"
+      ],
+      "checked": [
+        "check"
+      ],
+      "door": [
+        "door"
+      ],
+      "she": [
+        "she"
+      ],
+      "went": [
+        "go"
+      ],
+      "out": [
+        "out"
+      ],
+      "Read": [
+        "read"
+      ],
+      "question": [
+        "question"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "it": [
+        "it"
+      ],
+      "At": [
+        "at"
+      ],
+      "an": [
+        "an"
+      ],
+      "earlier": [
+        "early"
+      ],
+      "now": [
+        "now"
+      ],
+      "another": [
+        "another"
+      ],
+      "past": [
+        "past"
+      ],
+      "have": [
+        "have"
+      ],
+      "seen": [
+        "see"
+      ],
+      "film": [
+        "film"
+      ],
+      "Have": [
+        "have"
+      ],
+      "we": [
+        "we"
+      ],
+      "has": [
+        "have"
+      ],
+      "never": [
+        "never"
+      ],
+      "been": [
+        "be"
+      ],
+      "here": [
+        "here"
+      ],
+      "had": [
+        "have"
+      ],
+      "done": [
+        "do"
+      ],
+      "job": [
+        "job"
+      ],
+      "once": [
+        "once"
+      ],
+      "told": [
+        "tell"
+      ],
+      "about": [
+        "about"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"before\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "before",
+        "voice": "af_heart",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -19.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I get home before six.",
+        "voice": "af_heart",
+        "duration_sec": 1.78,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -19.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Wash your hands before dinner.",
+        "voice": "am_michael",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -22.33,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "We met before the meeting.",
+        "voice": "af_bella",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -17.54,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Please finish this before Friday.",
+        "voice": "am_echo",
+        "duration_sec": 2.804,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "She was born before me.",
+        "voice": "af_sarah",
+        "duration_sec": 1.673,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -20.04,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "He stood before the class.",
+        "voice": "am_michael",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.3,
+        "rms_dbfs": -19.72,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She appeared before the judge.",
+        "voice": "af_bella",
+        "duration_sec": 1.823,
+        "peak_dbfs": -2.65,
+        "rms_dbfs": -20.5,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The students stood before their teacher.",
+        "voice": "am_echo",
+        "duration_sec": 2.804,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -19.06,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He spoke before a large audience.",
+        "voice": "af_sarah",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.39,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The actor stood before the crowd.",
+        "voice": "am_puck",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -18.13,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Brush your teeth before you go to bed.",
+        "voice": "af_bella",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -20.21,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "I will call you before I leave.",
+        "voice": "am_echo",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -19.28,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Think before you speak.",
+        "voice": "af_sarah",
+        "duration_sec": 1.567,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -21.11,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "She checked the door before she went out.",
+        "voice": "am_puck",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -21.32,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Read the question before you answer it.",
+        "voice": "af_heart",
+        "duration_sec": 2.463,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -21.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "I have seen this film before.",
+        "voice": "am_echo",
+        "duration_sec": 2.505,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -18.5,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Have we met before?",
+        "voice": "af_sarah",
+        "duration_sec": 1.439,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -21.34,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She has never been here before.",
+        "voice": "am_puck",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -18.55,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "I had done the job once before.",
+        "voice": "af_heart",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.1,
+        "rms_dbfs": -18.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He told me about it before.",
+        "voice": "am_michael",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -18.28,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/b/before/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 307163,
+          "original_sha256": "4de97f078ba3aa642df22f642cf6ab4648a329a85e69f37c728285d19ee1aede",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 45.0889,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 150217,
+          "new_sha256": "5cb28771ef59515647d19f7243dafc6f98d0b5dff8b82851e5448b201efee74f",
+          "changed": true,
+          "lossless_postcompression": {
+            "method": "Zopfli DEFLATE, exact decoded RGBA and profile match",
+            "before_bytes": 155377,
+            "before_sha256": "83e2ab1c98a8aee40e524ac2940978fb90580a63de06265de0f98c48670381ea",
+            "after_bytes": 150217,
+            "saved_bytes": 5160,
+            "exact_pixels": true
+          }
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "a677aa5bba52c9861aa14c1b4493dacb8258abad4313c695ad5c54b1756461e5",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9761,
+          "correlation": 0.996751,
+          "rms_delta_db": -0.4362,
+          "peak": 0.72356,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "0a868d433e855e127851f7642a3fa071f169b26e6fcd6bf967c59c2b98a54572",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "3e977193badda474461bc5a924d4edb44e712768ac23224573de89350eb01aca",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.12,
+          "correlation": 0.995886,
+          "rms_delta_db": -0.4725,
+          "peak": 0.6861,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "a215df9469372cdce30066d2d3c2ca80f5e6621d3de9d404cdc01cedd5a85121",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "065c775b2da4e4a59f6077655ca810cec958a2e75f9111043f194d2845e33894",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9364,
+          "correlation": 0.998099,
+          "rms_delta_db": -0.4993,
+          "peak": 0.71215,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "c7d2df43e9e243a4e922fa1f747a905157f6d0667fe094b900b5402ae14b4112",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 23084,
+          "original_sha256": "0a39e2a9742e5693fb7608d80204c12ff75e8d728f106e416b8636894d6dd49c",
+          "duration_ms": 2804.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.5857,
+          "correlation": 0.99822,
+          "rms_delta_db": -0.4443,
+          "peak": 0.71074,
+          "method": "mp3_48",
+          "new_bytes": 17372,
+          "new_sha256": "4eeb2f2090bae31d907ed25478d37519190e9ce94a13232c0ccabe2b4d7b05d5",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 14060,
+          "original_sha256": "5ee26701faf3d30555d332562806e61640c97a6af2b3ec3b3c0b90f8cb967b44",
+          "duration_ms": 1673.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0803,
+          "correlation": 0.996919,
+          "rms_delta_db": -0.4536,
+          "peak": 0.70529,
+          "method": "mp3_48",
+          "new_bytes": 10604,
+          "new_sha256": "564a79750da32255efe7aeab847d05414b7d4b415503041c23efb7f092b6182c",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 211557,
+          "original_sha256": "f5897f7652fe8ad11ba0a27fb3172cd51c563ff21c9b06e8ceb58d85dc1337c5",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.5731,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 116060,
+          "new_sha256": "ccda93655495266c9edf8911dd70b1d9fb2ac4bf8e1dcacaa4a71a67313c1103",
+          "changed": true,
+          "lossless_postcompression": {
+            "method": "Zopfli DEFLATE, exact decoded RGBA and profile match",
+            "before_bytes": 122546,
+            "before_sha256": "4422242d17342c2cfbc99bb379b2e0671d21fd08059ca42b349c9f30eb2a06dd",
+            "after_bytes": 116060,
+            "saved_bytes": 6486,
+            "exact_pixels": true
+          }
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "44c3e05d49d3c7a201ea2b3136f44f41f3c7c8986edade3699654a77bf64f574",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2373,
+          "correlation": 0.996115,
+          "rms_delta_db": -0.4704,
+          "peak": 0.68386,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "ea8c2783785297b1f5375e2f0f60b329de2cdb3d3d3d4e607c13bbdde5398485",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "2f4e9cf94d8854e4587dfd9d7447b37808bb8f71e20ffca6b61699148e4322b0",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.062,
+          "correlation": 0.997726,
+          "rms_delta_db": -0.4238,
+          "peak": 0.7373,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "b76f40eb1e3db1e50c89a0112ca8181080d41cb91789aaf266ad76839f40799a",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 23084,
+          "original_sha256": "28bec69b28c2bd767ae013a1551b4eaacf2007597a9b5bcba0ab99159fb14996",
+          "duration_ms": 2804.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7637,
+          "correlation": 0.997598,
+          "rms_delta_db": -0.4518,
+          "peak": 0.69234,
+          "method": "mp3_48",
+          "new_bytes": 17372,
+          "new_sha256": "b7d8c36ab55901bc667ae27d40799fa823dddc587c6f3a128a4a847f581b3af4",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "b610c305673b25ed44f8dec2bdec1782e4214cb7b4b5b236f7d81ebfcd1e6bfb",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6065,
+          "correlation": 0.996364,
+          "rms_delta_db": -0.4468,
+          "peak": 0.67689,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "c6c0c522840ff54ebdec60c658773633f963b994f6f0d767c6dfc27dc8cd7c84",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "7066cedda6554b9d194fb1182ac5bce1a01c1560c9618c9f0c4630412ba37abb",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1409,
+          "correlation": 0.996976,
+          "rms_delta_db": -0.4564,
+          "peak": 0.68812,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "d5505b120cf126f2de363794f3cc66f3c23ca398e2f969dc9fa3d901e8d1bd22",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 232841,
+          "original_sha256": "5ff60b207616dd16531b736c3445babacaf0efab8c6dc3b378a2a5c7e4d2e86b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.3013,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 125119,
+          "new_sha256": "bcd87975bd80022b0a5fce7c68537656310606a94715e40e4afc6efe4de7440b",
+          "changed": true,
+          "lossless_postcompression": {
+            "method": "Zopfli DEFLATE, exact decoded RGBA and profile match",
+            "before_bytes": 130342,
+            "before_sha256": "7498ed9c9f0854bf43e8149a1cc6ee3782b58fde1273591e8bc7d9bfe2f7b007",
+            "after_bytes": 125119,
+            "saved_bytes": 5223,
+            "exact_pixels": true
+          }
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 20396,
+          "original_sha256": "f388fb122f91e8e0811be525968f0863a1c61299fc323e978f82888c5c1644df",
+          "duration_ms": 2462.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6692,
+          "correlation": 0.997633,
+          "rms_delta_db": -0.4635,
+          "peak": 0.70896,
+          "method": "mp3_48",
+          "new_bytes": 15356,
+          "new_sha256": "2b2389cb3e1a0f2a6aad0ea2ef302eee9d818892102c75e764da59fb06aa61e8",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "597dea576c1b694fbd6058403c62d64d573a9ef208c3e341b6e588d966ccc9cd",
+          "duration_ms": 2548.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.8993,
+          "correlation": 0.998496,
+          "rms_delta_db": -0.4583,
+          "peak": 0.71733,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "14955036fb6187909f1b68ab848eddace06bab6386c440e540e670326e0d756e",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13292,
+          "original_sha256": "d18bc0c68b069c77cbc835c2bc1258145365f2ca065c490f226e1881a645595b",
+          "duration_ms": 1566.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4899,
+          "correlation": 0.995086,
+          "rms_delta_db": -0.4619,
+          "peak": 0.71401,
+          "method": "mp3_48",
+          "new_bytes": 10028,
+          "new_sha256": "ca9d13c261bc4237cadf4bfb58b7205db8fe0967c6204b2630972348f0a16f6d",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "a7251b168591439b54c4404380fd6943a188fa290eb34dd430986ad9c21896c5",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2492,
+          "correlation": 0.996948,
+          "rms_delta_db": -0.4313,
+          "peak": 0.70041,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "191d1f64d1a9f5c28a28d20c2430b04048233846e42faa05fbadc79f57950568",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20396,
+          "original_sha256": "a44e393385c1d6e6561cfbee7459ee6da80d95276e7f6c833b455779309988f6",
+          "duration_ms": 2462.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4662,
+          "correlation": 0.996134,
+          "rms_delta_db": -0.4333,
+          "peak": 0.70347,
+          "method": "mp3_48",
+          "new_bytes": 15356,
+          "new_sha256": "07d5368505154ce979c6e51ecefbf7fd373f62b0656aa9691f0c4f95702f32ab",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 285644,
+          "original_sha256": "d4289f3ede65401d97d1b5485b5503fe88bd663554f7cd398aa141bf93be417b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 99.0,
+          "alpha_exact": true,
+          "method": "png_lossless_already_optimized",
+          "new_bytes": 264167,
+          "new_sha256": "08f5b048575d49aea18fe235e5888855635cf54de92594157e8eb846e27694eb",
+          "changed": true,
+          "lossless_postcompression": {
+            "method": "Zopfli DEFLATE, exact decoded RGBA and profile match",
+            "before_bytes": 285644,
+            "before_sha256": "d4289f3ede65401d97d1b5485b5503fe88bd663554f7cd398aa141bf93be417b",
+            "after_bytes": 264167,
+            "saved_bytes": 21477,
+            "exact_pixels": true
+          }
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 20780,
+          "original_sha256": "254e30c4f0681d96abec1446559fc1e53a5097eba9bc98fba1a7313c333a3969",
+          "duration_ms": 2505.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.8777,
+          "correlation": 0.997633,
+          "rms_delta_db": -0.4457,
+          "peak": 0.71851,
+          "method": "mp3_48",
+          "new_bytes": 15644,
+          "new_sha256": "0a69b03a57a0073382f24949854c8759dd4256ff572cff68069110cbd0ee06c2",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 12140,
+          "original_sha256": "1b6fbb5dd42e1672457423c52317af8957c58c6589aa59c87e778054accd1551",
+          "duration_ms": 1438.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.8873,
+          "correlation": 0.997526,
+          "rms_delta_db": -0.4248,
+          "peak": 0.72626,
+          "method": "mp3_48",
+          "new_bytes": 9164,
+          "new_sha256": "ed58456a9b576b0cf13edd9b2fd446895f361d48a70fbd41eb6e479b493d35c4",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "8a266c219cb0308e23825155458c493940359ec40949967f8bd0e6118bf2b25c",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.464,
+          "correlation": 0.997141,
+          "rms_delta_db": -0.4361,
+          "peak": 0.69916,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "5340cfa2246ae3c44278d1bc8f03537034f17d21d63cc72b8cba04054a781f65",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "69a537b77eaccddb24ffb53fcc7bf47f0eedaf1a191e7902d5e4930eb6b75234",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6351,
+          "correlation": 0.995026,
+          "rms_delta_db": -0.4462,
+          "peak": 0.78565,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "784f655286879b48963c24a1ffa943be45973c33107e63272a3bbcfd11fcd68a",
+          "changed": true
+        },
+        {
+          "path": "words/b/before/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "dbd6f85eb59cdc39d9e7466ccddf82ba5238e200cfb02380a360b05215755f30",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.0072,
+          "correlation": 0.992068,
+          "rms_delta_db": -0.4567,
+          "peak": 0.70327,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "069e93cb5a3fea9091ed5863f2d2076985bc5b4e10a823d3737b35fb3f0d1758",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "headword_voice": "af_heart"
 }
