@@ -2,27 +2,170 @@
   "word_id": "ox3000-third",
   "word": "third",
   "level": "A1",
+  "levels": [
+    "A1",
+    "A2"
+  ],
   "part_of_speech": [
     "number",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/θɜrd/",
+  "syllables": [
+    "third"
+  ],
+  "display_word": "third",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "third-01",
+      "pos": "number",
+      "level": "A1",
+      "pos_zh": "数词",
+      "definition_en": "coming after the first two in order",
+      "definition_zh": "第三",
+      "grammar_zh": "the third + 名词；come third。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "三名赛跑者依次到达终点，第三名穿蓝色背心。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "She lives on the third floor.",
+          "zh": "她住在三楼。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the third floor",
+              "phrase": "the third floor",
+              "zh": "第三层"
+            }
+          ]
+        },
+        {
+          "en": "I came third in the race.",
+          "zh": "我在比赛中得了第三名。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "came third",
+              "phrase": "came third",
+              "zh": "获得第三名"
+            }
+          ]
+        },
+        {
+          "en": "This is my third trip to the city.",
+          "zh": "这是我第三次去这个城市。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Turn left at the third street.",
+          "zh": "在第三条街左转。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He is the third person to finish the test.",
+          "zh": "他是第三个完成考试的人。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "third-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "one of three equal parts of a whole",
+      "definition_zh": "三分之一",
+      "grammar_zh": "a third；one third of；two thirds。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "圆形派被等分为三份，其中一块蓝色扇形被稍微移开。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I ate a third of the cake.",
+          "zh": "我吃了蛋糕的三分之一。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a third of",
+              "phrase": "a third of",
+              "zh": "……的三分之一"
+            }
+          ]
+        },
+        {
+          "en": "One third of the class was away today.",
+          "zh": "今天班里有三分之一的学生不在。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She spent a third of her money on books.",
+          "zh": "她把三分之一的钱花在书上。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Fill a third of the bottle with water.",
+          "zh": "给瓶子装三分之一的水。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Two thirds of the team came to practice.",
+          "zh": "队伍里三分之二的人来参加训练。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Two thirds",
+              "phrase": "two thirds",
+              "zh": "三分之二"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "third",
+      "thirds"
+    ],
+    "note_zh": "序数词表示第三；名词表示三分之一。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "three",
+      "meaning_zh": "三"
+    },
+    {
+      "word": "first",
+      "meaning_zh": "第一"
+    },
+    {
+      "word": "second",
+      "meaning_zh": "第二"
+    }
+  ],
   "source_entries": [
     {
       "entry": "third",
@@ -35,7 +178,511 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): TH ER1 D. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 55,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "coming": [
+        "come"
+      ],
+      "after": [
+        "after"
+      ],
+      "the": [
+        "the"
+      ],
+      "first": [
+        "first"
+      ],
+      "two": [
+        "two"
+      ],
+      "in": [
+        "in"
+      ],
+      "order": [
+        "order"
+      ],
+      "She": [
+        "she"
+      ],
+      "lives": [
+        "live"
+      ],
+      "on": [
+        "on"
+      ],
+      "third": [
+        "third"
+      ],
+      "floor": [
+        "floor"
+      ],
+      "I": [
+        "i"
+      ],
+      "came": [
+        "come"
+      ],
+      "race": [
+        "race"
+      ],
+      "This": [
+        "this"
+      ],
+      "is": [
+        "be"
+      ],
+      "my": [
+        "my"
+      ],
+      "trip": [
+        "trip"
+      ],
+      "to": [
+        "to"
+      ],
+      "city": [
+        "city"
+      ],
+      "Turn": [
+        "turn"
+      ],
+      "left": [
+        "left"
+      ],
+      "at": [
+        "at"
+      ],
+      "street": [
+        "street"
+      ],
+      "He": [
+        "he"
+      ],
+      "person": [
+        "person"
+      ],
+      "finish": [
+        "finish"
+      ],
+      "test": [
+        "test"
+      ],
+      "one": [
+        "one"
+      ],
+      "of": [
+        "of"
+      ],
+      "three": [
+        "three"
+      ],
+      "equal": [
+        "equal"
+      ],
+      "parts": [
+        "part"
+      ],
+      "a": [
+        "a"
+      ],
+      "whole": [
+        "whole"
+      ],
+      "ate": [
+        "eat"
+      ],
+      "cake": [
+        "cake"
+      ],
+      "One": [
+        "one"
+      ],
+      "class": [
+        "class"
+      ],
+      "was": [
+        "be"
+      ],
+      "away": [
+        "away"
+      ],
+      "today": [
+        "today"
+      ],
+      "spent": [
+        "spend"
+      ],
+      "her": [
+        "her"
+      ],
+      "money": [
+        "money"
+      ],
+      "books": [
+        "book"
+      ],
+      "Fill": [
+        "fill"
+      ],
+      "bottle": [
+        "bottle"
+      ],
+      "with": [
+        "with"
+      ],
+      "water": [
+        "water"
+      ],
+      "Two": [
+        "two"
+      ],
+      "thirds": [
+        "third"
+      ],
+      "team": [
+        "team"
+      ],
+      "practice": [
+        "practice"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"third\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "third",
+        "duration_sec": 0.735,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -20.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "She lives on the third floor.",
+        "duration_sec": 1.802,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -18.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "I came third in the race.",
+        "duration_sec": 1.78,
+        "peak_dbfs": -3.54,
+        "rms_dbfs": -20.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "This is my third trip to the city.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -2.84,
+        "rms_dbfs": -19.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Turn left at the third street.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He is the third person to finish the test.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I ate a third of the cake.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -18.27,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "One third of the class was away today.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -3.18,
+        "rms_dbfs": -19.18,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She spent a third of her money on books.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -18.19,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Fill a third of the bottle with water.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -18.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "Two thirds of the team came to practice.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -18.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/t/third/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 244696,
+          "original_sha256": "56a4259ca952b7294f98f9208f28ec79d428578511711671c516c14f68b33987",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.8892,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 130362,
+          "new_sha256": "f66850eef5a7f730a83fdffc6881a78055161494097f11046d309dd01e54f19b",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "2c5541614e759a49a959265534c4ec4e8d765936da27e6a20a292b4e55918772",
+          "duration_ms": 1801.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.5067,
+          "correlation": 0.994872,
+          "rms_delta_db": -0.4425,
+          "peak": 0.69765,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "ed2eafd927beb85a4f206eb94eb06c2bee0e3e55fb2cf4ee6fe72cc8a04ec8be",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15020,
+          "original_sha256": "c42c6393ddc940b4fee58a1bd32d13f85dbbc4d37e3d6380eab4ef58988385e1",
+          "duration_ms": 1780.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9536,
+          "correlation": 0.995597,
+          "rms_delta_db": -0.4579,
+          "peak": 0.66513,
+          "method": "mp3_48",
+          "new_bytes": 11324,
+          "new_sha256": "bc9826b5b3ac481bf5822bb932037c52c3f9844cf480d3a721d18373c61f720d",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "7f673fe919c94d967e149cad172928649b42fa13e9b2cc66c11b02f82fc44a78",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4962,
+          "correlation": 0.996012,
+          "rms_delta_db": -0.4042,
+          "peak": 0.72104,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "8ac2f6b912947ad053e6b02ac41ded3856dbe86eeb2ea91131a5f7d5c968b5f6",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "831972cb2bd975a4c1d61e870cda7c986ea8f3bcb9d845ea426d5c4208cc8869",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1218,
+          "correlation": 0.996821,
+          "rms_delta_db": -0.4176,
+          "peak": 0.71146,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "fb87f61ce8c8b3d09e48c17d3509b1d42e36de1978aecc7a0cb3614d4fee2ab7",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "547d91f3bd38f367d893958b7742781fd81e1afe0dca8a1a35d167ece3a45139",
+          "duration_ms": 2590.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2133,
+          "correlation": 0.997127,
+          "rms_delta_db": -0.4579,
+          "peak": 0.6982,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "a6aa6dfdeb7c4601c294d5e6f472e9fa0891853eb986f4328b185e6d2088f507",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 86523,
+          "original_sha256": "ac1ed92e9d28af9e80e468b177c39306e7a117c58a19a8d8583d4ad077684c24",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 53.914,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 56326,
+          "new_sha256": "2ceee8cdccca9b17fc97a95406ae70e5f522ce3e37f9a15f3cffaf74bd576da2",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "c974cb3d67adf97d98b261aa5b9744cbfb5159ff386ab470d3223e2969ae961d",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3764,
+          "correlation": 0.997144,
+          "rms_delta_db": -0.4362,
+          "peak": 0.70167,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "2b1f95bdcc14639221d410089af84c0d1162ce9608638254c6ac47f104d0b126",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 20012,
+          "original_sha256": "4c5d820456beb057bed9204f9a86293c4815e34d42f1d017f614a1d5a4ac0816",
+          "duration_ms": 2420.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3813,
+          "correlation": 0.997118,
+          "rms_delta_db": -0.4377,
+          "peak": 0.69375,
+          "method": "mp3_48",
+          "new_bytes": 15068,
+          "new_sha256": "14016dcff0b837675794bcf71274efac625619f43617aae6633483b6bf26c71c",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "81fd18740fc972aaa5e985777f0cc647da8315a4f820123acb1d9138fbfa082e",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0688,
+          "correlation": 0.995416,
+          "rms_delta_db": -0.4075,
+          "peak": 0.70617,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "19de8bbcca3250842becde5674d8445efeb93425e6c5cc73cf1a8c5f687348ae",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "b349befd97edcf36105656005a10e802f1ddfc9af3531a7b942dc2f5bba9ce89",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.9494,
+          "correlation": 0.998381,
+          "rms_delta_db": -0.4342,
+          "peak": 0.71046,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "4ee22212e552cd2468531b55727486e0cda2ad7a81e8e3cc0fba166a744106be",
+          "changed": true
+        },
+        {
+          "path": "words/t/third/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "c516d8575d330976877576b55e15b1df4bbde124efe64d7220299f7627749c36",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1234,
+          "correlation": 0.995826,
+          "rms_delta_db": -0.4531,
+          "peak": 0.70761,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "d385a15190ec40ab8fecf0333b78061f1332ee8f275fa334213c2e9e776759c0",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
