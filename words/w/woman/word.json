@@ -2,26 +2,100 @@
   "word_id": "ox3000-woman",
   "word": "woman",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈwʊmən/",
+  "syllables": [
+    "wom",
+    "an"
+  ],
+  "display_word": "woman",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "woman-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "an adult female person",
+      "definition_zh": "女人；成年女性",
+      "grammar_zh": "a woman；复数 women。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一位戴蓝色围巾的成年女性站在日常环境中。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The woman at the door is my teacher.",
+          "zh": "门口的那位女性是我的老师。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A woman helped me find the station.",
+          "zh": "一位女士帮我找到了车站。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The two women sat by the window.",
+          "zh": "两位女士坐在窗边。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is a very kind woman.",
+          "zh": "她是一位很善良的女性。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The woman in the blue coat is my aunt.",
+          "zh": "穿蓝色外套的那位女士是我的姨妈。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "woman",
+      "women"
+    ],
+    "note_zh": "可数名词；不规则复数 women，读音 /ˈwɪmɪn/。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "man",
+      "meaning_zh": "男人"
+    },
+    {
+      "word": "girl",
+      "meaning_zh": "女孩"
+    },
+    {
+      "word": "person",
+      "meaning_zh": "人"
+    }
+  ],
   "source_entries": [
     {
       "entry": "woman",
@@ -29,7 +103,287 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W UH1 M AH0 N. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 30,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "an": [
+        "an"
+      ],
+      "adult": [
+        "adult"
+      ],
+      "female": [
+        "female"
+      ],
+      "person": [
+        "person"
+      ],
+      "The": [
+        "the"
+      ],
+      "woman": [
+        "woman"
+      ],
+      "at": [
+        "at"
+      ],
+      "the": [
+        "the"
+      ],
+      "door": [
+        "door"
+      ],
+      "is": [
+        "be"
+      ],
+      "my": [
+        "my"
+      ],
+      "teacher": [
+        "teacher"
+      ],
+      "A": [
+        "a"
+      ],
+      "helped": [
+        "help"
+      ],
+      "me": [
+        "me"
+      ],
+      "find": [
+        "find"
+      ],
+      "station": [
+        "station"
+      ],
+      "two": [
+        "two"
+      ],
+      "women": [
+        "woman"
+      ],
+      "sat": [
+        "sit"
+      ],
+      "by": [
+        "by"
+      ],
+      "window": [
+        "window"
+      ],
+      "She": [
+        "she"
+      ],
+      "a": [
+        "a"
+      ],
+      "very": [
+        "very"
+      ],
+      "kind": [
+        "kind"
+      ],
+      "in": [
+        "in"
+      ],
+      "blue": [
+        "blue"
+      ],
+      "coat": [
+        "coat"
+      ],
+      "aunt": [
+        "aunt"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"woman\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "woman",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.62,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The woman at the door is my teacher.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -19.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "A woman helped me find the station.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -21.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The two women sat by the window.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She is a very kind woman.",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -20.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The woman in the blue coat is my aunt.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.19,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/w/woman/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 230573,
+          "original_sha256": "cb4adbce066563a955687b849af253f4393b0c6e52c44b216242c222f040ba22",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.2061,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 123657,
+          "new_sha256": "e0ecaf2a440e063441ac43d61067f56a8c1cc37ec75ff468b8d742fe7777f01e",
+          "changed": true
+        },
+        {
+          "path": "words/w/woman/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "1e542180b6affaf8b24338422519032984ac3d1e9c22beae59248ea200651dca",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4294,
+          "correlation": 0.996363,
+          "rms_delta_db": -0.4858,
+          "peak": 0.71698,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "d8d14767b26c52128e566b98147f615ada10af451ed1fc2b9de158e0bb7bbbc9",
+          "changed": true
+        },
+        {
+          "path": "words/w/woman/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "fbb402d64b288bc30d0cb7aa889bec08221b0e5c0277fd7239b388e8b77a546d",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9789,
+          "correlation": 0.996828,
+          "rms_delta_db": -0.4525,
+          "peak": 0.69916,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "17722ae68709abe63823fcbfbf9b0a27c2be8427aeb8b8930b72c3be6d810129",
+          "changed": true
+        },
+        {
+          "path": "words/w/woman/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "81ff8131c9a115b20c2aba865803ef7be99d73572e3db2ccc8fa09c28c9ad058",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.1545,
+          "correlation": 0.994364,
+          "rms_delta_db": -0.4555,
+          "peak": 0.70233,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "87e091066bb6b6409779411f3017a5af4f6bb33165797081d5fcd863a45e5d74",
+          "changed": true
+        },
+        {
+          "path": "words/w/woman/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "9f9fe427892fc8dd87366af7a8ad167a16209d16113245cd4ff2ba1497fd6fbe",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4723,
+          "correlation": 0.9947,
+          "rms_delta_db": -0.4357,
+          "peak": 0.69057,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "a8bc7d8f1c2619ef2fdf2c6e98036ac9ca9d9c35d4f08915596cf59f06a85143",
+          "changed": true
+        },
+        {
+          "path": "words/w/woman/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "87d477ac2dc970453d8ece23ac3432838eb5508e95b64ddae0070f5ae344ec2d",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.352,
+          "correlation": 0.996067,
+          "rms_delta_db": -0.4536,
+          "peak": 0.69254,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "9b004e04f80e930cc3f9cd5407f35e431be656665011dc4fd424c53c450243b3",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

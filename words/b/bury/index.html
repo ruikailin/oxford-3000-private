@@ -115,7 +115,7 @@ const audioUrls=["audio/word.mp3", "audio/examples/sense_01_example_01.mp3", "au
 const player=new Audio();let current=-1;
 const buttons=[...document.querySelectorAll('[data-audio]')],status=document.getElementById('status');
 function reset(){buttons.forEach(b=>b.setAttribute('aria-pressed','false'));current=-1;}
-player.addEventListener('ended',()=>{reset();status.textContent='播放结束。';});
+player.addEventListener('ended',()=>{reset();status.textContent='';});
 player.addEventListener('error',()=>{reset();status.textContent='音频暂时无法播放，请重试。';});
 buttons.forEach(b=>b.addEventListener('click',async()=>{const n=Number(b.dataset.audio);if(current===n&&!player.paused){player.pause();reset();status.textContent='已暂停。';return}player.pause();reset();current=n;player.src=audioUrls[n];try{await player.play();if(current===n){b.setAttribute('aria-pressed','true');status.textContent=b.getAttribute('aria-label');}}catch(e){if(current===n){reset();status.textContent='音频暂时无法播放，请重试。';}}}));
 

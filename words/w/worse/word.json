@@ -2,28 +2,222 @@
   "word_id": "ox3000-worse",
   "word": "worse",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B1",
+    "B2"
+  ],
   "part_of_speech": [
     "adj.",
     "adv.",
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/wɜrs/",
+  "syllables": [
+    "worse"
+  ],
+  "display_word": "worse",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "worse-01",
+      "pos": "adj.",
+      "level": "A2",
+      "pos_zh": "形容词",
+      "definition_en": "of lower quality or in a more difficult or unpleasant condition than before or than another thing",
+      "definition_zh": "更糟的；更严重的；更差的",
+      "grammar_zh": "worse than；get worse；比较级不加 more。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两部坏手机并排，第二部蓝色突出，损坏更严重。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The weather is worse today than yesterday.",
+          "zh": "今天的天气比昨天更糟。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My cold got worse last night.",
+          "zh": "我的感冒昨晚加重了。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "got worse",
+              "phrase": "got worse",
+              "zh": "变得更糟"
+            }
+          ]
+        },
+        {
+          "en": "This road is worse than the old one.",
+          "zh": "这条路比旧路更差。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worse than",
+              "phrase": "worse than",
+              "zh": "比……更差"
+            }
+          ]
+        },
+        {
+          "en": "The problem became worse after the storm.",
+          "zh": "风暴过后问题变得更严重了。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The second movie was worse than the first.",
+          "zh": "第二部电影比第一部更差。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "worse-02",
+      "pos": "adv.",
+      "level": "B1",
+      "pos_zh": "副词",
+      "definition_en": "in a less successful way than before or than someone else",
+      "definition_zh": "更糟地；表现更差地",
+      "grammar_zh": "do worse；perform worse；worse than。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "两个赛跑者中，落后的那个绊了一下，蓝色赛道表现比较。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I did worse on this test than on the last one.",
+          "zh": "这次考试我比上次考得差。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "did worse",
+              "phrase": "did worse",
+              "zh": "表现更差"
+            }
+          ]
+        },
+        {
+          "en": "The team played worse in the second half.",
+          "zh": "这支球队下半场表现更差。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She slept worse last night than the night before.",
+          "zh": "她昨晚比前一晚睡得更差。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The car runs worse in cold weather.",
+          "zh": "这辆汽车在寒冷天气下运行得更差。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He sang worse than usual because he was tired.",
+          "zh": "他因为累，唱得比平时差。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "worse than usual",
+              "phrase": "worse than usual",
+              "zh": "比平时更差"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "worse-03",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "a worse thing or situation than the one being discussed",
+      "definition_zh": "更糟的事物或情况",
+      "grammar_zh": "for the worse；worse to come；expect worse。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人面临小问题，前方出现更大的蓝色问题，表示担心更加糟糕的情况。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We expected worse, but it was not too bad.",
+          "zh": "我们原本预料更糟的情况，但实际上还没那么差。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Things changed for the worse.",
+          "zh": "情况朝着更糟的方向发展了。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "for the worse",
+              "phrase": "for the worse",
+              "zh": "朝更糟的方向"
+            }
+          ]
+        },
+        {
+          "en": "I have seen worse before.",
+          "zh": "我以前见过更糟的情况。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He feared worse was still to come.",
+          "zh": "他担心更糟的事情还在后面。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She was ready for worse if the plan failed.",
+          "zh": "如果计划失败，她已经做好了面对更糟情况的准备。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "worse"
+    ],
+    "note_zh": "bad 和 badly 的不规则比较级；bad/badly → worse → worst。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "bad",
+      "meaning_zh": "坏的"
+    },
+    {
+      "word": "worst",
+      "meaning_zh": "最坏的"
+    },
+    {
+      "word": "better",
+      "meaning_zh": "更好的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "worse",
@@ -41,7 +235,747 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W ER1 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 84,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "of": [
+        "of"
+      ],
+      "lower": [
+        "lower"
+      ],
+      "quality": [
+        "quality"
+      ],
+      "or": [
+        "or"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "more": [
+        "more"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "unpleasant": [
+        "unpleasant"
+      ],
+      "condition": [
+        "condition"
+      ],
+      "than": [
+        "than"
+      ],
+      "before": [
+        "before"
+      ],
+      "another": [
+        "another"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "The": [
+        "the"
+      ],
+      "weather": [
+        "weather"
+      ],
+      "is": [
+        "be"
+      ],
+      "worse": [
+        "worse"
+      ],
+      "today": [
+        "today"
+      ],
+      "yesterday": [
+        "yesterday"
+      ],
+      "My": [
+        "my"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "got": [
+        "get"
+      ],
+      "last": [
+        "last"
+      ],
+      "night": [
+        "night"
+      ],
+      "This": [
+        "this"
+      ],
+      "road": [
+        "road"
+      ],
+      "the": [
+        "the"
+      ],
+      "old": [
+        "old"
+      ],
+      "one": [
+        "one"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "became": [
+        "become"
+      ],
+      "after": [
+        "after"
+      ],
+      "storm": [
+        "storm"
+      ],
+      "second": [
+        "second"
+      ],
+      "movie": [
+        "movie"
+      ],
+      "was": [
+        "be"
+      ],
+      "first": [
+        "first"
+      ],
+      "less": [
+        "less"
+      ],
+      "successful": [
+        "successful"
+      ],
+      "way": [
+        "way"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "else": [
+        "else"
+      ],
+      "I": [
+        "i"
+      ],
+      "did": [
+        "do"
+      ],
+      "on": [
+        "on"
+      ],
+      "this": [
+        "this"
+      ],
+      "test": [
+        "test"
+      ],
+      "team": [
+        "team"
+      ],
+      "played": [
+        "play"
+      ],
+      "half": [
+        "half"
+      ],
+      "She": [
+        "she"
+      ],
+      "slept": [
+        "sleep"
+      ],
+      "car": [
+        "car"
+      ],
+      "runs": [
+        "run"
+      ],
+      "He": [
+        "he"
+      ],
+      "sang": [
+        "sing"
+      ],
+      "usual": [
+        "usual"
+      ],
+      "because": [
+        "because"
+      ],
+      "he": [
+        "he"
+      ],
+      "tired": [
+        "tired"
+      ],
+      "situation": [
+        "situation"
+      ],
+      "being": [
+        "being"
+      ],
+      "discussed": [
+        "discuss"
+      ],
+      "We": [
+        "we"
+      ],
+      "expected": [
+        "expected"
+      ],
+      "but": [
+        "but"
+      ],
+      "it": [
+        "it"
+      ],
+      "not": [
+        "not"
+      ],
+      "too": [
+        "too"
+      ],
+      "bad": [
+        "bad"
+      ],
+      "Things": [
+        "thing"
+      ],
+      "changed": [
+        "change"
+      ],
+      "for": [
+        "for"
+      ],
+      "have": [
+        "have"
+      ],
+      "seen": [
+        "see"
+      ],
+      "feared": [
+        "fear"
+      ],
+      "still": [
+        "still"
+      ],
+      "to": [
+        "to"
+      ],
+      "come": [
+        "come"
+      ],
+      "ready": [
+        "ready"
+      ],
+      "if": [
+        "if"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "failed": [
+        "fail"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"worse\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "worse",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -22.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The weather is worse today than yesterday.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -20.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "My cold got worse last night.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -18.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "This road is worse than the old one.",
+        "duration_sec": 2.186,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -19.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The problem became worse after the storm.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -3.38,
+        "rms_dbfs": -20.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The second movie was worse than the first.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -19.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "I did worse on this test than on the last one.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -18.21,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The team played worse in the second half.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "She slept worse last night than the night before.",
+        "duration_sec": 2.825,
+        "peak_dbfs": -2.81,
+        "rms_dbfs": -17.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "The car runs worse in cold weather.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -17.94,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He sang worse than usual because he was tired.",
+        "duration_sec": 2.954,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -19.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We expected worse, but it was not too bad.",
+        "duration_sec": 2.804,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -18.87,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Things changed for the worse.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "I have seen worse before.",
+        "duration_sec": 1.737,
+        "peak_dbfs": -2.92,
+        "rms_dbfs": -20.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He feared worse was still to come.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -20.35,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "She was ready for worse if the plan failed.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -19.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/w/worse/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 134355,
+          "original_sha256": "2221cf36a4a108267b259d852fc14aa64d127c65dbde8c2c3e13665ac5e07156",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.8333,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 84131,
+          "new_sha256": "9c1f1112d2bd1b199ce4ee6a0c87bbc628cdce769f6a038397585b3b58f36f42",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "94328326a00c7f0b0033d148638284a849ea2a2f1e060321f1db2bcf7b2b9ad8",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5597,
+          "correlation": 0.996129,
+          "rms_delta_db": -0.4279,
+          "peak": 0.70819,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "8054b826295f56ee8483049b9dcf13b1161b2bd6e9e6bed74073c1505e599db0",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "7fe9e0529cedd0517e23f30755735c57a6be61627e89385beb57dab0dc3c932d",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2744,
+          "correlation": 0.995819,
+          "rms_delta_db": -0.4268,
+          "peak": 0.71899,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "a9ebd634bd4989ef4c5f5008ff459b66fefa6648ece2039687bf37c0d8e267f3",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "b79b96aa82963c3d088585bf4635b593befa53aaa464ec76cf224d5cf475cd67",
+          "duration_ms": 2185.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8247,
+          "correlation": 0.99536,
+          "rms_delta_db": -0.4538,
+          "peak": 0.70591,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "7fbb3783b038390ef87377bfb3180ab78c424be66a3e2814c31abfb7de60c9a4",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21548,
+          "original_sha256": "6fe67b559f92c3a16fa76a5f9633e56b862a6cf04410b5dd624b547b0c811a7b",
+          "duration_ms": 2612.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1953,
+          "correlation": 0.99599,
+          "rms_delta_db": -0.4731,
+          "peak": 0.67798,
+          "method": "mp3_48",
+          "new_bytes": 16220,
+          "new_sha256": "9633fede188f99cb7237baed9be69f82ee980a536ddc20b252ace19957959c07",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "f1f6fd51a6f669a22636de6ed583df821a30b8980017c220d7cb9bdbe639ad3f",
+          "duration_ms": 2548.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6237,
+          "correlation": 0.996451,
+          "rms_delta_db": -0.4551,
+          "peak": 0.70489,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "3bef0f774198dd5b07100ee53afed727d4182585da0167b5896950a45c09990a",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 194581,
+          "original_sha256": "64629ab24d3eeb704c0b80e83a33a246225a4a4ff58fde2fc986acbc471de671",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.7669,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 102755,
+          "new_sha256": "8173c928833f2edbb4b653f76b4c025bd9be3134d77281e957aca4b948ad9e84",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 22700,
+          "original_sha256": "9892736fe81e3f04ad35928f8e2e4a73347de782f26cf1a07c525e124941fbf3",
+          "duration_ms": 2740.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4545,
+          "correlation": 0.997284,
+          "rms_delta_db": -0.4529,
+          "peak": 0.6917,
+          "method": "mp3_48",
+          "new_bytes": 17084,
+          "new_sha256": "7bb44852a1b7c450dbc0b01b113fb53b3ce654bbf54f77e347e524a786de917a",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "87a16184d117d1042ae5fae22bcf5699ec7361dc06e578e5cdf03504fd7269a4",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1682,
+          "correlation": 0.995877,
+          "rms_delta_db": -0.4572,
+          "peak": 0.6992,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "c4d08989ca5510ccf89302128fb87e85ce971d44f0fa9a5225ca2e4d67c4b4ab",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 23276,
+          "original_sha256": "2710f165ee56099bfe31e68e0af94086d4121c1a4c7f79be11ff45fc7401714a",
+          "duration_ms": 2825.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2024,
+          "correlation": 0.995876,
+          "rms_delta_db": -0.4459,
+          "peak": 0.72366,
+          "method": "mp3_48",
+          "new_bytes": 17516,
+          "new_sha256": "023befc1655b0b23b8e8b8e98cf235054416a7f89cc921bee6aa03571830996e",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "1ff63c9cb0478f5636ffd018756ea96c123b8ac1e8a75a11bd02c48eead154ac",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1558,
+          "correlation": 0.995784,
+          "rms_delta_db": -0.4571,
+          "peak": 0.70076,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "de3f00c0b64ec580f7519b4dab75591666d3d0b435792aee55f9dcd323c2070a",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 24428,
+          "original_sha256": "4a615ad53ffb5aee14b112185ac881b94be472fb0a1b03d431705e96ca6786a7",
+          "duration_ms": 2953.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8478,
+          "correlation": 0.996527,
+          "rms_delta_db": -0.429,
+          "peak": 0.6993,
+          "method": "mp3_48",
+          "new_bytes": 18380,
+          "new_sha256": "de577d317d48f912f6766bf8ad40c16e3ce9305fb74a13fa4f6b58cced094736",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 190744,
+          "original_sha256": "d361a7fbf1e0b737b65889c2f892fa97271863a6e2a114c8a70e7e71e1db0f86",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 52.3012,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 105227,
+          "new_sha256": "c281e6c1ebdabe1c2c5d8c3b24795bb3bd1dd79ac155ed619d8bd7b2e13491e3",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 23084,
+          "original_sha256": "33ed2bf092471769b27ee7e2a922bab52844347c30f4f423274653a4458e3d2f",
+          "duration_ms": 2804.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2218,
+          "correlation": 0.995985,
+          "rms_delta_db": -0.4605,
+          "peak": 0.69913,
+          "method": "mp3_48",
+          "new_bytes": 17372,
+          "new_sha256": "c221623d4c56eb183185ca51c312bc75cd38ce80a061afddeb2f8b6db215b436",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "ebf105ed64d0ac6e4f01dd806e9e30855da7a9c72db597b874f0a8b0a9186de1",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6022,
+          "correlation": 0.9964,
+          "rms_delta_db": -0.4455,
+          "peak": 0.6864,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "719c8759bd9e0ca60d5676e29eb7733560593b202f2e2b43ec60fd72635adea8",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "5eddacd7b9d4ad76e1b8da451b39eee09de321db5c267347263ab8a6dec4d666",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9335,
+          "correlation": 0.9957,
+          "rms_delta_db": -0.4713,
+          "peak": 0.71419,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "edab1e2353862801eb0779ff0fbe4001873eaffb5da8299d435cfab79e89d62a",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "5a7a38643f4677ac6fc69032e2a60c3ad08645f584754e4644808a42da799f35",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8649,
+          "correlation": 0.996781,
+          "rms_delta_db": -0.4624,
+          "peak": 0.70321,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "06f9d680f215b3b7ba7c380e539e48294c3258559576284852a895c22b1fff9e",
+          "changed": true
+        },
+        {
+          "path": "words/w/worse/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20972,
+          "original_sha256": "97441a82e18fbcaa15e09b0645bfc9dc16552b0459983cff35900aff361cd86a",
+          "duration_ms": 2526.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3571,
+          "correlation": 0.995966,
+          "rms_delta_db": -0.4353,
+          "peak": 0.71029,
+          "method": "mp3_48",
+          "new_bytes": 15788,
+          "new_sha256": "f2b781f1ecefe85dccbdac3df6ea9f309674d10bf3cf927a0580086dfab0d09e",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
