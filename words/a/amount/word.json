@@ -2,27 +2,229 @@
   "word_id": "ox3000-amount",
   "word": "amount",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/əˈmaʊnt/",
+  "syllables": [
+    "a",
+    "mount"
+  ],
+  "display_word": "amount",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 2,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0 neural US English; rotating distinct female/male headword and example voices",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "amount-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "How much of something there is",
+      "definition_zh": "数量；总量",
+      "grammar_zh": "an amount of + 不可数名词。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "两个量杯中装有不同数量的蓝色水",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We need a small amount of water.",
+          "zh": "我们需要少量的水。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a small amount of",
+              "phrase": "a small amount of",
+              "zh": "少量的"
+            }
+          ],
+          "voice": "af_heart"
+        },
+        {
+          "en": "She spent a large amount of money.",
+          "zh": "她花了很多钱。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a large amount of",
+              "phrase": "a large amount of",
+              "zh": "大量的"
+            }
+          ],
+          "voice": "am_michael"
+        },
+        {
+          "en": "Use the same amount of milk in each cup.",
+          "zh": "每个杯子用同样多的牛奶。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_bella"
+        },
+        {
+          "en": "What amount of money do we need?",
+          "zh": "我们需要多少钱？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "The amount of time we have is very short.",
+          "zh": "我们拥有的时间很短。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "amount-02",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To reach a particular total",
+      "definition_zh": "总计；达到",
+      "grammar_zh": "amount to + 金额、数量。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "收银员将蓝色纸币和价格清单合计",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The bills amount to fifty dollars.",
+          "zh": "账单总计五十美元。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "amount to",
+              "phrase": "amount to",
+              "zh": "总计"
+            }
+          ],
+          "voice": "am_michael"
+        },
+        {
+          "en": "The cost will amount to more than we planned.",
+          "zh": "总费用将超过我们的计划。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_bella"
+        },
+        {
+          "en": "The food and drinks amount to thirty dollars.",
+          "zh": "食物和饮料总计三十美元。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "Our sales amounted to a million dollars last year.",
+          "zh": "去年我们的销售额达到一百万美元。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        },
+        {
+          "en": "The two costs amount to a hundred dollars.",
+          "zh": "两项费用共计一百美元。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_puck"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "amount-03",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "To be the same as something in meaning or effect",
+      "definition_zh": "等于；相当于",
+      "grammar_zh": "amount to + 名词，表示效果或实际含义相当。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "会议上有人一直拒绝回答，另一人看着红色叉号，表示等同拒绝",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "His silence amounted to saying no.",
+          "zh": "他的沉默相当于拒绝。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_bella"
+        },
+        {
+          "en": "These changes amount to a new plan.",
+          "zh": "这些变化相当于一个新计划。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "In the end, his words amounted to nothing.",
+          "zh": "最终，他的话毫无意义。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "amounted to nothing",
+              "phrase": "amounted to nothing",
+              "zh": "没有实际成果"
+            }
+          ],
+          "voice": "af_sarah"
+        },
+        {
+          "en": "The two ideas amount to the same thing.",
+          "zh": "这两个想法其实是一回事。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_puck"
+        },
+        {
+          "en": "The offer amounted to a promise of help.",
+          "zh": "这个提议相当于承诺提供帮助。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_heart"
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "amount",
+      "amounts",
+      "amounted",
+      "amounting"
+    ],
+    "note_zh": "名词多用于不可数的物质或金钱；动词 amount to 表示总共达到或相当于。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "total",
+      "meaning_zh": "总数"
+    },
+    {
+      "word": "quantity",
+      "meaning_zh": "数量"
+    }
+  ],
   "source_entries": [
     {
       "entry": "amount",
@@ -35,11 +237,756 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AH0 M AW1 N T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 80,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "How": [
+        "how"
+      ],
+      "much": [
+        "much"
+      ],
+      "of": [
+        "of"
+      ],
+      "something": [
+        "something"
+      ],
+      "there": [
+        "there"
+      ],
+      "is": [
+        "be"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "a": [
+        "a"
+      ],
+      "small": [
+        "small"
+      ],
+      "amount": [
+        "amount"
+      ],
+      "water": [
+        "water"
+      ],
+      "She": [
+        "she"
+      ],
+      "spent": [
+        "spend"
+      ],
+      "large": [
+        "large"
+      ],
+      "money": [
+        "money"
+      ],
+      "Use": [
+        "use"
+      ],
+      "the": [
+        "the"
+      ],
+      "same": [
+        "same"
+      ],
+      "milk": [
+        "milk"
+      ],
+      "in": [
+        "in"
+      ],
+      "each": [
+        "each"
+      ],
+      "cup": [
+        "cup"
+      ],
+      "What": [
+        "what"
+      ],
+      "do": [
+        "do"
+      ],
+      "we": [
+        "we"
+      ],
+      "The": [
+        "the"
+      ],
+      "time": [
+        "time"
+      ],
+      "have": [
+        "have"
+      ],
+      "very": [
+        "very"
+      ],
+      "short": [
+        "short"
+      ],
+      "To": [
+        "to"
+      ],
+      "reach": [
+        "reach"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "total": [
+        "total"
+      ],
+      "bills": [
+        "bill"
+      ],
+      "to": [
+        "to"
+      ],
+      "fifty": [
+        "fifty"
+      ],
+      "dollars": [
+        "dollar"
+      ],
+      "cost": [
+        "cost"
+      ],
+      "will": [
+        "will"
+      ],
+      "more": [
+        "more"
+      ],
+      "than": [
+        "than"
+      ],
+      "planned": [
+        "plan"
+      ],
+      "food": [
+        "food"
+      ],
+      "and": [
+        "and"
+      ],
+      "drinks": [
+        "drink"
+      ],
+      "thirty": [
+        "thirty"
+      ],
+      "Our": [
+        "our"
+      ],
+      "sales": [
+        "sale"
+      ],
+      "amounted": [
+        "amount"
+      ],
+      "million": [
+        "million"
+      ],
+      "last": [
+        "last"
+      ],
+      "year": [
+        "year"
+      ],
+      "two": [
+        "two"
+      ],
+      "costs": [
+        "cost"
+      ],
+      "hundred": [
+        "hundred"
+      ],
+      "be": [
+        "be"
+      ],
+      "as": [
+        "as"
+      ],
+      "meaning": [
+        "meaning"
+      ],
+      "or": [
+        "or"
+      ],
+      "effect": [
+        "effect"
+      ],
+      "His": [
+        "his"
+      ],
+      "silence": [
+        "silence"
+      ],
+      "saying": [
+        "say"
+      ],
+      "no": [
+        "no"
+      ],
+      "These": [
+        "this"
+      ],
+      "changes": [
+        "change"
+      ],
+      "new": [
+        "new"
+      ],
+      "plan": [
+        "plan"
+      ],
+      "In": [
+        "in"
+      ],
+      "end": [
+        "end"
+      ],
+      "his": [
+        "his"
+      ],
+      "words": [
+        "word"
+      ],
+      "nothing": [
+        "nothing"
+      ],
+      "ideas": [
+        "idea"
+      ],
+      "thing": [
+        "thing"
+      ],
+      "offer": [
+        "offer"
+      ],
+      "promise": [
+        "promise"
+      ],
+      "help": [
+        "help"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"amount\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "amount",
+        "voice": "af_heart",
+        "duration_sec": 1.161,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -21.08,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We need a small amount of water.",
+        "voice": "af_heart",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -16.24,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She spent a large amount of money.",
+        "voice": "am_michael",
+        "duration_sec": 2.74,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Use the same amount of milk in each cup.",
+        "voice": "af_bella",
+        "duration_sec": 2.505,
+        "peak_dbfs": -3.36,
+        "rms_dbfs": -18.97,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "What amount of money do we need?",
+        "voice": "am_echo",
+        "duration_sec": 2.505,
+        "peak_dbfs": -3.31,
+        "rms_dbfs": -21.89,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The amount of time we have is very short.",
+        "voice": "af_sarah",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -18.86,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The bills amount to fifty dollars.",
+        "voice": "am_michael",
+        "duration_sec": 2.697,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -17.92,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The cost will amount to more than we planned.",
+        "voice": "af_bella",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.83,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The food and drinks amount to thirty dollars.",
+        "voice": "am_echo",
+        "duration_sec": 3.38,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Our sales amounted to a million dollars last year.",
+        "voice": "af_sarah",
+        "duration_sec": 3.081,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -22.09,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The two costs amount to a hundred dollars.",
+        "voice": "am_puck",
+        "duration_sec": 2.441,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -20.86,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "His silence amounted to saying no.",
+        "voice": "af_bella",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -23.24,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "These changes amount to a new plan.",
+        "voice": "am_echo",
+        "duration_sec": 3.081,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.96,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "In the end, his words amounted to nothing.",
+        "voice": "af_sarah",
+        "duration_sec": 2.57,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -19.67,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The two ideas amount to the same thing.",
+        "voice": "am_puck",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -21.78,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "The offer amounted to a promise of help.",
+        "voice": "af_heart",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.34,
+        "rms_dbfs": -21.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/amount/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 142366,
+          "original_sha256": "143ba3d0e20949eab803a80b5f03b1c9bdc1f91e9c07a1f325c9b5dbefbe41f7",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.7349,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 98636,
+          "new_sha256": "a01c02df5f0150b44c95374998beccc7084c4cfb720f419f55e912e77094d8b0",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "b51d8d81d8f65652cccbb7206677159f7da4e209871c28708d24464ffd62f78f",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6144,
+          "correlation": 0.996457,
+          "rms_delta_db": -0.4657,
+          "peak": 0.70657,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "66cab434f143b6ce3999de29c37579e2b057de00005608f244b74468fcedc147",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 22700,
+          "original_sha256": "61ce368b005022f306604d2f36ad391fd1590eaa1a9e2baef8fa95d946d257de",
+          "duration_ms": 2740.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4332,
+          "correlation": 0.994356,
+          "rms_delta_db": -0.4241,
+          "peak": 0.73262,
+          "method": "mp3_48",
+          "new_bytes": 17084,
+          "new_sha256": "245df3ebd9d6ba85298e34ad1c9b5fee50d74d8a9c463158fe0e1b82c7cec14d",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 20780,
+          "original_sha256": "7bbf5494b71dd8e5220f25570ecd9f65d4f5ea37dd0271c2a7fb88701eadcf46",
+          "duration_ms": 2505.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7967,
+          "correlation": 0.996845,
+          "rms_delta_db": -0.4816,
+          "peak": 0.67888,
+          "method": "mp3_48",
+          "new_bytes": 15644,
+          "new_sha256": "9d3b55eff8b4cbf01372933c6505d2342e2d9afdd2cb2f0c8598b7770f06fa88",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20780,
+          "original_sha256": "66133536c35ec2b644d6b62f4f0647e20ee2ae2557f187d973ec26803b9856fa",
+          "duration_ms": 2505.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 23.4114,
+          "correlation": 0.998773,
+          "rms_delta_db": -0.4478,
+          "peak": 0.68303,
+          "method": "mp3_48",
+          "new_bytes": 15644,
+          "new_sha256": "f741cfefa159df3d6dc5fa5726497b6ed0abd40a02023a7503a12db173e50717",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "7a7607d8c00368f2ad543eea9a3bbcc7221086f9bac4079324dd975e8cc01b4e",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6623,
+          "correlation": 0.996171,
+          "rms_delta_db": -0.4146,
+          "peak": 0.70452,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "e33ff14a47b4c1d81e2195d4311a5f501d42f0b74e6b568ac2f6c0ebd3092622",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 220260,
+          "original_sha256": "e300aac53b1780d8bf02908ca5aed98e63f859a690d726754fb6d3abc49d4e58",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.1898,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 121154,
+          "new_sha256": "eb58c4bba2e49baf665520c43acf1362392f73e89e16ee446153a16357cd3586",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 22316,
+          "original_sha256": "572c6c3c5931f3625ee83af81a10e5119013eecaf5a33438b368d55681bb5149",
+          "duration_ms": 2697.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0717,
+          "correlation": 0.996857,
+          "rms_delta_db": -0.4521,
+          "peak": 0.72722,
+          "method": "mp3_48",
+          "new_bytes": 16796,
+          "new_sha256": "99caf48bd27a4d8b019ffc3c379ad354fb40a2eb8351184ecc083e5f145c02ce",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 20396,
+          "original_sha256": "f5537324252d99ca98d7eb99f3829b163a92fee57ae1aa80c486441230ce656c",
+          "duration_ms": 2462.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9821,
+          "correlation": 0.997798,
+          "rms_delta_db": -0.4512,
+          "peak": 0.72155,
+          "method": "mp3_48",
+          "new_bytes": 15356,
+          "new_sha256": "e46beaa2c11e1e580e3ca3bf0772f75b8430dd72ea7467130ea5b1044aefbefa",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 27692,
+          "original_sha256": "b48b5c3a02472d6f2f70a283775e9e70de41a6037bc5c405b2a223aadc965e30",
+          "duration_ms": 3380.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 23.0026,
+          "correlation": 0.99857,
+          "rms_delta_db": -0.4555,
+          "peak": 0.70589,
+          "method": "mp3_48",
+          "new_bytes": 20828,
+          "new_sha256": "290dd213721be9a364fa33b7fc0396b91b9ec86abbbe51c30471a4ef907479b7",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 25388,
+          "original_sha256": "37e78266d66031922369305070c6a84ff9ecacc820c556bc47d8de347c35d7d5",
+          "duration_ms": 3081.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8643,
+          "correlation": 0.996447,
+          "rms_delta_db": -0.4284,
+          "peak": 0.70425,
+          "method": "mp3_48",
+          "new_bytes": 19100,
+          "new_sha256": "95d92ebd37309fc95f4f80cdbd9b49cf6c3a11ad21f78d2ba218c761f9d5ed9d",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20204,
+          "original_sha256": "d872270d93eb713cd658e77f8defc50a6be71ba1025ff40b2faf63e1512a9750",
+          "duration_ms": 2441.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9258,
+          "correlation": 0.997657,
+          "rms_delta_db": -0.4466,
+          "peak": 0.70461,
+          "method": "mp3_48",
+          "new_bytes": 15212,
+          "new_sha256": "e6ffde758e32f39da91ad2712f1472895d53350453bb0e6bd0e1c0ba98b318d9",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 239308,
+          "original_sha256": "c3c727e98fd8428ddfaec772792b02163144a97732f277dff5aaff365162a98e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.2679,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 134143,
+          "new_sha256": "ed80bef74ee3d25d3fd5b1d598e91c6aead86f991eb28c42bb030bcb122d00a7",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "5e3529cb53cc373c15ad6d4d5924b6fe6517deaa91dec42b6e86c7c60ee9bcf5",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4151,
+          "correlation": 0.996077,
+          "rms_delta_db": -0.4391,
+          "peak": 0.70512,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "47b9d0908d9656437cb9b9e0023e1897013391180a910f2a1690246982104a3d",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 25388,
+          "original_sha256": "3fb34ab3d6d75c3ad18055a3427a27173e9f9513be545334742c00e9d629d4b5",
+          "duration_ms": 3081.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.391,
+          "correlation": 0.997163,
+          "rms_delta_db": -0.4512,
+          "peak": 0.70577,
+          "method": "mp3_48",
+          "new_bytes": 19100,
+          "new_sha256": "38a55d04e64428e53c3e5a04d2627b09317bd118eaf74a4ef460130bb9fb0207",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "4b3a2d4b337119dfde1b6ff93c61d6eacd9d4a13c3677fca29fac60a0e018392",
+          "duration_ms": 2569.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7924,
+          "correlation": 0.996506,
+          "rms_delta_db": -0.4404,
+          "peak": 0.71934,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "b4f4d0288eeb9316f4ffbc62bbb4e4bd47386a84852f7483753ee0a2718eeca1",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "40629c059405cf3525aac3451b44cba320f9158107afdb205fc8ba5c647380cc",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.142,
+          "correlation": 0.997903,
+          "rms_delta_db": -0.4482,
+          "peak": 0.70202,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "e64045150daf6a7f59621dc888e1cca19c2e181f41b8fbe9081e413cd6bd0120",
+          "changed": true
+        },
+        {
+          "path": "words/a/amount/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "ca591a92981bc17867673b72da8dfccddda49c7e83042a37ee4202f78ee7c7f2",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4349,
+          "correlation": 0.996197,
+          "rms_delta_db": -0.4645,
+          "peak": 0.6809,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "f8ff7385dce8b5b7444e391ffd07e45586d4fbe0d23c97a8681b52d237baeaf4",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "headword_voice": "af_heart"
 }

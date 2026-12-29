@@ -2,26 +2,277 @@
   "word_id": "ox3000-answer",
   "word": "answer",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n., v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈænsər/",
+  "syllables": [
+    "an",
+    "swer"
+  ],
+  "display_word": "answer",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0 neural US English; rotating distinct female/male headword and example voices",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "answer-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "Something you say or write when someone asks you a question",
+      "definition_zh": "回答；答复",
+      "grammar_zh": "名词常用 answer to a question。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "老师问一个问题，学生举起蓝色答题卡",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I did not get an answer to my question.",
+          "zh": "我没有得到问题的答复。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "answer to my question",
+              "phrase": "answer to my question",
+              "zh": "我的问题的答复"
+            }
+          ],
+          "voice": "am_echo"
+        },
+        {
+          "en": "Her answer was very clear.",
+          "zh": "她的回答很清楚。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        },
+        {
+          "en": "Please write your answer here.",
+          "zh": "请把你的答案写在这里。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_puck"
+        },
+        {
+          "en": "He gave me a short answer.",
+          "zh": "他给了我一个简短的回答。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_heart"
+        },
+        {
+          "en": "We are waiting for an answer from the school.",
+          "zh": "我们正在等待学校的答复。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_michael"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "answer-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "A way to solve a problem or a correct result",
+      "definition_zh": "答案；解决办法",
+      "grammar_zh": "the answer to a problem。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "学生解出数学题，绿色正确勾标出答案",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "What is the answer to this math problem?",
+          "zh": "这道数学题的答案是什么？",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        },
+        {
+          "en": "I found the right answer.",
+          "zh": "我找到了正确答案。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "right answer",
+              "phrase": "right answer",
+              "zh": "正确答案"
+            }
+          ],
+          "voice": "am_puck"
+        },
+        {
+          "en": "There is no easy answer to this problem.",
+          "zh": "这个问题没有简单的解决办法。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_heart"
+        },
+        {
+          "en": "She knows all the answers.",
+          "zh": "她知道所有答案。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_michael"
+        },
+        {
+          "en": "The answer is on the last page.",
+          "zh": "答案在最后一页。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_bella"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "answer-03",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To say or write something in reply to a question or message",
+      "definition_zh": "回答；回复",
+      "grammar_zh": "answer + 问题、消息、人物。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一名学生正在对老师发言，蓝色对话框没有文字",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can you answer this question?",
+          "zh": "你能回答这个问题吗？",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_puck"
+        },
+        {
+          "en": "She answered all my questions.",
+          "zh": "她回答了我所有的问题。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_heart"
+        },
+        {
+          "en": "Please answer my email.",
+          "zh": "请回复我的电子邮件。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_michael"
+        },
+        {
+          "en": "He answered me with a smile.",
+          "zh": "他微笑着回答我。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_bella"
+        },
+        {
+          "en": "I could not answer the last question.",
+          "zh": "我回答不了最后一个问题。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "answer-04",
+      "pos": "v.",
+      "level": "A1",
+      "pos_zh": "动词",
+      "definition_en": "To pick up a phone or open a door when someone calls",
+      "definition_zh": "接电话；应门",
+      "grammar_zh": "answer the phone / door。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "电话响起，一人正在拿起蓝色电话",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please answer the phone.",
+          "zh": "请接电话。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "answer the phone",
+              "phrase": "answer the phone",
+              "zh": "接电话"
+            }
+          ],
+          "voice": "af_heart"
+        },
+        {
+          "en": "Nobody answered the door.",
+          "zh": "没有人应门。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "answered the door",
+              "phrase": "answered the door",
+              "zh": "应门"
+            }
+          ],
+          "voice": "am_michael"
+        },
+        {
+          "en": "She answered the phone at once.",
+          "zh": "她立刻接了电话。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_bella"
+        },
+        {
+          "en": "I cannot answer the phone right now.",
+          "zh": "我现在不能接电话。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [],
+          "voice": "am_echo"
+        },
+        {
+          "en": "He went to answer the door.",
+          "zh": "他去开门了。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": [],
+          "voice": "af_sarah"
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "answer",
+      "answers",
+      "answered",
+      "answering"
+    ],
+    "note_zh": "既作名词又作动词；answer a question，不用 answer to a question 作动词。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "question",
+      "meaning_zh": "问题"
+    },
+    {
+      "word": "reply",
+      "meaning_zh": "回复"
+    }
+  ],
   "source_entries": [
     {
       "entry": "answer",
@@ -29,11 +280,919 @@
       "pos": "n., v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): AE1 N S ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 83,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "Something": [
+        "something"
+      ],
+      "you": [
+        "you"
+      ],
+      "say": [
+        "say"
+      ],
+      "or": [
+        "or"
+      ],
+      "write": [
+        "write"
+      ],
+      "when": [
+        "when"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "asks": [
+        "ask"
+      ],
+      "a": [
+        "a"
+      ],
+      "question": [
+        "question"
+      ],
+      "I": [
+        "i"
+      ],
+      "did": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "get": [
+        "get"
+      ],
+      "an": [
+        "an"
+      ],
+      "answer": [
+        "answer"
+      ],
+      "to": [
+        "to"
+      ],
+      "my": [
+        "my"
+      ],
+      "Her": [
+        "her"
+      ],
+      "was": [
+        "be"
+      ],
+      "very": [
+        "very"
+      ],
+      "clear": [
+        "clear"
+      ],
+      "Please": [
+        "please"
+      ],
+      "your": [
+        "your"
+      ],
+      "here": [
+        "here"
+      ],
+      "He": [
+        "he"
+      ],
+      "gave": [
+        "give"
+      ],
+      "me": [
+        "me"
+      ],
+      "short": [
+        "short"
+      ],
+      "We": [
+        "we"
+      ],
+      "are": [
+        "be"
+      ],
+      "waiting": [
+        "wait"
+      ],
+      "for": [
+        "for"
+      ],
+      "from": [
+        "from"
+      ],
+      "the": [
+        "the"
+      ],
+      "school": [
+        "school"
+      ],
+      "A": [
+        "a"
+      ],
+      "way": [
+        "way"
+      ],
+      "solve": [
+        "solve"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "correct": [
+        "correct"
+      ],
+      "result": [
+        "result"
+      ],
+      "What": [
+        "what"
+      ],
+      "is": [
+        "be"
+      ],
+      "this": [
+        "this"
+      ],
+      "math": [
+        "math"
+      ],
+      "found": [
+        "found"
+      ],
+      "right": [
+        "right"
+      ],
+      "There": [
+        "there"
+      ],
+      "no": [
+        "no"
+      ],
+      "easy": [
+        "easy"
+      ],
+      "She": [
+        "she"
+      ],
+      "knows": [
+        "know"
+      ],
+      "all": [
+        "all"
+      ],
+      "answers": [
+        "answer"
+      ],
+      "The": [
+        "the"
+      ],
+      "on": [
+        "on"
+      ],
+      "last": [
+        "last"
+      ],
+      "page": [
+        "page"
+      ],
+      "To": [
+        "to"
+      ],
+      "something": [
+        "something"
+      ],
+      "in": [
+        "in"
+      ],
+      "reply": [
+        "reply"
+      ],
+      "message": [
+        "message"
+      ],
+      "Can": [
+        "can"
+      ],
+      "answered": [
+        "answer"
+      ],
+      "questions": [
+        "question"
+      ],
+      "email": [
+        "email"
+      ],
+      "with": [
+        "with"
+      ],
+      "smile": [
+        "smile"
+      ],
+      "could": [
+        "could"
+      ],
+      "pick": [
+        "pick"
+      ],
+      "up": [
+        "up"
+      ],
+      "phone": [
+        "phone"
+      ],
+      "open": [
+        "open"
+      ],
+      "door": [
+        "door"
+      ],
+      "calls": [
+        "call"
+      ],
+      "Nobody": [
+        "nobody"
+      ],
+      "at": [
+        "at"
+      ],
+      "once": [
+        "once"
+      ],
+      "cannot": [
+        "cannot"
+      ],
+      "now": [
+        "now"
+      ],
+      "went": [
+        "go"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"answer\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "answer",
+        "voice": "am_echo",
+        "duration_sec": 1.034,
+        "peak_dbfs": -2.58,
+        "rms_dbfs": -18.45,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I did not get an answer to my question.",
+        "voice": "am_echo",
+        "duration_sec": 2.954,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.84,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Her answer was very clear.",
+        "voice": "af_sarah",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.85,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Please write your answer here.",
+        "voice": "am_puck",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -21.65,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "He gave me a short answer.",
+        "voice": "af_heart",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.68,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "We are waiting for an answer from the school.",
+        "voice": "am_michael",
+        "duration_sec": 2.975,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -18.73,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "What is the answer to this math problem?",
+        "voice": "af_sarah",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -21.62,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "I found the right answer.",
+        "voice": "am_puck",
+        "duration_sec": 1.631,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.82,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "There is no easy answer to this problem.",
+        "voice": "af_heart",
+        "duration_sec": 2.591,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -17.44,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She knows all the answers.",
+        "voice": "am_michael",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.52,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The answer is on the last page.",
+        "voice": "af_bella",
+        "duration_sec": 1.908,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Can you answer this question?",
+        "voice": "am_puck",
+        "duration_sec": 1.695,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -19.53,
+        "source": "Kokoro v1.0 neural American English am_puck",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She answered all my questions.",
+        "voice": "af_heart",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -18.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "Please answer my email.",
+        "voice": "am_michael",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -20.32,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "He answered me with a smile.",
+        "voice": "af_bella",
+        "duration_sec": 1.737,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -18.16,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I could not answer the last question.",
+        "voice": "am_echo",
+        "duration_sec": 2.762,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Please answer the phone.",
+        "voice": "af_heart",
+        "duration_sec": 1.631,
+        "peak_dbfs": -2.99,
+        "rms_dbfs": -20.1,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Nobody answered the door.",
+        "voice": "am_michael",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -17.62,
+        "source": "Kokoro v1.0 neural American English am_michael",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "She answered the phone at once.",
+        "voice": "af_bella",
+        "duration_sec": 1.823,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_bella",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "I cannot answer the phone right now.",
+        "voice": "am_echo",
+        "duration_sec": 2.889,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English am_echo",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "He went to answer the door.",
+        "voice": "af_sarah",
+        "duration_sec": 1.652,
+        "peak_dbfs": -3.29,
+        "rms_dbfs": -19.08,
+        "source": "Kokoro v1.0 neural American English af_sarah",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/a/answer/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 247145,
+          "original_sha256": "fb149b1624df4f44e3b340dfb566901f9a66eab5cd911630884db41295dc441b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.6868,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 139936,
+          "new_sha256": "adb133d48b54157945b0dcc52f357008b86e753337359a7d7cb2ac4526fda3cf",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 24428,
+          "original_sha256": "d5c4450134bf5b055a3ffa1a44df3ce23466db0ec14571774630c0e6a59974fa",
+          "duration_ms": 2953.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.8223,
+          "correlation": 0.997696,
+          "rms_delta_db": -0.464,
+          "peak": 0.7125,
+          "method": "mp3_48",
+          "new_bytes": 18380,
+          "new_sha256": "f3c29c29b69563200cbb80b792e24a2033abe8b27e5e6b2f52c2477d6f6720ab",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "5505d35aea7a3b0970f34609a4c8474030170cbff5d9362acc141926be49fd74",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8922,
+          "correlation": 0.99534,
+          "rms_delta_db": -0.4364,
+          "peak": 0.70239,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "f2b5d1e642c17d33dc1e2eb2942f5e57603639a241f85d3e1ad7784724b58ce1",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "c89ad202757941c1bd9258a2917a036081031440dafbe1df43f3b9ab8ad3d5aa",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.6003,
+          "correlation": 0.998167,
+          "rms_delta_db": -0.4371,
+          "peak": 0.70181,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "c9f1731951fb18537734246e7d906b92ce74d54a883501cf508a8256d0ad11ff",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "a0aff51ab7eec084d82924fb36b4d9c3663d7d76a63583942c0b87790e20fd10",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2804,
+          "correlation": 0.996003,
+          "rms_delta_db": -0.4498,
+          "peak": 0.73441,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "1fcfe42e26ad26ef1030bc92646ad522aa0525ef0dbac411831e6fb63d5777a6",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 24428,
+          "original_sha256": "5b2ce7dfceeb0944204561c32f0c60088c7e47da7de44fbfda69c6a1900070f3",
+          "duration_ms": 2974.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4559,
+          "correlation": 0.996092,
+          "rms_delta_db": -0.4468,
+          "peak": 0.69656,
+          "method": "mp3_48",
+          "new_bytes": 18380,
+          "new_sha256": "ff4d4a37dd3bb80a5cb6395270af7409a81e0a585f335d0f22dae6feca69f681",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 221036,
+          "original_sha256": "08b6ae8dbe393f4c044607b216921058d91f10c909d3136bbb61178e7f497ca3",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.5268,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 125958,
+          "new_sha256": "d87961fcc0dd42fa49e18f7d0ed96f8949e5b46df44da2c9218b302836236b2a",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "bdf0042a40c64f337eaea2311e6ac93522701459de857b40bf17130e13b53eb5",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7193,
+          "correlation": 0.994971,
+          "rms_delta_db": -0.4159,
+          "peak": 0.69097,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "4c14c40d6e53909b882c927c2d4bbbba07d7651a24535cf5c10bdfba134fec99",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "bdfefac7f30ce6704e36cbf804f0cbe81f5869b62e754b6c364e834e92bdf1cb",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.263,
+          "correlation": 0.997918,
+          "rms_delta_db": -0.4405,
+          "peak": 0.70199,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "9f41fb1abd0bdbfe7b482b16fcb2e4df7011d53e8ddde9c686a46fff8ca2f28d",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "a39fbf5f246e6ff3f23403c732528c9825b31ff4c8e4ac035e03556c68b92c56",
+          "duration_ms": 2590.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9892,
+          "correlation": 0.99561,
+          "rms_delta_db": -0.4535,
+          "peak": 0.70808,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "591668dbbf79cef8415a803190b2b2fb65e8a8fe18d48777604a5f293edc243d",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "87e6e91ab81e156e207b2aba143bba1bd9e390c0e99b8ab7965a666040dfc918",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9709,
+          "correlation": 0.996826,
+          "rms_delta_db": -0.4581,
+          "peak": 0.70692,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "0467cca73f3781b69554fc30754a65e802333aaf27b81d911ef14b3934ed7907",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "4406a0a2a21d4e59fcb79e45e546a56af9a209f0eb97233ab95d18b8d2f89085",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.5909,
+          "correlation": 0.997424,
+          "rms_delta_db": -0.4493,
+          "peak": 0.71366,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "0d6a53aba13b54cfdc2b2d26d7ea9e4dbcc206fd0fbbb686d4bf2a10b8d782b4",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 221602,
+          "original_sha256": "fcce6db43c863a931e52a9731e276b19b59d2d908a2849e5f4ed5a4e1f9c9341",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.0161,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 127492,
+          "new_sha256": "1d18b3cab8db3bfb88124ba5f6dcb8249c96182393673344c09aceac9b522a80",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 14252,
+          "original_sha256": "209c0dc8b6bdfd393442efa8ae11a55a5eab8df8c97a4ab31882dfd14a62120f",
+          "duration_ms": 1694.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7076,
+          "correlation": 0.997621,
+          "rms_delta_db": -0.4654,
+          "peak": 0.71149,
+          "method": "mp3_48",
+          "new_bytes": 10748,
+          "new_sha256": "84f6dc333891fd1bfa97748e2e8250791969c575a0f82bd5b645b532ebffa1dc",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "9fd7eafb084b64145d622dc5d701d6e1059b90193936daa66568560efdd412a7",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.451,
+          "correlation": 0.996178,
+          "rms_delta_db": -0.4468,
+          "peak": 0.7087,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "1f570ca175aa1f9cea4bc52aa0eede7cd239bceae63cb387188e847e1379ad01",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "47fa027358361f1af479ed44f909feadfdd4a8028a6176ff4f17f7a859ed9cca",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0964,
+          "correlation": 0.99549,
+          "rms_delta_db": -0.4354,
+          "peak": 0.70239,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "55202c7fb114e82e2aecaef4ee6985b8609aafd476905f2b29f2e52d6063a033",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 14636,
+          "original_sha256": "338f1c2e67c8a1d7875348a0d118bbbcfda36fd97ab062d7fa7f1f7e8f4c9178",
+          "duration_ms": 1737.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.9206,
+          "correlation": 0.997841,
+          "rms_delta_db": -0.466,
+          "peak": 0.69913,
+          "method": "mp3_48",
+          "new_bytes": 11036,
+          "new_sha256": "78c1d9f81a9a5c643156103616edbce2543f4f4deee16049468884d06d25648f",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 22892,
+          "original_sha256": "931562a726fca5d03d4ff7ef25350ae271f34b76f3628da027a1679211416dc2",
+          "duration_ms": 2761.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.131,
+          "correlation": 0.997859,
+          "rms_delta_db": -0.4456,
+          "peak": 0.68928,
+          "method": "mp3_48",
+          "new_bytes": 17228,
+          "new_sha256": "bcc3843dcabcb67dc0244886031fae3e00f929f6d5fdbb89b23e55797a17d872",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 215604,
+          "original_sha256": "b9a65a980333953da0766160291ec9e5a8baf9d2543020cd93ccb879828ab7a0",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.5986,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 125537,
+          "new_sha256": "db609422c333ffb3664cd23d57b361a4d2cf370a3be3c3cc7fa7d090c1305244",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13676,
+          "original_sha256": "be41271d4a39026be1131ea7fd0f34d9deebba396b6c0017e7e0787b071dc3c2",
+          "duration_ms": 1630.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3099,
+          "correlation": 0.995896,
+          "rms_delta_db": -0.4239,
+          "peak": 0.70864,
+          "method": "mp3_48",
+          "new_bytes": 10316,
+          "new_sha256": "6c4a7baaa349677554666aa90cdda84ad411ed5efaa5a6e579407f744eebe384",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "4d3e872ab51eb41f8d2eb8a1172abe031c95d5f7c3948088109d140c6368eaed",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9088,
+          "correlation": 0.995379,
+          "rms_delta_db": -0.448,
+          "peak": 0.70599,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "22e29b729d1b577dd55bbcb0c38758310b3238b73a9283bf7f52a0bf8409b9a9",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15212,
+          "original_sha256": "f6b444c3342cefafde51474988915abc6da9e6f606058f95f7ed29fbd3e031ca",
+          "duration_ms": 1822.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0175,
+          "correlation": 0.99678,
+          "rms_delta_db": -0.4336,
+          "peak": 0.70019,
+          "method": "mp3_48",
+          "new_bytes": 11468,
+          "new_sha256": "44762762c102cc22487f68569e8aa724c6f790989b551a074de304bb916daa17",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 23852,
+          "original_sha256": "0cd49b545f48aa2969c09e214ebdbbd3c21b555ea59582cd7335e356504f15f4",
+          "duration_ms": 2889.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.203,
+          "correlation": 0.997796,
+          "rms_delta_db": -0.4309,
+          "peak": 0.70814,
+          "method": "mp3_48",
+          "new_bytes": 17948,
+          "new_sha256": "42fa7301047f0bb65602adc1622acebeabdca5691d2e0b56841d47e1ee404187",
+          "changed": true
+        },
+        {
+          "path": "words/a/answer/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 13868,
+          "original_sha256": "62172df68c52b2b8293dbf2eb0557c0b910bcc61cd175e3f9cab7c5a3235a5e0",
+          "duration_ms": 1652.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.6449,
+          "correlation": 0.995262,
+          "rms_delta_db": -0.482,
+          "peak": 0.68476,
+          "method": "mp3_48",
+          "new_bytes": 10460,
+          "new_sha256": "05c3f4d497c19fc4bec01972c0ee80cf70453e5598fdfe7c34b1324982428adf",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
     "sentence": "audio/examples/sense_{SS}_example_{EE}.mp3",
     "comic": "illustrations/sense_{SS}.png"
-  }
+  },
+  "headword_voice": "am_echo"
 }
