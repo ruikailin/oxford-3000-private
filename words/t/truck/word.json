@@ -2,26 +2,111 @@
   "word_id": "ox3000-truck",
   "word": "truck",
   "level": "A1",
+  "levels": [
+    "A1"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/trʌk/",
+  "syllables": [
+    "truck"
+  ],
+  "display_word": "truck",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "truck-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "a large road vehicle used to carry goods",
+      "definition_zh": "卡车；货车",
+      "grammar_zh": "a delivery truck；drive a truck。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一辆蓝色的大型配送卡车装载箱子。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The truck is full of boxes.",
+          "zh": "卡车装满了箱子。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "My brother drives a truck.",
+          "zh": "我哥哥开卡车。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "drives a truck",
+              "phrase": "drives a truck",
+              "zh": "驾驶卡车"
+            }
+          ]
+        },
+        {
+          "en": "A delivery truck stopped outside the house.",
+          "zh": "一辆配送卡车停在屋外。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "delivery truck",
+              "phrase": "delivery truck",
+              "zh": "配送卡车"
+            }
+          ]
+        },
+        {
+          "en": "The truck carried food to the store.",
+          "zh": "卡车把食物运到商店。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Wait until the truck passes before you cross the street.",
+          "zh": "等卡车经过后再过马路。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "truck",
+      "trucks"
+    ],
+    "note_zh": "可数名词；美式英语常用 truck 表示卡车。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "vehicle",
+      "meaning_zh": "车辆"
+    },
+    {
+      "word": "driver",
+      "meaning_zh": "司机"
+    },
+    {
+      "word": "transport",
+      "meaning_zh": "运输"
+    }
+  ],
   "source_entries": [
     {
       "entry": "truck",
@@ -29,7 +114,296 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): T R AH1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 33,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "large": [
+        "large"
+      ],
+      "road": [
+        "road"
+      ],
+      "vehicle": [
+        "vehicle"
+      ],
+      "used": [
+        "used"
+      ],
+      "to": [
+        "to"
+      ],
+      "carry": [
+        "carry"
+      ],
+      "goods": [
+        "goods"
+      ],
+      "The": [
+        "the"
+      ],
+      "truck": [
+        "truck"
+      ],
+      "is": [
+        "be"
+      ],
+      "full": [
+        "full"
+      ],
+      "of": [
+        "of"
+      ],
+      "boxes": [
+        "box"
+      ],
+      "My": [
+        "my"
+      ],
+      "brother": [
+        "brother"
+      ],
+      "drives": [
+        "drive"
+      ],
+      "A": [
+        "a"
+      ],
+      "delivery": [
+        "delivery"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "outside": [
+        "outside"
+      ],
+      "the": [
+        "the"
+      ],
+      "house": [
+        "house"
+      ],
+      "carried": [
+        "carry"
+      ],
+      "food": [
+        "food"
+      ],
+      "store": [
+        "store"
+      ],
+      "Wait": [
+        "wait"
+      ],
+      "until": [
+        "until"
+      ],
+      "passes": [
+        "pass"
+      ],
+      "before": [
+        "before"
+      ],
+      "you": [
+        "you"
+      ],
+      "cross": [
+        "cross"
+      ],
+      "street": [
+        "street"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"truck\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "truck",
+        "duration_sec": 0.948,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -18.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The truck is full of boxes.",
+        "duration_sec": 1.908,
+        "peak_dbfs": -3.35,
+        "rms_dbfs": -20.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "My brother drives a truck.",
+        "duration_sec": 1.759,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -17.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "A delivery truck stopped outside the house.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -20.01,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The truck carried food to the store.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Wait until the truck passes before you cross the street.",
+        "duration_sec": 3.338,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -21.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/t/truck/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 113962,
+          "original_sha256": "29be016a3bbf3e3a33304c4f6224ddbe7830ba05eee7949b66ec2d5a97254d65",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.5804,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 77931,
+          "new_sha256": "020638f76734256b7c48aa1cf8cd5bfd800e723237ff5f0cf6fad3ffc1806080",
+          "changed": true
+        },
+        {
+          "path": "words/t/truck/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15980,
+          "original_sha256": "666acd4776a5c2b65fd001303a6ca79dd1eb7f4aa91fde9d4b07c837fb98c077",
+          "duration_ms": 1908.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.991,
+          "correlation": 0.995766,
+          "rms_delta_db": -0.4667,
+          "peak": 0.68029,
+          "method": "mp3_48",
+          "new_bytes": 12044,
+          "new_sha256": "52eeaa2dfae5cf2d4e9a5e7889a3d885643dd07d373c3e2db2d7a4733032deb5",
+          "changed": true
+        },
+        {
+          "path": "words/t/truck/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 14828,
+          "original_sha256": "b0ac20e8c2b9a244a9499adfe9acbb91c557478c63406822bcabacb222e91877",
+          "duration_ms": 1758.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.5031,
+          "correlation": 0.997115,
+          "rms_delta_db": -0.4123,
+          "peak": 0.69813,
+          "method": "mp3_48",
+          "new_bytes": 11180,
+          "new_sha256": "0525d6ae8e23680d922a54914a378b955e1a90e50ac301ca830c021e8695e137",
+          "changed": true
+        },
+        {
+          "path": "words/t/truck/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "59e1a148f741a6387cbfb42f4cc316366bcc13e9d6048d2ba5f0cecee14abbf1",
+          "duration_ms": 2590.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4249,
+          "correlation": 0.99724,
+          "rms_delta_db": -0.4438,
+          "peak": 0.71031,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "512d0c2622b912db082d308ba40f78c4ec787eeb11e84042b108ff3593bf944e",
+          "changed": true
+        },
+        {
+          "path": "words/t/truck/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "f5c2736043294ffa3a26c08745c6a4bb24c5a0e3c9dc5561eed3da38b1895463",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5449,
+          "correlation": 0.996261,
+          "rms_delta_db": -0.4318,
+          "peak": 0.71565,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "3612be2f7ce846e23112dcb7ac409ba51bbe374f651affe72c76f34f2136a61b",
+          "changed": true
+        },
+        {
+          "path": "words/t/truck/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 27500,
+          "original_sha256": "b382637b5f83cd79e017535cfe38e8430631026980081a8589baef6a48df729c",
+          "duration_ms": 3337.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9923,
+          "correlation": 0.996747,
+          "rms_delta_db": -0.4337,
+          "peak": 0.70095,
+          "method": "mp3_48",
+          "new_bytes": 20684,
+          "new_sha256": "05623c5f0008e48a590867f2a8cf18ffdadc7fc9fdb2737e75a2d5257997d42c",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

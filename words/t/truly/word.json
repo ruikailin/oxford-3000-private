@@ -2,26 +2,183 @@
   "word_id": "ox3000-truly",
   "word": "truly",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "adv."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈtruli/",
+  "syllables": [
+    "tru",
+    "ly"
+  ],
+  "display_word": "truly",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "base_and_suffix",
+    "parts": [
+      {
+        "part": "true",
+        "type_en": "Base word",
+        "type_zh": "基词",
+        "meaning_en": "real or correct",
+        "meaning_zh": "真实的；正确的"
+      },
+      {
+        "part": "-ly",
+        "type_en": "Suffix",
+        "type_zh": "后缀",
+        "meaning_en": "in a particular way",
+        "meaning_zh": "以某种方式"
+      }
+    ],
+    "combined_meaning_zh": "真正地；真心地",
+    "note_zh": "true + -ly，拼写时去掉 e。",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "truly-01",
+      "pos": "adv.",
+      "level": "B2",
+      "pos_zh": "副词",
+      "definition_en": "in a way that is real, honest, or sincere",
+      "definition_zh": "真正地；真心地；确实",
+      "grammar_zh": "可修饰动词或形容词，强调真诚或真实性。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "一个人把手放在胸口真诚讲话，蓝色爱心表示真心。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "I truly believe you can do it.",
+          "zh": "我真心相信你能做到。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "truly believe",
+              "phrase": "truly believe",
+              "zh": "真心相信"
+            }
+          ]
+        },
+        {
+          "en": "She truly cares about her friends.",
+          "zh": "她真正关心自己的朋友。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I am truly sorry for what I did.",
+          "zh": "我为自己的行为真心道歉。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "truly sorry",
+              "phrase": "truly sorry",
+              "zh": "真心抱歉"
+            }
+          ]
+        },
+        {
+          "en": "Do you truly want to leave?",
+          "zh": "你真的想离开吗？",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He truly understands the problem.",
+          "zh": "他确实理解这个问题。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "truly-02",
+      "pos": "adv.",
+      "level": "B2",
+      "pos_zh": "副词",
+      "definition_en": "used to emphasize how much something is of a particular quality",
+      "definition_zh": "非常；实在；的确",
+      "grammar_zh": "常修饰表示评价的形容词。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "一个人看到蓝色山峰的壮丽景色，感到惊叹。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The view was truly amazing.",
+          "zh": "景色实在令人惊叹。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "truly amazing",
+              "phrase": "truly amazing",
+              "zh": "实在令人惊叹"
+            }
+          ]
+        },
+        {
+          "en": "We had a truly wonderful day.",
+          "zh": "我们度过了极为美好的一天。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "It was a truly difficult decision.",
+          "zh": "那的确是一个非常困难的决定。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She is a truly talented artist.",
+          "zh": "她的确是一位很有才华的艺术家。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The meal was truly excellent.",
+          "zh": "这顿饭实在很棒。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "truly excellent",
+              "phrase": "truly excellent",
+              "zh": "实在很棒"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "truly"
+    ],
+    "note_zh": "由 true + -ly 构成，表示真实、真心或强调强烈程度。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "true",
+      "meaning_zh": "真实的"
+    },
+    {
+      "word": "really",
+      "meaning_zh": "真正地"
+    },
+    {
+      "word": "honest",
+      "meaning_zh": "诚实的"
+    }
+  ],
   "source_entries": [
     {
       "entry": "truly",
@@ -29,7 +186,517 @@
       "pos": "adv."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): T R UW1 L IY0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 57,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "way": [
+        "way"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "real": [
+        "real"
+      ],
+      "honest": [
+        "honest"
+      ],
+      "or": [
+        "or"
+      ],
+      "sincere": [
+        "sincere"
+      ],
+      "I": [
+        "i"
+      ],
+      "truly": [
+        "truly"
+      ],
+      "believe": [
+        "believe"
+      ],
+      "you": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "do": [
+        "do"
+      ],
+      "it": [
+        "it"
+      ],
+      "She": [
+        "she"
+      ],
+      "cares": [
+        "care"
+      ],
+      "about": [
+        "about"
+      ],
+      "her": [
+        "her"
+      ],
+      "friends": [
+        "friend"
+      ],
+      "am": [
+        "be"
+      ],
+      "sorry": [
+        "sorry"
+      ],
+      "for": [
+        "for"
+      ],
+      "what": [
+        "what"
+      ],
+      "did": [
+        "do"
+      ],
+      "Do": [
+        "do"
+      ],
+      "want": [
+        "want"
+      ],
+      "to": [
+        "to"
+      ],
+      "leave": [
+        "leave"
+      ],
+      "He": [
+        "he"
+      ],
+      "understands": [
+        "understand"
+      ],
+      "the": [
+        "the"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "used": [
+        "used"
+      ],
+      "emphasize": [
+        "emphasize"
+      ],
+      "how": [
+        "how"
+      ],
+      "much": [
+        "much"
+      ],
+      "something": [
+        "something"
+      ],
+      "of": [
+        "of"
+      ],
+      "particular": [
+        "particular"
+      ],
+      "quality": [
+        "quality"
+      ],
+      "The": [
+        "the"
+      ],
+      "view": [
+        "view"
+      ],
+      "was": [
+        "be"
+      ],
+      "amazing": [
+        "amazing"
+      ],
+      "We": [
+        "we"
+      ],
+      "had": [
+        "have"
+      ],
+      "wonderful": [
+        "wonderful"
+      ],
+      "day": [
+        "day"
+      ],
+      "It": [
+        "it"
+      ],
+      "difficult": [
+        "difficult"
+      ],
+      "decision": [
+        "decision"
+      ],
+      "talented": [
+        "talented"
+      ],
+      "artist": [
+        "artist"
+      ],
+      "meal": [
+        "meal"
+      ],
+      "excellent": [
+        "excellent"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"truly\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "truly",
+        "duration_sec": 1.119,
+        "peak_dbfs": -2.64,
+        "rms_dbfs": -17.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "I truly believe you can do it.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.76,
+        "rms_dbfs": -22.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "She truly cares about her friends.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -20.49,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "I am truly sorry for what I did.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -3.25,
+        "rms_dbfs": -21.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Do you truly want to leave?",
+        "duration_sec": 1.844,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He truly understands the problem.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.95,
+        "rms_dbfs": -20.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The view was truly amazing.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -3.13,
+        "rms_dbfs": -20.75,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "We had a truly wonderful day.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -18.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "It was a truly difficult decision.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.56,
+        "rms_dbfs": -17.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "She is a truly talented artist.",
+        "duration_sec": 2.313,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -18.47,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The meal was truly excellent.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.87,
+        "rms_dbfs": -23.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/t/truly/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 183941,
+          "original_sha256": "c2494516540fb77049589f3c55b623bd8e6e133927856f7a78c8e5d8318464ec",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.1688,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 105007,
+          "new_sha256": "a235bb3612a6861561d31b89a40910ba7c351064160573823d58b15317267513",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "b90fee026c12c0c7cd1fd948df0ac7b0bd65b0ae122cc11474beccbb17ef4ef1",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4086,
+          "correlation": 0.994691,
+          "rms_delta_db": -0.449,
+          "peak": 0.6485,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "47d034437be8fd3b453612e6160d9d2f47acfee868616573a55d2602dfdc4256",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "3730a1b3c9719c007a2bd9ac790eee06f38f7da47e3ca206a0704a8fe7b9df6b",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8091,
+          "correlation": 0.996626,
+          "rms_delta_db": -0.4518,
+          "peak": 0.69977,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "d22e0eae6548010719828610f79957a1b3ee76ad92cc32ce31c5b80ad9cc4c55",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "830c1fc5076f24adefa1ba04e4c62f0d7d52c58abfd9643050fb59fe791b0234",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3878,
+          "correlation": 0.996003,
+          "rms_delta_db": -0.4419,
+          "peak": 0.68801,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "7cc26418123ff623e4b365ffd49d4f6478501a1f0cadfb1182cd00034e3e32dd",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "a8dcda9cfe38da1079d1f47e1c34d8a1f7b541b7580f402dfc55e5073a4ecaa3",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1982,
+          "correlation": 0.995703,
+          "rms_delta_db": -0.4299,
+          "peak": 0.72707,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "1479e31b9cc7a4417c681695f86203181dc28fe33fb9da36722d146fab08d3ea",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "336ad23d30aaea8276fe5060af5aae601a4f522c9a706626d96752e13cc7ceba",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5554,
+          "correlation": 0.996217,
+          "rms_delta_db": -0.4332,
+          "peak": 0.71186,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "1528d8225cfea0e086b909f4d485afe40a0391ab6ae4daa80253385b718003df",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 225410,
+          "original_sha256": "d748924105662d76aec7bb9066ccc21e8d330271ddc8a5d9c3a55c7bb2689734",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.1698,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 120095,
+          "new_sha256": "85996640048caf66d9fab322d0115e2a181c2c6ad716922ced173401045e0ed5",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "e8524d148e60e72fc539fbcd0740cd629e3e96666e9b5723b5beb4b4068d1bf2",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8559,
+          "correlation": 0.99673,
+          "rms_delta_db": -0.4672,
+          "peak": 0.69729,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "269e12f5295a83147e3f2c49fa30b85763babefbfc1a91f1c582812e72e2968e",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "cfd6d4bc100c6995aeebd2d61e957e8aeddf6f7a2cd1deee16978e7a21300a79",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3405,
+          "correlation": 0.995791,
+          "rms_delta_db": -0.4138,
+          "peak": 0.69934,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "6f342c65935576dd51238b387267775ad1712ac1774986285b3a6d6ebc46685d",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "aa0ad8cc5950b9612e9f67c682c4afed6d36036461759aae5f7e98a9071d4e56",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.519,
+          "correlation": 0.996245,
+          "rms_delta_db": -0.4438,
+          "peak": 0.74459,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "246d5206a9cb93ab0755e71ebf6e17cc238e888543f2cae58f26a7a49d28ac4c",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19244,
+          "original_sha256": "6087b03d280895a4c8701c46917642a23a9173340be7aa66694200d631623e79",
+          "duration_ms": 2313.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6405,
+          "correlation": 0.996459,
+          "rms_delta_db": -0.4566,
+          "peak": 0.70166,
+          "method": "mp3_48",
+          "new_bytes": 14492,
+          "new_sha256": "73d3e7be2277344e8f23ba28cc743d4506ba3fa80f6ff260a015bcf7b6054c76",
+          "changed": true
+        },
+        {
+          "path": "words/t/truly/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "f624f2e3b31467a699d8254b397d271ce4aa926cc3bb3e5125a113b951aa46ab",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5074,
+          "correlation": 0.996241,
+          "rms_delta_db": -0.4403,
+          "peak": 0.71843,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "0d858465037aa3a29ee3287d675c685cdd207654909a476fb174b2f18dfee32a",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
