@@ -2,27 +2,319 @@
   "word_id": "ox3000-track",
   "word": "track",
   "level": "A2",
+  "levels": [
+    "A2",
+    "B2"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/træk/",
+  "syllables": [
+    "track"
+  ],
+  "display_word": "track",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "track-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "the metal lines on which a train runs",
+      "definition_zh": "铁轨；轨道",
+      "grammar_zh": "railroad tracks；on the track。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "客运火车沿着蓝色铁轨行驶。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Stay away from the train tracks.",
+          "zh": "请远离火车轨道。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "train tracks",
+              "phrase": "train tracks",
+              "zh": "火车轨道"
+            }
+          ]
+        },
+        {
+          "en": "The train stopped on the track.",
+          "zh": "火车停在轨道上。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Workers checked the tracks this morning.",
+          "zh": "工人们今天早上检查了轨道。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There are two tracks at this station.",
+          "zh": "这个车站有两条轨道。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The train left the track after the accident.",
+          "zh": "事故发生后，火车脱离了轨道。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "track-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a path or special course used for travel, running, or racing",
+      "definition_zh": "小路；跑道；赛道",
+      "grammar_zh": "running track；a track through the woods。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "运动员在椭圆形跑道上跑步，其中一条道为蓝色。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We ran around the school track.",
+          "zh": "我们绕学校的跑道跑步。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She practices on the running track.",
+          "zh": "她在跑道上练习。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "running track",
+              "phrase": "running track",
+              "zh": "跑道"
+            }
+          ]
+        },
+        {
+          "en": "The track leads through the forest.",
+          "zh": "小路穿过森林。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He ran one more time around the track.",
+          "zh": "他绕着跑道又跑了一圈。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The cars raced around the track.",
+          "zh": "汽车绕赛道比赛。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "track-03",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a mark left on the ground by a person, animal, or vehicle moving over it",
+      "definition_zh": "足迹；踪迹；车辙",
+      "grammar_zh": "animal tracks；follow tracks。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人沿着雪地里蓝色的动物足迹寻找。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We saw animal tracks in the snow.",
+          "zh": "我们在雪地里看到了动物的足迹。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "animal tracks",
+              "phrase": "animal tracks",
+              "zh": "动物足迹"
+            }
+          ]
+        },
+        {
+          "en": "The dog followed the tracks to the tree.",
+          "zh": "狗沿着踪迹走到树边。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "There were fresh tracks near the river.",
+          "zh": "河边有新鲜的足迹。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The car left deep tracks in the wet ground.",
+          "zh": "汽车在湿地上留下了深深的车辙。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Look at these tracks in the sand.",
+          "zh": "看沙子里的这些足迹。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "track-04",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a single song or piece of recorded music",
+      "definition_zh": "音轨；歌曲",
+      "grammar_zh": "an album track；the first track。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "一个人戴着耳机，在播放器中选择蓝色音符代表的歌曲。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The first track is my favorite.",
+          "zh": "第一首歌曲是我最喜欢的。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The album has ten tracks.",
+          "zh": "这张专辑有十首曲目。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Play the next track, please.",
+          "zh": "请播放下一首曲目。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "the next track",
+              "phrase": "the next track",
+              "zh": "下一首曲目"
+            }
+          ]
+        },
+        {
+          "en": "We listened to the last track again.",
+          "zh": "我们把最后一首曲目又听了一遍。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She put a new track on the album.",
+          "zh": "她在专辑里加入了一首新曲目。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "track-05",
+      "pos": "v.",
+      "level": "B2",
+      "pos_zh": "动词",
+      "definition_en": "to follow the movement, position, or progress of someone or something over time",
+      "definition_zh": "跟踪；追踪；记录进展",
+      "grammar_zh": "track a package/progress；keep track of 为常用名词短语。",
+      "illustration": "illustrations/sense_05.png",
+      "illustration_alt_zh": "一个人在地图上查看蓝色配送路线和包裹的当前位置。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "You can track your order online.",
+          "zh": "你可以在线追踪订单。",
+          "audio": "audio/examples/sense_05_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "track your order",
+              "phrase": "track your order",
+              "zh": "追踪订单"
+            }
+          ]
+        },
+        {
+          "en": "The app tracks your steps every day.",
+          "zh": "这个应用每天记录你的步数。",
+          "audio": "audio/examples/sense_05_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Doctors track the patients' progress.",
+          "zh": "医生跟踪病人的恢复进展。",
+          "audio": "audio/examples/sense_05_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "track the patients' progress",
+              "phrase": "track the patients' progress",
+              "zh": "跟踪病人进展"
+            }
+          ]
+        },
+        {
+          "en": "The family tracked the plane on a map.",
+          "zh": "家人通过地图跟踪飞机的位置。",
+          "audio": "audio/examples/sense_05_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We track our spending each month.",
+          "zh": "我们每月记录支出。",
+          "audio": "audio/examples/sense_05_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "track",
+      "tracks",
+      "tracked",
+      "tracking"
+    ],
+    "note_zh": "名词表示轨道、跑道、足迹或音轨；动词表示追踪。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "path",
+      "meaning_zh": "小路"
+    },
+    {
+      "word": "rail",
+      "meaning_zh": "铁轨"
+    },
+    {
+      "word": "follow",
+      "meaning_zh": "跟随"
+    }
+  ],
   "source_entries": [
     {
       "entry": "track",
@@ -35,7 +327,1162 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): T R AE1 K. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 123,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "the": [
+        "the"
+      ],
+      "metal": [
+        "metal"
+      ],
+      "lines": [
+        "line"
+      ],
+      "on": [
+        "on"
+      ],
+      "which": [
+        "which"
+      ],
+      "a": [
+        "a"
+      ],
+      "train": [
+        "train"
+      ],
+      "runs": [
+        "run"
+      ],
+      "Stay": [
+        "stay"
+      ],
+      "away": [
+        "away"
+      ],
+      "from": [
+        "from"
+      ],
+      "tracks": [
+        "track"
+      ],
+      "The": [
+        "the"
+      ],
+      "stopped": [
+        "stop"
+      ],
+      "track": [
+        "track"
+      ],
+      "Workers": [
+        "worker"
+      ],
+      "checked": [
+        "check"
+      ],
+      "this": [
+        "this"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "There": [
+        "there"
+      ],
+      "are": [
+        "be"
+      ],
+      "two": [
+        "two"
+      ],
+      "at": [
+        "at"
+      ],
+      "station": [
+        "station"
+      ],
+      "left": [
+        "left"
+      ],
+      "after": [
+        "after"
+      ],
+      "accident": [
+        "accident"
+      ],
+      "path": [
+        "path"
+      ],
+      "or": [
+        "or"
+      ],
+      "special": [
+        "special"
+      ],
+      "course": [
+        "course"
+      ],
+      "used": [
+        "used"
+      ],
+      "for": [
+        "for"
+      ],
+      "travel": [
+        "travel"
+      ],
+      "running": [
+        "running"
+      ],
+      "racing": [
+        "racing"
+      ],
+      "We": [
+        "we"
+      ],
+      "ran": [
+        "run"
+      ],
+      "around": [
+        "around"
+      ],
+      "school": [
+        "school"
+      ],
+      "She": [
+        "she"
+      ],
+      "practices": [
+        "practice"
+      ],
+      "leads": [
+        "lead"
+      ],
+      "through": [
+        "through"
+      ],
+      "forest": [
+        "forest"
+      ],
+      "He": [
+        "he"
+      ],
+      "one": [
+        "one"
+      ],
+      "more": [
+        "more"
+      ],
+      "time": [
+        "time"
+      ],
+      "cars": [
+        "car"
+      ],
+      "raced": [
+        "race"
+      ],
+      "mark": [
+        "mark"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "by": [
+        "by"
+      ],
+      "person": [
+        "person"
+      ],
+      "animal": [
+        "animal"
+      ],
+      "vehicle": [
+        "vehicle"
+      ],
+      "moving": [
+        "move"
+      ],
+      "over": [
+        "over"
+      ],
+      "it": [
+        "it"
+      ],
+      "saw": [
+        "see"
+      ],
+      "in": [
+        "in"
+      ],
+      "snow": [
+        "snow"
+      ],
+      "dog": [
+        "dog"
+      ],
+      "followed": [
+        "follow"
+      ],
+      "to": [
+        "to"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "were": [
+        "be"
+      ],
+      "fresh": [
+        "fresh"
+      ],
+      "near": [
+        "near"
+      ],
+      "river": [
+        "river"
+      ],
+      "car": [
+        "car"
+      ],
+      "deep": [
+        "deep"
+      ],
+      "wet": [
+        "wet"
+      ],
+      "Look": [
+        "look"
+      ],
+      "these": [
+        "this"
+      ],
+      "sand": [
+        "sand"
+      ],
+      "single": [
+        "single"
+      ],
+      "song": [
+        "song"
+      ],
+      "piece": [
+        "piece"
+      ],
+      "of": [
+        "of"
+      ],
+      "recorded": [
+        "record"
+      ],
+      "music": [
+        "music"
+      ],
+      "first": [
+        "first"
+      ],
+      "is": [
+        "be"
+      ],
+      "my": [
+        "my"
+      ],
+      "favorite": [
+        "favorite"
+      ],
+      "album": [
+        "album"
+      ],
+      "has": [
+        "have"
+      ],
+      "ten": [
+        "ten"
+      ],
+      "Play": [
+        "play"
+      ],
+      "next": [
+        "next"
+      ],
+      "please": [
+        "please"
+      ],
+      "listened": [
+        "listen"
+      ],
+      "last": [
+        "last"
+      ],
+      "again": [
+        "again"
+      ],
+      "put": [
+        "put"
+      ],
+      "new": [
+        "new"
+      ],
+      "follow": [
+        "follow"
+      ],
+      "movement": [
+        "movement"
+      ],
+      "position": [
+        "position"
+      ],
+      "progress": [
+        "progress"
+      ],
+      "someone": [
+        "someone"
+      ],
+      "something": [
+        "something"
+      ],
+      "You": [
+        "you"
+      ],
+      "can": [
+        "can"
+      ],
+      "your": [
+        "your"
+      ],
+      "order": [
+        "order"
+      ],
+      "online": [
+        "online"
+      ],
+      "app": [
+        "app"
+      ],
+      "steps": [
+        "step"
+      ],
+      "every": [
+        "every"
+      ],
+      "day": [
+        "day"
+      ],
+      "Doctors": [
+        "doctor"
+      ],
+      "patients": [
+        "patient"
+      ],
+      "family": [
+        "family"
+      ],
+      "tracked": [
+        "track"
+      ],
+      "plane": [
+        "plane"
+      ],
+      "map": [
+        "map"
+      ],
+      "our": [
+        "our"
+      ],
+      "spending": [
+        "spending"
+      ],
+      "each": [
+        "each"
+      ],
+      "month": [
+        "month"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 5,
+    "illustrations_present": 5,
+    "audio_expected": 26,
+    "audio_present": 26,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"track\", \"sense_count\": 5, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "track",
+        "duration_sec": 0.927,
+        "peak_dbfs": -2.66,
+        "rms_dbfs": -17.96,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Stay away from the train tracks.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The train stopped on the track.",
+        "duration_sec": 1.865,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -20.76,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Workers checked the tracks this morning.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.77,
+        "rms_dbfs": -20.56,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "There are two tracks at this station.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.85,
+        "rms_dbfs": -18.71,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "The train left the track after the accident.",
+        "duration_sec": 2.612,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -20.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "We ran around the school track.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -20.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "She practices on the running track.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.99,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The track leads through the forest.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "He ran one more time around the track.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -20.45,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The cars raced around the track.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.07,
+        "rms_dbfs": -19.79,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "We saw animal tracks in the snow.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.31,
+        "rms_dbfs": -18.53,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "The dog followed the tracks to the tree.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.15,
+        "rms_dbfs": -20.84,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "There were fresh tracks near the river.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -18.0,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "The car left deep tracks in the wet ground.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -19.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "Look at these tracks in the sand.",
+        "duration_sec": 1.951,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -20.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "The first track is my favorite.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "The album has ten tracks.",
+        "duration_sec": 1.844,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -21.22,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "Play the next track, please.",
+        "duration_sec": 1.861,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "We listened to the last track again.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.23,
+        "rms_dbfs": -19.4,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "She put a new track on the album.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -3.26,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      },
+      {
+        "text": "You can track your order online.",
+        "duration_sec": 1.994,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -17.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_01.mp3"
+      },
+      {
+        "text": "The app tracks your steps every day.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -21.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_02.mp3"
+      },
+      {
+        "text": "Doctors track the patients' progress.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.02,
+        "rms_dbfs": -19.42,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_03.mp3"
+      },
+      {
+        "text": "The family tracked the plane on a map.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -3.37,
+        "rms_dbfs": -19.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_04.mp3"
+      },
+      {
+        "text": "We track our spending each month.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.52,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_05_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/t/track/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 220799,
+          "original_sha256": "e5efec3b9ea575f06f56ae2bc397fc87b011402824e08dbc27b53742685b23ca",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 46.8158,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 124660,
+          "new_sha256": "d32720b093199bf720064e5563c8cd35196f23954458574fd16f83001fdab4d7",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "a1b8470b788a8d601a36d7d3d5b063b69613d490c33035ab4ba3383aebb21eeb",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0769,
+          "correlation": 0.997054,
+          "rms_delta_db": -0.4734,
+          "peak": 0.70213,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "4588352a4499c43087317eaf6577e95f30c410453b5edbde848b8742ff08ac73",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "a5335f273ce6805183f2d822bcd0f87c36092436a20b8cba561fa7d2395c28a2",
+          "duration_ms": 1865.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5399,
+          "correlation": 0.996145,
+          "rms_delta_db": -0.4119,
+          "peak": 0.71091,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "8dd01aa01c82ad187068ed32d6f02f8897748fd7a087c4d357df2d81692b140f",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "e0882c695e2c2d50dfb07cda66f7ab89c98286d8e736d0fb32f0131be34aff2d",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0962,
+          "correlation": 0.99565,
+          "rms_delta_db": -0.4248,
+          "peak": 0.72691,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "d1ae7b86230887e10e307c00eee25866b3c10e1ef308574f5f49a96b4af44518",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "0b15513658cf4245d91c6988cc8b79908314b58247e082d5942a8eac3c569bfc",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1208,
+          "correlation": 0.995848,
+          "rms_delta_db": -0.4527,
+          "peak": 0.72049,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "e8cb8c9982f7496d84cd5108cfbb2a7a3cac5f73ee6bdac0d1ad493a4f08e948",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21548,
+          "original_sha256": "424b5b74af3d9d87a89462906588a704fcffdcc295182ecab62fd07b27305889",
+          "duration_ms": 2612.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7555,
+          "correlation": 0.996448,
+          "rms_delta_db": -0.4312,
+          "peak": 0.69985,
+          "method": "mp3_48",
+          "new_bytes": 16220,
+          "new_sha256": "c2147e6d016c2506d0c903b80fe5f3159939389e61b102bb2a7aeeee2edfbdb1",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 236837,
+          "original_sha256": "1fd1fd60cba37a2580fccbf601e76fb7b1dde609b93ebb8623fb0b1c8b96fb0d",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.3524,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 126477,
+          "new_sha256": "52dd45c59cdc0c204199a82fa6b59539fd1bf4801c084c9359354c33803b5775",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "0ff0877473c6745aac952918f10f7e61cc9e6b14e6e7dccaa6a046d5d113e0cb",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7648,
+          "correlation": 0.995457,
+          "rms_delta_db": -0.4822,
+          "peak": 0.70073,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "778ee74dc126f4d4b6699a9225876589f16510a80d28c494f34cb65765a88de6",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "813de70eca306eb566ac932ad2a291b45005b6fabbc9f95bd81f968ba2a338c6",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0654,
+          "correlation": 0.995629,
+          "rms_delta_db": -0.4406,
+          "peak": 0.70544,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "fb00523eab1d1a4266040ad1164860d0e4c6e72b74ee7874e19e20ce50d07f31",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "065a4a882c014326d53cf611cfaf99e404ed3b746a199e2000cbd578b1634493",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2886,
+          "correlation": 0.996349,
+          "rms_delta_db": -0.4974,
+          "peak": 0.69586,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "a708df3147e6a38cff173a130f36255980fb963589384ab9f4cddad670676f0d",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20012,
+          "original_sha256": "d35d21ca9babe95c34a6b177305f4ad0a95445ae57a4b66066e31f7947b71fe9",
+          "duration_ms": 2420.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.7613,
+          "correlation": 0.997535,
+          "rms_delta_db": -0.4549,
+          "peak": 0.70676,
+          "method": "mp3_48",
+          "new_bytes": 15068,
+          "new_sha256": "c5e3983f724fafbf9342ba26b2db9ad7cbefe85efb00415456bea87470cf1eba",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "dddcaaf2e184a3a5c16a5a759feb8263da67190384dfa18314361b962ea5ca14",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6278,
+          "correlation": 0.996271,
+          "rms_delta_db": -0.433,
+          "peak": 0.70203,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "8adc9a95b0ffce9c9cdeaffc6a607ff882444c50e7f87264dd9ad2d28a338e77",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 220634,
+          "original_sha256": "ebb6811936a7cc77c9fa186b9a02ea9eaf920c562c35179293c8a601c9458f6e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.4901,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 120569,
+          "new_sha256": "5020cc33a212f4b1a133399df30d39053ff8ee95edb521be98856e25ef1b9303",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "83201d7662d60ca3ac88d6c2ebc3d053d7492a027e27fef20839612a84270407",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.77,
+          "correlation": 0.995272,
+          "rms_delta_db": -0.4481,
+          "peak": 0.68278,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "ece2c1f03759c1e403ff6ad1c74ce57ed01ff4da7e61fd2328b266444dbdbd71",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "566791e4aa4d3759eaad1aa2b228171cb998df5467477e5d105578da40f309b7",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4583,
+          "correlation": 0.99719,
+          "rms_delta_db": -0.4331,
+          "peak": 0.6959,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "b3291310ecd05fb58fc476c271773b2cac37ca075bfcfa656b7683305db40bd9",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "498609ec51ab6f2849bb39638442ab7ce6e0c51accc2c92b408768894e5bc208",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1249,
+          "correlation": 0.996844,
+          "rms_delta_db": -0.4288,
+          "peak": 0.71046,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "569afba15faedc4204f41496e92f86e071927b495f13590d5db197a170e3aeac",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "1c1982bb42cc6a42810ed30b220a5988768dcadb6d37c89d9215f5a6d15cfc8f",
+          "duration_ms": 2590.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0072,
+          "correlation": 0.996881,
+          "rms_delta_db": -0.4592,
+          "peak": 0.71719,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "c3c6fd382e84ab1f62218a09806a3d59e1c62befd8333eb401c9190fe117c143",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16364,
+          "original_sha256": "a0d6edcb3a59ed18ed8b679b5a3d84a131fd7f93353b23b9d827886880fc760f",
+          "duration_ms": 1950.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.056,
+          "correlation": 0.9957,
+          "rms_delta_db": -0.4467,
+          "peak": 0.70809,
+          "method": "mp3_48",
+          "new_bytes": 12332,
+          "new_sha256": "3a64b09724de2392577ae246eb469f3e3d79f90dbf9f1ea621835cdf097d9537",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 219128,
+          "original_sha256": "207896009176c95dfe828677126d8af2e0f58460cc92e77a9dc875356568ef5d",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.97,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 128657,
+          "new_sha256": "d9e51f54e48f1e185678f660236f769a8e0387d91cfb43201afcf464db230091",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "95ce90e4cfc76200b041794305b6d02e88950ebdf46794c1e28eaf68f9a7d0b7",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3503,
+          "correlation": 0.997135,
+          "rms_delta_db": -0.4402,
+          "peak": 0.70168,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "0418e10b3c341c4fdaf11a19b30e4fa98c334e7dc2392e8e5f168d80a393c299",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 15404,
+          "original_sha256": "324daa3f8939a8478e7295a7c116c39c0e304ef8077c6623a1e6023032a22f1d",
+          "duration_ms": 1844.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6545,
+          "correlation": 0.996341,
+          "rms_delta_db": -0.4287,
+          "peak": 0.70443,
+          "method": "mp3_48",
+          "new_bytes": 11612,
+          "new_sha256": "be777ee8abb0f7625130c6228b3c9821ac53cf24a9ee21f3a2881bc10d404b40",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15596,
+          "original_sha256": "e5b3550267c71d15cef11a4b2bfb523c341b2f4f68977e7b1eb5eed49996e0f9",
+          "duration_ms": 1861.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2216,
+          "correlation": 0.997154,
+          "rms_delta_db": -0.4549,
+          "peak": 0.69813,
+          "method": "mp3_48",
+          "new_bytes": 11756,
+          "new_sha256": "b1e6b7763ba6aa4326bc383a923c10c5ff23e41197bff322623c5657ec88c80c",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "aa35e8ef6fd02a5498522730279ecf001c3f086c4e6985b389c782791d35c712",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3084,
+          "correlation": 0.996102,
+          "rms_delta_db": -0.4612,
+          "peak": 0.68975,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "e770925c8844cbd914baddcf34d6fe4cee2fef899fd1662733cc662cc1683896",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "7a2fb0cb337f54195082f8033286b1e05fa38667cb2f39d80c0d193003c2c81f",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1479,
+          "correlation": 0.996987,
+          "rms_delta_db": -0.4542,
+          "peak": 0.68672,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "2d1720154ab39138ffa7b47685fe9fda9c2ac9cb4488c13bba804ee1457ca636",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/illustrations/sense_05.png",
+          "type": "image",
+          "original_bytes": 244066,
+          "original_sha256": "d7d10d828ea221331f36f3bb7cb3da15ae5ece08a6c4237af2d2ea5851173fe7",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.4663,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 129864,
+          "new_sha256": "20e4ad2baedd3a6855182e8c2a58a80404e2e73c542b7c4670921e8a04195687",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_05_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "8d79a994e975c711c1f23ccb152536c1390be62b66d51a026d8c94b3f58e1788",
+          "duration_ms": 1993.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.4797,
+          "correlation": 0.994809,
+          "rms_delta_db": -0.4514,
+          "peak": 0.69863,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "422d7d9534f6424a1498f0e6fed62aee957c0a3e2d9b75c908d0e8664d5f7c3d",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_05_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "6412b681d8146916515ba06b03b5897f51ae8a495614a7c67ee2e5bfbbc65786",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9989,
+          "correlation": 0.995543,
+          "rms_delta_db": -0.4378,
+          "peak": 0.70496,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "e92eaeb8e17dddba7f79a882bb9a1be56364f3713f4d1d8ecff5f496d47efd89",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_05_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "3cb30461adfa505c525f273aabeb5113763f282fa3b01acd406cd3eec34aa341",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3719,
+          "correlation": 0.996077,
+          "rms_delta_db": -0.4436,
+          "peak": 0.7067,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "00fb2cff9ec53eba1c932853fa918c37c2b7cd73da5fce3e8b1d6700a8d2aed0",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_05_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "7f260936798e4428cae96dbec432ee2d824cc0d3a3c7f54326bba477165b44a0",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2483,
+          "correlation": 0.995811,
+          "rms_delta_db": -0.4338,
+          "peak": 0.67804,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "758e1afbce26bdabf8eed97a10493ab1a1592fc8b81f661660079b57bb25c98b",
+          "changed": true
+        },
+        {
+          "path": "words/t/track/audio/examples/sense_05_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "889840c6699e95905baa1c08dd06c482d23faa4f75cfa460de21006c2e60d92f",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8089,
+          "correlation": 0.995508,
+          "rms_delta_db": -0.4742,
+          "peak": 0.70301,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "2be50f88e65d61fb0f833a3e8250c1174b3b120d158040d8bb008e7c23d81092",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
