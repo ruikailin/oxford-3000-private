@@ -144,6 +144,27 @@
     if(location.protocol==='file:')warn('本地文件的学习记录可能按页面分开保存。请使用在线版汇总进度。');
     return;
   }
+  // Word pages only: the same selected display theme is remembered between words.
+  // The homepage never sets a theme attribute or receives a switch.
+  const wordThemeKey='oxford3000.word-theme.v1';
+  let wordTheme='ink';
+  try{if(localStorage.getItem(wordThemeKey)==='color')wordTheme='color'}catch{}
+  const wordThemeButton=doc.createElement('button');
+  wordThemeButton.type='button';wordThemeButton.id='wordThemeToggle';
+  function renderWordTheme(){
+    doc.documentElement.dataset.oxfordWordTheme=wordTheme;
+    wordThemeButton.textContent=wordTheme==='ink'?'墨水屏 · 切换彩色':'彩色 · 切换墨水屏';
+    wordThemeButton.setAttribute('aria-pressed',String(wordTheme==='ink'));
+    wordThemeButton.setAttribute('aria-label',wordTheme==='ink'?'当前墨水屏，切换彩色':'当前彩色，切换墨水屏');
+  }
+  wordThemeButton.addEventListener('click',()=>{
+    wordTheme=wordTheme==='ink'?'color':'ink';
+    try{localStorage.setItem(wordThemeKey,wordTheme)}catch{}
+    renderWordTheme();
+  });
+  const wordHeader=doc.querySelector('main>header');
+  if(wordHeader)wordHeader.append(wordThemeButton);
+  renderWordTheme();
   const id=box.dataset.word;
   if(!known.has(id))return;
   box.className='card study-card';

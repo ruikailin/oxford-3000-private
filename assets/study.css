@@ -154,3 +154,162 @@
 .cloud-conflict{display:grid;gap:9px;border:1px solid #f0cb94;background:#fff8ee;padding:12px;border-radius:9px}
 .cloud-conflict[hidden]{display:none}
 @media(max-width:600px){.cloud-bar{gap:6px;padding:8px}.cloud-bar strong{width:100%}.cloud-dialog-body,.cloud-dialog-head{padding:14px}.cloud-dialog{width:calc(100% - 24px)}}
+
+
+/* Word-page E-ink theme: approved 2026-12-29; homepage and original illustrations unchanged. */
+/* stub source palette */
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) body{background-color:rgb(246, 246, 246);color:rgb(32, 32, 32);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) header a{color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) .card{border-top-color:rgb(228, 228, 228);border-right-color:rgb(228, 228, 228);border-bottom-color:rgb(228, 228, 228);border-left-color:rgb(228, 228, 228);box-shadow:rgba(37, 37, 37, 0.063) 0px 3px 12px;}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) h2{color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) .badge, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) .chip{background-color:rgb(236, 236, 236);color:rgb(52, 52, 52);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) .muted{color:rgb(102, 102, 102);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) .source span{background-color:rgb(242, 242, 242);color:rgb(57, 57, 57);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) .pronounce{border-top-color:rgb(196, 196, 196);border-right-color:rgb(196, 196, 196);border-bottom-color:rgb(196, 196, 196);border-left-color:rgb(196, 196, 196);background-color:rgb(246, 246, 246);color:rgb(62, 62, 62);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) .pronounce:hover, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) .pronounce[aria-pressed="true"]{background-color:rgb(62, 62, 62);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) .pronounce:focus-visible{outline-color:rgb(136, 136, 136);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):not(:has(.word-card))) #playState{color:rgb(68, 68, 68);}
+/* word source palette */
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) body{background-color:rgb(246, 246, 246);color:rgb(32, 32, 32);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) header{color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .badge{background-color:rgb(236, 236, 236);color:rgb(52, 52, 52);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .card{border-top-color:rgb(228, 228, 228);border-right-color:rgb(228, 228, 228);border-bottom-color:rgb(228, 228, 228);border-left-color:rgb(228, 228, 228);box-shadow:rgba(37, 37, 37, 0.063) 0px 3px 12px;}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .ipa{color:rgb(73, 73, 73);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) figcaption{color:rgb(98, 98, 98);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) h2{color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .sense{border-top-color:rgb(234, 234, 234);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .sense-title{color:rgb(60, 60, 60);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .pos{background-color:rgb(237, 237, 237);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .cn{color:rgb(71, 71, 71);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .grammar{color:rgb(109, 109, 109);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .forms span{background-color:rgb(242, 242, 242);color:rgb(48, 48, 48);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .utterance{border-top-color:rgb(234, 234, 234);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .play{border-top-color:rgb(196, 196, 196);border-right-color:rgb(196, 196, 196);border-bottom-color:rgb(196, 196, 196);border-left-color:rgb(196, 196, 196);background-color:rgb(246, 246, 246);color:rgb(62, 62, 62);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .play:hover, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .play[aria-pressed="true"]{background-color:rgb(62, 62, 62);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .play:focus-visible{outline-color:rgb(161, 161, 161);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .notes p{color:rgb(68, 68, 68);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .status{color:rgb(109, 109, 109);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .header-note{color:rgb(101, 101, 101);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) footer{color:rgb(101, 101, 101);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .syllable-separator{color:rgb(152, 152, 152);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .sense-panel{border-top-color:rgb(228, 228, 228);border-right-color:rgb(228, 228, 228);border-bottom-color:rgb(228, 228, 228);border-left-color:rgb(228, 228, 228);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .sense-panel figure{background-color:rgb(242, 242, 242);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .sense-usage{border-top-color:rgb(234, 234, 234);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .sense-usage h3{color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .sense-tip{background-color:rgb(246, 246, 246);color:rgb(68, 68, 68);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .phrase-note{color:rgb(71, 71, 71);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .example-language-switch .language-radio{accent-color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .example-language-switch .example-language-button{color:rgb(73, 73, 73);background-color:rgb(245, 245, 245);border-top-color:rgb(226, 226, 226);border-right-color:rgb(226, 226, 226);border-bottom-color:rgb(226, 226, 226);border-left-color:rgb(226, 226, 226);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .example-language-switch .language-radio:checked + .example-language-button{background-color:rgb(237, 237, 237);border-top-color:rgb(192, 192, 192);border-right-color:rgb(192, 192, 192);border-bottom-color:rgb(192, 192, 192);border-left-color:rgb(192, 192, 192);color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .example-language-switch .language-radio:focus-visible + .example-language-button{outline-color:rgb(63, 63, 63);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .example-language-switch .example-language-button:hover{color:rgb(56, 56, 56);border-top-color:rgb(192, 192, 192);border-right-color:rgb(192, 192, 192);border-bottom-color:rgb(192, 192, 192);border-left-color:rgb(192, 192, 192);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .morphology-card .morphology-note{color:rgb(104, 104, 104);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .morphology-part{border-top-color:rgb(228, 228, 228);border-right-color:rgb(228, 228, 228);border-bottom-color:rgb(228, 228, 228);border-left-color:rgb(228, 228, 228);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .morphology-form{color:rgb(32, 32, 32);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .morphology-type{color:rgb(104, 104, 104);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .morphology-meaning{color:rgb(68, 68, 68);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(.word-card):not(:has(#wordStudy[data-word="remember"]))) .morphology-summary{color:rgb(68, 68, 68);}
+/* remember source palette */
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) body{background-color:rgb(246, 246, 246);color:rgb(32, 32, 32);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) header{color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .badge{background-color:rgb(236, 236, 236);color:rgb(52, 52, 52);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .card{border-top-color:rgb(228, 228, 228);border-right-color:rgb(228, 228, 228);border-bottom-color:rgb(228, 228, 228);border-left-color:rgb(228, 228, 228);box-shadow:rgba(37, 37, 37, 0.063) 0px 3px 12px;}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .ipa{color:rgb(73, 73, 73);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) figcaption{color:rgb(98, 98, 98);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) h2{color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .sense{border-top-color:rgb(234, 234, 234);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .sense-title{color:rgb(60, 60, 60);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .pos{background-color:rgb(237, 237, 237);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .cn{color:rgb(71, 71, 71);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .grammar{color:rgb(109, 109, 109);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .forms span{background-color:rgb(242, 242, 242);color:rgb(48, 48, 48);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .utterance{border-top-color:rgb(234, 234, 234);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .play{border-top-color:rgb(196, 196, 196);border-right-color:rgb(196, 196, 196);border-bottom-color:rgb(196, 196, 196);border-left-color:rgb(196, 196, 196);background-color:rgb(246, 246, 246);color:rgb(62, 62, 62);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .play:hover, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .play[aria-pressed="true"]{background-color:rgb(62, 62, 62);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .play:focus-visible{outline-color:rgb(161, 161, 161);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .notes p{color:rgb(68, 68, 68);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .status{color:rgb(109, 109, 109);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .header-note{color:rgb(101, 101, 101);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) footer{color:rgb(101, 101, 101);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .syllable-separator{color:rgb(152, 152, 152);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .sense-panel{border-top-color:rgb(228, 228, 228);border-right-color:rgb(228, 228, 228);border-bottom-color:rgb(228, 228, 228);border-left-color:rgb(228, 228, 228);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .sense-panel figure{background-color:rgb(242, 242, 242);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .sense-usage{border-top-color:rgb(234, 234, 234);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .sense-usage h3{color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .sense-tip{background-color:rgb(246, 246, 246);color:rgb(68, 68, 68);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .phrase-note{color:rgb(71, 71, 71);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .example-language-switch .language-radio{accent-color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .example-language-switch .example-language-button{color:rgb(73, 73, 73);background-color:rgb(245, 245, 245);border-top-color:rgb(226, 226, 226);border-right-color:rgb(226, 226, 226);border-bottom-color:rgb(226, 226, 226);border-left-color:rgb(226, 226, 226);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .example-language-switch .language-radio:checked + .example-language-button{background-color:rgb(237, 237, 237);border-top-color:rgb(192, 192, 192);border-right-color:rgb(192, 192, 192);border-bottom-color:rgb(192, 192, 192);border-left-color:rgb(192, 192, 192);color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .example-language-switch .language-radio:focus-visible + .example-language-button{outline-color:rgb(63, 63, 63);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .example-language-switch .example-language-button:hover{color:rgb(56, 56, 56);border-top-color:rgb(192, 192, 192);border-right-color:rgb(192, 192, 192);border-bottom-color:rgb(192, 192, 192);border-left-color:rgb(192, 192, 192);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .morphology-card .morphology-note{color:rgb(104, 104, 104);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .morphology-part{border-top-color:rgb(228, 228, 228);border-right-color:rgb(228, 228, 228);border-bottom-color:rgb(228, 228, 228);border-left-color:rgb(228, 228, 228);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .morphology-form{color:rgb(32, 32, 32);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .morphology-type{color:rgb(104, 104, 104);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .morphology-meaning{color:rgb(68, 68, 68);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy):has(#wordStudy[data-word="remember"])) .morphology-summary{color:rgb(68, 68, 68);}
+/* shared source palette */
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .study-card{--study-green:#3a3a3a;--soft-green:#efefef;--study-blue:#757575;--study-ink:#242424;--study-muted:#4b4b4b;--track:#e7e7e7;--rule:#e4e4e4;--tint:#fafafa;}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard button:hover:not(:disabled), :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .study-card button:hover, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .rating-links a:hover{border-top-color:rgb(204, 204, 204);border-right-color:rgb(204, 204, 204);border-bottom-color:rgb(204, 204, 204);border-left-color:rgb(204, 204, 204);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard button:disabled{background-color:rgb(248, 248, 248);color:rgb(115, 115, 115);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard button:focus-visible, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .study-card :focus-visible{outline-color:rgb(147, 147, 147);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .key-new{background-color:rgb(196, 196, 196);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard #learnNew:hover:not(:disabled), :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard .primary:hover, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .rating-links #nextWord:hover{background-color:rgb(43, 43, 43);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard #days button, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .heat-legend i{background-color:rgb(237, 237, 237);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard #days .heat1, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .heat-legend .heat1{background-color:rgb(208, 208, 208);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard #days .heat2, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .heat-legend .heat2{background-color:rgb(133, 133, 133);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard #days .heat3, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .heat-legend .heat3{background-color:rgb(58, 58, 58);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #progressDialog::backdrop{background-color:rgba(33, 33, 33, 0.36);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #goalForm input{border-top-color:rgb(218, 218, 218);border-right-color:rgb(218, 218, 218);border-bottom-color:rgb(218, 218, 218);border-left-color:rgb(218, 218, 218);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #dashboard .study-warning, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .study-card .study-warning{color:rgb(60, 60, 60);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) [data-rating="0"]{--rating:#4c4c4c;}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) [data-rating="1"]{--rating:#7d7d7d;}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) [data-rating="2"]{--rating:#707070;}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) [data-rating="3"]{--rating:#454545;}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .study-card #favoriteWord[aria-pressed="true"]{background-color:rgb(244, 244, 244);color:rgb(68, 68, 68);border-top-color:rgb(206, 206, 206);border-right-color:rgb(206, 206, 206);border-bottom-color:rgb(206, 206, 206);border-left-color:rgb(206, 206, 206);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .study-jump, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #progressState{background-color:rgb(241, 241, 241);color:rgb(66, 66, 66);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .study-jump[data-state="1"], :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #progressState[data-state="1"]{background-color:rgb(239, 239, 239);color:rgb(58, 58, 58);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .study-jump[data-state="2"], :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #progressState[data-state="2"]{background-color:rgb(236, 236, 236);color:rgb(57, 57, 57);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .review-summary{background-color:rgb(247, 247, 247);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #reviewMessage{color:rgb(65, 65, 65);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .rating-rules summary{color:rgb(69, 69, 69);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .rating-rules p{color:rgb(64, 64, 64);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .study-card #undoRating{color:rgb(74, 74, 74);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) #reviewNotice{color:rgb(60, 60, 60);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .word-navigation a{border-top-color:rgb(214, 214, 214);border-right-color:rgb(214, 214, 214);border-bottom-color:rgb(214, 214, 214);border-left-color:rgb(214, 214, 214);color:rgb(58, 58, 58);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .word-navigation a:last-child:not([aria-disabled]){background-color:rgb(58, 58, 58);border-top-color:rgb(58, 58, 58);border-right-color:rgb(58, 58, 58);border-bottom-color:rgb(58, 58, 58);border-left-color:rgb(58, 58, 58);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .word-navigation a[aria-disabled]{color:rgb(128, 128, 128);background-color:rgb(244, 244, 244);border-top-color:rgb(230, 230, 230);border-right-color:rgb(230, 230, 230);border-bottom-color:rgb(230, 230, 230);border-left-color:rgb(230, 230, 230);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .word-navigation a:focus-visible{outline-color:rgb(147, 147, 147);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-bar{border-top-color:rgb(226, 226, 226);border-right-color:rgb(226, 226, 226);border-bottom-color:rgb(226, 226, 226);border-left-color:rgb(226, 226, 226);background-color:rgb(249, 249, 249);color:rgb(59, 59, 59);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-bar button, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog button{color:rgb(57, 57, 57);border-top-color:rgb(199, 199, 199);border-right-color:rgb(199, 199, 199);border-bottom-color:rgb(199, 199, 199);border-left-color:rgb(199, 199, 199);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-bar button:hover, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog button:hover{background-color:rgb(240, 240, 240);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-bar button:focus-visible, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog button:focus-visible, :where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog input:focus-visible{outline-color:rgb(62, 62, 62);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-state[data-kind="ok"]{color:rgb(68, 68, 68);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-state[data-kind="warn"]{color:rgb(63, 63, 63);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-state[data-kind="pending"]{color:rgb(70, 70, 70);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog{color:rgb(32, 32, 32);border-top-color:rgb(218, 218, 218);border-right-color:rgb(218, 218, 218);border-bottom-color:rgb(218, 218, 218);border-left-color:rgb(218, 218, 218);box-shadow:rgba(33, 33, 33, 0.2) 0px 20px 70px;}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog::backdrop{background-color:rgba(27, 27, 27, 0.43);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog-head{border-bottom-color:rgb(226, 226, 226);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog-head h2{color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog .cloud-note{color:rgb(72, 72, 72);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-form input{border-top-color:rgb(203, 203, 203);border-right-color:rgb(203, 203, 203);border-bottom-color:rgb(203, 203, 203);border-left-color:rgb(203, 203, 203);color:rgb(32, 32, 32);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog .cloud-primary{background-color:rgb(56, 56, 56);border-top-color:rgb(56, 56, 56);border-right-color:rgb(56, 56, 56);border-bottom-color:rgb(56, 56, 56);border-left-color:rgb(56, 56, 56);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-dialog .cloud-primary:hover{background-color:rgb(47, 47, 47);}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cloud-conflict{border-top-color:rgb(207, 207, 207);border-right-color:rgb(207, 207, 207);border-bottom-color:rgb(207, 207, 207);border-left-color:rgb(207, 207, 207);background-color:rgb(249, 249, 249);}
+
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) body{background:#f2f2f0;color:#222}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .card,:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .sense-panel{box-shadow:none;border-color:#cecece;border-radius:9px}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .sense-panel figure{background:#fff}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .sense-panel figure img{filter:none}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .badge,:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .pos{border:1px solid #c9c9c9;background:#eee;color:#292929}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .example-language-switch .language-radio:checked+.example-language-button{background:#dedede;border-color:#777;color:#202020}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .example-language-switch .language-radio{accent-color:#333}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .play{background:#f8f8f8;color:#303030;border:1px solid #a3a3a3}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .play:hover,:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .play[aria-pressed="true"]{background:#343434;color:#fff}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .utterance:has(.play[aria-pressed="true"]) .sentence-content .en{background:#e5e5e5;border-radius:3px;padding:2px 4px}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) header a{color:#292929!important}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .grammar,:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .cn,:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) .phrase-note{color:#4e4e4e}
+:where(html:not([data-oxford-word-theme="color"]):has(#wordStudy)) :focus-visible{outline-color:#494949!important}
+:where(html:has(#wordStudy)) #wordThemeToggle{font:600 13px/1.25 system-ui,sans-serif;padding:8px 10px;border:1px solid #999;background:#fff;color:#282828;border-radius:5px;cursor:pointer;white-space:nowrap}
+@media(max-width:650px){:where(html:has(#wordStudy)) #wordThemeToggle{font-size:12px;padding:6px 7px}:where(html:has(#wordStudy)) main>header{flex-wrap:wrap}}
