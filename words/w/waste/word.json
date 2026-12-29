@@ -2,26 +2,296 @@
   "word_id": "ox3000-waste",
   "word": "waste",
   "level": "B1",
+  "levels": [
+    "B1"
+  ],
   "part_of_speech": [
     "n., v., adj."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/weɪst/",
+  "syllables": [
+    "waste"
+  ],
+  "display_word": "waste",
+  "syllable_count": 1,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "waste-01",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "to use more time, money, or other resources than you need or in a way that is not useful",
+      "definition_zh": "浪费；白费",
+      "grammar_zh": "waste time/money/food；waste time doing something。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "蓝色自来水无人使用却一直流入水槽。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Do not waste water.",
+          "zh": "不要浪费水。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "waste water",
+              "phrase": "waste water",
+              "zh": "浪费水"
+            }
+          ]
+        },
+        {
+          "en": "We wasted an hour waiting for the bus.",
+          "zh": "我们等公交车浪费了一个小时。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She does not want to waste money on things she does not need.",
+          "zh": "她不想在不需要的东西上浪费钱。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Stop wasting time and start working.",
+          "zh": "别浪费时间了，开始工作。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "wasting time",
+              "phrase": "wasting time",
+              "zh": "浪费时间"
+            }
+          ]
+        },
+        {
+          "en": "He wasted a lot of food at dinner.",
+          "zh": "他晚饭时浪费了很多食物。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "waste-02",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "material that is no longer needed and is thrown away",
+      "definition_zh": "废物；垃圾",
+      "grammar_zh": "不可数；food waste；reduce waste。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "垃圾桶装满废纸和蓝色废瓶。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The city collects waste every week.",
+          "zh": "市政府每周收集垃圾。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We try to reduce food waste at home.",
+          "zh": "我们努力减少家里的食物浪费。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "food waste",
+              "phrase": "food waste",
+              "zh": "厨余废物／食物浪费"
+            }
+          ]
+        },
+        {
+          "en": "The factory produces a lot of waste.",
+          "zh": "工厂产生大量废物。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Put the waste in the right box.",
+          "zh": "把废物放进正确的箱子。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The waste from the kitchen is collected in the morning.",
+          "zh": "厨房的废物早上被收走。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "waste-03",
+      "pos": "n.",
+      "level": "B1",
+      "pos_zh": "名词",
+      "definition_en": "the use of time, money, or other resources without a good result",
+      "definition_zh": "浪费；白费",
+      "grammar_zh": "a waste of time/money。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "一个人看着吃不完的食物和蓝色时钟，为浪费而遗憾。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "That meeting was a waste of time.",
+          "zh": "那次会议是在浪费时间。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a waste of time",
+              "phrase": "a waste of time",
+              "zh": "浪费时间"
+            }
+          ]
+        },
+        {
+          "en": "Buying another one is a waste of money.",
+          "zh": "再买一个是浪费钱。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a waste of money",
+              "phrase": "a waste of money",
+              "zh": "浪费钱"
+            }
+          ]
+        },
+        {
+          "en": "It is a waste to throw away good food.",
+          "zh": "把好好的食物扔掉是一种浪费。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Leaving the light on all day is a waste of energy.",
+          "zh": "整天开灯是浪费能源。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a waste of energy",
+              "phrase": "a waste of energy",
+              "zh": "浪费能源"
+            }
+          ]
+        },
+        {
+          "en": "We should avoid the waste of paper at school.",
+          "zh": "我们应该避免学校里的纸张浪费。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "waste-04",
+      "pos": "adj.",
+      "level": "B1",
+      "pos_zh": "形容词",
+      "definition_en": "no longer needed or useful after something has been used or made",
+      "definition_zh": "废弃的；剩余无用的",
+      "grammar_zh": "waste material；waste paper。",
+      "illustration": "illustrations/sense_04.png",
+      "illustration_alt_zh": "工厂员工把蓝色废金属块分类，放入回收容器。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Put the waste paper in this box.",
+          "zh": "把废纸放进这个箱子。",
+          "audio": "audio/examples/sense_04_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "waste paper",
+              "phrase": "waste paper",
+              "zh": "废纸"
+            }
+          ]
+        },
+        {
+          "en": "Waste material from the factory can be used again.",
+          "zh": "工厂的废料可以再次利用。",
+          "audio": "audio/examples/sense_04_example_02.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "Waste material",
+              "phrase": "waste material",
+              "zh": "废料"
+            }
+          ]
+        },
+        {
+          "en": "The plant treats waste water.",
+          "zh": "这家工厂处理废水。",
+          "audio": "audio/examples/sense_04_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "waste water",
+              "phrase": "waste water",
+              "zh": "废水"
+            }
+          ]
+        },
+        {
+          "en": "The machine produces waste heat.",
+          "zh": "这台机器产生废热。",
+          "audio": "audio/examples/sense_04_example_04.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "waste heat",
+              "phrase": "waste heat",
+              "zh": "废热"
+            }
+          ]
+        },
+        {
+          "en": "They collected waste wood from the building site.",
+          "zh": "他们收集了建筑工地的废木材。",
+          "audio": "audio/examples/sense_04_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "waste",
+      "wastes",
+      "wasted",
+      "wasting"
+    ],
+    "note_zh": "动词表示浪费；名词表示废物或浪费；形容词用于表示废弃的。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "use",
+      "meaning_zh": "使用"
+    },
+    {
+      "word": "trash",
+      "meaning_zh": "垃圾"
+    },
+    {
+      "word": "save",
+      "meaning_zh": "节省"
+    }
+  ],
   "source_entries": [
     {
       "entry": "waste",
@@ -29,7 +299,968 @@
       "pos": "n., v., adj."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W EY1 S T. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 108,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "to": [
+        "to"
+      ],
+      "use": [
+        "use"
+      ],
+      "more": [
+        "more"
+      ],
+      "time": [
+        "time"
+      ],
+      "money": [
+        "money"
+      ],
+      "or": [
+        "or"
+      ],
+      "other": [
+        "other"
+      ],
+      "resources": [
+        "resource"
+      ],
+      "than": [
+        "than"
+      ],
+      "you": [
+        "you"
+      ],
+      "need": [
+        "need"
+      ],
+      "in": [
+        "in"
+      ],
+      "a": [
+        "a"
+      ],
+      "way": [
+        "way"
+      ],
+      "that": [
+        "that"
+      ],
+      "is": [
+        "be"
+      ],
+      "not": [
+        "not"
+      ],
+      "useful": [
+        "useful"
+      ],
+      "Do": [
+        "do"
+      ],
+      "waste": [
+        "waste"
+      ],
+      "water": [
+        "water"
+      ],
+      "We": [
+        "we"
+      ],
+      "wasted": [
+        "waste"
+      ],
+      "an": [
+        "an"
+      ],
+      "hour": [
+        "hour"
+      ],
+      "waiting": [
+        "wait"
+      ],
+      "for": [
+        "for"
+      ],
+      "the": [
+        "the"
+      ],
+      "bus": [
+        "bus"
+      ],
+      "She": [
+        "she"
+      ],
+      "does": [
+        "do"
+      ],
+      "want": [
+        "want"
+      ],
+      "on": [
+        "on"
+      ],
+      "things": [
+        "thing"
+      ],
+      "she": [
+        "she"
+      ],
+      "Stop": [
+        "stop"
+      ],
+      "wasting": [
+        "waste"
+      ],
+      "and": [
+        "and"
+      ],
+      "start": [
+        "start"
+      ],
+      "working": [
+        "working"
+      ],
+      "He": [
+        "he"
+      ],
+      "lot": [
+        "lot"
+      ],
+      "of": [
+        "of"
+      ],
+      "food": [
+        "food"
+      ],
+      "at": [
+        "at"
+      ],
+      "dinner": [
+        "dinner"
+      ],
+      "material": [
+        "material"
+      ],
+      "no": [
+        "no"
+      ],
+      "longer": [
+        "long"
+      ],
+      "needed": [
+        "need"
+      ],
+      "thrown": [
+        "throw"
+      ],
+      "away": [
+        "away"
+      ],
+      "The": [
+        "the"
+      ],
+      "city": [
+        "city"
+      ],
+      "collects": [
+        "collect"
+      ],
+      "every": [
+        "every"
+      ],
+      "week": [
+        "week"
+      ],
+      "try": [
+        "try"
+      ],
+      "reduce": [
+        "reduce"
+      ],
+      "home": [
+        "home"
+      ],
+      "factory": [
+        "factory"
+      ],
+      "produces": [
+        "produce"
+      ],
+      "Put": [
+        "put"
+      ],
+      "right": [
+        "right"
+      ],
+      "box": [
+        "box"
+      ],
+      "from": [
+        "from"
+      ],
+      "kitchen": [
+        "kitchen"
+      ],
+      "collected": [
+        "collect"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "without": [
+        "without"
+      ],
+      "good": [
+        "good"
+      ],
+      "result": [
+        "result"
+      ],
+      "That": [
+        "that"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "was": [
+        "be"
+      ],
+      "Buying": [
+        "buy"
+      ],
+      "another": [
+        "another"
+      ],
+      "one": [
+        "one"
+      ],
+      "It": [
+        "it"
+      ],
+      "throw": [
+        "throw"
+      ],
+      "Leaving": [
+        "leave"
+      ],
+      "light": [
+        "light"
+      ],
+      "all": [
+        "all"
+      ],
+      "day": [
+        "day"
+      ],
+      "energy": [
+        "energy"
+      ],
+      "should": [
+        "should"
+      ],
+      "avoid": [
+        "avoid"
+      ],
+      "paper": [
+        "paper"
+      ],
+      "school": [
+        "school"
+      ],
+      "after": [
+        "after"
+      ],
+      "something": [
+        "something"
+      ],
+      "has": [
+        "have"
+      ],
+      "been": [
+        "be"
+      ],
+      "used": [
+        "used"
+      ],
+      "made": [
+        "make"
+      ],
+      "this": [
+        "this"
+      ],
+      "Waste": [
+        "waste"
+      ],
+      "can": [
+        "can"
+      ],
+      "be": [
+        "be"
+      ],
+      "again": [
+        "again"
+      ],
+      "plant": [
+        "plant"
+      ],
+      "treats": [
+        "treat"
+      ],
+      "machine": [
+        "machine"
+      ],
+      "heat": [
+        "heat"
+      ],
+      "They": [
+        "they"
+      ],
+      "wood": [
+        "wood"
+      ],
+      "building": [
+        "building"
+      ],
+      "site": [
+        "site"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 4,
+    "illustrations_present": 4,
+    "audio_expected": 21,
+    "audio_present": 21,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"waste\", \"sense_count\": 4, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "waste",
+        "duration_sec": 0.991,
+        "peak_dbfs": -2.67,
+        "rms_dbfs": -20.95,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Do not waste water.",
+        "duration_sec": 1.588,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -16.48,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "We wasted an hour waiting for the bus.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.05,
+        "rms_dbfs": -20.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "She does not want to waste money on things she does not need.",
+        "duration_sec": 3.316,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -18.88,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "Stop wasting time and start working.",
+        "duration_sec": 2.463,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -20.8,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "He wasted a lot of food at dinner.",
+        "duration_sec": 2.143,
+        "peak_dbfs": -2.96,
+        "rms_dbfs": -18.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The city collects waste every week.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -3.09,
+        "rms_dbfs": -19.98,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "We try to reduce food waste at home.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -2.7,
+        "rms_dbfs": -19.5,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "The factory produces a lot of waste.",
+        "duration_sec": 2.399,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Put the waste in the right box.",
+        "duration_sec": 2.036,
+        "peak_dbfs": -3.14,
+        "rms_dbfs": -19.64,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "The waste from the kitchen is collected in the morning.",
+        "duration_sec": 3.124,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -20.68,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "That meeting was a waste of time.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.78,
+        "rms_dbfs": -18.37,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "Buying another one is a waste of money.",
+        "duration_sec": 2.633,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -19.59,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "It is a waste to throw away good food.",
+        "duration_sec": 2.505,
+        "peak_dbfs": -3.2,
+        "rms_dbfs": -19.41,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Leaving the light on all day is a waste of energy.",
+        "duration_sec": 3.359,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -18.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "We should avoid the waste of paper at school.",
+        "duration_sec": 2.591,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.36,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      },
+      {
+        "text": "Put the waste paper in this box.",
+        "duration_sec": 2.057,
+        "peak_dbfs": -2.94,
+        "rms_dbfs": -19.33,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_01.mp3"
+      },
+      {
+        "text": "Waste material from the factory can be used again.",
+        "duration_sec": 3.167,
+        "peak_dbfs": -3.08,
+        "rms_dbfs": -20.23,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_02.mp3"
+      },
+      {
+        "text": "The plant treats waste water.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.31,
+        "rms_dbfs": -19.81,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_03.mp3"
+      },
+      {
+        "text": "The machine produces waste heat.",
+        "duration_sec": 2.1,
+        "peak_dbfs": -2.97,
+        "rms_dbfs": -20.32,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_04.mp3"
+      },
+      {
+        "text": "They collected waste wood from the building site.",
+        "duration_sec": 2.74,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -18.78,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_04_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/w/waste/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 150396,
+          "original_sha256": "3558b3b7597b35b5e387476bdf99dea583257359e09b763b799b4227dbda6a12",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.6065,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 87821,
+          "new_sha256": "44359b825aa89a8077c0277368ec44fce934d3b907793b94ffc31aa91efdc918",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 13484,
+          "original_sha256": "71d8a246390b63ff38236407e7a9e25cfdfab3915bce054b09144990e505c3ec",
+          "duration_ms": 1588.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2684,
+          "correlation": 0.99447,
+          "rms_delta_db": -0.4322,
+          "peak": 0.71502,
+          "method": "mp3_48",
+          "new_bytes": 10172,
+          "new_sha256": "e9f7a0a41334cce1fc66049f4c28eb9aa371b3a2d42fbee05abb34b5046657e5",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "8d28167eb56177e68de3b5b7287ea5b85506b17399042d85a294104a4856663f",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.766,
+          "correlation": 0.996427,
+          "rms_delta_db": -0.4374,
+          "peak": 0.70366,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "d1ed9b889b5931c501f50deab88a7388a9aa05dad6da380dafd8127bc316575f",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 27308,
+          "original_sha256": "84aa5ade7e6edfcc33dd6953f16342243d9543b1dd6526b6fd0dda9090afebea",
+          "duration_ms": 3316.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8482,
+          "correlation": 0.99542,
+          "rms_delta_db": -0.4644,
+          "peak": 0.71548,
+          "method": "mp3_48",
+          "new_bytes": 20540,
+          "new_sha256": "387559085d7af51c40c5b98104a855aadc5ea4f4b62dd3834b639b41ca712989",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 20396,
+          "original_sha256": "aeccafcd424d49ccb892eab73983724510a602986442a7d941711708f994de3f",
+          "duration_ms": 2462.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3656,
+          "correlation": 0.996252,
+          "rms_delta_db": -0.475,
+          "peak": 0.71372,
+          "method": "mp3_48",
+          "new_bytes": 15356,
+          "new_sha256": "4eefd77ec9079d8650a414d073c0f35d5041c838b94cd84c8029a73b2a3067ab",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 17900,
+          "original_sha256": "4d9ffaa2b62876048fa870b1d6a7fb165b77552e74cefa0d3c0a5059b5eb2943",
+          "duration_ms": 2142.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8429,
+          "correlation": 0.9964,
+          "rms_delta_db": -0.4068,
+          "peak": 0.71133,
+          "method": "mp3_48",
+          "new_bytes": 13484,
+          "new_sha256": "fbf77f84701abb262a4063844ab948e2ada95ac04b0f4f51175a93618915b5a2",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 140815,
+          "original_sha256": "0c6c975cad984a2eccdb4357146c22deba9bbee8117fc85f13e8647efc09bef4",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.3407,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 80033,
+          "new_sha256": "96f48f6705bfedf667ce6928d9df3374fc5a6054901fd549a4735d4e8b61d397",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "b10d1be44386e37044825ec1b12c678a21e90fed1f03abf94cbdfb034c1e337b",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.3635,
+          "correlation": 0.994552,
+          "rms_delta_db": -0.4234,
+          "peak": 0.70039,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "669d28e3b8f311e38197868d1b7f66d76f76efcdea93080c0254b4abb2a8f0ad",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "c1f4d3c7fbdcd4500a7c26f5f749aabb4b6d81835052aa23a96624eb6bc31fd2",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8784,
+          "correlation": 0.995558,
+          "rms_delta_db": -0.4699,
+          "peak": 0.73293,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "fe0872dcbebe8bd132caf8cd110f739ff2a5e7b689cdcfc15e0ccf7f5ded334b",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "a19311d756f063f53f07dfdc19e7d4e448afe4c38d8d0c4f5be01b1c0be7a15c",
+          "duration_ms": 2398.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.089,
+          "correlation": 0.996814,
+          "rms_delta_db": -0.4383,
+          "peak": 0.70568,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "61f8babcbf40b6f8920d24ac6ff8c3b940b77f23afa2fec7c5c833e513147623",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16940,
+          "original_sha256": "538234469695a6377d96e9963d655527416b7bcbfda7484b3c7a3e62c3626450",
+          "duration_ms": 2036.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1214,
+          "correlation": 0.996889,
+          "rms_delta_db": -0.4374,
+          "peak": 0.69631,
+          "method": "mp3_48",
+          "new_bytes": 12764,
+          "new_sha256": "bbaf356f07f63daa390a1f18ce7bcfbc9d630ac993cb3c5e7727a75781b169f5",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 25772,
+          "original_sha256": "77823613d3a2aae3e0dd8eb8373e5cbf1697724f5bcf1c6cb38802e625e3110a",
+          "duration_ms": 3124.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2634,
+          "correlation": 0.995962,
+          "rms_delta_db": -0.4532,
+          "peak": 0.68602,
+          "method": "mp3_48",
+          "new_bytes": 19388,
+          "new_sha256": "6762f95403012d5b18dd2a8e6b524d978cd57ea43377eb2003ad51d2e9f32ccb",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 207670,
+          "original_sha256": "282e397c00245df06a25339617d5e7e1ecfa58adabf9e462b02753a7a2f25762",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.7781,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 117087,
+          "new_sha256": "b4b7d614df3b38b9401bfd014fd255c3529c439ac64423ab586e03cc2e58a54a",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "898a65eb3ba4b4e24bf7e30746a1781e741ded5f001b38721c8d965bc59afb3f",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.9529,
+          "correlation": 0.996751,
+          "rms_delta_db": -0.4493,
+          "peak": 0.72607,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "972ed362fa2bfc4405c445a0fc1713234699dad9b5011daa8fa63e3a6b65760f",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 21740,
+          "original_sha256": "dd0d153174f3429e69d90d3bb88d791960c7fb89ff34d36de90ef7132ae84c90",
+          "duration_ms": 2633.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.8655,
+          "correlation": 0.995377,
+          "rms_delta_db": -0.4589,
+          "peak": 0.7058,
+          "method": "mp3_48",
+          "new_bytes": 16364,
+          "new_sha256": "282fca2d6bac7540a068657b467433a79a437fadad7d739d06387b62e20cb80d",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 20780,
+          "original_sha256": "15a97043518e5d16636bc1ae33131655a11b95e8ebd13022971c0d03b78f0591",
+          "duration_ms": 2505.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9413,
+          "correlation": 0.995647,
+          "rms_delta_db": -0.4779,
+          "peak": 0.69178,
+          "method": "mp3_48",
+          "new_bytes": 15644,
+          "new_sha256": "9025792f3026c9dd6fa1d5cb2de8dc74599b64a8c777b2b817f7d7d94a44adce",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 27500,
+          "original_sha256": "5042ecfe6f7f2472a6c469944cb0f951761060e05f6d283bc7655cdbf7e4cb88",
+          "duration_ms": 3358.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3937,
+          "correlation": 0.996144,
+          "rms_delta_db": -0.4642,
+          "peak": 0.71612,
+          "method": "mp3_48",
+          "new_bytes": 20684,
+          "new_sha256": "96961387cb87f027c08bedb17915874a4c5729d02b127528f08493f4b6af7f0c",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 21356,
+          "original_sha256": "93f4f7b3b7dd1564da717e9059ac8a50b39aeafd370ba43df219b9dffcad5009",
+          "duration_ms": 2590.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9974,
+          "correlation": 0.995547,
+          "rms_delta_db": -0.4408,
+          "peak": 0.70291,
+          "method": "mp3_48",
+          "new_bytes": 16076,
+          "new_sha256": "70b37740e2e0291d72d329263f5d4b0fb2604c539ea9869540d9e48db35899a0",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/illustrations/sense_04.png",
+          "type": "image",
+          "original_bytes": 220430,
+          "original_sha256": "40c1457d3106e73e8e879d4e56f776e984d69a44298c6d177d4d8f8ff32c9306",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 48.9205,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 116917,
+          "new_sha256": "14b690c2ca46d5ad04565bfb63a0ea8d6e7b83be5a8ad21c8fb87ab3c41c98e4",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_04_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17132,
+          "original_sha256": "2686b3fe3583a933f3c2274039845636beb2a8f1aa34414bdb0526f3bdab54df",
+          "duration_ms": 2057.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8995,
+          "correlation": 0.996787,
+          "rms_delta_db": -0.4562,
+          "peak": 0.71264,
+          "method": "mp3_48",
+          "new_bytes": 12908,
+          "new_sha256": "9ed013c82ff90d249601e0bf49d73fd4fbacdc3c64098240a07f74719fb1659a",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_04_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 25964,
+          "original_sha256": "7b1f6d6eaee4a008d81687833330d49aacb81427ad566eb185185bdad37527fa",
+          "duration_ms": 3166.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5568,
+          "correlation": 0.996211,
+          "rms_delta_db": -0.4341,
+          "peak": 0.70185,
+          "method": "mp3_48",
+          "new_bytes": 19532,
+          "new_sha256": "be7ccf07e0d4a1d4c0d790d7ef61198cab59a7d5357532e4d9e1a56a766107a2",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_04_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "45874a581e7ebc6f06e842c3bd363225de4444cee7fc7056752420678165ff5c",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.393,
+          "correlation": 0.994953,
+          "rms_delta_db": -0.4823,
+          "peak": 0.68287,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "c6631264ebb1c2421bd3b25fcb3ce1b7d3c8779bb4559be2cc5533cd9847e6aa",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_04_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17516,
+          "original_sha256": "f60a79e2426bf2d7294dcedc737caeba218ab60c336f8248fd98de5589924d1f",
+          "duration_ms": 2100.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5857,
+          "correlation": 0.996385,
+          "rms_delta_db": -0.4522,
+          "peak": 0.71014,
+          "method": "mp3_48",
+          "new_bytes": 13196,
+          "new_sha256": "194a2164fad60337ce295837d945b647df8d3cf21c7df121c5fb8ddc925b4547",
+          "changed": true
+        },
+        {
+          "path": "words/w/waste/audio/examples/sense_04_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 22700,
+          "original_sha256": "1684986c9fa120b73d31d5350731aedfc4591f8b4041aaef282a8cbcefc834e2",
+          "duration_ms": 2740.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0287,
+          "correlation": 0.99577,
+          "rms_delta_db": -0.4774,
+          "peak": 0.71652,
+          "method": "mp3_48",
+          "new_bytes": 17084,
+          "new_sha256": "211d1c24d7d4324d27c2c8d135cee35e7ab922aea9f01fe94a8b1406e410aa7e",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

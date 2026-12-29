@@ -2,27 +2,224 @@
   "word_id": "ox3000-water",
   "word": "water",
   "level": "A1",
+  "levels": [
+    "A1",
+    "B1"
+  ],
   "part_of_speech": [
     "n.",
     "v."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈwɔtər/",
+  "syllables": [
+    "wa",
+    "ter"
+  ],
+  "display_word": "water",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "water-01",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "the clear liquid that people, animals, and plants need to live",
+      "definition_zh": "水",
+      "grammar_zh": "不可数；a glass of water；drink water。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "透明玻璃杯装有蓝色水，旁边放着水壶。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Can I have a glass of water?",
+          "zh": "我能喝一杯水吗？",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "a glass of water",
+              "phrase": "a glass of water",
+              "zh": "一杯水"
+            }
+          ]
+        },
+        {
+          "en": "Drink plenty of water on hot days.",
+          "zh": "天热时要多喝水。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The water in the lake is cold.",
+          "zh": "湖里的水很冷。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "She added a little water to the soup.",
+          "zh": "她在汤里加了一点水。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Wash the fruit with clean water.",
+          "zh": "用干净的水洗水果。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "clean water",
+              "phrase": "clean water",
+              "zh": "干净的水"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "water-02",
+      "pos": "n.",
+      "level": "A1",
+      "pos_zh": "名词",
+      "definition_en": "an area of a sea, lake, or river",
+      "definition_zh": "水域；水面",
+      "grammar_zh": "the water；常用复数 waters 表示某地区的水域。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "小船在蓝色海面航行，远处有海岸。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The boat moved slowly across the water.",
+          "zh": "小船缓慢地驶过水面。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The boys jumped into the water.",
+          "zh": "男孩们跳进水里。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "We could see fish in the clear water.",
+          "zh": "我们在清澈的水里可以看到鱼。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Many ships pass through these waters.",
+          "zh": "许多船只经过这片水域。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They stayed in shallow water near the beach.",
+          "zh": "他们待在海滩附近的浅水区。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "shallow water",
+              "phrase": "shallow water",
+              "zh": "浅水区"
+            }
+          ]
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "water-03",
+      "pos": "v.",
+      "level": "B1",
+      "pos_zh": "动词",
+      "definition_en": "to give water to plants or the ground",
+      "definition_zh": "给……浇水",
+      "grammar_zh": "water plants；water the garden。",
+      "illustration": "illustrations/sense_03.png",
+      "illustration_alt_zh": "园丁用蓝色浇水壶给植物浇水。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "Please water the plants every morning.",
+          "zh": "请每天早上给植物浇水。",
+          "audio": "audio/examples/sense_03_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "water the plants",
+              "phrase": "water the plants",
+              "zh": "给植物浇水"
+            }
+          ]
+        },
+        {
+          "en": "She watered the flowers before work.",
+          "zh": "她上班前给花浇了水。",
+          "audio": "audio/examples/sense_03_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He waters the garden when it is dry.",
+          "zh": "花园很干时他就浇水。",
+          "audio": "audio/examples/sense_03_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "waters the garden",
+              "phrase": "waters the garden",
+              "zh": "给花园浇水"
+            }
+          ]
+        },
+        {
+          "en": "Do not water the tree too much.",
+          "zh": "不要给树浇太多水。",
+          "audio": "audio/examples/sense_03_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "I am watering the vegetables outside.",
+          "zh": "我正在外面给蔬菜浇水。",
+          "audio": "audio/examples/sense_03_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "water",
+      "waters",
+      "watered",
+      "watering"
+    ],
+    "note_zh": "名词表示水或水域；动词表示浇水。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "rain",
+      "meaning_zh": "雨"
+    },
+    {
+      "word": "river",
+      "meaning_zh": "河流"
+    },
+    {
+      "word": "drink",
+      "meaning_zh": "饮用"
+    }
+  ],
   "source_entries": [
     {
       "entry": "water",
@@ -35,7 +232,753 @@
       "pos": "v."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): W AO1 T ER0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 86,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "the": [
+        "the"
+      ],
+      "clear": [
+        "clear"
+      ],
+      "liquid": [
+        "liquid"
+      ],
+      "that": [
+        "that"
+      ],
+      "people": [
+        "people"
+      ],
+      "animals": [
+        "animal"
+      ],
+      "and": [
+        "and"
+      ],
+      "plants": [
+        "plant"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "live": [
+        "live"
+      ],
+      "Can": [
+        "can"
+      ],
+      "I": [
+        "i"
+      ],
+      "have": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "glass": [
+        "glass"
+      ],
+      "of": [
+        "of"
+      ],
+      "water": [
+        "water"
+      ],
+      "Drink": [
+        "drink"
+      ],
+      "plenty": [
+        "plenty"
+      ],
+      "on": [
+        "on"
+      ],
+      "hot": [
+        "hot"
+      ],
+      "days": [
+        "day"
+      ],
+      "The": [
+        "the"
+      ],
+      "in": [
+        "in"
+      ],
+      "lake": [
+        "lake"
+      ],
+      "is": [
+        "be"
+      ],
+      "cold": [
+        "cold"
+      ],
+      "She": [
+        "she"
+      ],
+      "added": [
+        "add"
+      ],
+      "little": [
+        "little"
+      ],
+      "soup": [
+        "soup"
+      ],
+      "Wash": [
+        "wash"
+      ],
+      "fruit": [
+        "fruit"
+      ],
+      "with": [
+        "with"
+      ],
+      "clean": [
+        "clean"
+      ],
+      "an": [
+        "an"
+      ],
+      "area": [
+        "area"
+      ],
+      "sea": [
+        "sea"
+      ],
+      "or": [
+        "or"
+      ],
+      "river": [
+        "river"
+      ],
+      "boat": [
+        "boat"
+      ],
+      "moved": [
+        "move"
+      ],
+      "slowly": [
+        "slowly"
+      ],
+      "across": [
+        "across"
+      ],
+      "boys": [
+        "boy"
+      ],
+      "jumped": [
+        "jump"
+      ],
+      "into": [
+        "into"
+      ],
+      "We": [
+        "we"
+      ],
+      "could": [
+        "could"
+      ],
+      "see": [
+        "see"
+      ],
+      "fish": [
+        "fish"
+      ],
+      "Many": [
+        "many"
+      ],
+      "ships": [
+        "ship"
+      ],
+      "pass": [
+        "pass"
+      ],
+      "through": [
+        "through"
+      ],
+      "these": [
+        "this"
+      ],
+      "waters": [
+        "water"
+      ],
+      "They": [
+        "they"
+      ],
+      "stayed": [
+        "stay"
+      ],
+      "shallow": [
+        "shallow"
+      ],
+      "near": [
+        "near"
+      ],
+      "beach": [
+        "beach"
+      ],
+      "give": [
+        "give"
+      ],
+      "ground": [
+        "ground"
+      ],
+      "Please": [
+        "please"
+      ],
+      "every": [
+        "every"
+      ],
+      "morning": [
+        "morning"
+      ],
+      "watered": [
+        "water"
+      ],
+      "flowers": [
+        "flower"
+      ],
+      "before": [
+        "before"
+      ],
+      "work": [
+        "work"
+      ],
+      "He": [
+        "he"
+      ],
+      "garden": [
+        "garden"
+      ],
+      "when": [
+        "when"
+      ],
+      "it": [
+        "it"
+      ],
+      "dry": [
+        "dry"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "tree": [
+        "tree"
+      ],
+      "too": [
+        "too"
+      ],
+      "much": [
+        "much"
+      ],
+      "am": [
+        "be"
+      ],
+      "watering": [
+        "water"
+      ],
+      "vegetables": [
+        "vegetable"
+      ],
+      "outside": [
+        "outside"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 3,
+    "illustrations_present": 3,
+    "audio_expected": 16,
+    "audio_present": 16,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"water\", \"sense_count\": 3, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "water",
+        "duration_sec": 1.055,
+        "peak_dbfs": -2.51,
+        "rms_dbfs": -19.77,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "Can I have a glass of water?",
+        "duration_sec": 1.887,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "Drink plenty of water on hot days.",
+        "duration_sec": 2.292,
+        "peak_dbfs": -3.27,
+        "rms_dbfs": -19.07,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "The water in the lake is cold.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -17.57,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "She added a little water to the soup.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -23.39,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Wash the fruit with clean water.",
+        "duration_sec": 1.972,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -19.02,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "The boat moved slowly across the water.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -3.28,
+        "rms_dbfs": -19.2,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The boys jumped into the water.",
+        "duration_sec": 2.164,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -21.11,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "We could see fish in the clear water.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -2.61,
+        "rms_dbfs": -19.65,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Many ships pass through these waters.",
+        "duration_sec": 2.207,
+        "peak_dbfs": -2.9,
+        "rms_dbfs": -17.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "They stayed in shallow water near the beach.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -2.72,
+        "rms_dbfs": -18.89,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      },
+      {
+        "text": "Please water the plants every morning.",
+        "duration_sec": 2.249,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -20.14,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_01.mp3"
+      },
+      {
+        "text": "She watered the flowers before work.",
+        "duration_sec": 2.121,
+        "peak_dbfs": -3.01,
+        "rms_dbfs": -18.72,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_02.mp3"
+      },
+      {
+        "text": "He waters the garden when it is dry.",
+        "duration_sec": 2.42,
+        "peak_dbfs": -3.06,
+        "rms_dbfs": -19.86,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_03.mp3"
+      },
+      {
+        "text": "Do not water the tree too much.",
+        "duration_sec": 1.929,
+        "peak_dbfs": -2.93,
+        "rms_dbfs": -18.15,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_04.mp3"
+      },
+      {
+        "text": "I am watering the vegetables outside.",
+        "duration_sec": 2.527,
+        "peak_dbfs": -2.98,
+        "rms_dbfs": -22.7,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_03_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/w/water/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 159618,
+          "original_sha256": "2141355f8c5cc7bf04e86472ecd4d719570820b257a1b31a117fcbd20635cbff",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.4772,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 100857,
+          "new_sha256": "cfb2c5f4b59a39db73007d6e8f4e245f132d6402454bb5073415602a924a2c5b",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "226fbd8666a4e563a67059db620bed744440cb28ecdd17dc4bb2a49ece4cb26d",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0402,
+          "correlation": 0.996742,
+          "rms_delta_db": -0.4401,
+          "peak": 0.71728,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "76f2a0782c4b4a8a9996a6c299d5deb5728f955cc5b1586aa0e53902b95a1a9e",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19052,
+          "original_sha256": "c3bfd0b5aa0895b76563fe4963b9512a317294b1d1f7926fc4a12b76c915da70",
+          "duration_ms": 2292.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4814,
+          "correlation": 0.997238,
+          "rms_delta_db": -0.4415,
+          "peak": 0.68625,
+          "method": "mp3_48",
+          "new_bytes": 14348,
+          "new_sha256": "d722fdd96e52d12c3c93e0b856e6dae8de1be59d32eeeea29dfa19895711d98b",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "8ffe8bc45b31fc956d3ea615a1dea3635237a4c0d0be337cd98aa7fe4251d9e5",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6646,
+          "correlation": 0.9965,
+          "rms_delta_db": -0.4624,
+          "peak": 0.7098,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "89b2770c0bb3a9059ab75dd569bfa2eabf06afdeafe38e4b3916a99fb211676f",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "1943a540d5ce14a2810fddc1a93f6eabd23b8d1c96daeb8ea1281b0cc2b88fc8",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 18.8823,
+          "correlation": 0.993773,
+          "rms_delta_db": -0.4467,
+          "peak": 0.70931,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "3dd46090cbb1bf1ca4863a2067fb20660ad1dfd63ee48faa397a67bf67654e2b",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 16556,
+          "original_sha256": "05c3a48253c8c5e3d1a41d66f59a7db3e57f4c0771baedded437de6076e973f9",
+          "duration_ms": 1972.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5808,
+          "correlation": 0.996316,
+          "rms_delta_db": -0.4423,
+          "peak": 0.70765,
+          "method": "mp3_48",
+          "new_bytes": 12476,
+          "new_sha256": "da474137d6d4e9ad0ce985963cdaff786653f536bf11929dae7ebe80e2472358",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 184457,
+          "original_sha256": "6fe82cca2ad78ab246065af18eec182592f211a6247a5ce13638ca18662ad70e",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 49.4137,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 111997,
+          "new_sha256": "465609ebd1d80bcf75c8b5c99bfcb84ad36e5958c453a3189b04aa78c331796f",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 20012,
+          "original_sha256": "ad035ebb39f6dce946b7ed05d52c3beca167a94303828747a9ce8032a6c8545a",
+          "duration_ms": 2420.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9188,
+          "correlation": 0.995797,
+          "rms_delta_db": -0.4973,
+          "peak": 0.68573,
+          "method": "mp3_48",
+          "new_bytes": 15068,
+          "new_sha256": "8275bbadbdb98ab799fca89e2c788cfdaac82d146ddbce57e3e2f0849822a0a6",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18092,
+          "original_sha256": "22f7e9234e2b6a16037c403d6573b03d9d4390cb600b3409c928d645985b8dbe",
+          "duration_ms": 2164.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.6879,
+          "correlation": 0.996371,
+          "rms_delta_db": -0.4343,
+          "peak": 0.71649,
+          "method": "mp3_48",
+          "new_bytes": 13628,
+          "new_sha256": "7c9b9e4a604bc5addd936d34ac81128f81d213fb73120a3c6e8bc1460cff11c2",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "84f0be2ed4ea9dfab68a00d06069693b8ac83495b87960c7a302ff67218205f7",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7546,
+          "correlation": 0.995376,
+          "rms_delta_db": -0.4572,
+          "peak": 0.74017,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "9a3eab3d9e104b3a775b50912926de36b4ac0f35263ba53ac186a75f8947ab86",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 18284,
+          "original_sha256": "cd9f666614ecf1b8c332975172d458b9cb3900cfa568751be5666de4ae5433d9",
+          "duration_ms": 2206.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.2911,
+          "correlation": 0.997174,
+          "rms_delta_db": -0.4553,
+          "peak": 0.71624,
+          "method": "mp3_48",
+          "new_bytes": 13772,
+          "new_sha256": "d956c334ad90c3a1dd4f11595f6de840b466ea33a4a2a1217ab22ef7ccaaf30f",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "c22d27c600ff8e0c9d800fb90c007a239bb255db1cb7a8b494ad8ec20d3f1201",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.4013,
+          "correlation": 0.995821,
+          "rms_delta_db": -0.4144,
+          "peak": 0.73097,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "8fe24d4091256c24f17e3bd519cbd0cb68cb01c25df0de6b1e04caefd8fe5d58",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/illustrations/sense_03.png",
+          "type": "image",
+          "original_bytes": 141536,
+          "original_sha256": "6aa1aeb8895ffe6acedc8b3ab96cbada3599428838e9f552d0bf8d4e6683687b",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 51.5443,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 79784,
+          "new_sha256": "9e9f4079b05e30caa5edaaa3a26fe0d5b4143b0d5398a9c3c1aa11944516e1c0",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_03_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 18668,
+          "original_sha256": "3b0526c9daaa9ec740ec8e3af1cc953cecf10d69a131aab9d59d9ae5e93f72d4",
+          "duration_ms": 2249.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.923,
+          "correlation": 0.997609,
+          "rms_delta_db": -0.4368,
+          "peak": 0.70274,
+          "method": "mp3_48",
+          "new_bytes": 14060,
+          "new_sha256": "83da78b2ff0b669046bdab8fb3ece7240676dcc3026862aa38ccfe203feacdd8",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_03_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 17708,
+          "original_sha256": "22d352654277685a5a2d13149e4d56e252acc0fb713672de499b59bde616f6d7",
+          "duration_ms": 2121.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.8687,
+          "correlation": 0.996604,
+          "rms_delta_db": -0.4417,
+          "peak": 0.70753,
+          "method": "mp3_48",
+          "new_bytes": 13340,
+          "new_sha256": "127358fe496251111626ac9de3f7dcb74f8d3aebfb511d31a488fa135700959d",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_03_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 20012,
+          "original_sha256": "69ed3e6cf34f6b17f6bf7be35ce913a4ce0767d93aa883a8194daf5bc29edd53",
+          "duration_ms": 2420.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.7785,
+          "correlation": 0.996537,
+          "rms_delta_db": -0.448,
+          "peak": 0.70327,
+          "method": "mp3_48",
+          "new_bytes": 15068,
+          "new_sha256": "0a0f8370fdfee2db573d2c2c95b2e8b7400af46e61450628dc0f451e698255e4",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_03_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 16172,
+          "original_sha256": "a3e828b92561cd9ef19eb3aef3720f497565e7311f7b5a6624e4657c79c1cc59",
+          "duration_ms": 1929.333,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1137,
+          "correlation": 0.996843,
+          "rms_delta_db": -0.4297,
+          "peak": 0.7133,
+          "method": "mp3_48",
+          "new_bytes": 12188,
+          "new_sha256": "6c36f29234efaebe376d58170ed656e7f6f7d3f86499ccba2373547262de6f32",
+          "changed": true
+        },
+        {
+          "path": "words/w/water/audio/examples/sense_03_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 20972,
+          "original_sha256": "068bf38a1df41b9f1e0c8a824c633522422f1d7c1277525de4d00878cd9f5444",
+          "duration_ms": 2526.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.9905,
+          "correlation": 0.995177,
+          "rms_delta_db": -0.3971,
+          "peak": 0.70984,
+          "method": "mp3_48",
+          "new_bytes": 15788,
+          "new_sha256": "f6c8bb4e3001359fc29a85096dd1560d22d35456d40b5ab6ad3ddbfe8fd67e15",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",

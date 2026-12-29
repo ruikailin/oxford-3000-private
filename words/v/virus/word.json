@@ -2,26 +2,163 @@
   "word_id": "ox3000-virus",
   "word": "virus",
   "level": "A2",
+  "levels": [
+    "A2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈvaɪrəs/",
+  "syllables": [
+    "vi",
+    "rus"
+  ],
+  "display_word": "virus",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "virus-01",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "something very small that enters living cells and can cause disease",
+      "definition_zh": "病毒",
+      "grammar_zh": "可数；catch a virus；a virus spreads。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "生病的人用纸巾捂住咳嗽的嘴，旁边示意蓝色病毒颗粒。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "The doctor said I had a virus.",
+          "zh": "医生说我感染了病毒。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "The virus spread quickly through the school.",
+          "zh": "病毒迅速在学校传播开来。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Many people caught the same virus.",
+          "zh": "很多人感染了同一种病毒。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "caught the same virus",
+              "phrase": "caught the same virus",
+              "zh": "感染同一种病毒"
+            }
+          ]
+        },
+        {
+          "en": "A virus can make some people very sick.",
+          "zh": "病毒可能使一些人病得很重。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "Washing your hands can help stop a virus from spreading.",
+          "zh": "洗手有助于阻止某些病毒的传播。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    },
+    {
+      "sense_id": "virus-02",
+      "pos": "n.",
+      "level": "A2",
+      "pos_zh": "名词",
+      "definition_en": "a computer program that can copy itself and cause damage to computer files or systems",
+      "definition_zh": "电脑病毒",
+      "grammar_zh": "computer virus；a virus on a computer。",
+      "illustration": "illustrations/sense_02.png",
+      "illustration_alt_zh": "笔记本电脑屏幕显示蓝色病毒警告图标，使用者担忧。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "My computer has a virus.",
+          "zh": "我的电脑感染了病毒。",
+          "audio": "audio/examples/sense_02_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "has a virus",
+              "phrase": "has a virus",
+              "zh": "感染病毒"
+            }
+          ]
+        },
+        {
+          "en": "The virus damaged some of our files.",
+          "zh": "病毒损坏了我们的一些文件。",
+          "audio": "audio/examples/sense_02_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "A computer virus caused the problem.",
+          "zh": "电脑病毒导致了这个问题。",
+          "audio": "audio/examples/sense_02_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "computer virus",
+              "phrase": "computer virus",
+              "zh": "电脑病毒"
+            }
+          ]
+        },
+        {
+          "en": "Do not open an unknown file that may contain a virus.",
+          "zh": "不要打开可能含有病毒的不明文件。",
+          "audio": "audio/examples/sense_02_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "He used a program to remove the virus.",
+          "zh": "他使用一个程序清除了病毒。",
+          "audio": "audio/examples/sense_02_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "virus",
+      "viruses"
+    ],
+    "note_zh": "可数名词；表示病毒，也可指电脑病毒。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "infection",
+      "meaning_zh": "感染"
+    },
+    {
+      "word": "disease",
+      "meaning_zh": "疾病"
+    },
+    {
+      "word": "computer",
+      "meaning_zh": "电脑"
+    }
+  ],
   "source_entries": [
     {
       "entry": "virus",
@@ -29,7 +166,541 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): V AY1 R AH0 S. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 65,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "something": [
+        "something"
+      ],
+      "very": [
+        "very"
+      ],
+      "small": [
+        "small"
+      ],
+      "that": [
+        "that"
+      ],
+      "enters": [
+        "enter"
+      ],
+      "living": [
+        "living"
+      ],
+      "cells": [
+        "cell"
+      ],
+      "and": [
+        "and"
+      ],
+      "can": [
+        "can"
+      ],
+      "cause": [
+        "cause"
+      ],
+      "disease": [
+        "disease"
+      ],
+      "The": [
+        "the"
+      ],
+      "doctor": [
+        "doctor"
+      ],
+      "said": [
+        "say"
+      ],
+      "I": [
+        "i"
+      ],
+      "had": [
+        "have"
+      ],
+      "a": [
+        "a"
+      ],
+      "virus": [
+        "virus"
+      ],
+      "spread": [
+        "spread"
+      ],
+      "quickly": [
+        "quickly"
+      ],
+      "through": [
+        "through"
+      ],
+      "the": [
+        "the"
+      ],
+      "school": [
+        "school"
+      ],
+      "Many": [
+        "many"
+      ],
+      "people": [
+        "people"
+      ],
+      "caught": [
+        "catch"
+      ],
+      "same": [
+        "same"
+      ],
+      "A": [
+        "a"
+      ],
+      "make": [
+        "make"
+      ],
+      "some": [
+        "some"
+      ],
+      "sick": [
+        "sick"
+      ],
+      "Washing": [
+        "washing"
+      ],
+      "your": [
+        "your"
+      ],
+      "hands": [
+        "hand"
+      ],
+      "help": [
+        "help"
+      ],
+      "stop": [
+        "stop"
+      ],
+      "from": [
+        "from"
+      ],
+      "spreading": [
+        "spread"
+      ],
+      "computer": [
+        "computer"
+      ],
+      "program": [
+        "program"
+      ],
+      "copy": [
+        "copy"
+      ],
+      "itself": [
+        "itself"
+      ],
+      "damage": [
+        "damage"
+      ],
+      "to": [
+        "to"
+      ],
+      "files": [
+        "file"
+      ],
+      "or": [
+        "or"
+      ],
+      "systems": [
+        "system"
+      ],
+      "My": [
+        "my"
+      ],
+      "has": [
+        "have"
+      ],
+      "damaged": [
+        "damage"
+      ],
+      "of": [
+        "of"
+      ],
+      "our": [
+        "our"
+      ],
+      "caused": [
+        "cause"
+      ],
+      "problem": [
+        "problem"
+      ],
+      "Do": [
+        "do"
+      ],
+      "not": [
+        "not"
+      ],
+      "open": [
+        "open"
+      ],
+      "an": [
+        "an"
+      ],
+      "unknown": [
+        "unknown"
+      ],
+      "file": [
+        "file"
+      ],
+      "may": [
+        "may"
+      ],
+      "contain": [
+        "contain"
+      ],
+      "He": [
+        "he"
+      ],
+      "used": [
+        "used"
+      ],
+      "remove": [
+        "remove"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 2,
+    "illustrations_present": 2,
+    "audio_expected": 11,
+    "audio_present": 11,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"virus\", \"sense_count\": 2, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "virus",
+        "duration_sec": 1.161,
+        "peak_dbfs": -2.59,
+        "rms_dbfs": -21.66,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "The doctor said I had a virus.",
+        "duration_sec": 2.079,
+        "peak_dbfs": -3.21,
+        "rms_dbfs": -21.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The virus spread quickly through the school.",
+        "duration_sec": 2.271,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -20.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "Many people caught the same virus.",
+        "duration_sec": 2.228,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -19.54,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "A virus can make some people very sick.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -2.86,
+        "rms_dbfs": -20.34,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "Washing your hands can help stop a virus from spreading.",
+        "duration_sec": 3.423,
+        "peak_dbfs": -2.89,
+        "rms_dbfs": -20.06,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      },
+      {
+        "text": "My computer has a virus.",
+        "duration_sec": 1.887,
+        "peak_dbfs": -3.12,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_01.mp3"
+      },
+      {
+        "text": "The virus damaged some of our files.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.04,
+        "rms_dbfs": -21.63,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_02.mp3"
+      },
+      {
+        "text": "A computer virus caused the problem.",
+        "duration_sec": 2.378,
+        "peak_dbfs": -3.11,
+        "rms_dbfs": -20.85,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_03.mp3"
+      },
+      {
+        "text": "Do not open an unknown file that may contain a virus.",
+        "duration_sec": 3.828,
+        "peak_dbfs": -3.03,
+        "rms_dbfs": -18.29,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_04.mp3"
+      },
+      {
+        "text": "He used a program to remove the virus.",
+        "duration_sec": 2.676,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -19.46,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_02_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/v/virus/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 194638,
+          "original_sha256": "b914a80d6f12bf5bc59cbcc92181ed2fa6703e75c3bf808565b37c47cbe85b99",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.5298,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 113437,
+          "new_sha256": "f91a5822a3290ca116e97c264522c0f3319006772f044ab7b9204622faf2afc5",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 17324,
+          "original_sha256": "417b4527083a0c4b6ac08327779d4a9e14919b3b5430ba37493a22c33f9b4b68",
+          "duration_ms": 2078.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.0763,
+          "correlation": 0.99569,
+          "rms_delta_db": -0.4515,
+          "peak": 0.69085,
+          "method": "mp3_48",
+          "new_bytes": 13052,
+          "new_sha256": "bd2c1dcb39c19435689732fa3ddb93c1d890702f5bc206e0dfd04f056968a0f3",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 18860,
+          "original_sha256": "60a8890534de98114e2155bd86692475a1344f734980002b901a8f3aff47052c",
+          "duration_ms": 2270.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.2703,
+          "correlation": 0.994301,
+          "rms_delta_db": -0.4055,
+          "peak": 0.70451,
+          "method": "mp3_48",
+          "new_bytes": 14204,
+          "new_sha256": "cb8df75edb1dd7bcf8efdb4a09f8fac967c705ad680a9818dded560c0727a91c",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 18476,
+          "original_sha256": "230fe4b5201e066feb3ca62ebff40e42a5e044229d037097679430a92c86379e",
+          "duration_ms": 2228.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.3279,
+          "correlation": 0.996111,
+          "rms_delta_db": -0.4623,
+          "peak": 0.70013,
+          "method": "mp3_48",
+          "new_bytes": 13916,
+          "new_sha256": "54940faddc387f15d1fb32c08c27bd314074584a111be334bc96d49234f9e6a3",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "b49278a8b85992b21d7de008b5c0b04e8510d196ba1c6776c20d6d113fffe3aa",
+          "duration_ms": 2548.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.2961,
+          "correlation": 0.995964,
+          "rms_delta_db": -0.4491,
+          "peak": 0.71952,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "4034ee675f69ac504b729e2dc2c6625e96923fc79d796e90960fe54bcd53b1af",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 28076,
+          "original_sha256": "70b70ab2efec92e6165c17de25d7f0847ebccd5010d43361ecf5812dd893c2f3",
+          "duration_ms": 3422.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1486,
+          "correlation": 0.995761,
+          "rms_delta_db": -0.454,
+          "peak": 0.71735,
+          "method": "mp3_48",
+          "new_bytes": 21116,
+          "new_sha256": "f4503453c63058306a423256f1c15dd413828105d81306ef6a6299374b7ae1d2",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/illustrations/sense_02.png",
+          "type": "image",
+          "original_bytes": 191587,
+          "original_sha256": "5c69a1284df156e5794aa7b197f1d50e5d19ff281be283133162c7d83be9d6be",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 50.0333,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 114912,
+          "new_sha256": "1ff14067e820eeed450e0cd10772bc30018ce30c08482ff42cab7d312274ae85",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/audio/examples/sense_02_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 15788,
+          "original_sha256": "8d1bba42c103f730faf926e7c8ed8598a3a196d0bf0b25d2e454d18671fa1bc6",
+          "duration_ms": 1886.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.5439,
+          "correlation": 0.996335,
+          "rms_delta_db": -0.4577,
+          "peak": 0.69811,
+          "method": "mp3_48",
+          "new_bytes": 11900,
+          "new_sha256": "d652d079271e662721443e7d8d251440cc94389ab783e0cf48fd4e62c5ac1ee0",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/audio/examples/sense_02_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "2153af1bb10a27ee97edf3ba7973a113119c0e2827963f98bafaf6018e66ee81",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.4545,
+          "correlation": 0.997199,
+          "rms_delta_db": -0.4375,
+          "peak": 0.70488,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "51543ffae0bf5345acc1ad14074a2c451ade91522202055a43cf2bb9b7224341",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/audio/examples/sense_02_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 19820,
+          "original_sha256": "2ccb507940a0bdaf5a5dee97cacc2691dfa541f6b2575f6e68be8cf117f4de0e",
+          "duration_ms": 2377.958,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3607,
+          "correlation": 0.99698,
+          "rms_delta_db": -0.4133,
+          "peak": 0.69884,
+          "method": "mp3_48",
+          "new_bytes": 14924,
+          "new_sha256": "3b542f092b1621d0d770604617b3b6023759dec55c55da9d6d182ef300525ab7",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/audio/examples/sense_02_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 31340,
+          "original_sha256": "b8a78987edbff734f9bf85317f42a46d2dd89e19cb50855beb828fb234a35954",
+          "duration_ms": 3828.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.0247,
+          "correlation": 0.996673,
+          "rms_delta_db": -0.4282,
+          "peak": 0.70558,
+          "method": "mp3_48",
+          "new_bytes": 23564,
+          "new_sha256": "95b7623e911de1b49c2eef06088d483080288b88e767dce8b93ee40e418a361b",
+          "changed": true
+        },
+        {
+          "path": "words/v/virus/audio/examples/sense_02_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 22124,
+          "original_sha256": "066bcc1d30c154eb294618d06e45ce0608a80fc2ab02a68372938f307791a78b",
+          "duration_ms": 2676.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.3708,
+          "correlation": 0.997094,
+          "rms_delta_db": -0.4341,
+          "peak": 0.7082,
+          "method": "mp3_48",
+          "new_bytes": 16652,
+          "new_sha256": "4db83ced78768cbbb7565a212e49e95af96691398a645bc5c644d353a540e473",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
