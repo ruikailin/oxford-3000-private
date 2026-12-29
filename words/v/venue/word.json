@@ -2,26 +2,112 @@
   "word_id": "ox3000-venue",
   "word": "venue",
   "level": "B2",
+  "levels": [
+    "B2"
+  ],
   "part_of_speech": [
     "n."
   ],
-  "ipa_us": null,
-  "syllables": [],
-  "audio_word": null,
+  "ipa_us": "/ˈvɛnju/",
+  "syllables": [
+    "ven",
+    "ue"
+  ],
+  "display_word": "venue",
+  "syllable_count": 2,
+  "syllable_separator": " · ",
+  "primary_stress_syllable": 1,
+  "audio_word": "audio/word.mp3",
   "audio_language": "en-US",
-  "audio_type": null,
+  "audio_type": "Neural TTS, Kokoro v1.0, af_heart; en-us",
   "morphology": {
     "display": true,
-    "analysis_type": "pending",
-    "parts": []
+    "analysis_type": "no_reliable_modern_decomposition",
+    "parts": [],
+    "combined_meaning_zh": "",
+    "note_zh": "",
+    "sources": []
   },
-  "senses": [],
-  "sense_requirements": {
-    "example_sentences_per_sense": 5,
-    "common_phrases_in_context": true
+  "senses": [
+    {
+      "sense_id": "venue-01",
+      "pos": "n.",
+      "level": "B2",
+      "pos_zh": "名词",
+      "definition_en": "a place where an event, performance, or meeting takes place",
+      "definition_zh": "举办场所；会场",
+      "grammar_zh": "a venue for；choose/book a venue。",
+      "illustration": "illustrations/sense_01.png",
+      "illustration_alt_zh": "宾客进入设有舞台和成排座位的蓝色活动会场。",
+      "illustration_style": "minimal black-and-white line cartoon; semantic accent only",
+      "example_sentences": [
+        {
+          "en": "We need to choose a venue for the party.",
+          "zh": "我们需要为聚会选择一个场地。",
+          "audio": "audio/examples/sense_01_example_01.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "choose a venue",
+              "phrase": "choose a venue",
+              "zh": "选择场地"
+            }
+          ]
+        },
+        {
+          "en": "The venue is close to the train station.",
+          "zh": "会场靠近火车站。",
+          "audio": "audio/examples/sense_01_example_02.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "They booked a venue for the wedding.",
+          "zh": "他们预订了婚礼场地。",
+          "audio": "audio/examples/sense_01_example_03.mp3",
+          "highlighted_phrases": [
+            {
+              "text": "booked a venue",
+              "phrase": "booked a venue",
+              "zh": "预订场地"
+            }
+          ]
+        },
+        {
+          "en": "The concert moved to a larger venue.",
+          "zh": "音乐会改到了一个更大的场地。",
+          "audio": "audio/examples/sense_01_example_04.mp3",
+          "highlighted_phrases": []
+        },
+        {
+          "en": "This hall is a popular venue for meetings.",
+          "zh": "这个大厅是很受欢迎的会议场所。",
+          "audio": "audio/examples/sense_01_example_05.mp3",
+          "highlighted_phrases": []
+        }
+      ],
+      "usage_notes_zh": []
+    }
+  ],
+  "word_forms": {
+    "forms": [
+      "venue",
+      "venues"
+    ],
+    "note_zh": "可数名词；常指会议、比赛、演出、婚礼等的举办场所。"
   },
-  "word_forms": {},
-  "related_words": [],
+  "related_words": [
+    {
+      "word": "place",
+      "meaning_zh": "地点"
+    },
+    {
+      "word": "site",
+      "meaning_zh": "场所"
+    },
+    {
+      "word": "hall",
+      "meaning_zh": "大厅"
+    }
+  ],
   "source_entries": [
     {
       "entry": "venue",
@@ -29,7 +115,293 @@
       "pos": "n."
     }
   ],
-  "status": "pending",
+  "pronunciation_source": "American phonemic IPA cross-checked against Carnegie Mellon University Pronouncing Dictionary (CMUdict, ARPABET): V EH1 N Y UW0. https://www.speech.cs.cmu.edu/cgi-bin/cmudict ; editorial transcription.",
+  "sense_requirements": {
+    "example_sentences_per_sense": 5,
+    "common_phrases_in_context": true
+  },
+  "vocabulary_validation": {
+    "source": "American Oxford 3000 by CEFR level (user-provided project index, 2980 unique entries)",
+    "distinct_surface_forms": 32,
+    "out_of_list": 0,
+    "out_of_list_tokens": {},
+    "inflections_allowed": true,
+    "verified_surface_to_lemmas": {
+      "a": [
+        "a"
+      ],
+      "place": [
+        "place"
+      ],
+      "where": [
+        "where"
+      ],
+      "an": [
+        "an"
+      ],
+      "event": [
+        "event"
+      ],
+      "performance": [
+        "performance"
+      ],
+      "or": [
+        "or"
+      ],
+      "meeting": [
+        "meeting"
+      ],
+      "takes": [
+        "take"
+      ],
+      "We": [
+        "we"
+      ],
+      "need": [
+        "need"
+      ],
+      "to": [
+        "to"
+      ],
+      "choose": [
+        "choose"
+      ],
+      "venue": [
+        "venue"
+      ],
+      "for": [
+        "for"
+      ],
+      "the": [
+        "the"
+      ],
+      "party": [
+        "party"
+      ],
+      "The": [
+        "the"
+      ],
+      "is": [
+        "be"
+      ],
+      "close": [
+        "close"
+      ],
+      "train": [
+        "train"
+      ],
+      "station": [
+        "station"
+      ],
+      "They": [
+        "they"
+      ],
+      "booked": [
+        "book"
+      ],
+      "wedding": [
+        "wedding"
+      ],
+      "concert": [
+        "concert"
+      ],
+      "moved": [
+        "move"
+      ],
+      "larger": [
+        "large"
+      ],
+      "This": [
+        "this"
+      ],
+      "hall": [
+        "hall"
+      ],
+      "popular": [
+        "popular"
+      ],
+      "meetings": [
+        "meeting"
+      ]
+    }
+  },
+  "asset_validation": {
+    "illustrations_expected": 1,
+    "illustrations_present": 1,
+    "audio_expected": 6,
+    "audio_present": 6,
+    "illustration_review": "Visual review passed: isolated per-sense mnemonic scene; checked crop and semantic distinctness.",
+    "audio_technical": "All independent MP3s decoded; duration, peak, RMS checked.",
+    "audio_listening": "Pending: precise spoken-text alignment and naturalness have not been independently verified by ear.",
+    "interaction": "Local Chromium at desktop and mobile widths: {\"word\": \"venue\", \"sense_count\": 1, \"language_modes\": \"all passed\", \"images\": \"decoded\", \"audio_clicks\": \"word + first example played\", \"mobile\": \"no horizontal overflow\", \"navigation\": \"3 links\", \"four_ratings\": \"present\"}; shared local rating/favorite/undo/navigation smoke test passed. Actual authenticated Supabase not exercised.",
+    "audio_file_checks": [
+      {
+        "text": "venue",
+        "duration_sec": 1.14,
+        "peak_dbfs": -2.71,
+        "rms_dbfs": -18.58,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "file": "audio/word.mp3"
+      },
+      {
+        "text": "We need to choose a venue for the party.",
+        "duration_sec": 2.335,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -18.6,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_01.mp3"
+      },
+      {
+        "text": "The venue is close to the train station.",
+        "duration_sec": 2.548,
+        "peak_dbfs": -3.22,
+        "rms_dbfs": -19.3,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_02.mp3"
+      },
+      {
+        "text": "They booked a venue for the wedding.",
+        "duration_sec": 2.015,
+        "peak_dbfs": -2.91,
+        "rms_dbfs": -18.67,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_03.mp3"
+      },
+      {
+        "text": "The concert moved to a larger venue.",
+        "duration_sec": 2.356,
+        "peak_dbfs": -3.1,
+        "rms_dbfs": -18.62,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_04.mp3"
+      },
+      {
+        "text": "This hall is a popular venue for meetings.",
+        "duration_sec": 2.804,
+        "peak_dbfs": -3.29,
+        "rms_dbfs": -18.74,
+        "source": "Kokoro v1.0 neural American English af_heart",
+        "decode": "pass",
+        "listening": "pending",
+        "compression": "48 kbps 24 kHz mono, quality gate passed",
+        "file": "audio/examples/sense_01_example_05.mp3"
+      }
+    ],
+    "media_compression": {
+      "rule": "Pre-upload PNG and example MP3 compression verified; headword recordings excluded.",
+      "records": [
+        {
+          "path": "words/v/venue/illustrations/sense_01.png",
+          "type": "image",
+          "original_bytes": 261220,
+          "original_sha256": "1ddc2fb3ef3d1cf58a897022d68512276a3f3bb3233ecf0f5766b5fd8ee605b4",
+          "width": 768,
+          "height": 512,
+          "psnr_db": 47.3958,
+          "alpha_exact": true,
+          "method": "png256",
+          "new_bytes": 129600,
+          "new_sha256": "99c6eb2fb00f3125cb7e9da2c95a2d1afe65d15d00b7b4fb4217090049108b7b",
+          "changed": true
+        },
+        {
+          "path": "words/v/venue/audio/examples/sense_01_example_01.mp3",
+          "type": "sentence",
+          "original_bytes": 19436,
+          "original_sha256": "f38d89f0ee7cae89646ea9dce7847b171d1ac9f79965748951f0a9e796158b26",
+          "duration_ms": 2334.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.1218,
+          "correlation": 0.996962,
+          "rms_delta_db": -0.4499,
+          "peak": 0.70786,
+          "method": "mp3_48",
+          "new_bytes": 14636,
+          "new_sha256": "c1769ac07f6a018cfa831601300bf9d98db1f7968d644fb19e657612704c57a4",
+          "changed": true
+        },
+        {
+          "path": "words/v/venue/audio/examples/sense_01_example_02.mp3",
+          "type": "sentence",
+          "original_bytes": 21164,
+          "original_sha256": "bf0b1db4883dec05d4b0bc522054e9eeb4e91028ade6a4d598ac286c1c46495b",
+          "duration_ms": 2548.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 21.6709,
+          "correlation": 0.997262,
+          "rms_delta_db": -0.407,
+          "peak": 0.69059,
+          "method": "mp3_48",
+          "new_bytes": 15932,
+          "new_sha256": "1906e727b95d62549fbd041345642ee9760536619521e3ea96b0c56e000ed540",
+          "changed": true
+        },
+        {
+          "path": "words/v/venue/audio/examples/sense_01_example_03.mp3",
+          "type": "sentence",
+          "original_bytes": 16748,
+          "original_sha256": "50bed78158e1c31cf88e68b9d398e3a23ba7ed9f495f8201c30e88644cdd9adb",
+          "duration_ms": 2014.667,
+          "duration_delta_ms": 0.0,
+          "snr_db": 22.0369,
+          "correlation": 0.997716,
+          "rms_delta_db": -0.4372,
+          "peak": 0.71527,
+          "method": "mp3_48",
+          "new_bytes": 12620,
+          "new_sha256": "cace680f069bb419acc7e920eaa89e6ee8e2c9abbb60eb4ca95f7f6ca7531a5c",
+          "changed": true
+        },
+        {
+          "path": "words/v/venue/audio/examples/sense_01_example_04.mp3",
+          "type": "sentence",
+          "original_bytes": 19628,
+          "original_sha256": "8be2635bc72c252bb2d4a21909887d97485f479328d25dd34cd4d9a94d5f8e75",
+          "duration_ms": 2356.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 19.7611,
+          "correlation": 0.995313,
+          "rms_delta_db": -0.4661,
+          "peak": 0.70008,
+          "method": "mp3_48",
+          "new_bytes": 14780,
+          "new_sha256": "1df02741e5b62f7b29f44101d0fb54c9b4a4c899e3b54f6315e84dc749b55630",
+          "changed": true
+        },
+        {
+          "path": "words/v/venue/audio/examples/sense_01_example_05.mp3",
+          "type": "sentence",
+          "original_bytes": 23084,
+          "original_sha256": "1ed52b762487a14134696adc24d7ca58f9c3d65bbbf6c7066958b9eca18e917a",
+          "duration_ms": 2804.0,
+          "duration_delta_ms": 0.0,
+          "snr_db": 20.1946,
+          "correlation": 0.995757,
+          "rms_delta_db": -0.4371,
+          "peak": 0.68434,
+          "method": "mp3_48",
+          "new_bytes": 17372,
+          "new_sha256": "876cb1d204e10c929b2449adbc52807682891b56fbe5f5d00169cda46f85bf14",
+          "changed": true
+        }
+      ]
+    }
+  },
+  "status": "pending_final_review",
   "file_layout": {
     "page": "index.html",
     "pronunciation": "audio/word.mp3",
