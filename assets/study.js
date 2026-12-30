@@ -144,6 +144,15 @@
     if(location.protocol==='file:')warn('本地文件的学习记录可能按页面分开保存。请使用在线版汇总进度。');
     return;
   }
+  // Word pages only: keep Word Forms immediately after the word card and before study ratings.
+  // Existing pages use a plain section heading; new pages carry an explicit class and are already ordered.
+  const formsCard=Array.from(box.parentElement.children).find(section=>{
+    if(section.tagName!=='SECTION')return false;
+    const title=section.firstElementChild;
+    return section.classList.contains('word-forms-card')||
+      (title&&/^H[23]$/.test(title.tagName)&&title.textContent.trim()==='Word Forms · 词形变化');
+  });
+  if(formsCard&&formsCard.nextElementSibling!==box)box.parentElement.insertBefore(formsCard,box);
   // Word pages only: the same selected display theme is remembered between words.
   // The homepage never sets a theme attribute or receives a switch.
   const wordThemeKey='oxford3000.word-theme.v1';
