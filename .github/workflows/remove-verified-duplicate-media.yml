@@ -1,0 +1,62 @@
+name: Remove only verified duplicate Oxford media
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/remove-verified-duplicate-media.yml']
+permissions:
+  contents: write
+concurrency:
+  group: oxford-media-cutover
+  cancel-in-progress: false
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Confirm backup and live companion manifests
+        run: |
+          test "$(git ls-remote origin refs/heads/backup-before-media-split-20261230 | cut -f1)" = e66fe5d4b2299d4753efdab23c3b488e1f19d43d
+          curl --fail --location --retry 3 'https://ruikailin.github.io/oxford-3000-image/media-manifest.json' -o "$RUNNER_TEMP/image.json"
+          curl --fail --location --retry 3 'https://ruikailin.github.io/oxford-3000-audio/media-manifest.json' -o "$RUNNER_TEMP/audio.json"
+          printf '%s  %s\n' '5525440da78195ded8d358cb6e9696a3e9826b98e72b022babb449fd0c6232e9' "$RUNNER_TEMP/image.json" 'ff45f93b2cbc675f6293a01b7013b0fdf27ac938b3d4ff31e948f53b69c8db0f' "$RUNNER_TEMP/audio.json" | sha256sum -c -
+      - name: Verify every original and every updated HTML reference before deleting duplicates
+        run: |
+          python - <<'PY'
+          import os, json, pathlib, hashlib, subprocess, collections
+          root=pathlib.Path('.')
+          words=json.load(open('data/words.json'))
+          ids={r['id'] for r in words if r['ready'] and 4<=r['length']<=6}
+          assert len(ids)==1515
+          files=[]; pages={}
+          for kind,expected in [('image',(4418,397598176)),('audio',(23625,310115784))]:
+              data=json.load(open(pathlib.Path(os.environ['RUNNER_TEMP'])/(kind+'.json')))
+              assert data['kind']==kind and (data['count'],data['bytes'])==expected
+              assert data['source_commit']=='e66fe5d4b2299d4753efdab23c3b488e1f19d43d'
+              for entry in data['files']:
+                  path=pathlib.Path(entry['path']);parts=path.parts
+                  assert not path.is_absolute() and '..' not in parts and len(parts)>=5 and parts[0]=='words' and parts[2] in ids
+                  assert parts[3]==('illustrations' if kind=='image' else 'audio') and path.suffix in ({'.png','.webp'} if kind=='image' else {'.mp3'})
+                  raw=path.read_bytes()
+                  assert len(raw)==entry['size'] and hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==entry['sha'],str(path)
+                  worddir=pathlib.Path(*parts[:3])
+                  if worddir not in pages: pages[worddir]=((worddir/'index.html').read_text(),(worddir/'word.json').read_text())
+                  url='https://ruikailin.github.io/oxford-3000-'+kind+'/'+entry['path']
+                  html,j=pages[worddir]
+                  assert url in html and url in j,entry['path']
+                  files.append(path)
+          assert len(set(files))==28043 and len(pages)==1515
+          print('All 28,043 original files verified. All HTML/JSON references point to companion copies.')
+          for path in files:path.unlink()
+          expected={str(p) for p in files}
+          lines=subprocess.check_output(['git','diff','--name-status'],text=True).splitlines()
+          assert len(lines)==len(expected)
+          assert all(line.startswith('D\t') for line in lines)
+          assert {line.split('\t',1)[1] for line in lines}==expected
+          print('Only approved duplicates deleted.')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -u words
+          git commit -m 'Remove verified duplicated media from main; preserve backup branch and companion files'
+          git push origin HEAD:main
