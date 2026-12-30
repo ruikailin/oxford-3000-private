@@ -1,0 +1,40 @@
+name: Switch verified Oxford media references
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/switch-verified-media.yml']
+permissions:
+  contents: write
+concurrency:
+  group: oxford-media-cutover
+  cancel-in-progress: false
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the already-published and verified companion manifests
+        run: |
+          curl --fail --location --retry 3 'https://ruikailin.github.io/oxford-3000-image/media-manifest.json' -o "$RUNNER_TEMP/image.json"
+          curl --fail --location --retry 3 'https://ruikailin.github.io/oxford-3000-audio/media-manifest.json' -o "$RUNNER_TEMP/audio.json"
+          printf '%s  %s\n' '5525440da78195ded8d358cb6e9696a3e9826b98e72b022babb449fd0c6232e9' "$RUNNER_TEMP/image.json" 'ff45f93b2cbc675f6293a01b7013b0fdf27ac938b3d4ff31e948f53b69c8db0f' "$RUNNER_TEMP/audio.json" | sha256sum -c -
+      - name: Update only the 1,515 approved existing word HTML and JSON references and templates
+        run: |
+          python tools/rewrite_media_split.py --root . --image "$RUNNER_TEMP/image.json" --audio "$RUNNER_TEMP/audio.json" --apply
+          python tools/update_media_templates.py .
+          python - <<'PY'
+          import subprocess,json
+          expected={r['path'] for r in json.load(open('data/words.json')) if r['ready'] and 4<=r['length']<=6}
+          assert len(expected)==1515
+          expected|={p.rsplit('/',1)[0]+'/word.json' for p in expected}
+          expected|={'Oxford3000_Word_Generation_Specification.md','Oxford3000_Word_Page_Prompt_V6.md'}
+          actual=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
+          assert actual==expected,(len(actual),len(expected),sorted(actual^expected)[:20])
+          print('Verified exact scope:',len(actual),'changed files. No media removed.')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -u
+          git commit -m 'Switch 4–6-letter pages to companion media and codify three-site capacity checks'
+          git push origin HEAD:main
