@@ -108,7 +108,7 @@
       btn.setAttribute('aria-label',btn.title+'，浏览本级单词');
     }
     get('favList').onclick=()=>showList('我的收藏',data.favorite,'点击单词页底部的“收藏”，就能在这里找到它。');
-    get('errorList').onclick=()=>showList('易错词',errors,'累计两次选择“不认识”的单词会显示在这里。',id=>'不认识 '+misses.get(id)+' 次');
+    get('errorList').onclick=()=>showList('易错词',errors,'累计两次选择“陌生”的单词会显示在这里。',id=>'陌生 '+misses.get(id)+' 次');
     get('dueList').onclick=()=>showList('待复习',due,'目前没有到期的单词。',id=>{
       const state=S.progress(history[id]);
       return state.fast?'快速验证':state.status===2?'掌握后复查':'普通复习';

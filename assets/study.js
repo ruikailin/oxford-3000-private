@@ -4,7 +4,7 @@
   const assetRoot=new URL('.',doc.currentScript.src);
   let activeProfile=null, activeKey=key;
   const byId=id=>doc.getElementById(id);
-  const labels=['不认识','困难','正确','简单'];
+  const labels=['陌生','模糊','认识','掌握'];
   const intervals=[600000,86400000,259200000,604800000,1209600000,2592000000,5184000000,7776000000];
   const isoDay=(date=new Date())=>[date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
   const empty=()=>({version:2,goals:[20,45,30],history:{},favorite:[],seconds:{},last:null,fold:false});
@@ -102,8 +102,13 @@
   // The same gate and transition calculate the button previews and actual results.
   function previewRating(prev,rating,now=Date.now()){
     if(!Number.isInteger(rating)||rating<0||rating>3)return null;
-    if(prev.status&&now<prev.next&&(rating>=2||rating>=prev.last))return null;
-    return transition(prev,rating,now);
+    const early=prev.status&&now<prev.next;
+    if(early&&(rating>=2||rating>=prev.last))return null;
+    const next=transition(prev,rating,now);
+    // Early lower ratings may only shorten an existing plan, never postpone it.
+    // Keep replay/transition unchanged so earlier records and backups retain their dates.
+    if(early&&next.next>=prev.next)return null;
+    return next;
   }
   function intervalLabel(state,now){
     if(!state)return '保持原计划';
@@ -178,18 +183,19 @@
   if(!known.has(id))return;
   box.className='card study-card';
   const descriptions=['想不起来或答错','需要提示','独立答对','立即答对'];
-  const english=['Again','Hard','Good','Easy'];
   box.innerHTML=`<div class="rating-head"><h2>学习评价</h2><button type="button" id="favoriteWord" aria-pressed="false"></button></div>
     <div class="review-summary" aria-live="polite">
       <div class="review-title"><strong id="progressState"></strong><span id="studyResult"></span></div>
       <div id="reviewHint"></div><div id="reviewMessage"></div>
     </div>
-    <div class="ratings" role="group" aria-label="本次回忆难度">${labels.map((label,i)=>'<button type="button" data-rating="'+i+'"><span>'+label+' <b class="rating-en">'+english[i]+'</b></span><small>'+descriptions[i]+'</small><small class="rating-interval"></small></button>').join('')}</div>
+    <div class="ratings" role="group" aria-label="本次单词掌握程度">${labels.map((label,i)=>'<button type="button" data-rating="'+i+'"><span class="rating-title"><i class="rating-dot" aria-hidden="true"></i>'+label+'</span><small>'+descriptions[i]+'</small><small class="rating-interval"></small></button>').join('')}</div>
     <div class="rule-row"><details class="rating-rules"><summary>复习规则</summary>
-      <p>首次选「简单」后，至少间隔 24 小时再选「简单」，即为已掌握，7 天后复查。第二次选其他评价则转入普通复习。</p>
-      <p>普通复习需要累计通过 4 次到期复习，且距首次学习至少 14 天。「正确」和「简单」均算通过，提前练习和 10 分钟后的巩固不增加通过次数。</p>
-      <p>「不认识」会清零通过次数，10 分钟后再练。「困难」会减少 1 次，24 小时后再练。掌握后选「困难」退回 3 次，下次到期答对即可恢复。</p>
-      <p>每个单词按整体评价。提前答对不改变计划。误点后可在 5 分钟内撤销。</p>
+      <p><strong>🔴 陌生：</strong>想不起来或答错。清零通过次数，10 分钟后巩固；这次巩固不计入到期通过次数。</p>
+      <p><strong>🟠 模糊：</strong>需要提示。通过次数减少 1 次（最低为 0），24 小时后复习。若原来已掌握，则退回 3 次，下次到期选择「认识」或「掌握」即可恢复已掌握。</p>
+      <p><strong>🟡 认识：</strong>独立答对。首次评价安排 1 天后复习，到期答对计入通过次数，后续间隔随通过次数增加。</p>
+      <p><strong>🟢 掌握：</strong>立即答对。仅首次选择「掌握」可启动快速验证；第一次仍是学习中，至少 24 小时后再次选择「掌握」才成为已掌握，7 天后复查。第二次有效评价若为其他选项，则转入普通流程。</p>
+      <p><strong>普通复习：</strong>自首次有效评价起至少 14 天，并累计通过 4 次到期复习，才成为已掌握。到期选择「认识」或「掌握」算通过；已掌握后仍需定期复查。</p>
+      <p><strong>提前复习：</strong>提前答对不增加次数、不推迟复习。只有比上次更低且确实能缩短复习时间的「陌生」或「模糊」才会重新安排；否则保持原计划。每个单词按整体评价，误点后可在 5 分钟内撤销。</p>
     </details><button id="undoRating" hidden>撤销本次评价</button></div>
     <p class="study-warning" role="alert" hidden></p>`;
   if(location.protocol==='file:')warn('本地文件可能无法跨单词汇总进度。建议使用在线版记录学习。');
@@ -236,15 +242,15 @@
       button.classList.toggle('rated',!ready&&state.last===i);
       const interval=intervalLabel(previewRating(state,i,now),now);
       button.querySelector('.rating-interval').textContent=interval;
-      button.setAttribute('aria-label',labels[i]+' '+english[i]+'，'+descriptions[i]+'，'+interval);
+      button.setAttribute('aria-label',labels[i]+'，'+descriptions[i]+'，'+interval);
     });
     message.textContent=feedback;
     status.textContent=state.status?(ready?'已到复习时间':'下次复习 '+dateLabel(state.next)):'';
-    if(!state.status)hint.textContent='首次评价后进入学习中。选「简单」可在 24 小时后快速验证。';
-    else if(state.fast)hint.textContent=ready?'快速验证 · 现在再选「简单」即可掌握。':'快速验证 1 / 2 · 满 24 小时后再选「简单」即可掌握。';
+    if(!state.status)hint.textContent='首次评价后进入学习中。选「掌握」可在 24 小时后快速验证。';
+    else if(state.fast)hint.textContent=ready?'快速验证 · 现在再选「掌握」即可掌握。':'快速验证 1 / 2 · 满 24 小时后再选「掌握」即可掌握。';
     else if(state.status===2)hint.textContent=ready?'到期复查 · 请选择本次回忆的难度。':
       (rows.length===2&&rows[0][3]==='B'&&rows[0][1]===3&&state.last===3?'快速验证通过 · 7 天后复查。':'已掌握，按计划定期复查。');
-    else if(state.restoring)hint.textContent='学习中 · 下次到期选「正确」或「简单」即可恢复掌握。';
+    else if(state.restoring)hint.textContent='学习中 · 下次到期选「认识」或「掌握」即可恢复掌握。';
     else hint.textContent='普通复习 · 已通过 '+Math.min(state.passes,4)+' / 4 次。'+
       (state.last===0?'10 分钟后的巩固不计入通过次数。':'首次学习满 14 天且达到 4 次即可掌握。');
     const trailAt=trail.indexOf(id);
@@ -260,7 +266,7 @@
   buttons.forEach((button,i)=>button.addEventListener('click',()=>{
     const data=read();
     if(!record(data,id,i)){
-      renderWord('尚未到期，复习进度和时间保持不变。');return;
+      renderWord('尚未到期，本次评价不符合调整条件；复习进度和时间保持不变。');return;
     }
     save(data);renderWord();
   }));
