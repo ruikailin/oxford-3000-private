@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Oxford 3000 Words</title><meta name="description" content="American English · Oxford 3000 vocabulary study"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/study.css"><link rel="stylesheet" href="assets/feedback.css"><link rel="stylesheet" href="assets/visitor-stats.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Oxford 3000 Words</title><meta name="description" content="American English · Oxford 3000 vocabulary study"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/study.css?v=7"><link rel="stylesheet" href="assets/feedback.css"><link rel="stylesheet" href="assets/visitor-stats.css"></head>
 <body>
 <header class="masthead"><div class="wrap top"><div class="brand"><span class="brand-mark" aria-hidden="true">O</span><div><span class="brand-name">Oxford 3000</span><span class="brand-sub">AMERICAN ENGLISH</span></div></div><div class="top-right"><span class="progress-top"><span id="readyCount">2</span> / <span id="totalCount">2980</span> 完整词条</span></div></div></header>
 <main class="wrap">
@@ -28,7 +28,7 @@
         <div class="dash-links">
           <button id="favList">我的收藏 <b id="favNum">0</b></button>
           <button id="errorList">易错词 <b id="errorNum">0</b></button>
-          <button id="dueList">待复习 <b id="dueCount">0</b></button>
+          <button id="dueList">快速复习 <b id="dueCount">0</b></button>
         </div>
       </section>
       <section class="dash-today">
@@ -57,7 +57,7 @@
       <button class="primary">保存目标</button>
     </form>
     <h3>学习记录</h3>
-    <p>首次选「简单」后，满 24 小时再选「简单」即可快速掌握，7 天后复查。普通复习需通过 4 次且首次学习满 14 天。学习时间只统计单词页的活跃阅读时间。跨级单词在总数中只算一次。</p>
+    <p>首次有效评价满 14 天并通过 4 次到期复习才成为已掌握；首次「认识」1 天后、「掌握」2 天后复习。已掌握仍定期复查。易错词累计两次有效「陌生」入列，入列后累计三次有效「掌握」移出。快速复习及闪卡仅收录已到期单词。学习时间统计单词页和闪卡的活跃阅读时间。跨级单词在总数中只算一次。</p>
     <p>未登录时仅保存到当前浏览器；登录后记录保存在专属本机缓存，并同步云端。更换设备或清除浏览数据前，请确认已同步并导出备份。</p>
     <div class="backup"><button id="exportStudy">导出记录</button><button id="importStudy">导入记录</button>
     <input hidden id="importFile" type="file" accept=".json,application/json"></div>
@@ -141,4 +141,5 @@
   <noscript><p>启用 JavaScript 可查看访问统计。Enable JavaScript to view visitor statistics.</p></noscript>
 </section>
 <footer class="footer"><span>词表来源：用户提供的 American Oxford 3000 by CEFR level。</span><span>同一拼写的不同词性及级别合并为一个独立页面；空格、连字符和撇号不计入字母数。</span></footer>
-</main><script src="assets/data.js"></script><script src="assets/app.js"></script><script src="assets/study.js"></script><script src="assets/dashboard.js"></script><script src="assets/feedback.js" defer></script><script src="assets/visitor-stats.js" defer></script></body></html>
+</main><script src="assets/data.js"></script><script src="assets/app.js"></script><script src="assets/study.js?v=7"></script><script src="assets/flashcards.js?v=7"></script><script src="assets/dashboard.js?v=7"></script><script src="assets/feedback.js" defer></script><script src="assets/visitor-stats.js" defer></script></body></html>
+
