@@ -1,0 +1,4 @@
+# V7 review regression tests
+- `node tests/v7-review-engine.cjs` — 17 deterministic checks of the actual shared production study.js, including V6 B/legacy history compatibility, account-cache isolation and all rating transitions.
+- `node tests/v7-review-browser.cjs` — requires Node.js and Playwright with Chromium installed (or set CHROMIUM_PATH). Serves this checkout over a local HTTP server and exercises the real homepage and remember word page. Injects only temporary local synthetic learning data and blocks cloud, visitor tracking, feedback and remote media; it does not write personal records. Run on a complete checkout from the repository root.
+- Remote media and real authenticated Supabase synchronization are not covered by the synthetic browser test; verify these separately on an authorized test account after deployment.

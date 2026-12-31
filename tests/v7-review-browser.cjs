@@ -1,0 +1,42 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),path=require('node:path'),http=require('node:http'),fs=require('node:fs');
+const dir=path.resolve(__dirname,'..');
+const server=http.createServer((req,res)=>{let u=new URL(req.url,'http://localhost'),file=path.join(dir,decodeURIComponent(u.pathname==='/index.html'||u.pathname==='/'?'/index.html':u.pathname));if(!file.startsWith(dir)){res.writeHead(403).end();return}if(fs.existsSync(file)&&fs.statSync(file).isFile()){res.setHeader('Content-Type',file.endsWith('.js')?'text/javascript':file.endsWith('.html')?'text/html':file.endsWith('.css')?'text/css':file.endsWith('.json')?'application/json':'application/octet-stream');res.end(fs.readFileSync(file))}else{res.writeHead(404).end()}});
+(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;
+const b=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||undefined,headless:true,args:['--no-sandbox','--disable-dev-shm-usage','--no-zygote']});
+try{
+ const c=await b.newContext({viewport:{width:1400,height:900}}),p=await c.newPage(),errors=[];
+ p.on('pageerror',e=>errors.push(e.message));
+ // No real account / feedback / visitor statistics accessed in these tests.
+ await p.route('**/assets/cloud.js',r=>r.fulfill({contentType:'text/javascript',body:''}));
+ await p.route('**/assets/feedback.js',r=>r.fulfill({contentType:'text/javascript',body:''}));
+ await p.route('**/assets/visitor-stats.js',r=>r.fulfill({contentType:'text/javascript',body:''}));
+ await p.route('https://**/*',r=>r.abort());
+ await p.goto(base+'/index.html');await p.waitForFunction(()=>!!window.Study&&!!window.FlashReview);
+ await p.evaluate(()=>{const S=window.Study, data=S.empty(),D=86400000,M=60000,t=Date.now();const rec=(id,r,at)=>{if(!S.record(data,id,r,at))throw Error('seed')};
+ let start=t-10*D;rec('remember',0,start);rec('remember',0,start+10*M);rec('remember',3,start+20*M);rec('remember',3,S.due(data.history.remember));
+ rec('a',3,t-3*D);rec('light',2,t-3600000);
+ data.favorite=['remember','fasten'];S.save(data);window.dispatchEvent(new Event('oxford-study-refresh'));
+ });
+ assert.equal(await p.locator('#dueCount').innerText(),'2');assert.equal(await p.locator('#errorNum').innerText(),'1');
+ assert.match(await p.locator('#dueList').innerText(),/快速复习/);
+ const list=p.locator('#progressDialog'),row=id=>list.locator('[data-word="'+id+'"]');
+ await p.locator('#errorList').click();assert.match(await row('remember').innerText(),/2\/3/);
+ await row('remember').locator('[data-rating="3"]').click();assert.equal(await row('remember').count(),0);assert.equal(await p.locator('#errorNum').innerText(),'0');
+ await list.getByRole('button',{name:'撤销本次评价'}).click();await row('remember').waitFor();assert.equal(await p.locator('#errorNum').innerText(),'1');
+ await p.locator('#closeDialog').click();
+ await p.locator('#dueList').click();assert.equal(await row('fasten').count(),0);assert.equal(await row('light').count(),0);await row('a').locator('[data-rating="2"]').click();assert.equal(await row('a').count(),0);await list.getByRole('button',{name:'撤销本次评价'}).click();await row('a').waitFor();await p.locator('#closeDialog').click();
+ await p.locator('#favList').click();await row('fasten').locator('[data-rating="3"]').click();assert.equal(await row('fasten').count(),1);await p.locator('#closeDialog').click();
+ const f=p.locator('#flashReviewDialog');
+ await p.locator('#review').click();await f.locator('.v7-flash-front').waitFor();assert.equal(await f.locator('.v7-ratings').count(),0);
+ assert.equal(await f.locator('.v7-sense').count(),0);await f.getByRole('button',{name:'显示答案'}).click();await f.locator('.v7-ratings').waitFor();assert.ok(await f.locator('.v7-sense').count()>0);
+ const first=await f.locator('.v7-flash-word').innerText();await f.locator('[data-rating="3"]').click();await f.locator('.v7-flash-front').waitFor();assert.notEqual(await f.locator('.v7-flash-word').innerText(),first);
+ await f.getByRole('button',{name:'撤销本次评价'}).click();await f.locator('.v7-ratings').waitFor();assert.equal(await f.locator('.v7-flash-word').innerText(),first);
+ await f.locator('[data-rating="2"]').click();await f.locator('.v7-flash-front').waitFor();
+ await f.getByRole('button',{name:'暂停／返回首页'}).click();await p.reload();await p.locator('#review').click();await f.locator('.v7-flash-front').waitFor();assert.notEqual(await f.locator('.v7-flash-word').innerText(),first);
+ await f.getByRole('button',{name:'显示答案'}).click();await f.locator('[data-rating="0"]').click();await f.getByText('本轮复习完成').waitFor();assert.equal(await p.locator('#dueCount').innerText(),'0');
+ await f.getByRole('button',{name:'返回首页',exact:true}).last().click();
+ await p.setViewportSize({width:390,height:844});await p.locator('#favList').click();assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));assert.equal(await list.locator('.v7-ratings').first().evaluate(n=>getComputedStyle(n).gridTemplateColumns.split(' ').length),2);await p.locator('#closeDialog').click();
+ await p.goto(base+'/words/r/remember/index.html');await p.locator('#wordStudy .ratings').waitFor();assert.ok(await p.locator('#wordStudy .ratings [data-rating]').count()===4);assert.equal(await p.locator('#wordStudy').getByText('快速验证',{exact:false}).count(),0);
+ assert.deepEqual(errors,[]);console.log('PASS actual homepage lists, automatic remove/undo, favorite, due filters, flash front/back + auto-advance, pause/reload, completion report, mobile grid, real word page, no JS errors');
+}finally{await b.close();server.close()}
+})().catch(e=>{console.error(e);server.close();process.exitCode=1});

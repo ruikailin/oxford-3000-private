@@ -12,7 +12,7 @@
     const date=new Date();date.setHours(12,0,0,0);date.setDate(date.getDate()-n);return S.isoDay(date);
   }
   function dialog(title){
-    get('dialogTitle').textContent=title;body.replaceChildren();modal.showModal();
+    listMode=null;modal.classList.remove('v7-list-dialog');get('dialogTitle').textContent=title;body.replaceChildren();if(!modal.open)modal.showModal();
   }
   get('closeDialog').onclick=()=>modal.close();
   modal.addEventListener('click',ev=>{if(ev.target===modal){
@@ -31,6 +31,45 @@
     }
     body.append(list);
   }
+  let listMode=null,listProfile=null,listMessage='',listUndo=null;
+  const listTitles={favorite:'我的收藏',error:'易错词',due:'快速复习'};
+  const listNotes={favorite:'由你手动收藏或取消收藏；评价不会自动取消收藏。',error:'累计两次有效「陌生」进入；入列后累计三次有效「掌握」自动移出，之后从新周期计算。',due:'仅显示到期单词；有效评价后移出本轮列表，下次到期时重新出现。'};
+  function listIds(kind,data){
+    if(kind==='favorite')return data.favorite.filter(id=>index.has(id));
+    if(kind==='due')return S.dueIds(data).filter(id=>index.has(id));
+    return Object.keys(data.history).filter(id=>index.has(id)&&S.difficulty(data.history[id]).included)
+      .sort((a,b)=>S.difficulty(data.history[b]).errors-S.difficulty(data.history[a]).errors);
+  }
+  function openQuick(kind){listMode=kind;listMessage='';listUndo=null;listProfile=S.profile();modal.classList.add('v7-list-dialog');paintQuick();if(!modal.open)modal.showModal()}
+  function paintQuick(){
+    if(!listMode)return;
+    if(listProfile!==S.profile()){modal.close();listMode=null;return}
+    const data=S.read(),kind=listMode,ids=listIds(kind,data),scroll=modal.scrollTop;
+    get('dialogTitle').textContent=listTitles[kind]+' · '+ids.length;
+    body.replaceChildren();body.append(el('p',listNotes[kind],'v7-note'));
+    const msg=el('p',listMessage,'v7-feedback');msg.setAttribute('role','status');body.append(msg);
+    const undo=el('button','撤销本次评价');undo.type='button';undo.disabled=!listUndo||!S.canUndo(data.history[listUndo.id])||data.history[listUndo.id]?.at(-1)?.[0]!==listUndo.at;
+    undo.onclick=()=>{const fresh=S.read();if(listUndo&&fresh.history[listUndo.id]?.at(-1)?.[0]===listUndo.at&&S.undo(fresh,listUndo.id)){S.save(fresh);listUndo=null;listMessage='已撤销，恢复评价前的列表及复习计划。';renderDashboard()}else{listMessage='无法撤销（已过期或记录已变化）。';paintQuick()}};
+    const tools=el('div',undefined,'v7-list-tools');tools.append(undo);body.append(tools);
+    if(!ids.length){body.append(el('p',kind==='due'?'目前没有到期的单词。':kind==='error'?'目前没有易错词。':'目前没有收藏单词。','v7-empty'));return}
+    const list=el('div',undefined,'v7-quick-list');
+    for(const id of ids){
+      const w=index.get(id),state=S.progress(data.history[id]),err=S.difficulty(data.history[id]),row=el('article',undefined,'v7-list-row');row.dataset.word=id;
+      const link=el('a',w.word,'v7-word-link');link.href=w.path;
+      const info=kind==='error'?'陌生 '+err.errors+' 次 · 恢复 '+err.mastery+'/3':!state.status?'未学习':state.next<=Date.now()?'已到期 · '+(state.status===2?'掌握后复查':'普通复习'):S.statusNames[state.status]+' · '+S.dateLabel(state.next);
+      const head=el('div',undefined,'v7-list-head');head.append(link,el('span',info,'v7-note'));row.append(head);
+      row.append(S.ratingGroup(id,data,rating=>{
+        if(S.profile()!==listProfile)return;
+        const fresh=S.read(),was=S.difficulty(fresh.history[id]).included,at=Date.now();
+        if(!listIds(kind,fresh).includes(id)||!S.record(fresh,id,rating,at)){listMessage='本次评价不符合调整条件，保持原计划。';paintQuick();return}
+        S.save(fresh);listUndo={id,at};listMessage=was&&!S.difficulty(fresh.history[id]).included?'已累计三次有效掌握，自动移出易错词。':w.word+' · '+S.labels[rating]+' 已保存，下次复习 '+S.dateLabel(S.due(fresh.history[id]));
+        renderDashboard();
+      },true));
+      list.append(row);
+    }
+    body.append(list);modal.scrollTop=scroll;
+  }
+  modal.addEventListener('close',()=>{listMode=null;listUndo=null});
   function folded(isFolded){
     get('dashBody').hidden=isFolded;get('foldDash').textContent=isFolded?'展开':'收起';
     get('foldDash').setAttribute('aria-expanded',String(!isFolded));
@@ -60,17 +99,17 @@
   function renderDashboard(){
     const data=S.read(), history=data.history, ids=Object.keys(history);
     const mastered=new Set(ids.filter(id=>S.progress(history[id]).status===2));
-    const due=S.dueIds(data), misses=new Map(), days=new Map();
+    const due=S.dueIds(data), days=new Map();
     for(const id of ids){
       const rows=history[id];
       rows.forEach((row,i)=>{
         const day=row[2];if(!days.has(day))days.set(day,new Map());
         const entries=days.get(day);if(!entries.has(id))entries.set(id,new Set());
         entries.get(id).add(i?'复习':'新词');
-        if(row[1]===0)misses.set(id,(misses.get(id)||0)+1);
+
       });
     }
-    const errors=ids.filter(id=>misses.get(id)>=2).sort((a,b)=>misses.get(b)-misses.get(a));
+    const errors=listIds('error',data);
     const today=days.get(dayAgo(0))||new Map();
     let streak=0;const offset=days.has(dayAgo(0))?0:1;
     while(days.has(dayAgo(offset+streak)))streak++;
@@ -107,12 +146,9 @@
       btn.title=code+' 已掌握 '+n+' / '+all.length+' ('+percent(n,all.length)+')';
       btn.setAttribute('aria-label',btn.title+'，浏览本级单词');
     }
-    get('favList').onclick=()=>showList('我的收藏',data.favorite,'点击单词页底部的“收藏”，就能在这里找到它。');
-    get('errorList').onclick=()=>showList('易错词',errors,'累计两次选择“陌生”的单词会显示在这里。',id=>'陌生 '+misses.get(id)+' 次');
-    get('dueList').onclick=()=>showList('待复习',due,'目前没有到期的单词。',id=>{
-      const state=S.progress(history[id]);
-      return state.fast?'快速验证':state.status===2?'掌握后复查':'普通复习';
-    },true);
+    get('favList').onclick=()=>openQuick('favorite');
+    get('errorList').onclick=()=>openQuick('error');
+    get('dueList').onclick=()=>openQuick('due');
     const first=ordered.find(w=>!history[w.id]);
     const resume=get('resume'),learn=get('learnNew'),review=get('review');
     resume.disabled=!data.last;
@@ -123,15 +159,19 @@
     const notice=get('reviewNotice');
     notice.hidden=!upcoming;
     if(upcoming){
-      const label=upcoming.fast?'快速验证':upcoming.status===2?'掌握后复查':'普通复习';
+      const label=upcoming.status===2?'掌握后复查':'普通复习';
       notice.textContent=(due.length?'现在可复习':'下次复习 '+S.dateLabel(upcoming.next))+' · '+index.get(upcoming.id).word+' · '+label;
-      notice.href=index.get(upcoming.id).path+(due.length?'?study=review':'');
+      notice.href=index.get(upcoming.id).path;notice.onclick=due.length?e=>{e.preventDefault();window.FlashReview.start()}:null;
     }
     clearTimeout(wakeTimer);
-    if(upcoming&&!due.length)wakeTimer=setTimeout(renderDashboard,Math.max(50,Math.min(upcoming.next-Date.now()+40,2147483000)));
-    review.disabled=!due.length;
-    review.title=due.length?'复习到期的 '+due.length+' 个单词':'暂无到期单词';
-    review.onclick=()=>{const id=S.dueIds(S.read())[0];if(id){try{sessionStorage.removeItem('oxford3000.navigation.review')}catch{}location.href=index.get(id).path+'?study=review'}else renderDashboard()};
+    const nextFuture=ids.map(id=>S.due(history[id])).filter(t=>t>Date.now()).sort((a,b)=>a-b)[0];
+    if(nextFuture)wakeTimer=setTimeout(renderDashboard,Math.max(50,Math.min(nextFuture-Date.now()+40,2147483000)));
+    const pending=window.FlashReview?.hasPending();
+    review.disabled=!due.length&&!pending;
+    review.title=pending?'继续尚未完成的闪卡复习':due.length?'复习到期的 '+due.length+' 个单词':'暂无到期单词';
+    review.textContent=pending?'继续复习':'开始复习';
+    review.onclick=()=>window.FlashReview.start();
+    if(modal.open&&listMode)paintQuick();
     if(get('calendar').open)showCalendar(days);
     get('calendar').ontoggle=()=>{if(get('calendar').open)showCalendar(days)};
   }
@@ -168,3 +208,4 @@
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)renderDashboard()});
   setInterval(()=>{if(!document.hidden)renderDashboard()},30000);
 })();
+
