@@ -1,0 +1,27 @@
+const assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm'),path=require('path');
+const dir=path.resolve(__dirname,'..'),source=fs.readFileSync(path.join(dir,'assets/study.js'),'utf8');
+const local=new Map(),window={STUDY_ORDER:['a','remember','light','fasten'],dispatchEvent(){}};
+const doc={currentScript:{src:'https://example.com/assets/study.js'},getElementById:()=>null,querySelector:()=>null};
+const ctx={window,document:doc,URL,Date,localStorage:{getItem:k=>local.get(k)||null,setItem:(k,v)=>local.set(k,v)},location:{protocol:'file:'},Event:class {},CustomEvent:class {}};
+vm.runInNewContext(source,ctx);const S=window.Study,D=86400000,M=60000,T=Date.UTC(2026,11,30,20);
+const rec=(data,r,t,id='a')=>assert.equal(S.record(data,id,r,t),true);
+let n=0;function test(name,fn){fn();console.log('PASS',name);n++}
+test('initial intervals',()=>[10*M,D,D,2*D].forEach((g,r)=>{const d=S.empty();rec(d,r,T);assert.equal(S.due(d.history.a),T+g);assert.equal(S.progress(d.history.a).status,1)}));
+test('no new shortcut',()=>{const d=S.empty();rec(d,3,T);assert.equal(S.record(d,'a',3,T+D),false);rec(d,3,T+2*D);assert.equal(S.progress(d.history.a).status,1)});
+test('four passes and 14 days',()=>{const d=S.empty();for(const x of [0,1,3,7,14])rec(d,2,T+x*D);assert.equal(S.progress(d.history.a).status,2)});
+test('retry not counted',()=>{const d=S.empty();rec(d,0,T);rec(d,2,T+10*M);assert.equal(S.progress(d.history.a).passes,0)});
+test('early positives rejected',()=>{const d=S.empty();rec(d,2,T);assert.equal(S.record(d,'a',3,T+M),false)});
+test('early lower no postponement',()=>{const d=S.empty();rec(d,2,T);assert.equal(S.record(d,'a',1,T+D/2),false);assert.equal(S.record(d,'a',0,T+D-5*M),false)});
+test('early lower shortens',()=>{const d=S.empty();rec(d,2,T);rec(d,0,T+M);assert.equal(S.due(d.history.a),T+11*M)});
+test('error enters after two effective unfamiliar',()=>{const d=S.empty();rec(d,0,T);assert.equal(S.difficulty(d.history.a).included,false);assert.equal(S.record(d,'a',0,T+M),false);rec(d,0,T+10*M);assert.equal(S.difficulty(d.history.a).included,true)});
+test('three mastery remove and reentry, preserve history',()=>{const d=S.empty();rec(d,0,T);rec(d,0,T+10*M);for(let i=0;i<3;i++)rec(d,3,S.due(d.history.a));assert.equal(S.difficulty(d.history.a).included,false);assert.equal(d.history.a.length,5);rec(d,0,S.due(d.history.a));assert.equal(S.difficulty(d.history.a).included,false);rec(d,0,S.due(d.history.a));assert.equal(S.difficulty(d.history.a).included,true)});
+test('undo restores mistake',()=>{const d=S.empty();rec(d,0,T);rec(d,0,T+10*M);for(let i=0;i<3;i++)rec(d,3,S.due(d.history.a));assert.ok(S.undo(d,'a',d.history.a.at(-1)[0]+M));assert.equal(S.difficulty(d.history.a).mastery,2)});
+test('due queue includes mastered, excludes future',()=>{const d=S.empty();for(const x of [0,1,3,7,14])rec(d,2,T+x*D,'remember');rec(d,0,T);rec(d,2,T+28*D,'fasten');assert.deepEqual(Array.from(S.dueIds(d,T+28*D)),['a','remember'])});
+test('demotion and recovery',()=>{const d=S.empty();for(const x of [0,1,3,7,14])rec(d,2,T+x*D);rec(d,1,T+28*D);assert.equal(S.progress(d.history.a).status,1);rec(d,2,T+29*D);assert.equal(S.progress(d.history.a).status,2)});
+test('undo expires',()=>{const d=S.empty();rec(d,0,T);assert.equal(S.undo(d,'a',T+5*M),false)});
+const old=(t,r,marker)=>[t,r,S.isoDay(new Date(t)),...(marker?[marker]:[])];
+test('legacy three fields kept with original due',()=>{const d=S.empty();d.history.a=[old(T,3)];assert.ok(S.valid(d));assert.equal(S.progress(d.history.a).status,2);assert.equal(S.due(d.history.a),T+7*D)});
+test('legacy B mastered preserved',()=>{const d=S.empty();d.history.a=[old(T,3,'B'),old(T+D,3,'B')];assert.ok(S.valid(d));assert.equal(S.progress(d.history.a).status,2);assert.equal(S.due(d.history.a),T+8*D)});
+test('pending B shortcut keeps due but no shortcut on new record',()=>{const d=S.empty();d.history.a=[old(T,3,'B')];assert.equal(S.due(d.history.a),T+D);rec(d,3,T+D);assert.equal(S.progress(d.history.a).status,1);assert.equal(d.history.a.at(-1)[3],'V7');assert.ok(S.valid(d));assert.equal(S.progress(d.history.a).passes,1)});
+test('account isolation and remote validation',()=>{const d=S.empty();rec(d,2,T);S.save(d);S.switchProfile('test');assert.equal(Object.keys(S.read().history).length,0);assert.ok(S.applyRemote(d));assert.equal(S.profile(),'test');assert.ok(S.valid(S.read()));S.switchProfile(null);assert.equal(S.read().history.a[0][3],'V7')});
+console.log(n+' tests passed');
